@@ -1,0 +1,9 @@
+source_id	url
+ipeds-c2020	https://nces.ed.gov/ipeds/datacenter/data/C2020_A.zip
+ipeds-c2021	https://nces.ed.gov/ipeds/datacenter/data/C2021_A.zip
+ipeds-c2022	https://nces.ed.gov/ipeds/datacenter/data/C2022_A.zip
+ipeds-c2023	https://nces.ed.gov/ipeds/datacenter/data/C2023_A.zip
+ipeds-c2024	https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip
+ipeds-c2025	https://nces.ed.gov/ipeds/datacenter/data/C2025_A.zip
+ipeds-new-c2025	https://nces.ed.gov/ipeds/data/zip/C2025_A.zip
+ipeds-hd2024	https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip

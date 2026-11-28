@@ -1,0 +1,6 @@
+source_id	url
+ipeds-2025-ed	https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&rtid=7&surveyNumber=-1&year=2025
+ipeds-2025-lower	https://nces.ed.gov/ipeds/datacenter/data/c2025_a.zip
+ipeds-2025-tabledocs	https://nces.ed.gov/ipeds/tablefiles/tableDocs/ipedszip/C2025_A.zip
+ipeds-dictionary2024	https://nces.ed.gov/ipeds/datacenter/data/C2024_A_Dict.zip
+nc-cip	https://nces.ed.gov/ipeds/cipcode/cipdetail.aspx?cip=30.70&y=56

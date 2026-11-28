@@ -148,3 +148,4 @@ Evidence against the seed observation would include programs where, over multipl
 The point is not to declare that "data science is unemployable." The narrower issue is whether a costly educational product is being sold by reference to an occupation without demonstrating that its own graduates reliably gain access to that occupation.
 
 The burden of proof should stay on the institution making the employability implication. A student should not have to infer placement from the existence of successful professors, successful alumni selected without a denominator, or a growing occupational category.
+A dated pilot pairs Berkeley’s original tuition and salary claims with its Regents–2U services agreement and first graduate survey. It also includes Michigan MADS, historical bootcamps, annual degree counts and requisition-level tests at Amazon, Apple and Uber. [November 28 census and sources](../../employers/data-science/2026-11-28/README.md)

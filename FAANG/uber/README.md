@@ -106,3 +106,5 @@ A passenger reported an Uber driver with a master’s in electrical engineering.
 ## Current evidence boundary
 
 This first pass establishes the advertised engineering families and the existence of explicit early-career programs. It does not establish their selectivity, conversion rate, accessibility to a particular worker, or whether any training route is worth the worker's time.
+
+The November data-science census follows 17 title-or-team candidates from Uber’s 848 listed IDs to individual science, science management and AV systems work. The seven reviewed US individual science ads show what experience a master’s holder would need. [November 28 census and sources](../../employers/data-science/2026-11-28/README.md)

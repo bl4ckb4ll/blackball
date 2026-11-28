@@ -1,0 +1,7 @@
+search_cell	provider_hits	appearances	posting_variants	positions	literal_title_appearances	literal_title_positions	literal_title_US_positions	Apple_REQ_literal	Apple_PIPE_literal	coverage
+Amazon category	74	74	74	74	35	35	35			reconciled to returned total
+Amazon keyword	72	72	72	72	47	47	47			reconciled to returned total
+Apple broad	2517	40	40	34	0	0	0	0	0	capped at two pages
+Apple quoted	28	28	28	20	21	16	16	7	9	reconciled to returned total
+Uber Science team	16	16	16	16	0	0	0			reconciled to returned total
+Uber all teams	848	848	848	848	0	0	0			reconciled to returned total

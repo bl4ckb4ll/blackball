@@ -1,0 +1,9 @@
+source_id	url
+amazon-us-end	https://www.amazon.jobs/en/search.json?base_query=data+scientist&normalized_country_code%5B%5D=USA&offset=100&result_limit=100
+amazon-category	https://www.amazon.jobs/en/search.json?category%5B%5D=data-science&normalized_country_code%5B%5D=USA&result_limit=100&offset=0
+apple-quoted-01	https://jobs.apple.com/en-us/search?search=%22data%20scientist%22&location=united-states-USA&page=1
+apple-page-02	https://jobs.apple.com/en-us/search?search=data%20scientist&location=united-states-USA&page=2
+uber-dept-01	https://jobs.uber.com/en/jobs/?department=Data+Science
+uber-team-01	https://jobs.uber.com/en/jobs/?team=Science
+uber-all-02	https://jobs.uber.com/en/jobs/?page=2
+uber-tech	https://jobs.uber.com/en/jobs/305295/
