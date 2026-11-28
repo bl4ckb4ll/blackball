@@ -9,5 +9,7 @@ The [November 28, 2026 pilot](pilot-2026-11-28/README.md) covers six wage-blind 
 - [Employer and site evidence](pilot-2026-11-28/employer.tsv) and [advertiser research queue](pilot-2026-11-28/employer_queue.tsv)
 - [Time-stamped source and capture records](pilot-2026-11-28/capture.tsv) and [housing observations](pilot-2026-11-28/housing.tsv)
 - [Earth and Moon assignments](jobs.md)
+- [Collector and verification receipt](collector-receipt.md)
+- [Expanded November 28 collection](batches/2026-11-28/coverage.tsv) with separate coverage and data files for each trade
 
 [Blackball issue #211](https://github.com/bl4ckb4ll/blackball/issues/211) tracks advertiser identity and site research. [Issue #209](https://github.com/bl4ckb4ll/blackball/issues/209) tracks Pollard Banknote and Liebherr-Aerospace customer and work assignments. Company, site and posting evidence each support different levels of detail.

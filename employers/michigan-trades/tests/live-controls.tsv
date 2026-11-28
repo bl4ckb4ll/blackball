@@ -1,0 +1,4 @@
+cell_id	trade	query	geography	channel	window	url	page_limit	cursor_policy
+index-welder-detroit	welding-fabrication	welder	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-detroit%2C-mi-jobs.html	2	indeed
+known-indeed-ad	welding-fabrication	Watson Riverview automotive fabricator known ad	Riverview, MI	targeted-board	observed-live	https://www.indeed.com/viewjob?jk=7a93ff9516022a24	1	indeed_ad
+known-access-challenge	welding-fabrication	Detroit September single-family sale report known challenge control	Riverview, MI	housing_control	observed-live	https://www.realestateone.com/blog/wp-content/uploads/2026/11/Bro_HousingReport_1026_Detroit-Single-Family.pdf	1	source_probe
