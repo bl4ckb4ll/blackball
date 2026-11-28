@@ -1,0 +1,13 @@
+role	url	observation
+prior faculty CV evidence	https://github.com/bl4ckb4ll/blackball/blob/6723a613855b2741f0d8211e94498195f9dbda65/education/faculty-work-outside-academia.md	Five selected CVs with episode and document coverage methods. Source notes, not a syllabus roster.
+prior faculty CV PR	https://github.com/bl4ckb4ll/blackball/pull/197	Document work outside academia in five faculty CVs, merged November 26.
+CV intake	https://github.com/bl4ckb4ll/blackball/pull/180	Implement Idriç résumé intake with Pandoc DOCX support (partial), open, head 0324363c59faf77a33fc0a5fe29308ba0c6b4a8b. Production PDF extraction unqualified; structured career events unfinished.
+adjacent faculty research	https://github.com/bl4ckb4ll/blackball/pull/166	Test professor credentials against what students actually receive, open, disjoint file.
+Grease and ICU receipt precedent	https://github.com/bl4ckb4ll/blackball/blob/6723a613855b2741f0d8211e94498195f9dbda65/employers/michigan-trades/pilot-2026-11-28/capture.tsv	Exact commands, explicit run stages, source captures from merged regional pilot.
+Florida discovery issue	https://github.com/bl4ckb4ll/syllabus/issues/27	University of South Florida philosophy, history and English target; EDG 7067 is education.
+Florida State course inventory	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/coverage/course-instances.tsv	David McNaughton in two FSU course records, source PDFs unretained. USF EDG 7067 branch-only partial fragment has Vonzell Agosto.
+USF primary syllabi report	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/coverage/acquisition-2026-10-19.md	Original retained USF PHM 6267-901 Joshua Rayman, EUH 3401-001 Jesse Obert and ENC 1101-064 Anita Wholuba, all Fall 2026. FSU historical syllabus URL rechecks returned 404.
+USF Classical Greece	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/course%20information/usf/fall-2026/history/source.tsv	Source digest, path, offering, instructor, dates and denominators.
+USF Composition I	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/course%20information/usf/fall-2026/english/source.tsv	Source digest, path, offering, instructor, dates and denominators.
+USF Continental Philosophy III	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/course%20information/usf/fall-2026/philosophy/verified-course.tsv	Source digest, path, offering, instructor, dates and denominators.
+syllabus pinned programs	https://github.com/bl4ckb4ll/syllabus/blob/b9cb6a92503475068abd5ddf0aa063498814797e/parsers/toolchain.lock.json	Existing ICU, Grease and Ithon pins.

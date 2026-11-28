@@ -1,0 +1,18 @@
+date	surface	exact_query_or_lookup	outcome	displayed_urls
+2026-11-28	github-file	/AGENTS.md	1 displayed records	https://github.com/bl4ckb4ll/blackball/blob/main/AGENTS.md
+2026-11-28	github-file	/STYLE.md	NOT_FOUND	
+2026-11-28	github-issues	repo:bl4ckb4ll/blackball syllabus	2 displayed records	https://github.com/bl4ckb4ll/blackball/issues/191 | https://github.com/bl4ckb4ll/blackball/issues/149
+2026-11-28	github-issues	repo:bl4ckb4ll/blackball Florida	0 displayed records	
+2026-11-28	github-prs	syllabus	4 displayed records	https://github.com/bl4ckb4ll/blackball/pull/171 | https://github.com/bl4ckb4ll/blackball/pull/136 | https://github.com/bl4ckb4ll/blackball/pull/131 | https://github.com/bl4ckb4ll/blackball/pull/7
+2026-11-28	public web search	site:usf.edu Anita Wholuba English biography CV Florida Southern	1 displayed URL(s)	https://www.usf.edu/arts-sciences/departments/english/people/bios/
+2026-11-28	public web search	site:history.yale.edu David Blight CV 2019 Flint Northern teaching PDF	1 displayed URL(s)	https://history.yale.edu/people/david-blight
+2026-11-28	GitHub branch search	faculty	One existing prior CV pilot branch	
+2026-11-28	public web search	Jessy Grizzle University of Michigan syllabus instructor EECS 461 embedded control systems PDF Grizzle	1 attributed URL(s) in returned text	https://grizzle.robotics.umich.edu/education/rob101
+2026-11-28	public web search	Jessy Grizzle University of Michigan syllabus instructor ROB 101 Computational Linear Algebra Grizzle	1 attributed URL(s) in returned text	https://grizzle.robotics.umich.edu/education/rob101
+2026-11-28	public web search	site:robotics.umich.edu Jessy Grizzle syllabus instructor course robotics 2022	1 attributed URL(s) in returned text	https://grizzle.robotics.umich.edu/education/rob101
+2026-11-28	public web search	"ROB 101" "Grizzle" "Fall 2020" syllabus University Michigan github	1 attributed URL(s) in returned text	https://grizzle.robotics.umich.edu/education/rob101
+2026-11-28	public web search	"Joshua Rayman" "Ntchisi" Peace Corps university curriculum vitae	0 returned	
+2026-11-28	public source find	https://www.usf.edu/arts-sciences/departments/philosophy/documents/jrayman_cv.pdf — Ntchisi Secondary School	Reader could not access direct URL; exact ICU PDF later yielded the passage	
+2026-11-28	public source find	https://www.usf.edu/arts-sciences/departments/history/documents/obert-cv-2026.pdf — Site Supervisor	Reader could not find against raw URL; opened an indexed reference and captured PDF via ICU	
+2026-11-28	public source find	https://david-mcnaughton.com/cv/ — Professional Consultancy	Section readable	https://david-mcnaughton.com/cv/
+2026-11-28	ICU search probe	"David McNaughton" Florida State CV	Upgrade Required body; no usable results	https://www.google.com/search?q=%22David%20McNaughton%22%20Florida%20State%20CV
