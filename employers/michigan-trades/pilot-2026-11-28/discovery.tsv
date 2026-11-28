@@ -1,0 +1,21 @@
+batch	purpose	search_query
+search	Initial corridor discovery	Ann Arbor Michigan skilled trades plumber electrician HVAC refrigeration mechanic university michigan city Ann Arbor jobs salary posted Michigan 2026
+search	Initial corridor discovery	Ann Arbor Detroit Ypsilanti Livonia Michigan welder fabricator Taylor Michigan welder hourly jobs employer robot technician Plymouth Michigan job pay rate
+t	Employer and occupation discovery	"Ann Arbor" "HVAC" mechanic salary site:careers.umich.edu HVAC-R posted 2026 Ann Arbor campus
+t	Employer and occupation discovery	Michigan Plymouth mechatronics job site:jobs.lincolnelectric.com Plymouth panel build technician 30155 welding automation
+links	Service, HVAC and vehicle work	Ann Arbor Michigan auto technician lube tech mechanic automotive Belle Tire Valvoline Ann Arbor MI starting pay per hour employer apply 2026
+links	Service, HVAC and vehicle work	Ann Arbor Michigan HVAC service technician installer hourly salary jobs employer Ann Arbor Ypsilanti Michigan HVAC installer hourly Washtenaw
+scope	Company and site evidence	Taylor Michigan company Watson Engineering automotive named customers welding Taylor website Heat Treat Equipment Canton used furnace fabrication
+scope	Company and site evidence	Liebherr Aerospace Saline Michigan site landing gear military customers US official Pollard Banknote Ypsilanti instant tickets Michigan lottery official plant
+extra	Apprenticeship and lottery contracts	site:jobs.mitalent.org mechatronics Romulus mechatronic apprentice CBRE jobs paid robotic technician Romulus Michigan hourly apprentice
+extra	Apprenticeship and lottery contracts	site:pollardbanknote.com Ypsilanti instant ticket Michigan facility production customer Michigan Lottery
+housing	Local housing statistics	Michigan Realtors 2026 monthly sales statistics average sale price Ann Arbor area November October 2026 report average sales price Ann Arbor Detroit MLS city average sales price pdf Ann Arbor Taylor Michigan home sales local market update 2026 Realcomp average sales price city
+more	Municipal fleet and dealership jobs	Michigan Detroit Detroit city jobs vehicle mechanic mechanic hourly 2026 Detroit Department of Transportation automotive service technician Fleet pay job Troy Detroit Dearborn mechanic governmentjobs Detroit Michigan salary 2026
+more	Municipal fleet and dealership jobs	Michigan Livonia Taylor Detroit Canton automotive mechanic technician "flat rate" technician mechanic per hour actual job posting Michigan 2026 automotive Ford dealer
+hvacPl	Plumbing hiring	Detroit Livonia Canton Michigan plumber apprentice residential plumbing company careers paid hourly jobs master plumber sewer drain apprentice employer hourly Canton Michigan posting
+fran	Franchise source recovery	"Apprentice Plumber" "Canton" Benjamin Franklin Plumbing Michigan careerplug $44,000 $55,000 apprenticeship employer apply
+cbrealt	Apprenticeship source recovery	"Mechatronic Apprentice" "Romulus" CBRE 2026 WorkHands Romulus MI jobs mechatronics job ID October
+robot	Weld technician source recovery	Plymouth Michigan "Robotic Weld Technician" Globe Tech LLC $33 $38 direct job Plymouth robot programming job posting Globe Tech Michigan
+housealt	Housing source recovery	"$530,794" Ann Arbor September 2026 housing Real Estate One pdf Ann Arbor September data Reinhart
+sitecoord	Routing reference	Ann Arbor Larcom City Hall latitude longitude 301 E Huron coordinates Detroit Michigan routing
+globesource	Employer and facility identity	Globe Tech LLC Plymouth Michigan 300 Industrial Drive customers products metal stampings assemblies military automotive official Globe Tech Plymouth Michigan company
