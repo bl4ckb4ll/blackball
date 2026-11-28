@@ -1,0 +1,6 @@
+route_id	destination_geocode	route_source	origin_geocode	census_match	longitude	latitude	duration_seconds	distance_meters	band_minutes
+watson	geo-watson	route-watson	geo-ann-arbor	16455 RACHO BLVD, TAYLOR, MI, 48180	-83.248056235207	42.197561622431	2608.8	49892.3	30–60
+globe	geo-globe	route-globe	geo-ann-arbor	300 INDUSTRIAL DR, PLYMOUTH, MI, 48170	-83.448622821916	42.372923764579	1719.6	31658.5	0–30
+belle	geo-belle	route-belle	geo-ann-arbor	3501 WASHTENAW AVE, ANN ARBOR, MI, 48104	-83.690406667683	42.255799720484	611.4	7359.7	0–30
+valvoline	geo-valvoline	route-valvoline	geo-ann-arbor	3040 LOHR RD, ANN ARBOR, MI, 48108	-83.765204996922	42.241586645289	493.2	5352.9	0–30
+hte	geo-hte	route-hte	geo-ann-arbor	42056 MICHIGAN AVE, CANTON, MI, 48188	-83.453475080813	42.277740572273	1749.5	31958.2	0–30

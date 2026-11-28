@@ -1,0 +1,7 @@
+posting_id	source_id	evidence	detail
+watson	watson-original	ICU full ad	30 or more days contract-to-hire; expired on Indeed.
+watson	watson-mirror	Independent published-page read; ICU human check	Career.com copy dated October 17 gives 45 or more days. Weld-test ranges agree.
+canton	canton-franchise	Independent published-page read; ICU forbidden	Franchisee management controls hiring and compensation.
+trusted-hvac	trusted	ICU full company page	Appears under Ann Arbor and Pinckney with the same M-36 street. Grouped by role pending unique requisition or worksite.
+trusted-electric	trusted	ICU full company page	Same geographic duplication as HVAC. Distinct electrical duties.
+cbre	cbre	Independent source lookup; ICU challenge	MiTalent copy uses an Indianapolis publisher address; its job geography is Romulus. Cross-post identity unresolved. No additional opening counted.
