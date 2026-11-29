@@ -67,6 +67,18 @@ For each employer:
 
 The catalog is successful when it turns "large prestigious employer" into inspectable, dated institutional structure.
 
+## Shift hours and childcare
+
+Include this section when adding or revising any company or job profile. For each job, attach the required report time, end time and days to the specific worksite, role and dated posting or schedule. Keep the range of possible start times, shift choices, rotations and mandatory overtime where documented. A label such as “first shift” or a store's opening hours leaves the worker's report time unknown.
+
+- Check public-school before- and after-care and nearby daycare, including early and overnight care where available. Record earliest drop-off, latest pickup, days, ages, school eligibility, whether a place is available and how children in off-site care get to and from school. Name the area searched and the date.
+- For each shift, subtract 90 minutes from the required report time and compare the result with the earliest eligible drop-off. Record the actual minutes between drop-off and clock-in and whether the provider meets the test. Mark gaps in the evidence as unknown.
+- Check the trip independently. Allow for handoff, travel and arrival at work, and for travel from shift end to pickup. Report the time by bike, on foot, by transit or by car where feasible. Account for first and last transit service and known winter cycling conditions. Show when the schedule depends on a car or someone else taking a turn at childcare.
+
+Company profiles summarize the evidence by worksite and role. Occupational profiles summarize the postings checked across employers and locations. Show how many schedules are unknown and link to the evidence for each documented shift.
+
+See the [Ann Arbor robotics teleoperator profile](michigan-trades/ann-arbor-robotics-teleoperator.md) and [Blackball issue #222](https://github.com/bl4ckb4ll/blackball/issues/222).
+
 ## Agent-systems and coding-agent organizations
 
 A thematic cross-employer map now tracks the organizational layers around coding agents and increasingly autonomous software work:
