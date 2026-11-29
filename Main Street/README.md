@@ -20,7 +20,7 @@ For each employer or occupational route, collect:
 - whether a degree changes entry, pay, promotion, or ordinary task performance;
 - whether entering four years earlier creates an experience advantage over a graduate who later enters the same workplace.
 
-Apply the [shift hours and childcare requirements](../employers/README.md#shift-hours-and-childcare) to each local job profiled, including whether a parent can make drop-off, clock-in and pickup.
+Apply the [shift hours and childcare requirements](../employers/README.md#shift-hours-and-childcare) to each local job profiled. Show commute minutes from care to work and from work to pickup, with the time left before each deadline.
 
 ## Current case lead
 
