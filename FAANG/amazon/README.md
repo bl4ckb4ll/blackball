@@ -206,3 +206,5 @@ Amazon Jobs pages and the search feed are primary sources for Amazon's own adver
 7. Repeat snapshots to measure organizational demand persistence and change.
 
 The central question is what Amazon needs done, where inside Amazon that need lives, and how much observable demand attaches to it. Worker requirements are downstream of that map.
+
+The November data-science census links 47 literal-title US requisitions to the employer search, including Audible economics, Twitch recommendations and supply-chain inventory transfers. [November 28 census and sources](../../employers/data-science/2026-11-28/README.md)
