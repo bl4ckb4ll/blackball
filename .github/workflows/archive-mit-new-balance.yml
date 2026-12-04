@@ -1,0 +1,39 @@
+name: Preserve MIT's New Balance plant tour
+
+on:
+  push:
+    branches:
+      - archive/mit-new-balance-lawrence-2008
+    paths:
+      - .github/workflows/archive-mit-new-balance.yml
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          sparse-checkout: |
+            non-book media/mit-new-balance-plant-tour
+      - name: Download, verify and commit the original MP4
+        working-directory: non-book media/mit-new-balance-plant-tour
+        env:
+          MOVIE: ocw-16.660-iap08-ses1-7_300k.mp4
+          SHA256: fb5cb3d29614d79eeb99f10ba6388a48f62a9d48b87bd043eb92dc6454c5c5ac
+        run: |
+          curl --fail --location --retry 3 --retry-all-errors --max-time 150 \
+            "https://archive.org/download/MIT16.660IAP08/$MOVIE" --output "$MOVIE"
+          echo "$SHA256  $MOVIE" | sha256sum --check
+          test "$(git hash-object "$MOVIE")" = 677ce92e783b14be52d5aadf241136243541a4b0
+          git add -- "$MOVIE"
+          if ! git diff --cached --quiet; then
+            git -c user.name="Blackball source archive" \
+                -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                commit -m "Preserve the verified original New Balance plant tour MP4"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
