@@ -6,6 +6,8 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
+- [Who hires out of Cornell’s robotics and mechatronics programs?](cornell-robotics-mechatronics/README.md) — the Ithaca Mechanical Engineering M.Eng. and the online eCornell certificate, with employer evidence, costs and refund terms for each.
+
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
 
 - [Truth before hope](truth-before-hope.md) — do not use optimism or exceptional success stories as substitutes for a feasible path; discouraging evidence does not require a reassuring correction.
