@@ -15,6 +15,8 @@ The public terms reviewed through December 5, 2026 identify **no minimum number 
 
 ## Evidence
 
+- [What happened after graduation?](graduates-at-work.md) follows accounts of actual work, preparation, who used the projects, and why a graduate stayed or left. It records who selected each account and which questions about the workplace remain open.
+
 - [Ithaca M.Eng.](ithaca-mechanical-meng.md) and [eCornell certificate](ecornell-mechatronics.md) record the costs, academic terms and current policies.
 - [Historical evidence and retrieval method](archives.md) and [Common Crawl capture ledger](common-crawl.tsv) identify the archived pages, byte ranges and verification digests.
 - [2025 all-student fair](https://gradcareers.cornell.edu/event/university-wide-online-spring-career-fair/) · [2026 STEM fair](https://events.cornell.edu/event/2026-virtual-stem-career-fair) · [2027 fair listing](https://career.cornell.edu/events/2027/03/02/2027-spring-cornell-career-fair-day/) · [Interview eligibility and selection](https://career.cornell.edu/resources/campus-recruiting/) · [Alumni Handshake access](https://career.cornell.edu/resources/handshake/)
