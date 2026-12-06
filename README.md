@@ -70,6 +70,7 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 
 ## Education and occupational pathways
 
+- [Engineering’s implied social-benefit promise](education/engineering-social-benefit-promises.md) — what recruitment invites students to believe before debt; ordinary work, responsibility, worker pay and active concentration of income and control.
 - [Education accountability index](education/README.md) — front-loaded payment, back-loaded uncertainty, sunk-cost lock-in, lies versus incomplete information, actual job conversion, academic self-reproduction, and long-run regret.
 - [Erin Brockovich](Erin%20Brockovich/README.md) — the transition from a youth-facing image of law as justice to law-school competition, debt, recruiting, actual clients, calibrated threats, workplace injury defense, and class access to counsel.
 - [Main Street](Main%20Street/README.md) — ordinary repeatable employment options as the comparison baseline for expensive education, including pay, scheduling, physical cost, experience accumulation, and promotion.
@@ -183,3 +184,6 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 ## Response-comparison corpus
 
 [The BME debt prompt family](llm/evals/college/README.md) supplies 12 high-debt variants, two low-debt/research controls, and a literal paired protocol for testing whether the evidence corpus changes model behavior. It preserves the earlier 44 generic prompts separately. The corpus is a test design; no live-model improvement is claimed.
+
+[Engineering social-benefit diagnostics](llm/evals/engineering-social-benefit/README.md) add public synthetic cases for implied recruitment claims, pre-enrollment agency, worker compensation, concentrated power and source fidelity. They are exposed calibration material with no live-model results; execution remains in Gym.
+

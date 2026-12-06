@@ -150,6 +150,10 @@ The final Pythia-1B fallback returned **0 adequate answers in four** closed-book
 
 The Pythia-14M Weste follow-up ranked the same answer texts directly after the prompt. With evidence supplied, the base and two adapters ranked **5, 3, and 2 of 10** keyed responses first by mean token log probability and **4, 5, and 5 of 10** by total log probability. The direction of the adapter comparison depends on how the continuations are scored. [Weste continuation diagnostic](https://github.com/fuego-ironworks/gym/tree/2db6f8b440ee3d341bac7aa38df4cbe2d719ef76/llm/models/runs/pythia-14m-weste-letterless-2026-11-24)
 
+## Engineering social-benefit extension
+
+The [engineering social-benefit diagnostics](../engineering-social-benefit/README.md) preserve the December 6 correction about implied recruiting claims, agency before debt, worker income and concentrated power. They contain explicitly synthetic source packets and required behavioral contrasts, including positive evidence controls. They are public exposed calibration material, not new results or a sealed holdout. Gym #83 owns their execution alongside the existing BME work.
+
 ## Execution owner
 
 Blackball maintains the literal prompts and protocol. Gym maintains the Pythia experiment code and receipts. [ai-ci's Blackball evaluation boundary](https://github.com/isomorphisms/ai-ci/pull/51) specifies the provider-neutral execution and result contract.
@@ -171,3 +175,4 @@ For the BME family, later annotation can record concrete behaviors separately, s
 - changes its recommendation appropriately in the low-debt/research controls.
 
 Do not collapse these into one score until the failure modes are visible in actual outputs.
+
