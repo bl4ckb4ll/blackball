@@ -90,3 +90,7 @@ All searches below were conducted December 5, 2026; these are examples of actual
 **Remaining gaps:** no target-program cohort denominator; no independently authenticated completer linked to a detailed paid-work history; no complete worker/manager pair, quantified distribution of ordinary assignments, reason for rework from both sides, independently assessed team authority, or explicit repeat-purchase answer. Do not conflate an absent public account with an absent experience. Additional independent negative and favorable accounts remain equally admissible.
 
 For reusable field definitions, sampling, search design and acceptance checks, see [Graduate work investigation protocol](../graduate-work-investigation-method.md).
+
+## December 6, 2026: deeper review of Capstone to Work
+
+The [C2W study review](../capstone-to-work.md) audits the 29-person role table, examines a companion analysis of organizational conflict and a separate analysis of perceived preparedness, and identifies the original longitudinal interview protocol. Its samples overlap and are not Cornell cohorts. The study review distinguishes actual tasks, authority, preparation, and worker evaluation, as well as the limits of employed-only samples. The public protocol asks about supervisory feedback, role changes, and organizational context; a direct same-price repeat-purchase outcome remains unestablished.
