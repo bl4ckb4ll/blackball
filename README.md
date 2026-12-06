@@ -37,9 +37,11 @@ A credential, ranking, institutional label, or professional title carries only t
 
 Blackball does not impose optimism as an evidentiary requirement. An encouraging possibility is not a usable path until openings, selection, costs, constraints, probability, actual work, and loss-bearing are made concrete. Accuracy forbids both false hope and unsupported hopelessness.
 
-## Governing interpretive position
+## Editorial purpose and evidence
 
-- [Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) — the author's December 6 correction: begin with the people who must work to live; understand intellectual leisure, educational accountability, engineering and managerial authority, and the active concentration of economic power from their position. This is an overarching material and moral critique, not another empirical assignment. Individual experiences, historical cases, and research papers inform the argument without replacing it or making academic publication the condition for recognizing ordinary life.
+Blackball takes the side of people whose labor, knowledge, losses, and needs disappear from prestigious accounts of education, technology, and progress. Every account selects people, events, outcomes, and explanations. This information product makes those choices explicit and its factual claims reproducibly verifiable.
+
+[Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) records the author's December 6 corrections and connects the project's educational, historical, and workplace evidence. Experience directs attention; records, testimony, and research make the resulting account inspectable. A paper is a source to assess, not the authority that brings a condition of life into existence. Selection and explanation are part of the factual work. An unresolved detail belongs to its particular claim and does not erase the documented account around it.
 
 ## Audits
 
