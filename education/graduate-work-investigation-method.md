@@ -1,6 +1,6 @@
 # Graduate work investigation protocol
 
-Version 0.2 — December 6, 2026. Supersedes the earlier note labeled December 5; that label does not independently establish its search dates. Pilot: [Cornell Robotics and eCornell Mechatronics](cornell-robotics-mechatronics/graduates-at-work.md). This is a method for examining what happens to people after buying education, not a measure of guarantees, general academic quality, or the prestige of an employer.
+Version 0.3 — December 6, 2026. Supersedes the earlier note labeled December 5; that label does not independently establish its search dates. Pilot: [Cornell Robotics and eCornell Mechatronics](cornell-robotics-mechatronics/graduates-at-work.md). This is a method for examining what happens to people after buying education, not a measure of guarantees, general academic quality, or the prestige of an employer.
 
 The investigation should inform a decision **before enrollment, debt and identification with an occupation**. Ask what kinds of work the program opens, whose purposes that work serves, and what alternatives were available. Employer authority may explain an assignment; it does not settle whether the education was worth buying, whether the buyer was informed, or whether doing the work was justified. Keep the graduate's evaluation, other affected workers' accounts and Blackball's analysis separately attributed.
 
@@ -30,6 +30,12 @@ Use independent dimensions rather than one credibility score:
 
 Retain conflicting claims and their dates. A registry confirming incorporation cannot confirm product development or income. An employer's profile confirming someone's title cannot confirm what occupies their day. A document authored by an institution can be strong evidence of an award and weak evidence of unbiased graduate sentiment. Avoid classifying a worker as satisfied simply because they remained employed, or dissatisfied because they left.
 
+### Recruitment and implied social purpose
+
+Apply the [social-benefit investigation](engineering-social-benefit-promises.md) to the whole dated presentation: text, images, selected alumni, project demonstrations, repeated stories, qualifications and linked terms. Preserve the audience and relevant enrollment period. Separate literal wording, Blackball's attributed inference and its basis, evidence of outcomes, any undertaking, and any remedy. An absent guarantee does not erase the representation; do not manufacture a quotation or treat a current page as evidence of what an earlier applicant saw.
+
+Record whose purposes the program invites the applicant to adopt. Moral formation and complicity are questions about objectives, choices and consequences; later employer constraints or debt do not resolve them. A title, technically difficult task or successful product does not establish a socially justified purpose.
+
 ## 3. Work observations and the common interview prompts
 
 Use the following prompts and fields as a starting codebook, not a forced rating. Ask for recent concrete events, their sequence, and the graduate's interpretation. No actual interview was conducted for the Cornell pilot.
@@ -41,9 +47,11 @@ Use the following prompts and fields as a starting codebook, not a forced rating
 | Rework | What artifact or decision was revised or rejected? Who required revision, by what criterion? Separate exploratory iteration, a defect, changed requirements, process compliance, and interpersonal conflict. What happened next? Preserve workers' explanations and reviewers' reasons separately. |
 | Management and standing | Who selects the projects, controls budget, has access to senior management, sets deadlines, evaluates, approves release, assigns undesirable jobs, and can halt the work? Did the graduate receive feedback, promotion, discipline, mentorship, or a change in responsibility? Compare actual decision rights to job title. |
 | Task visibility and novelty | Is the assignment in an unfamiliar domain? Who sees and responds to it? Is there scope to learn? Is it mostly recordkeeping? Does it use education? What actual rewards or penalties followed? Do not infer social status from novelty alone. |
-| Purpose and beneficiaries | What is being made, maintained or sold? Who pays, uses, or is affected by it? Whose requirements were prioritized? Did the worker disagree with the purpose or methods, and what choices did they report? Record separately the purposes described by the employer, the graduate and other affected workers. Do not attribute Blackball's evaluation to a speaker, or equate an employer's saving with a worker's benefit. |
+| Purpose and beneficiaries | What is being made, maintained or sold, and what is it actually used for? Who pays, uses, or is affected by it? Whose requirements were prioritized? Which objectives did the engineer propose, accept, contest or reject? Record the employer's, graduate's and affected workers' accounts separately. Investigate active increases in owners' income and control, including staffing, quotas, surveillance, discretion, replacement and bargaining position. Technicians', operators' and cleaners' knowledge and objections have independent standing. Do not equate an employer's saving with a worker's benefit. |
 | Employment conditions | Dates, pay or pay change if volunteered, hours, schedule, location or travel, job security, union status only if voluntarily relevant, staffing, tools, access to training, and occupation changes. Record whether the job required the credential rather than assume it. Do not publish sensitive details unnecessary to the research. |
 | Retrospective choice | What did you hope to do before enrolling? How did this change during the course, at hiring, and later? What alternatives did you consider? Knowing what you know now, would you pay the same amount again for the same program? Ask separately about taking it at no cost or if the employer paid. Include debt, opportunity cost and alternatives where volunteered. Do not turn pride, enjoyment of a course, or regret about a task into a repeat-purchase answer. |
+
+**Worker-gain criterion:** without demonstrated real wage gains or substantial employee profit sharing comprising a significant fraction of pay, do not credit a process improvement with improving affected workers' livelihoods. This is Blackball's declared criterion. Record actual amounts, price basis, hours, total income, actual distributions, eligibility and duration; do not invent a universal significance threshold. Record evidence connecting the gain to the process, such as implemented sharing of its savings; a coincident statutory raise is insufficient by itself. Track the original affected population, including workers displaced or losing hours. Record safety, strain and other nonpay observations separately; they cannot substitute for the income evidence. Unknown outcomes or attribution remain unknown. Documented gains must change the assessment.
 
 Suggested time points for future collection: pre-enrollment and last semester, first paid assignment, 3/6/12/24 months, and a later change in role or employer. These are proposed intervals, not a claim that existing studies observed everyone on those dates. Record actual observed dates rather than inventing missing interviews. A later profile can supplement an earlier narrative but cannot retroactively supply motive. Retain both accounts when a person's evaluation changes. Career change can be advancement, preference, constrained choice or other; report the speaker's reason rather than guessing.
 
@@ -69,6 +77,10 @@ Use ordinary UTF-8 TSV files with stable IDs and linked Markdown case notes. The
 - `observations`: observation_id, case_id, source_id, event_start, event_end, date_precision, domain, claim_summary, assertion_owner, support_kind, polarity_if_explicit, paid_status, missingness, counterevidence_id, supersedes_id.
 - `searches`: search_id, program_id, run_date, engine, query, inspected_range, source_id, disposition, reason.
 - `cohorts`: program_id, period, population_definition, enrollment_n, completion_n, known_outcome_n, unknown_outcome_n, selection_method, denominator_source_id.
+- `representations` (proposed extension): representation_id, program_id, source_id, audience, relevant_enrollment_period, literal_locator, implied_proposition, inference_basis, undertaking, remedy, missingness.
+- `worker_effects` (proposed extension, linked to the graduate's task history through case_id): effect_id, case_id, source_id, affected_population, baseline_period, comparison_period, wage_amounts, price_basis, paid_hours, total_income, profit_share_amount, fraction_of_pay, eligibility, duration, displacement, ownership_or_control_change, attribution_to_process, assertion_owner, support_kind, missingness.
+
+Keep safety and other nonpay outcomes as separately attributed observations. These additional fields are a manual record proposal under [#234](https://github.com/bl4ckb4ll/blackball/issues/234), not an implemented importer or an excuse to postpone source-backed notes.
 
 Dates and locators can be unknown; maintain reason codes. A source excerpt or concise paraphrase should permit a reviewer to find the exact claim. Preserve speakers' own evaluations rather than score them automatically. Record credential, role, work activity, preparation, pay, and retrospective choice as separate observations to avoid propagating verification from one to another.
 
@@ -90,6 +102,11 @@ Before publication, independently review the following counterexamples. These ar
 | No search finds someone who regrets the purchase. | Report the exact unsuccessful search; not that nobody regrets it. |
 | A school announces a fellowship, and the graduate later describes work outside the original field of interest. | Record funding and both dated accounts; do not infer full-tuition payment, disappointment or a forced career change. |
 | A study includes graduate-school participants or a women-only second-year subset. | Keep its sample and observation times distinct from workplace-only totals and complete-cohort follow-up. |
+| A recruiting presentation links enrollment, innovation and social improvement but gives no literal guarantee. | Audit the supported implication and complete presentation; keep any undertaking and remedy separate. |
+| A cleaning process raises employer output while real wages and worker profit shares remain unchanged. | Record the employer gain; Blackball's worker-gain criterion is unmet. Nonpay observations remain separate. |
+| A later source establishes sustained real wage gains or substantial received profit shares linked to the process. | Revise the worker-gain assessment; record the linkage, amounts, covered and displaced workers, hours and duration. A coincident raise alone does not establish the process's effect. |
+| A design demonstrably gives management tighter control over pace or worker replacement. | Record the active mechanism, actors and effects; passive participation is an inadequate description. |
+| Later debt limits a graduate's choices. | Record present constraints while retaining the earlier enrollment decision and responsibility question. |
 
 A substantive dossier reports the actual evidence, separates exact and adjacent cohorts, distinguishes purchase benefit from employment and work quality, and lists what remains unknown. A later analyst must be able to find both favorable and unfavorable evidence and reproduce search decisions. Use independent verification where feasible, but do not exclude useful self-reports merely for lack of an independent witness; instead preserve their evidentiary limits.
 
@@ -103,3 +120,4 @@ Continuation priorities and concrete deliverables are indexed in [Graduate work 
 - [Original Blackball outcomes questions](where-are-the-students-jobs.md); [selection bias](seller-controls-the-outcome-story.md); [retrospective cost](retrospective-regret-and-attention-cost.md).
 
 A correction can be submitted through [Blackball issues](https://github.com/bl4ckb4ll/blackball/issues). Identify the relevant case, disputed claim, dates and source, and do not disclose private information about third parties.
+

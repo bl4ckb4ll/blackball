@@ -57,6 +57,19 @@ Modern fame is not an attendance proxy. Aristotle is far more famous today than 
 - **Evidence state:** preface and contents inspected; substantive chapters still require direct inspection.
 - Publisher route: https://www.degruyterbrill.com/document/doi/10.1525/9780520403314/html
 
+### Theophrastus: property and support labor
+
+Diogenes Laertius, *Lives of Eminent Philosophers* **5.52–55**, transmits Theophrastus's will. Sections 52–53 set aside the garden, walk, and houses for shared philosophical study. Sections 54–55 assign continuing oversight to Pompylus, describe Pompylus and Threpta as already emancipated, and make Manes's and Callias's freedom conditional on four years of work in the garden. Other enslaved people are bequeathed or ordered sold.
+
+This directly connects the institution's continuation with subordinated support labor. The evidentiary question concerns the material support of intellectual life; it does not require proof that each participant personally owned enslaved people.
+
+**Evidence state:** the transmitted will's English text was inspected on 2026-12-06 in R. D. Hicks's 1925 translation. It is ancient testimony preserved by Diogenes Laertius, not an inspected original testament. A current critical Greek edition remains to be checked.
+
+**Scope:** this is Theophrastus's provision for the successor community. It does not measure Aristotle's original membership, every participant's class position, the institution's full budget, or its economy-wide dependence on slave labor.
+
+Primary-text route:
+https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/5/Theophrastus*.html
+
 ### Carlo Natali — life and internal organization of the school
 
 - Carlo Natali, *Aristotle: His Life and School*, ed. D. S. Hutchinson (Princeton University Press, 2013; later paperback 2022).
@@ -179,7 +192,7 @@ Do not attribute a Lyceum headcount or class composition claim to Netz unless an
 2. Inspect Lynch 1972, especially pp. 9–31, 68–134, and 209–212.
 3. Inspect Natali 2013, chapters 2–3, with exact pages for claims about leisure, school organization, teaching, property, and membership.
 4. Inspect Akrigg 2019, chapters 2–3 as needed, extracting dated late-fourth-century population estimates and the method behind each.
-5. Read the relevant ancient testimonia in a critical edition: Diogenes Laertius on Aristotle's growing circle and on Theophrastus's 2,000 pupils; Theophrastus's will; other testimonia used by Lynch/Natali.
+5. Read the relevant ancient testimonia in a current critical edition: Diogenes Laertius on Aristotle's growing circle and on Theophrastus's 2,000 pupils; other testimonia used by Lynch/Natali. The will's English text at 5.52–55 has now been inspected above; critical-edition comparison remains pending.
 6. Locate modern scholarly discussion of whether Theophrastus's 2,000 means simultaneous attendance, a public lecture audience, or cumulative pupils over his career.
 7. Build the named-person prosopography and test the "leisured elite" picture against actual biographies rather than assuming it.
 8. Use Agora and Laurion evidence to reconstruct the labor economy supporting late-fourth-century Athens without turning archaeological production estimates into fake censuses.
@@ -232,9 +245,9 @@ Do not attribute a Lyceum headcount or class composition claim to Netz unless an
 
 **Claim:** the people with practical access to advanced philosophical study were supported by a broader laboring population that included a very large enslaved component.
 
-**Current support:** broadly consistent with the economic and demographic literature, but the magnitude and causal relation must be reconstructed from Akrigg, Agora records, Laurion archaeology, household evidence, and individual biographies.
+**Current support:** the [inspected will](#theophrastus-property-and-support-labor) establishes a narrower institutional connection. The broader demographic magnitude and economic dependence still require reconstruction from Akrigg, Agora records, Laurion archaeology, household evidence, and individual biographies.
 
-**Status:** research hypothesis with strong contextual basis; quantitative statement pending.
+**Status:** institutional support-labor connection documented in transmitted ancient testimony; population scale and wider causal claim remain a research hypothesis, with quantitative statement pending.
 
 ## Why this matters to Blackball
 
@@ -243,3 +256,4 @@ A clean percentage such as "0.1% of Athenians attended the Lyceum" can be rhetor
 The numerator might be active students, occasional listeners, senior collaborators, career-total pupils, or named associates. The denominator might be adult male citizens, all citizens, all free residents, or every human being living in Attica. Each ratio answers a different question.
 
 The goal is therefore not merely to find a small number. It is to reconstruct **who had the time and standing to do intellectual work, who sustained the surrounding economy, and which people disappear when historians casually say "Athens."**
+

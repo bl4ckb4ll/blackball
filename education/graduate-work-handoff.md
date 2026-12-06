@@ -46,6 +46,16 @@ The first issue carries forward the request to go deeper into Gewirtz's study. T
 
 Related existing work: [#225, worker-side reading of the New Balance tour](https://github.com/bl4ckb4ll/blackball/issues/225), [#226, who buys the expert's account](https://github.com/bl4ckb4ll/blackball/issues/226), and [#179, evidence-preserving résumé intake](https://github.com/bl4ckb4ll/blackball/issues/179). Use their results without replacing their distinct assignments.
 
+## Social-purpose correction and continuation
+
+The December 6 engineering/cleaning discussion adds a separate requirement: examine the social benefit implied by the whole recruiting presentation, even without a literal guarantee. Keep agency before enrollment and investigate how chosen work can actively increase owners' wealth and control. Later employer constraints and debt do not settle those questions.
+
+[Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) records the whole-presentation method, worker-pay/profit-sharing criterion, original affected worker population, independent worker testimony, current source boundaries and links to the historical support-labor inquiry. The graduate-work protocol is now version 0.3.
+
+[#235 — Test engineering’s implied social-benefit promise against worker pay and concentrated power](https://github.com/bl4ckb4ll/blackball/issues/235) owns three dated recruiting exhibits and a traced cleaning deployment. It extends the existing welding/placement work. #233 retains the three ordinary assignments, now with the explicit distribution and responsibility requirements; #234 retains reusable records, including representation and worker-effect fields.
+
+[Public response diagnostics](../llm/evals/engineering-social-benefit/README.md) make the recurring answer failures inspectable. [Gym #83](https://github.com/fuego-ironworks/gym/issues/83) owns execution within the existing evaluation work. These examples are exposed synthetic calibration material, not a held-out evaluation. No live-model execution, training or behavioral improvement is reported by this integration.
+
 ## Rules for continuing
 
 - Distinguish exact formal awards from adjacent degrees, self-reports, expected completion and institution-selected publicity. Keep assertions about credentials, jobs, duties and satisfaction independently supported.
@@ -58,3 +68,4 @@ Related existing work: [#225, worker-side reading of the New Balance tour](https
 ## Remaining evidentiary limits
 
 No target-program cohort denominator, complete verified-credential-to-paid-work-to-repurchase chain, or systematic distribution of ordinary task time has been established. Worker/manager pairs and independent assessments of rework and authority remain scarce. The preserved cases support particular observations and better research questions; they do not establish prevalence or causal return on an educational purchase.
+

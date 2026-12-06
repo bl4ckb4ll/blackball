@@ -135,6 +135,10 @@ A Netz-style reading therefore need not attack King's list. It can split two que
 
 Netz is particularly useful for the second question.
 
+## Material support for intellectual life
+
+The [Lyceum dossier](../higher-education/aristotle-lyceum-scale.md#theophrastus-property-and-support-labor) now records direct ancient testimony from Theophrastus's will about the labor supporting a community's shared study. This extends the institutional inquiry to the workers who sustained it. Their relation to the institution is the question; individual slave ownership by every participant is not its evidentiary test. The will is independent historical evidence, not a statement attributed to Netz.
+
 ## Working thesis for Blackball
 
 The comparison currently supports this hypothesis:
@@ -158,3 +162,4 @@ For each King node, build a source graph around the proposed institutional ecolo
 - Roosevelt — radio/press, party system, Congress, banking crisis, administrative state.
 
 Keep **direct Netz statements**, **verified historical evidence**, and **our Netz-style reconstruction** as separate edge types throughout.
+
