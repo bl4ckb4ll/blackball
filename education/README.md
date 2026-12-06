@@ -6,6 +6,11 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
+- [Graduate work investigation: continuation](graduate-work-handoff.md) — findings, corrections and research issues carried forward from the Cornell/eCornell and longitudinal-study investigation.
+- [What happened after graduation?](cornell-robotics-mechatronics/graduates-at-work.md) — public firsthand cases, credential boundaries, assignments and unanswered purchase questions.
+- [Capstone to Work](capstone-to-work.md) — audited study populations, actual assignments, conflict, preparedness and longitudinal evidence.
+- [Graduate work investigation protocol](graduate-work-investigation-method.md) — reusable case, source, observation and search rules; [reviewed source ledger](graduate-work-sources.tsv).
+
 - [What does Cornell guarantee every robotics or mechatronics graduate?](cornell-robotics-mechatronics/README.md) — the Ithaca Mechanical Engineering M.Eng. and the online eCornell certificate, with archived terms, fair eligibility, employer selection and remedies for each.
 
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.

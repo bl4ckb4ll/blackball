@@ -1,10 +1,12 @@
 # Graduate work investigation protocol
 
-Version 0.1 — December 5, 2026. Pilot: [Cornell Robotics and eCornell Mechatronics](cornell-robotics-mechatronics/graduates-at-work.md). This is a method for examining what happens to people after buying education, not a measure of guarantees, general academic quality, or the prestige of an employer.
+Version 0.2 — December 6, 2026. Supersedes the earlier note labeled December 5; that label does not independently establish its search dates. Pilot: [Cornell Robotics and eCornell Mechatronics](cornell-robotics-mechatronics/graduates-at-work.md). This is a method for examining what happens to people after buying education, not a measure of guarantees, general academic quality, or the prestige of an employer.
+
+The investigation should inform a decision **before enrollment, debt and identification with an occupation**. Ask what kinds of work the program opens, whose purposes that work serves, and what alternatives were available. Employer authority may explain an assignment; it does not settle whether the education was worth buying, whether the buyer was informed, or whether doing the work was justified. Keep the graduate's evaluation, other affected workers' accounts and Blackball's analysis separately attributed.
 
 ## 1. Define the population before discovery
 
-Record institution, location, degree type, field, specialization, delivery mode, admission path, enrollment and completion dates. Include noncompleters and people who never found relevant work in the broader purchase-outcomes frame, but do not count them as credential completers. Record prior degrees, work, and whether the learner already held the job before enrollment. Keep noncredit certificates separate from degree cohorts. Use formal catalog identifiers and historic aliases for searches; neither course title similarity nor an employer's industry establishes the credential.
+Record institution, location, degree type, field, specialization, delivery mode, admission path, enrollment and completion dates. Include noncompleters and people who never found relevant work in the broader purchase-outcomes frame, but do not count them as credential completers. Record prior degrees, work, and whether the learner already held the job before enrollment. Record the actual payer, scholarships or employer funding, tuition paid and opportunity costs when public; a funded case does not establish value at full listed tuition. Keep noncredit certificates separate from degree cohorts. Use formal catalog identifiers and historic aliases for searches; neither course title similarity nor an employer's industry establishes the credential.
 
 For each reporting period keep an enrollment, completion and outcome denominator ledger. If no independently established roster is available, label the collection a convenience sample of public narratives, not an outcome survey. Do not divide the number of favorable public accounts by the number of discovered people and call it a program success rate. Search visibility is not sampling probability.
 
@@ -39,11 +41,11 @@ Use the following prompts and fields as a starting codebook, not a forced rating
 | Rework | What artifact or decision was revised or rejected? Who required revision, by what criterion? Separate exploratory iteration, a defect, changed requirements, process compliance, and interpersonal conflict. What happened next? Preserve workers' explanations and reviewers' reasons separately. |
 | Management and standing | Who selects the projects, controls budget, has access to senior management, sets deadlines, evaluates, approves release, assigns undesirable jobs, and can halt the work? Did the graduate receive feedback, promotion, discipline, mentorship, or a change in responsibility? Compare actual decision rights to job title. |
 | Task visibility and novelty | Is the assignment in an unfamiliar domain? Who sees and responds to it? Is there scope to learn? Is it mostly recordkeeping? Does it use education? What actual rewards or penalties followed? Do not infer social status from novelty alone. |
-| Purpose and beneficiaries | What is being made, maintained or sold? Who pays, uses, or is affected by it? Whose requirements were prioritized? Did the worker disagree with the purpose or methods, and what choices did they report? Do not impose a moral evaluation the speaker did not give. |
+| Purpose and beneficiaries | What is being made, maintained or sold? Who pays, uses, or is affected by it? Whose requirements were prioritized? Did the worker disagree with the purpose or methods, and what choices did they report? Record separately the purposes described by the employer, the graduate and other affected workers. Do not attribute Blackball's evaluation to a speaker, or equate an employer's saving with a worker's benefit. |
 | Employment conditions | Dates, pay or pay change if volunteered, hours, schedule, location or travel, job security, union status only if voluntarily relevant, staffing, tools, access to training, and occupation changes. Record whether the job required the credential rather than assume it. Do not publish sensitive details unnecessary to the research. |
 | Retrospective choice | What did you hope to do before enrolling? How did this change during the course, at hiring, and later? What alternatives did you consider? Knowing what you know now, would you pay the same amount again for the same program? Ask separately about taking it at no cost or if the employer paid. Include debt, opportunity cost and alternatives where volunteered. Do not turn pride, enjoyment of a course, or regret about a task into a repeat-purchase answer. |
 
-Time points: pre-enrollment and last semester, first paid assignment, 3/6/12/24 months, and a later change in role or employer. Record actual observed dates rather than inventing missing interviews. A later profile can supplement an earlier narrative but cannot retroactively supply motive. Retain both accounts when a person's evaluation changes. Career change can be advancement, preference, constrained choice or other; report the speaker's reason rather than guessing.
+Suggested time points for future collection: pre-enrollment and last semester, first paid assignment, 3/6/12/24 months, and a later change in role or employer. These are proposed intervals, not a claim that existing studies observed everyone on those dates. Record actual observed dates rather than inventing missing interviews. A later profile can supplement an earlier narrative but cannot retroactively supply motive. Retain both accounts when a person's evaluation changes. Career change can be advancement, preference, constrained choice or other; report the speaker's reason rather than guessing.
 
 ## 4. Discovery passes
 
@@ -60,7 +62,7 @@ For a search ledger retain run date in UTC or explicit local zone, engine/source
 
 ## 5. Portable records
 
-A minimal implementation may keep UTF-8 TSV or JSONL files with stable IDs rather than creating a database. Dossiers can link to them. The Cornell pilot uses Markdown; the following is a proposed interchange schema for subsequent collection, not a claim that an importer has been implemented.
+Use ordinary UTF-8 TSV files with stable IDs and linked Markdown case notes. The Cornell pilot's [source ledger](graduate-work-sources.tsv) now records the December 6 audit sources. The wider schema below remains proposed; there is no implemented importer or automated acceptance gate. Reuse Blackball's existing evidence/archive work where it fits instead of building another crawler or document reader.
 
 - `cases`: case_id, program_id, cohort, exact_program_match, credential_status, award_date, prior_work_status, privacy_label.
 - `sources`: source_id, canonical_url, publication_date, retrieved_date, author_or_speaker, selector, source_kind, access_status, locator (page, lines, timestamp, record number), archive_url, verified_digest, notes.
@@ -86,8 +88,12 @@ Before publication, independently review the following counterexamples. These ar
 | A study's abstract describes a four-site repeated-interview project; its methods restrict analysis to one site's three-month subset. | Report the analysis denominator, not the parent project's interview total. |
 | A worker leaves a job and posts an announcement of the next one. | A role change is supported, reasons and satisfaction remain unknown. |
 | No search finds someone who regrets the purchase. | Report the exact unsuccessful search; not that nobody regrets it. |
+| A school announces a fellowship, and the graduate later describes work outside the original field of interest. | Record funding and both dated accounts; do not infer full-tuition payment, disappointment or a forced career change. |
+| A study includes graduate-school participants or a women-only second-year subset. | Keep its sample and observation times distinct from workplace-only totals and complete-cohort follow-up. |
 
 A substantive dossier reports the actual evidence, separates exact and adjacent cohorts, distinguishes purchase benefit from employment and work quality, and lists what remains unknown. A later analyst must be able to find both favorable and unfavorable evidence and reproduce search decisions. Use independent verification where feasible, but do not exclude useful self-reports merely for lack of an independent witness; instead preserve their evidentiary limits.
+
+Continuation priorities and concrete deliverables are indexed in [Graduate work investigation: continuation](graduate-work-handoff.md).
 
 ## 7. Methodological sources
 

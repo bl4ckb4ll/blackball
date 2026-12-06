@@ -6,19 +6,32 @@ Review dated December 6, 2026. Comparative evidence for the [Cornell graduate-wo
 
 The [C2W methodology, version 1 (February 24, 2021)](https://vtechworks.lib.vt.edu/bitstream/handle/10919/102437/C2W_Methodology_Public_Version1.pdf), pp. 3–9 and appendices C–F, describes a multi-case longitudinal project. Participating institutions were Virginia Tech, New Mexico Tech, Smith College and University of Colorado Boulder; three mechanical engineering programs and one engineering science program. All used extended capstone courses simulating professional project environments. The researchers recruited volunteers before graduation from two successive cohorts in the late 2010s. This is not a probability sample.
 
-| Event or response | Count | Source |
-| --- | ---: | --- |
-| Pre-graduation interviews | 140 | Methodology p. 5 |
-| Provided work start date | 119 | Same |
-| Graduate school | 7 | Same |
-| No further participation | 14 | Difference, not an unemployment count |
-| Three-month interviews | 87 | 2026 design paper abstract |
-| Six-month interviews | 86 | Same |
-| Twelve-month interviews | 76 | Same |
-| Second-year interviews | 15 | Methodology p. 21; women from cohort 1 only |
-| Qualitative weekly survey respondents | 105 | 2024 preparedness paper §3.2 |
+The methodology's Appendix E (PDF p. 24) distinguishes all participants from people entering workplaces. The earlier note blurred these populations; this table corrects it.
 
-These are different denominators and repeated observations; don't add them into a headcount. The 119/140 fraction is not a placement rate: nonrespondents and students who entered graduate school have different dispositions, and volunteers are not all graduates. Follow-up after entering work was not universal. Reasons for attrition cannot be inferred from the counts.
+| Observation | All participants | Workplace only |
+| --- | ---: | ---: |
+| Pre-graduation interviews | 140 | 132 |
+| Work/graduate-school start dates | 126 | 119 |
+| Qualitative weekly survey respondents | 110 | 105 |
+| Approximately three-month interviews | 87 | 82 |
+| Approximately six-month interviews | 86 | 81 |
+| Approximately twelve-month interviews | 76 | 71 |
+
+The prose on PDF p. 5 reports seven graduate-school entrants, whereas the anticipatory totals differ by eight; retain that unresolved source discrepancy. Fourteen people did not continue, which is not an unemployment count. Skipped observations were allowed. The 119/140 fraction is not a placement rate, and the rows are repeated observations rather than additional people. Reasons for missing observations cannot be inferred from these counts.
+
+The later follow-up interviewed **15 of 29 first-cohort women during their second year** (PDF p. 21). It was neither a complete follow-up of the original sample nor uniformly an interview at exactly 24 months. Actual dates must be checked for each published account.
+
+## Catherine: sustainability ambitions and assigned work
+
+[Gewirtz and Paretti (2021), full article](https://www.kth.se/social/files/630f60f74bace2c71df8425e/gewirtz-paretti-2021-becoming-after-college.pdf). Locators are 1-based PDF pages; primary full text inspected December 6, 2026.
+
+**Catherine** is a pseudonymous engineering-science graduate interviewed before graduation and after **4, 7, 13 and 25 months** (pp.6–7). She wanted renewable-energy work and chose a consultancy partly for its sustainability commitments (p.8).
+
+At four months, she described repetitive CAD work alongside valued training and flexibility. At seven months, mentoring provided a short green-energy assignment (p.9). Around thirteen months, financial calculations favored combined heat and power over the greener alternative she preferred. She nevertheless valued the project; she also defended dividing her time between sustainability and assigned skyscraper work (p.10).
+
+At 25 months, she reported energy-modeling deadlines set by managers unfamiliar with the task, projects requiring 80-hour weeks, exclusion from colleagues’ communications and a senior engineer’s complaints after unclear instructions. Direct discussion appeared to resolve that conflict. Following a review, she questioned her own working speed (pp.11–12).
+
+The authors interpret these experiences through structure and agency; the narrative combines their construction with her statements (pp.7–8,12–13). It establishes neither independently verified managerial judgments nor repeat-purchase willingness. No explicit linkage to dissertation participant F was established.
 
 ## 2026 job-responsibilities paper: audit of counts
 
@@ -58,11 +71,11 @@ For Blackball, distinguish the domain of the product, worker's task, source of a
 
 ## Companion conflict study: organizational outcomes
 
-Schibelius and Paretti, [*Conflicts in the workplace: experiences of practicing engineers in their first year of work*](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work), June 21, 2026, DOI 10.18260/1-2--61260. Analyzes 50 mechanical engineering graduates across four institutions, using first-year interviews from the same C2W research family. This is not an independent replication of C2W.
+Schibelius and Paretti, [*Conflicts in the workplace: experiences of practicing engineers in their first year of work*](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work), June 21, 2026, DOI 10.18260/1-2--61260. The [full PDF](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work.pdf), Methods, pp. 4–5, reports **50 first-cohort participants: 40 mechanical engineering and 10 engineering science graduates**, contributing **97 interviews** across the three-, six- and twelve-month waves. The abstract calls all 50 mechanical engineering graduates. Participants says four institutions, while Limitations (p. 6) describes a sample largely from two public research institutions. These are unresolved internal inconsistencies. This is an overlapping C2W analysis, not independent replication.
 
-[Findings, PDF p. 7](https://nemo.asee.org/public/conferences/374/papers/50939/download#page=7): 36 of 50 participants reported conflict; 135 incidents (64 interpersonal, 53 process, 18 task). Counts imply 117/135 = 86.67% interpersonal or process, while the text gives 85%; retain counts as reported. The 14 who did not report conflict are not confirmed conflict-free: the original interviews did not systematically solicit conflict. Incidents per person differ. Do not treat incidents as unique people.
+[Findings, PDF p. 7](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work.pdf#page=7): 36 of 50 participants reported conflict; the paper reports 135 conflicts and type counts of 64 relationship, 53 process and 18 task. The arithmetic (64 + 53)/135 gives 86.67%, while the text says 85%. Coding allowed more than one type (p. 6), so the calculation does not establish a mutually exclusive share of unique incidents. The 14 nonreporters are not confirmed conflict-free: interviews did not specifically probe conflict. Keep people, interview excerpts, coded types and incidents distinct.
 
-[Table 1, PDF p. 9](https://nemo.asee.org/public/conferences/374/papers/50939/download#page=9) gives the number of the 36 reporting participants who described each theme. Multiple themes per person are possible.
+[Table 1, PDF p. 9](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work.pdf#page=9) gives the number of the 36 reporting participants who described each theme. Multiple themes per person are possible.
 
 | Theme | n of 36 |
 | --- | ---: |
@@ -76,27 +89,28 @@ Schibelius and Paretti, [*Conflicts in the workplace: experiences of practicing 
 | Role/value conflict | 6 |
 | Identity-related conflict | 5 |
 
-Illustrations in [pp. 7–8](https://nemo.asee.org/public/conferences/374/papers/50939/download#page=8) and [p. 10](https://nemo.asee.org/public/conferences/374/papers/50939/download#page=10): an engineer's boss recommended keeping written records of cross-team decisions; one reported vacation plans undermined by a new manager; another described disagreement with an architect over code compliance; a worker interpreted withheld information as competition for recognition; another described needing senior intervention to obtain respect for requests. These are first-person accounts mediated by study researchers, not independently adjudicated allegations. The responses of managers, architects, and coworkers have not been established. Conflict is not equivalent to overall dissatisfaction or a desire to leave. Neither absence nor presence of conflict establishes educational return.
+Illustrations in [pp. 7–8](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work.pdf#page=8) and [p. 10](https://peer.asee.org/conflicts-in-the-workplace-experiences-of-practicing-engineers-in-their-first-year-of-work.pdf#page=10): an engineer's boss recommended keeping written records of cross-team decisions; one reported vacation plans undermined by a new manager; another described disagreement with an architect over code compliance; a worker interpreted withheld information as competition for recognition; another described needing senior intervention to obtain respect for requests. These are first-person accounts mediated by study researchers, not independently adjudicated allegations. The responses of managers, architects, and coworkers have not been established. Conflict is not equivalent to overall dissatisfaction or a desire to leave. Neither absence nor presence of conflict establishes educational return. The role/value example concerns resisting retaliatory withholding of results (p. 10); it does not establish a disagreement about the employer's product or social purpose. Conflict-management outcomes were outside the paper's scope (p. 12).
 
 ## Preparedness is not equivalent to mastery or favorable employment
 
-Deters, Paretti, Perry and Ott, [*What does it mean to be “prepared for work”? Perceptions of new engineers*](https://doi.org/10.1002/jee.20572), first published December 9, 2023, journal issue January 2024. [Full text](https://onlinelibrary.wiley.com/doi/full/10.1002/jee.20572). The analysis uses 956 written responses from 105 graduates during the first twelve weeks, pooled to identify themes. Section 2.3 notes that respondents rated themselves relatively prepared while describing overwork, difficult relationships and substantial learning requirements.
+Deters, Paretti, Perry and Ott, [*What does it mean to be “prepared for work”? Perceptions of new engineers*](https://doi.org/10.1002/jee.20572), first published December 9, 2023, journal issue January 2024. [Full text](https://onlinelibrary.wiley.com/doi/full/10.1002/jee.20572). The analysis uses 956 written responses from 105 graduates during the first twelve weeks, pooled to identify themes. Section 2.3 describes respondents as moderately prepared (6 on a 7-point scale) while they also described overwork, difficult relationships and substantial learning requirements. Preserve the paper's wording and value together.
 
 Section 3.2 reports an earlier overlapping-role analysis: almost half had substantial maintenance/manufacturing responsibilities, about a third review/testing/verification, about a third modeling/analysis, over a fifth business responsibilities, and under a fifth primary design responsibilities. These overlap. Do not compare this to mutually exclusive Table 2 categories as if definitions and denominators were identical.
 
-The researchers distinguish concrete skill transfer, recognition of previously encountered situations, and methods for learning unfamiliar tasks (§3.4, Table 3). For Blackball the latter two can be valuable, but they cannot be reported as evidence that a paid program delivered an employer-required technical competency. Preserve reported usefulness, what was learned elsewhere, and the opportunity to use knowledge independently. The 613 preparation-related excerpts include sources other than the degree or capstone; they are not 613 successful graduates.
+The researchers distinguish concrete skill transfer, recognition of previously encountered situations, and methods for learning unfamiliar tasks (§3.4, Table 3). For Blackball the latter two can be valuable, but they cannot be reported as evidence that a paid program delivered an employer-required technical competency. Preserve reported usefulness, what was learned elsewhere, and the opportunity to use knowledge independently. The 613 preparation-related excerpts include internships, earlier employment and other courses (§3.4); they are not 613 successful graduates or an isolated causal effect of capstone. Pooling responses supports a study of meanings of preparation, not individual trajectories. The second cohort's prompts were revised, clarifying follow-ups were unavailable, and reflection itself may have affected participants (§§3.3–3.4, 6.2).
 
 ## Research instrument and next questions
 
-The [original methodology](https://vtechworks.lib.vt.edu/bitstream/handle/10919/102437/C2W_Methodology_Public_Version1.pdf#page=16) is particularly relevant. Appendix D documents an anticipatory interview (pp. 16–17), early employment interviews (pp. 18–21), and a second-year interview (pp. 21–23). Researchers did not teach the participants' capstone classes. Participants were told employers would not be contacted (p. 17). The source includes an interview protocol and codebook, not permission to obtain individual private interview records.
+The [original methodology](https://vtechworks.lib.vt.edu/bitstream/handle/10919/102437/C2W_Methodology_Public_Version1.pdf#page=16) is particularly relevant. Appendix D documents an anticipatory interview (pp. 16–17), early employment interviews (pp. 18–21), and a second-year interview (pp. 21–23). Data collection was conducted by team members who were not the participants' capstone instructors. Participants were told employers would not be contacted (p. 17). The source includes an interview protocol and codebook, not permission to obtain individual private interview records.
 
-The protocol establishes that questions were asked about anticipated work and qualifications; ordinary responsibilities and changes, employer training, origins of skills, difficulties and achievements, differences between education and work, whether graduates identify their activity as engineering, performance feedback, organization and broader social context. The later women-only follow-up includes feelings about work, job security and retrospective educational gaps. This is a useful published instrument, but a question being asked does not establish that responses are available or that every person answered it. I did not find an explicit same-price repeat-purchase question in the reviewed protocols.
+The published protocol contains questions about anticipated work and qualifications; ordinary responsibilities and changes, employer training, origins of skills, difficulties and achievements, differences between education and work, whether graduates identify their activity as engineering, performance feedback, organization and broader social context. The later women-only follow-up includes feelings about work, job security and retrospective educational gaps. This is a useful published instrument, but a question being asked does not establish that responses are available or that every person answered it. I did not find an explicit same-price repeat-purchase question in the reviewed protocols.
 
 Next research tasks, in order of relevance:
-1. Follow the [project publication list](https://mcparetti.wordpress.com/capstone-to-work/) and references for studies of role changes, supervisory feedback, mentoring and work identity at 6, 12 and 24 months. Track shared participants/datasets; do not conflate papers with new samples.
-2. Seek public, anonymized analyses of supervisor reviews, discrepancies between expectations and assignments, and career changes. If unavailable, request aggregate findings or a published analysis from the researchers without soliciting private data or identifying respondents. No contact has been made.
+
+1. Follow the [project publication list](https://mcparetti.wordpress.com/capstone-to-work/) and references for studies of role changes, supervisory feedback, mentoring and work identity at six and twelve months and during year two; verify actual observation dates. Track shared participants/datasets; do not conflate papers with new samples.
+2. Seek public, anonymized analyses of supervisor reviews, discrepancies between expectations and assignments, and career changes. If unavailable, record the missing public evidence. No outreach to researchers, participants or employers is authorized for this continuation.
 3. For subsequent program-specific research, add task time, assignment authority, independent reviewer/worker evidence if voluntarily available, and repeat-purchase at the actual cost. Include those without jobs and those who left the field. Separate educational efficacy from economic access, job assignment and work conditions.
 
 ## Retrieval and verification limitations
 
-Reviewed December 6, 2026. Direct text extraction of the design paper and methodology PDF succeeded; page-image screenshot attempts failed. The full conflict-paper PDF direct open failed at both publisher and conference URLs; conference abstract, indexed original page text and Table 1 were accessible. No raw dataset or participant-level cross-tabulations inspected. The role count audit is based on the paper's extracted text. No new interviews, corpus archive, or automated analysis was performed. No evidence about the exact Cornell cohorts is claimed.
+Reviewed and corrected December 6, 2026. Text extraction of the design and methodology PDFs succeeded; their page-image attempts did not yield inspectable pages. Initial direct conflict-PDF requests failed, but following Download Paper from the [publisher permalink](https://peer.asee.org/61260) yielded its full 15-page text; the separate source audit also inspected Table 1 visually. Preparedness full text was accessible. The 2021 Gewirtz/Paretti article was retrieved through the university-hosted PDF linked above after publisher access failed. Direct requests for the dissertation and its institutional landing page failed on this pass; its existing F account remains an earlier finding pending renewed source inspection. Earlier access failures remain part of the record, but the conflict analysis is no longer limited to indexed extracts. No raw interview transcripts or participant-level coding records were obtained. The [source ledger](graduate-work-sources.tsv) records reviewed locators and access limits; [continuation work](graduate-work-handoff.md) identifies the next jobs.
