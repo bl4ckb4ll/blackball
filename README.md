@@ -37,6 +37,10 @@ A credential, ranking, institutional label, or professional title carries only t
 
 Blackball does not impose optimism as an evidentiary requirement. An encouraging possibility is not a usable path until openings, selection, costs, constraints, probability, actual work, and loss-bearing are made concrete. Accuracy forbids both false hope and unsupported hopelessness.
 
+## Governing interpretive position
+
+- [Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) — the author's December 6 correction: begin with the people who must work to live; understand intellectual leisure, educational accountability, engineering and managerial authority, and the active concentration of economic power from their position. This is an overarching material and moral critique, not another empirical assignment. Individual experiences, historical cases, and research papers inform the argument without replacing it or making academic publication the condition for recognizing ordinary life.
+
 ## Audits
 
 - [September 1–7, 2026 conversation-to-repository forensic audit](audits/2026-09-01--07-conversation-repository/README.md) — all 131 project conversations visible at the Sep 7 20:22 UTC snapshot plus recovered outside-snapshot history mapped to a 109-item substantive ledger, graded by research quality and default-branch/PR/branch state without filling the identified gaps.
