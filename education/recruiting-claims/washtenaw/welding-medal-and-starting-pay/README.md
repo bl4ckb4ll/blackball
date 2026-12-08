@@ -1,5 +1,7 @@
 # If I finish WCC’s welding program, will I get a middle-class job?
 
+**December 8 update:** [Recovered Winter 2027 Launch cover, release/reprint ledger, role-specific starting wages, and contract terms](2026-12-08-extension.md). Four confirmed core promotional uses of the same student; the November 28 three-story count below is retained as the original baseline.
+
 **WCC ran three stories about the same welding competitor. A month after its Shanghai medal story, Watson Engineering in Taylor advertised manual MIG welding at $20–$23 an hour to start, depending on a weld test.** The employer listed contract-to-hire terms. It also advertised manual TIG at $23–$26 and robotic welding at $18–$20, with a $2 premium for afternoons and midnights. [September medal story](https://www.wccnet.edu/news/articles/2026-09-27-sposito.php) · [October job ad](https://www.career.com/job/watson-engineering/welders-needed-manual-mig-tig/j202610161421090932222)
 
 ### Why the repetition is suspicious
