@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "dispatch_status": "specifications_created_not_executed",
+  "repo": "bl4ckb4ll/blackball",
+  "base": "education/university-finance/2026-12-08/",
+  "upstream_commit": "c60cd69d2f29c3307e2e70ceddf5346dc4a63ab5",
+  "receipt_contract": [
+    "commit SHA",
+    "source_id, exact request URL, acquisition UTC, HTTP and transport result",
+    "raw and extracted entity SHA-256 and byte counts",
+    "document revision, page/table/row/column or ZIP member and variable dictionary",
+    "parser/version and deterministic projection command",
+    "missingness, exceptions, conflicts and coverage"
+  ],
+  "moon_independence": "Moon uses separate fresh captures and a separate extraction implementation or direct page/row review; compare canonical keys, raw digests where unchanged, values, units, scopes and vintage. Freeze Earth commit before verification. For changed sources retain both versions and return discrepancies, not a pass. Do not access Earth derived values until independent extraction is frozen.",
+  "jobs": [
+    {
+      "id": "SUN-UNI-FIN-01",
+      "role": "Sun",
+      "issue": 239,
+      "goal": "Freeze schema, scope, releases, reporting-entity boundaries and acceptance policy; coordinate job emission, adjudicate conflicting evidence, gate expansion.",
+      "emit": [
+        "MI-E1",
+        "MI-M1",
+        "MI-E2",
+        "MI-M2",
+        "MI-E3",
+        "MI-M3",
+        "MI-E4",
+        "MI-M4"
+      ],
+      "gate": "MI-M1 through MI-M4 pass for declared Michigan coverage, with every missing cell explicitly labeled; no unqualified row exported as fact. Coverage gate: all roster entities have disposition, not necessarily all metrics available. Open gaps block only dependent claims; require full pilot core audited/enrollment/price coverage or documented exclusions before expansion.",
+      "next": {
+        "states": [
+          "OH",
+          "IN",
+          "KY",
+          "IL"
+        ],
+        "rule": "emit E1–E4/M1–M4 equivalents for each state using approved schema, same baseline vintages and same missingness rules; later year extension separately; no training/break-even until Sun signs release manifest"
+      }
+    },
+    {
+      "id": "MI-E1",
+      "work": "institution roster and enrollment",
+      "inputs": [
+        "IPEDS HD, EF, E12 data plus dictionaries and release metadata (actual available vintages)",
+        "institution census tables and registrars",
+        "UM-E",
+        "MSU-E",
+        "MSU-G"
+      ],
+      "outputs": [
+        "institutions.tsv",
+        "entity-crosswalk.tsv",
+        "enrollment.tsv",
+        "coverage.tsv"
+      ],
+      "acceptance": [
+        "enumerate Michigan degree-granting institutions by UNITID and control; public/private nonprofit/for-profit; two-year/community colleges separately marked; record closures and non-Title-IV exclusions",
+        "map campus to reporting entity with effective dates; U-M three campuses vs consolidated system",
+        "preserve fall counts vs annual unique and FTE; masters/doctorate/professional/nondegree, domestic/international, tuition residency and intensity joint cells only if published; IPEDS citizenship definition vs institutional definitions explicit",
+        "cross-check U-M 2024/2025 marginals; confirm MSU definitions and obtain level × international table; never estimate intersections as facts"
+      ],
+      "role": "Earth",
+      "depends_on": [
+        "SUN-UNI-FIN-01:scope_frozen"
+      ]
+    },
+    {
+      "id": "MI-M1",
+      "role": "Moon",
+      "work": "Independent verification of institution roster and enrollment",
+      "depends_on": [
+        "MI-E1:frozen_commit"
+      ],
+      "outputs": [
+        "independent-captures.tsv",
+        "independent-rows.tsv",
+        "diff.tsv",
+        "verification-receipt.json"
+      ],
+      "acceptance": [
+        "enumerate Michigan degree-granting institutions by UNITID and control; public/private nonprofit/for-profit; two-year/community colleges separately marked; record closures and non-Title-IV exclusions",
+        "map campus to reporting entity with effective dates; U-M three campuses vs consolidated system",
+        "preserve fall counts vs annual unique and FTE; masters/doctorate/professional/nondegree, domestic/international, tuition residency and intensity joint cells only if published; IPEDS citizenship definition vs institutional definitions explicit",
+        "cross-check U-M 2024/2025 marginals; confirm MSU definitions and obtain level × international table; never estimate intersections as facts",
+        "independently reacquire source bytes, preserve exact receipt and independently reconstruct every claimed pilot row or mark unresolved",
+        "compare all stable keys and full value/metadata fields; exercise rejection fixtures; report row-level pass/fail/unknown and unexplained discrepancies; no self-verification"
+      ]
+    },
+    {
+      "id": "MI-E2",
+      "work": "published tuition schedules",
+      "inputs": [
+        "MASU-T",
+        "registrar/bursar schedules by academic year",
+        "IPEDS cost files and dictionaries where available"
+      ],
+      "outputs": [
+        "tuition-rates.tsv",
+        "tuition-rules.tsv",
+        "price-conflicts.tsv"
+      ],
+      "acceptance": [
+        "AY2024–25 matched to FY2025 plus AY2025–26; all initial Michigan public campuses, then remainder of roster",
+        "tuition-only vs required fees vs living cost; resident/nonresident/international/program/cohort, per credit vs plateau vs term vs full degree, continuing vs first-year, credit load, modality, candidacy, special fees, summer",
+        "directly resolve MASU Wayne State Table 1-A vs Table 2, Western Michigan nonresident rates, UMD revision and citizenship exceptions at CMU/FSU; U-M doctoral candidates vs precandidates",
+        "archive exact rate rules, not just price table; provide negative tests for cost-of-attendance substitution and rate × wrong credits"
+      ],
+      "role": "Earth",
+      "depends_on": [
+        "SUN-UNI-FIN-01:scope_frozen"
+      ]
+    },
+    {
+      "id": "MI-M2",
+      "role": "Moon",
+      "work": "Independent verification of published tuition schedules",
+      "depends_on": [
+        "MI-E2:frozen_commit"
+      ],
+      "outputs": [
+        "independent-captures.tsv",
+        "independent-rows.tsv",
+        "diff.tsv",
+        "verification-receipt.json"
+      ],
+      "acceptance": [
+        "AY2024–25 matched to FY2025 plus AY2025–26; all initial Michigan public campuses, then remainder of roster",
+        "tuition-only vs required fees vs living cost; resident/nonresident/international/program/cohort, per credit vs plateau vs term vs full degree, continuing vs first-year, credit load, modality, candidacy, special fees, summer",
+        "directly resolve MASU Wayne State Table 1-A vs Table 2, Western Michigan nonresident rates, UMD revision and citizenship exceptions at CMU/FSU; U-M doctoral candidates vs precandidates",
+        "archive exact rate rules, not just price table; provide negative tests for cost-of-attendance substitution and rate × wrong credits",
+        "independently reacquire source bytes, preserve exact receipt and independently reconstruct every claimed pilot row or mark unresolved",
+        "compare all stable keys and full value/metadata fields; exercise rejection fixtures; report row-level pass/fail/unknown and unexplained discrepancies; no self-verification"
+      ]
+    },
+    {
+      "id": "MI-E3",
+      "work": "financial statements and fund restrictions",
+      "inputs": [
+        "UM-F",
+        "MSU-F",
+        "MI-ACFR (excludes UM/MSU/WSU; cross-check included schools)",
+        "individual audited statements, notes, budgets, federal awards and HERD data as separately typed sources"
+      ],
+      "outputs": [
+        "financial-entities.tsv",
+        "finance.tsv",
+        "fund-restrictions.tsv",
+        "clinical-capital-bridge.tsv",
+        "finance-coverage.tsv"
+      ],
+      "acceptance": [
+        "first UM consolidated, MSU, WSU, EMU, MTU and WMU; then all Michigan institutions; audited actuals FY2025 and prior comparative FY2024, no substitution of budget",
+        "gross/allowances/net tuition; state/local/federal appropriations vs capital; grants/contracts revenue vs new awards vs research expenditures; restricted direct costs vs indirect cost recovery; gifts (alumni subset only if evidenced, noncapital/capital/endowment), endowment market value, investment returns, ordinary distribution, extraordinary withdrawal; functional and natural expenses",
+        "clinical/hospital revenues and expenses, shared depreciation, auxiliary/athletics and capital spending isolated where evidence permits; label unallocated amounts rather than assuming all nonclinical is education",
+        "GASB and FASB classifications preserved; explicit component units, eliminations, cash/accrual; compare with IPEDS only where reporting scope and definitions match",
+        "derive gross-minus-allowances=net and line totals at source precision; flag residuals and rounding, no plugs"
+      ],
+      "role": "Earth",
+      "depends_on": [
+        "SUN-UNI-FIN-01:scope_frozen"
+      ]
+    },
+    {
+      "id": "MI-M3",
+      "role": "Moon",
+      "work": "Independent verification of financial statements and fund restrictions",
+      "depends_on": [
+        "MI-E3:frozen_commit"
+      ],
+      "outputs": [
+        "independent-captures.tsv",
+        "independent-rows.tsv",
+        "diff.tsv",
+        "verification-receipt.json"
+      ],
+      "acceptance": [
+        "first UM consolidated, MSU, WSU, EMU, MTU and WMU; then all Michigan institutions; audited actuals FY2025 and prior comparative FY2024, no substitution of budget",
+        "gross/allowances/net tuition; state/local/federal appropriations vs capital; grants/contracts revenue vs new awards vs research expenditures; restricted direct costs vs indirect cost recovery; gifts (alumni subset only if evidenced, noncapital/capital/endowment), endowment market value, investment returns, ordinary distribution, extraordinary withdrawal; functional and natural expenses",
+        "clinical/hospital revenues and expenses, shared depreciation, auxiliary/athletics and capital spending isolated where evidence permits; label unallocated amounts rather than assuming all nonclinical is education",
+        "GASB and FASB classifications preserved; explicit component units, eliminations, cash/accrual; compare with IPEDS only where reporting scope and definitions match",
+        "derive gross-minus-allowances=net and line totals at source precision; flag residuals and rounding, no plugs",
+        "independently reacquire source bytes, preserve exact receipt and independently reconstruct every claimed pilot row or mark unresolved",
+        "compare all stable keys and full value/metadata fields; exercise rejection fixtures; report row-level pass/fail/unknown and unexplained discrepancies; no self-verification"
+      ]
+    },
+    {
+      "id": "MI-E4",
+      "work": "cohort estimates and account reconciliation",
+      "depends_on": [
+        "MI-E1",
+        "MI-E2",
+        "MI-E3"
+      ],
+      "inputs": [
+        "qualified enrollment/price/finance rows and source dictionaries"
+      ],
+      "outputs": [
+        "cohort-estimates.tsv",
+        "assumptions.json",
+        "reconciliation.tsv",
+        "propositions.jsonl"
+      ],
+      "acceptance": [
+        "disjoint cohort key = campus, term, program/degree, tuition residency, citizenship, intensity; sum only partition cells. If unavailable publish scenarios or mathematical bounds on counts with explicit limitations. No adding international subset to total masters.",
+        "bill per term using published rate function and credits; separate gross sticker scenario, billed gross, institutional allowances, third-party payments, net revenue; account for retention, part time, summer, waivers, assistantships and program mix; no arbitrary discount ratio",
+        "align FY2025 to AY2024–25 terms; reconcile only after campus/system crosswalk and fee definitions. Bridge unobserved terms, rates, allowances and other campuses as unknown residuals, not invented observations",
+        "generate atomic propositions from eligible source-linked rows, keeping estimates conditional and training eligibility false until Sun accepts Moon receipts",
+        "run positive and negative tests: overlapping master/international, no-joint-cell, nonresident ≠ international, fiscal-vs-academic-year mismatch, missing-as-zero, net vs gross, duplicated campus/system, doctoral waiver and price plateau"
+      ],
+      "role": "Earth"
+    },
+    {
+      "id": "MI-M4",
+      "role": "Moon",
+      "work": "Independent verification of cohort estimates and account reconciliation",
+      "depends_on": [
+        "MI-E4:frozen_commit"
+      ],
+      "outputs": [
+        "independent-captures.tsv",
+        "independent-rows.tsv",
+        "diff.tsv",
+        "verification-receipt.json"
+      ],
+      "acceptance": [
+        "disjoint cohort key = campus, term, program/degree, tuition residency, citizenship, intensity; sum only partition cells. If unavailable publish scenarios or mathematical bounds on counts with explicit limitations. No adding international subset to total masters.",
+        "bill per term using published rate function and credits; separate gross sticker scenario, billed gross, institutional allowances, third-party payments, net revenue; account for retention, part time, summer, waivers, assistantships and program mix; no arbitrary discount ratio",
+        "align FY2025 to AY2024–25 terms; reconcile only after campus/system crosswalk and fee definitions. Bridge unobserved terms, rates, allowances and other campuses as unknown residuals, not invented observations",
+        "generate atomic propositions from eligible source-linked rows, keeping estimates conditional and training eligibility false until Sun accepts Moon receipts",
+        "run positive and negative tests: overlapping master/international, no-joint-cell, nonresident ≠ international, fiscal-vs-academic-year mismatch, missing-as-zero, net vs gross, duplicated campus/system, doctoral waiver and price plateau",
+        "independently reacquire source bytes, preserve exact receipt and independently reconstruct every claimed pilot row or mark unresolved",
+        "compare all stable keys and full value/metadata fields; exercise rejection fixtures; report row-level pass/fail/unknown and unexplained discrepancies; no self-verification"
+      ]
+    }
+  ]
+}
