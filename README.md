@@ -87,6 +87,7 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 
 ## Economics
 
+- [The Epicurean Dealmaker](sources/epicurean-dealmaker/README.md) — a verified 498-entry blog inventory, attributed readings of investment-banking work and incentives, a documentary check, and paired questions for later model evaluation.
 - [Economics index](economics/README.md) — evidence and source records for Maddison, Keynes, Painter, Marx and Engels, Engels's working-class analysis, Adam Smith, and related economic history and political economy.
 - [Entrepreneurship](economics/entrepreneurship/README.md) — separates household livelihood enterprise, owner-operator business, family enterprise, franchise, growth firm, and venture-backed startup; applies a common capital, labor, household-return, downside, succession, and accountability analysis.
 
@@ -183,3 +184,4 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 ## Response-comparison corpus
 
 [The BME debt prompt family](llm/evals/college/README.md) supplies 12 high-debt variants, two low-debt/research controls, and a literal paired protocol for testing whether the evidence corpus changes model behavior. It preserves the earlier 44 generic prompts separately. The corpus is a test design; no live-model improvement is claimed.
+
