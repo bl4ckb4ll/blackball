@@ -54,6 +54,8 @@ For every program or degree:
 
 ## Related case folders
 
+- [Wayne State University](../Wayne%20State%20University/README.md) — 2026–27 curriculum source map and initial course evidence across vocational, professional, managerial and academic disciplines; separates catalog listings from actual instruction and occupational outcomes.
+
 - [Erin Brockovich](../Erin%20Brockovich/README.md) — justice imagery, law-school competition and debt, actual legal work, calibrated threats, workplace-injury defense, and class access to representation.
 - [University of Michigan](../University%20of%20Michigan/README.md) — institutional claims and local first-person outcome leads, beginning with psychology graduates reported working in retail under a manager with less credential prestige but more applicable work experience.
 - [Main Street](../Main%20Street/README.md) — ordinary work, accumulated experience, management promotion, physical cost, and the concrete alternative against which expensive education should be compared.
