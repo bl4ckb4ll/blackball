@@ -47,6 +47,32 @@ unnamed quant a New York banker or Berkeley graduate by inference. If a
 separate firsthand New York account is recovered, record it as a separate
 source with its own identity.
 
+## LinkedIn version: curriculum mismatch and reform
+
+Verified directly on 2026-12-09:
+[Giuseppe Paleologo's LinkedIn post](https://www.linkedin.com/posts/gappy_the-happy-coincidences-of-life-in-the-afternoon-activity-7374957284336250880-n4de).
+
+This version contains the same reported conversations about unused
+derivatives-pricing training and a curriculum oriented toward banks twenty
+years earlier. Paleologo concludes:
+
+> a rare opportunity for the most enterprising schools to fill the gap between supply and demand.
+
+In the comments, **Jeff Holman** argues that business schools lack people able
+to teach empirical skills because practitioners work in industry.
+**Nikolai Roussanov** points to a new program requiring data science and making
+stochastic calculus optional. Other commenters distinguish buy-side from
+sell-side needs and defend some foundational value of pricing mathematics.
+
+LinkedIn leaves the quant's school unnamed; the CMU identification above comes
+from the earlier X inspection. The public page displayed only a relative age,
+so this read did not verify its exact publication date.
+
+For Blackball, preserve the curricular-mismatch testimony and proposed staffing
+obstacle as evidence relevant to institutional reform. Institutional motives
+and inability to reform require further evidence. The two platform versions
+are not independent observations.
+
 ## The failed inference and its correction
 
 | Earlier move | Correction |
