@@ -1,6 +1,6 @@
 # Banking interface failures to collect
 
-Research queue for [Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246). The cases below cover specific products and dates. Present service quality is unassessed in each. The [Apple Card record](apple-card.md) shows how a full entry traces the task, handoffs, authority and burden.
+Historical leads for [Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246). The cases below cover specific products and dates. Present service quality is unassessed in each. The [Apple Card record](apple-card.md) traces task ownership and customer burden in an enforcement record. Use the [call observation method](call-observation.md) for new firsthand evidence about ordinary service.
 
 | Case to collect | Documented failure or allegation | What to preserve in the company record |
 | --- | --- | --- |

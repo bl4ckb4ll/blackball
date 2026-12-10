@@ -4,7 +4,9 @@
 
 ## Customer-facing banking failures
 
-[Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246) tracks how specific interfaces and support channels affect a customer's ability to complete a task. Each entry has a product, channel, period and evidence status.
+[Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246) tracks what it costs customers to use a bank's website or phone service. Start with [what happens when a customer calls](call-observation.md). A dated firsthand account can establish what the system said, how long the caller waited and whether the job got done. Each entry has a product, channel, period and evidence source.
+
+### Historical records
 
 | Company and product | Historical problem | Period and record |
 | --- | --- | --- |
