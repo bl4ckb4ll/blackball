@@ -66,6 +66,10 @@ The following 189 distinct codes were manually transcribed from the available 20
 - U: UGR UP US
 - W: WMT
 
+## Liberal arts and craft extension (2026-12-10)
+
+See [liberal arts, studio arts and craft curriculum](liberal-arts-and-craft.md) and [75 additional course records](liberal-arts-courses.tsv) for the blacksmithing minor, 23 art-department undergraduate program labels, cross-college access rules, a broader CLAS acquisition map, and dated student exhibition evidence. The two course tables are distinct; neither is a complete census. Course-level catalog variants and incomplete access/outcomes evidence are explicitly flagged.
+
 ## Initial course evidence
 
 Each row is catalog evidence only. The course number, title and listed credits distinguish specific teaching claims from broad promotional language. Actual delivery, assessment and occupational outcomes remain unverified. See [course seed](course-seed.tsv) for source links and topical summaries.
