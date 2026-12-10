@@ -2,6 +2,17 @@
 
 "Bank" is too coarse to be a useful job category. Each large bank contains separate consumer, commercial, markets, wealth, technology, operations, risk, finance, product, data, and control organizations.
 
+## Customer-facing banking failures
+
+[Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246) tracks how specific interfaces and support channels affect a customer's ability to complete a task. Each entry has a product, channel, period and evidence status.
+
+| Company and product | Historical problem | Period and record |
+| --- | --- | --- |
+| Bank of America, unemployment-benefit prepaid cards | Customers reporting errors faced long telephone waits, transfers and dropped calls. | 2020–2021. [CFPB order ¶¶59–73](https://files.consumerfinance.gov/f/documents/cfpb_bank-of-america_consent-order_2022-07.pdf#page=20) |
+| Apple Inc. and Goldman Sachs Bank USA, Apple Card | Apple's Wallet and Messages flow withheld qualifying billing-error notices. Goldman's investigation, notification, credit and reporting failures imposed separate costs. | 2019 through at least 2021, depending on the practice. [Apple Card company record](apple-card.md) |
+
+Present service quality is unassessed for both entries. See [additional cases to collect](interface-failure-candidates.md) and [Blackball #233 on what graduates do at work](https://github.com/bl4ckb4ll/blackball/issues/233).
+
 ## JPMorganChase
 
 Current public business areas:
