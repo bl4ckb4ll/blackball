@@ -130,6 +130,7 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 - [Matt Mahoney](people/matt-mahoney.md) — Florida Tech, PAQ/ZPAQ, *Data Compression Explained*, Ocarina Networks, Dell acquisition chronology, and explicit correction of the unsupported founder/personal-$1m story.
 - [Neil Weste and Morse Micro](people/neil-weste.md) — who designed the Wi-Fi HaLow physical layer, how the CMOS textbook coauthor entered the company, and what Morse Micro reported about applicants and paid places for new graduates.
 - [Todd W. Schneider](people/todd-w-schneider.md) — six years in hedge-fund mortgage valuation per his 2014 RailsConf bio, the documented subsequent Rap Genius/software career, and Wedding Crunchers as a selected corpus of prestige language, without inventing his exit motive.
+- [Frank B. Wilderson III](people/frank-b-wilderson-iii.md) — the work he left out of a Dartmouth interview, his years as a stockbroker and the opportunities he traces to particular people.
 
 ## Source dossiers
 
