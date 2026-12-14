@@ -8,6 +8,7 @@ The [November 28, 2026 pilot](pilot-2026-11-28/README.md) covers six wage-blind 
 - [Work and pay distributions, including missing wage amounts](pilot-2026-11-28/welding-duties/work-and-pay.tsv)
 - [Employer and site evidence](pilot-2026-11-28/employer.tsv) and [advertiser research queue](pilot-2026-11-28/employer_queue.tsv)
 - [Time-stamped source and capture records](pilot-2026-11-28/capture.tsv) and [housing observations](pilot-2026-11-28/housing.tsv)
+- [Ann Arbor robotics teleoperator role, shift hours and childcare](ann-arbor-robotics-teleoperator.md)
 - [Earth and Moon assignments](jobs.md)
 - [Collector and verification receipt](collector-receipt.md)
 - [Expanded November 28 collection](batches/2026-11-28/coverage.tsv) with separate coverage and data files for each trade

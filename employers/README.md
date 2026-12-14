@@ -67,6 +67,18 @@ For each employer:
 
 The catalog is successful when it turns "large prestigious employer" into inspectable, dated institutional structure.
 
+## Shift hours and childcare
+
+Include this section when adding or revising any company or job profile. For each job, attach the required report time, end time and days to the specific worksite, role and dated posting or schedule. Keep the range of possible start times, shift choices, rotations and mandatory overtime where documented. A label such as “first shift” or a store's opening hours leaves the worker's report time unknown.
+
+- Check public-school before- and after-care and nearby daycare, including early and overnight care where available. Record earliest drop-off, latest pickup, days, ages, school eligibility, whether a place is available and how children in off-site care get to and from school. Name the area searched and the date.
+- For each shift, subtract 90 minutes from the required report time and compare the result with the earliest eligible drop-off. Record the actual minutes between drop-off and clock-in and whether the provider meets the test. Mark gaps in the evidence as unknown.
+- Record commute minutes from childcare drop-off to the required reporting point and from shift end to pickup. Use the actual provider and worksite, day and time, and report each travel mode checked. Include handoff, walking, parking or locking a bike, and any transit waits or transfers. Subtract these minutes from the time available on each leg and report the minutes left or the shortfall. Keep the 90-minute result visible alongside those margins. Record first and last transit service, known winter cycling conditions and any dependence on a car or another adult. Mark unresolved trip durations as unknown. For a household scenario with a specified origin, include the home-to-care leg and the required departure time.
+
+Company profiles summarize the evidence by worksite and role. Occupational profiles summarize the postings checked across employers and locations. Show how many schedules are unknown and link to the evidence for each documented shift.
+
+See the [Ann Arbor robotics teleoperator profile](michigan-trades/ann-arbor-robotics-teleoperator.md) and [Blackball issue #222](https://github.com/bl4ckb4ll/blackball/issues/222).
+
 ## Agent-systems and coding-agent organizations
 
 A thematic cross-employer map now tracks the organizational layers around coding agents and increasingly autonomous software work:
