@@ -1,0 +1,9 @@
+source_id	url
+apple-quoted-02	https://jobs.apple.com/en-us/search?search=%22data%20scientist%22&location=united-states-USA&page=2
+amazon-category-end	https://www.amazon.jobs/en/search.json?category%5B%5D=data-science&normalized_country_code%5B%5D=USA&result_limit=100&offset=100
+apple-detail-1	https://jobs.apple.com/en-us/details/200695022-0836/aiml-sr-data-scientist-evaluation?team=MLAI
+apple-detail-2	https://jobs.apple.com/en-us/details/200694519-0157/data-scientist-business-process-re-engineering?team=OPMFG
+apple-detail-3	https://jobs.apple.com/en-us/details/200691124-0157/senior-data-scientist-apple-ads?team=SFTWR
+apple-detail-4	https://jobs.apple.com/en-us/details/200691124-0836/senior-data-scientist-apple-ads?team=SFTWR
+uber-sitemap	https://jobs.uber.com/sitemap.xml
+uber-science-team	https://jobs.uber.com/en/teams/sciences/

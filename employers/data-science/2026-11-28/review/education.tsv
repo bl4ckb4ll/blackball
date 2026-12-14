@@ -1,0 +1,24 @@
+provider	program	period	source_id	measure	value	unit	population_or_condition	unknown_or_limit
+UC Berkeley	MIDS	2013-07-17	berkeley-2013	advertised program cost	60000	USD	Prospective online MIDS students	Realized charge per entrant unknown
+UC Berkeley	MIDS	2013-07-17	berkeley-2013	advertised entry salary low	110000	USD/year	Data scientists in San Francisco area	Market claim before launch; underlying salary sample and graduate conversion unknown
+UC Berkeley	MIDS	2013-07-17	berkeley-2013	advertised entry salary high	130000	USD/year	Data scientists in San Francisco area	No named employer or individual salary undertaking in the passage
+UC Berkeley	MIDS	2013-07-17	berkeley-2013	cited US skills shortage upper estimate for 2018	190000	people	2011 McKinsey forecast of people with analytical skills as cited by school	Forecast unit broader than data-scientist requisition
+UC Berkeley	MIDS	2014-01	berkeley-2014	first entering class	27	entrants	Eight US states, online cohort	Individual students and payments unknown
+UC Berkeley	MIDS	2015-08	berkeley-outcomes2016	first graduating class	23	graduates	August 2015 graduating class; retrospective program article	Individual linkage to 27 entrants unavailable
+UC Berkeley	MIDS	2015-08	berkeley-outcomes2016	career survey reporting	78	percent	Inaugural graduating class	Exact salary-reporting subset undisclosed on this page
+UC Berkeley	MIDS	2015-08	berkeley-outcomes2016	median starting salary	120000	USD/year	Published summary of career survey	Prior careers, salary respondent count and class-wide placement unavailable
+UC Berkeley	MIDS	2015-08	berkeley-outcomes2016	promotion at existing company	38	percent	Published career survey	Denominator for this item unspecified beyond survey context
+University of Michigan	MADS	2023–2025	michigan-mads	advertised average salary overall	125000	USD/year	Overall as labeled in pooled years	Salary-reporting denominator absent from this page
+University of Michigan	MADS	2023–2025	michigan-mads	advertised average first salary in field	111000	USD/year	First data-science salary as labeled in pooled years	Exact salary sample unknown
+University of Michigan	MADS	2025	michigan-2026	graduates	150	graduates	2025 graduating class	Not the denominator of the pooled three-year salary average
+University of Michigan	MADS	2025	michigan-2026	responded or outcome otherwise known	33	percent	150 graduates; published rounded percentage	Exact salary reporters and exact response headcount unknown
+University of Michigan	MADS	2025	michigan-2026	first job in data science	62	percent	Reported outcome-type section	Published percentages sum to 136; overlap or denominator explanation unresolved
+University of Michigan	MADS	2026-11-28 capture	michigan-tuition	estimated in-state tuition	46284	USD	38 credits at the posted rate	Fees and actual bill separate
+University of Michigan	MADS	2026-11-28 capture	michigan-tuition	estimated out-of-state tuition	61712	USD	38 credits at the posted rate	Fees and actual bill separate
+Insight	Data Science Fellows	2014-09-18 for 2015 sessions	insight-illinois	program advertised	1	named program	Six-week full-time postdoctoral fellowship advertised for Silicon Valley and New York	Provider cohorts, enrollment and paying seats unknown
+Insight	Data Science Fellows	2014-09-18	insight-illinois	cumulative alumni employment claim	>100	alumni	Data scientists across named companies including Apple and others	Apple-specific number, denominator and salary absent
+Insight	Data Science Fellows	2015-03-10	insight-vanderbilt	program advertised	1	repeat program mention	Seven-week fellowship in Palo Alto and New York in this notice	Distinct starts or overlap with Illinois notice unknown; do not sum mentions as programs or people
+Springboard	Data Science Career Track	September 2025 cohort onward	springboard-terms	conditional remedy	100	percent of paid tuition	Qualifying-position terms; self-directed search; p.1	Refund frequency, eligible headcount, actual awards unknown
+Springboard	Data Science Career Track	September 2025 cohort onward	springboard-terms	ordinary end of job-search period	12	months after certificate	Starts on enrollment; extension clauses in definitions	Qualifying offers can include certain paid internships or contracts
+Springboard	Data Science Career Track	September 2025 cohort onward	springboard-terms	minimum applications	10	qualifying positions per week	Includes follow-up; further eligibility and geographic conditions apply	Published terms, individual acceptance and remedy performance unknown
+UC Berkeley / 2U	MIDS	2013-01-18 agreement	berkeley-2u-agreement	initial base fee for first 499 fiscal-year FTEs	39000	USD per full-time-equivalent student	Agreement section 3(C)(i), printed pp.13–14; Regents collect tuition and compensate 2U. FTE uses credits under the agreement.	Not an invoice, a unique enrolled student count, or a graduate job outcome.

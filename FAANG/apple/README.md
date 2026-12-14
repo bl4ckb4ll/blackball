@@ -149,3 +149,5 @@ Apple
 4. Identify lab, validation, manufacturing, operations, support and retail-technical routes that differ from design engineering.
 5. Track geography by specialty and product organization.
 6. Add hiring-authority edges only when current postings or official pages support them.
+
+The November data-science census preserves location-specific role numbers, underlying position IDs and Apple’s REQ/PIPE types, with examples from Apple Ads, evaluation engineering and supply-chain re-engineering. [November 28 census and sources](../../employers/data-science/2026-11-28/README.md)

@@ -1,0 +1,746 @@
+year_end	source_id	completions_member	directory_source	directory_member	unitid	institution	city	state	cip	award_level	major_number	response_flag	awards
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	100663	University of Alabama at Birmingham	Birmingham	AL	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	120883	University of the Pacific	Stockton	CA	30.7001	7	1	R	16
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	122436	University of San Diego	San Diego	CA	30.7102	7	1	R	16
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	126775	Colorado School of Mines	Golden	CO	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	144740	DePaul University	Chicago	IL	30.7102	7	1	R	16
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	152390	Saint Mary's College	Notre Dame	IN	30.7001	7	1	R	1
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	153269	Drake University	Des Moines	IA	30.7101	7	1	R	1
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	164739	Bentley University	Waltham	MA	30.7102	7	1	R	94
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	169798	Eastern Michigan University	Ypsilanti	MI	30.7102	7	1	R	1
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	171128	Michigan Technological University	Houghton	MI	30.7001	7	1	R	23
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	172608	Walsh College	Troy	MI	30.7101	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	172699	Western Michigan University	Kalamazoo	MI	30.7001	7	1	R	3
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	174817	Saint Mary's University of Minnesota	Winona	MN	30.7102	7	1	R	27
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	180461	Montana State University	Bozeman	MT	30.7001	7	1	R	1
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	190664	CUNY Queens College	Queens	NY	30.7101	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	192448	Long Island University	Brookville	NY	30.7101	7	1	R	5
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	196088	University at Buffalo	Buffalo	NY	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	196130	SUNY Buffalo State	Buffalo	NY	30.7101	7	1	R	3
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7101	7	1	R	17
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	204857	Ohio University-Main Campus	Athens	OH	30.7102	7	1	R	67
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	206622	Xavier University	Cincinnati	OH	30.7102	7	1	R	6
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	210331	Corban University	Salem	OR	30.7102	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	213251	Juniata College	Huntingdon	PA	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	217156	Brown University	Providence	RI	30.7001	7	1	R	32
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	225432	University of Houston-Downtown	Houston	TX	30.7101	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	227216	University of North Texas	Denton	TX	30.7001	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	228459	Texas State University	San Marcos	TX	30.7101	7	1	R	1
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	228769	The University of Texas at Arlington	Arlington	TX	30.7102	7	1	R	21
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	229027	The University of Texas at San Antonio	San Antonio	TX	30.7101	7	1	R	61
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	231651	Regent University	Virginia Beach	VA	30.7102	7	1	R	8
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	239105	Marquette University	Milwaukee	WI	30.7199	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	30.7001	7	1	R	11
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240277	University of Wisconsin-Green Bay	Green Bay	WI	30.7001	7	1	R	18
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240329	University of Wisconsin-La Crosse	La Crosse	WI	30.7001	7	1	R	26
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	30.7001	7	1	R	11
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240426	University of Wisconsin-Superior	Superior	WI	30.7001	7	1	R	2
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	240480	University of Wisconsin-Stevens Point	Stevens Point	WI	30.7001	7	1	R	9
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	446640	Harrisburg University of Science and Technology	Harrisburg	PA	30.7102	7	1	R	0
+2020	ipeds-c2020	c2020_a_rv.csv	ipeds-hd2020	hd2020.csv	449931	Averett University-Non-Traditional Programs	Danville	VA	30.7102	7	1	R	2
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	104179	University of Arizona	Tucson	AZ	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	120883	University of the Pacific	Stockton	CA	30.7001	7	1	R	50
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	122436	University of San Diego	San Diego	CA	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	122436	University of San Diego	San Diego	CA	30.7102	7	1	R	25
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	125231	Walden University	Minneapolis	MN	30.7001	7	1	R	3
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	126775	Colorado School of Mines	Golden	CO	30.7001	7	1	R	3
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	144740	DePaul University	Chicago	IL	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	150163	Butler University	Indianapolis	IN	30.7101	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	152390	Saint Mary's College	Notre Dame	IN	30.7001	7	1	R	2
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	153269	Drake University	Des Moines	IA	30.7101	7	1	R	8
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	157085	University of Kentucky	Lexington	KY	30.7001	7	1	R	1
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	169798	Eastern Michigan University	Ypsilanti	MI	30.7102	7	1	R	1
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	172608	Walsh College	Troy	MI	30.7101	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	172699	Western Michigan University	Kalamazoo	MI	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	174817	Saint Mary's University of Minnesota	Winona	MN	30.7102	7	1	R	66
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	176017	University of Mississippi	University	MS	30.7101	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7001	7	1	R	27
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	178402	University of Missouri-Kansas City	Kansas City	MO	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	180461	Montana State University	Bozeman	MT	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	185828	New Jersey Institute of Technology	Newark	NJ	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	186432	Saint Peter's University	Jersey City	NJ	30.7001	7	1	R	14
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	186432	Saint Peter's University	Jersey City	NJ	30.7102	7	1	R	6
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	192448	Long Island University	Brookville	NY	30.7101	7	1	R	21
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	194310	Pace University	New York	NY	30.7102	7	1	R	2
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	196088	University at Buffalo	Buffalo	NY	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	196130	SUNY Buffalo State	Buffalo	NY	30.7101	7	1	R	13
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7101	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7001	7	1	R	2
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7101	7	1	R	23
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	202806	Franklin University	Columbus	OH	30.7101	7	1	R	2
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	202806	Franklin University	Columbus	OH	30.7102	7	1	R	4
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	204857	Ohio University-Main Campus	Athens	OH	30.7102	7	1	R	108
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	206622	Xavier University	Cincinnati	OH	30.7102	7	1	R	12
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	210401	Willamette University	Salem	OR	30.7001	7	1	R	1
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	211352	Cabrini University	Radnor	PA	30.7001	7	1	R	6
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	213251	Juniata College	Huntingdon	PA	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	214157	Moravian University	Bethlehem	PA	30.7101	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	217156	Brown University	Providence	RI	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	219833	Christian Brothers University	Memphis	TN	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	219833	Christian Brothers University	Memphis	TN	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	222628	Amberton University	Garland	TX	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	225432	University of Houston-Downtown	Houston	TX	30.7101	7	1	R	65
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	227216	University of North Texas	Denton	TX	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	227368	The University of Texas Rio Grande Valley	Edinburg	TX	30.7102	7	1	R	57
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	228778	The University of Texas at Austin	Austin	TX	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	229027	The University of Texas at San Antonio	San Antonio	TX	30.7101	7	1	R	84
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	229115	Texas Tech University	Lubbock	TX	30.7001	7	1	R	66
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	230603	Southern Utah University	Cedar City	UT	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	231420	Averett University	Danville	VA	30.7102	7	1	R	4
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	231651	Regent University	Virginia Beach	VA	30.7102	7	1	R	10
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	236595	Seattle University	Seattle	WA	30.7001	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	239105	Marquette University	Milwaukee	WI	30.7199	7	1	R	1
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	30.7001	7	1	R	29
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240277	University of Wisconsin-Green Bay	Green Bay	WI	30.7001	7	1	R	13
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240329	University of Wisconsin-La Crosse	La Crosse	WI	30.7001	7	1	R	29
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	30.7001	7	1	R	9
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240426	University of Wisconsin-Superior	Superior	WI	30.7001	7	1	R	5
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	240480	University of Wisconsin-Stevens Point	Stevens Point	WI	30.7001	7	1	R	11
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	446640	Harrisburg University of Science and Technology	Harrisburg	PA	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	459727	Touro University Worldwide	Los Alamitos	CA	30.7102	7	1	R	0
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	484844	Minerva University	San Francisco	CA	30.7101	7	1	R	7
+2021	ipeds-c2021	c2021_a_rv.csv	ipeds-hd2021	hd2021.csv	489779	Purdue University Global	West Lafayette	IN	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	104179	University of Arizona	Tucson	AZ	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	110705	University of California-Santa Barbara	Santa Barbara	CA	30.7099	7	1	R	25
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	120883	University of the Pacific	Stockton	CA	30.7001	7	1	R	31
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	122436	University of San Diego	San Diego	CA	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	122436	University of San Diego	San Diego	CA	30.7102	7	1	R	21
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	125231	Walden University	Minneapolis	MN	30.7001	7	1	R	7
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	126775	Colorado School of Mines	Golden	CO	30.7001	7	1	R	21
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	129242	Fairfield University	Fairfield	CT	30.7001	7	1	R	14
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	129242	Fairfield University	Fairfield	CT	30.7102	7	1	R	13
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	130226	Quinnipiac University	Hamden	CT	30.7102	7	1	R	38
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	130943	University of Delaware	Newark	DE	30.7104	7	1	R	14
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7001	7	1	R	4
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	133669	Florida Atlantic University	Boca Raton	FL	30.7001	7	1	R	11
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	134097	Florida State University	Tallahassee	FL	30.7001	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	134097	Florida State University	Tallahassee	FL	30.7102	7	1	R	20
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	136172	University of North Florida	Jacksonville	FL	30.7102	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	140447	Mercer University	Macon	GA	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	144740	DePaul University	Chicago	IL	30.7102	7	1	R	90
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	145637	University of Illinois Urbana-Champaign	Champaign	IL	30.7102	7	1	R	20
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	150163	Butler University	Indianapolis	IN	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	152390	Saint Mary's College	Notre Dame	IN	30.7001	7	1	R	3
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	153269	Drake University	Des Moines	IA	30.7101	7	1	R	21
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	153658	University of Iowa	Iowa City	IA	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	153825	Loras College	Dubuque	IA	30.7101	7	1	R	9
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	157085	University of Kentucky	Lexington	KY	30.7001	7	1	R	4
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	161554	University of Southern Maine	Portland	ME	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	164368	Hult International Business School	Cambridge	MA	30.7102	7	1	R	214
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7001	7	1	R	5
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7102	7	1	R	85
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	167987	University of Massachusetts-Dartmouth	North Dartmouth	MA	30.7101	7	1	R	14
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7001	7	1	R	42
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7102	7	1	R	7
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	169798	Eastern Michigan University	Ypsilanti	MI	30.7102	7	1	R	2
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	169910	Ferris State University	Big Rapids	MI	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	170082	Grand Valley State University	Allendale	MI	30.7001	7	1	R	18
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7001	7	1	R	39
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7104	7	1	R	74
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	171128	Michigan Technological University	Houghton	MI	30.7001	7	1	R	13
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	172608	Walsh College	Troy	MI	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	172699	Western Michigan University	Kalamazoo	MI	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7001	7	1	R	24
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7102	7	1	R	54
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	174817	Saint Mary's University of Minnesota	Winona	MN	30.7102	7	1	R	64
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	176017	University of Mississippi	University	MS	30.7101	7	1	R	16
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7001	7	1	R	85
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	178402	University of Missouri-Kansas City	Kansas City	MO	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	180814	Bellevue University	Bellevue	NE	30.7001	7	1	R	134
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	180814	Bellevue University	Bellevue	NE	30.7102	7	1	R	28
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	182290	University of Nevada-Reno	Reno	NV	30.7102	7	1	R	18
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	185828	New Jersey Institute of Technology	Newark	NJ	30.7001	7	1	R	71
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	186201	Ramapo College of New Jersey	Mahwah	NJ	30.7001	7	1	R	5
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	186432	Saint Peter's University	Jersey City	NJ	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	186432	Saint Peter's University	Jersey City	NJ	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	190044	Clarkson University	Potsdam	NY	30.7001	7	1	R	15
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	190150	Columbia University in the City of New York	New York	NY	30.7001	7	1	R	150
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	190150	Columbia University in the City of New York	New York	NY	30.7102	7	1	R	108
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	191241	Fordham University	Bronx	NY	30.7102	7	1	R	106
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	192448	Long Island University	Brookville	NY	30.7101	7	1	R	26
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	193900	New York University	New York	NY	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	194310	Pace University	New York	NY	30.7102	7	1	R	6
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	195003	Rochester Institute of Technology	Rochester	NY	30.7104	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	195164	St Bonaventure University	Saint Bonaventure	NY	30.7102	7	1	R	4
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	196088	University at Buffalo	Buffalo	NY	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	196130	SUNY Buffalo State University	Buffalo	NY	30.7101	7	1	R	9
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	198695	High Point University	High Point	NC	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	199102	North Carolina A & T State University	Greensboro	NC	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7101	7	1	R	7
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7001	7	1	R	2
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7101	7	1	R	17
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	202806	Franklin University	Columbus	OH	30.7101	7	1	R	17
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	202806	Franklin University	Columbus	OH	30.7102	7	1	R	11
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	203517	Kent State University at Kent	Kent	OH	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	204857	Ohio University-Main Campus	Athens	OH	30.7102	7	1	R	112
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	206604	Wright State University-Main Campus	Dayton	OH	30.7102	7	1	R	12
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	206622	Xavier University	Cincinnati	OH	30.7102	7	1	R	3
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	210401	Willamette University	Salem	OR	30.7001	7	1	R	12
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	211352	Cabrini University	Radnor	PA	30.7001	7	1	R	18
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7101	7	1	R	6
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	212133	Eastern University	Saint Davids	PA	30.7001	7	1	R	153
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	212133	Eastern University	Saint Davids	PA	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	213251	Juniata College	Huntingdon	PA	30.7001	7	1	R	5
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	213543	Lehigh University	Bethlehem	PA	30.7102	7	1	R	17
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	214157	Moravian University	Bethlehem	PA	30.7101	7	1	R	20
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	214175	Muhlenberg College	Allentown	PA	30.7101	7	1	R	5
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	215293	University of Pittsburgh-Pittsburgh Campus	Pittsburgh	PA	30.7102	7	1	R	49
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	217156	Brown University	Providence	RI	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	217819	College of Charleston	Charleston	SC	30.7001	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	219833	Christian Brothers University	Memphis	TN	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	219833	Christian Brothers University	Memphis	TN	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	221661	Southern Adventist University	Collegedale	TN	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	222628	Amberton University	Garland	TX	30.7102	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	225432	University of Houston-Downtown	Houston	TX	30.7101	7	1	R	62
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	225502	University of Houston-Victoria	Victoria	TX	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	227216	University of North Texas	Denton	TX	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	227368	The University of Texas Rio Grande Valley	Edinburg	TX	30.7102	7	1	R	63
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	227757	Rice University	Houston	TX	30.7001	7	1	R	22
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	228769	The University of Texas at Arlington	Arlington	TX	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	228778	The University of Texas at Austin	Austin	TX	30.7001	7	1	R	6
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	229027	The University of Texas at San Antonio	San Antonio	TX	30.7101	7	1	R	104
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	229115	Texas Tech University	Lubbock	TX	30.7001	7	1	R	69
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	230603	Southern Utah University	Cedar City	UT	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	230852	Champlain College	Burlington	VT	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	231420	Averett University	Danville	VA	30.7102	7	1	R	7
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	231651	Regent University	Virginia Beach	VA	30.7102	7	1	R	11
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	232186	George Mason University	Fairfax	VA	30.7101	7	1	R	20
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	232982	Old Dominion University	Norfolk	VA	30.7001	7	1	R	4
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	234030	Virginia Commonwealth University	Richmond	VA	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	234076	University of Virginia-Main Campus	Charlottesville	VA	30.7001	7	1	R	101
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	234915	City University of Seattle	Seattle	WA	30.7001	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	236595	Seattle University	Seattle	WA	30.7001	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	237525	Marshall University	Huntington	WV	30.7001	7	1	R	1
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	239105	Marquette University	Milwaukee	WI	30.7199	7	1	R	10
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240189	University of Wisconsin-Whitewater	Whitewater	WI	30.7102	7	1	R	9
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	30.7001	7	1	R	28
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240277	University of Wisconsin-Green Bay	Green Bay	WI	30.7001	7	1	R	16
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240329	University of Wisconsin-La Crosse	La Crosse	WI	30.7001	7	1	R	29
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	30.7001	7	1	R	11
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240426	University of Wisconsin-Superior	Superior	WI	30.7001	7	1	R	4
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	240480	University of Wisconsin-Stevens Point	Stevens Point	WI	30.7001	7	1	R	3
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	414878	Trine University-Regional/Non-Traditional Campuses	Angola	IN	30.7102	7	1	R	26
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	446640	Harrisburg University of Science and Technology	Harrisburg	PA	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	459727	Touro University Worldwide	Los Alamitos	CA	30.7102	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	484844	Minerva University	San Francisco	CA	30.7101	7	1	R	9
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	489779	Purdue University Global	West Lafayette	IN	30.7101	7	1	R	0
+2022	ipeds-c2022	c2022_a_rv.csv	ipeds-hd2022	hd2022.csv	490133	Westcliff University	Irvine	CA	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	100751	The University of Alabama	Tuscaloosa	AL	30.7102	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	104151	Arizona State University Campus Immersion	Tempe	AZ	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	104179	University of Arizona	Tucson	AZ	30.7001	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	105330	Northern Arizona University	Flagstaff	AZ	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	110680	University of California-San Diego	La Jolla	CA	30.7001	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	110705	University of California-Santa Barbara	Santa Barbara	CA	30.7001	7	1	R	31
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	110705	University of California-Santa Barbara	Santa Barbara	CA	30.7099	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	115083	Golden Gate University	San Francisco	CA	30.7102	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	120883	University of the Pacific	Stockton	CA	30.7001	7	1	R	31
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	120883	University of the Pacific	Stockton	CA	30.7102	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	122436	University of San Diego	San Diego	CA	30.7001	7	1	R	56
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	122436	University of San Diego	San Diego	CA	30.7102	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	123554	Saint Mary's College of California	Moraga	CA	30.7102	7	1	R	17
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	125231	Walden University	Minneapolis	MN	30.7001	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	126775	Colorado School of Mines	Golden	CO	30.7001	7	1	R	12
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	129020	University of Connecticut	Storrs	CT	30.7104	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	129242	Fairfield University	Fairfield	CT	30.7001	7	1	R	11
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	129242	Fairfield University	Fairfield	CT	30.7102	7	1	R	12
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	130226	Quinnipiac University	Hamden	CT	30.7102	7	1	R	50
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	130943	University of Delaware	Newark	DE	30.7001	7	1	R	18
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	130943	University of Delaware	Newark	DE	30.7102	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	130943	University of Delaware	Newark	DE	30.7104	7	1	R	10
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	130989	Goldey-Beacom College	Wilmington	DE	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	131159	American University	Washington	DC	30.7001	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	132903	University of Central Florida	Orlando	FL	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7001	7	1	R	7
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7102	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	133669	Florida Atlantic University	Boca Raton	FL	30.7001	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	133669	Florida Atlantic University	Boca Raton	FL	30.7102	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	134079	Florida Southern College	Lakeland	FL	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	134097	Florida State University	Tallahassee	FL	30.7001	7	1	R	12
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	134097	Florida State University	Tallahassee	FL	30.7102	7	1	R	10
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	136172	University of North Florida	Jacksonville	FL	30.7102	7	1	R	31
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	140447	Mercer University	Macon	GA	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	144050	University of Chicago	Chicago	IL	30.7101	7	1	R	251
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	144740	DePaul University	Chicago	IL	30.7102	7	1	R	81
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	145637	University of Illinois Urbana-Champaign	Champaign	IL	30.7001	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	145637	University of Illinois Urbana-Champaign	Champaign	IL	30.7102	7	1	R	96
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	145813	Illinois State University	Normal	IL	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	146612	Lewis University	Romeoville	IL	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	150163	Butler University	Indianapolis	IN	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	152390	Saint Mary's College	Notre Dame	IN	30.7001	7	1	R	9
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	153269	Drake University	Des Moines	IA	30.7101	7	1	R	18
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	153658	University of Iowa	Iowa City	IA	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	153825	Loras College	Dubuque	IA	30.7101	7	1	R	7
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	157085	University of Kentucky	Lexington	KY	30.7001	7	1	R	7
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	157216	Lindsey Wilson College	Columbia	KY	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	161554	University of Southern Maine	Portland	ME	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	161873	University of Baltimore	Baltimore	MD	30.7104	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	164368	Hult International Business School	Cambridge	MA	30.7102	7	1	R	144
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	164924	Boston College	Chestnut Hill	MA	30.7101	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7001	7	1	R	32
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7102	7	1	R	116
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	167987	University of Massachusetts-Dartmouth	North Dartmouth	MA	30.7101	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	168227	Wentworth Institute of Technology	Boston	MA	30.7001	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	168254	Western New England University	Springfield	MA	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7001	7	1	R	52
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7102	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	169080	Calvin University	Grand Rapids	MI	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	169479	Davenport University	Grand Rapids	MI	30.7102	7	1	R	12
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	169798	Eastern Michigan University	Ypsilanti	MI	30.7102	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	169910	Ferris State University	Big Rapids	MI	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	170082	Grand Valley State University	Allendale	MI	30.7001	7	1	R	33
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7001	7	1	R	51
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7104	7	1	R	79
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	171128	Michigan Technological University	Houghton	MI	30.7001	7	1	R	16
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	172608	Walsh College	Troy	MI	30.7101	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	172699	Western Michigan University	Kalamazoo	MI	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	173328	Concordia University-Saint Paul	Saint Paul	MN	30.7101	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7001	7	1	R	16
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7102	7	1	R	194
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	174817	Saint Mary's University of Minnesota	Winona	MN	30.7102	7	1	R	71
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	176017	University of Mississippi	University	MS	30.7101	7	1	R	17
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	176080	Mississippi State University	Mississippi State	MS	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7001	7	1	R	45
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7101	7	1	R	28
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	178402	University of Missouri-Kansas City	Kansas City	MO	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	178615	Truman State University	Kirksville	MO	30.7001	7	1	R	7
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	179043	Rockhurst University	Kansas City	MO	30.7102	7	1	R	26
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	180814	Bellevue University	Bellevue	NE	30.7001	7	1	R	101
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	180814	Bellevue University	Bellevue	NE	30.7102	7	1	R	32
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	182281	University of Nevada-Las Vegas	Las Vegas	NV	30.7101	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	182290	University of Nevada-Reno	Reno	NV	30.7102	7	1	R	33
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	184348	Drew University	Madison	NJ	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	185572	Monmouth University	West Long Branch	NJ	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	185590	Montclair State University	Montclair	NJ	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	185828	New Jersey Institute of Technology	Newark	NJ	30.7001	7	1	R	152
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	186201	Ramapo College of New Jersey	Mahwah	NJ	30.7001	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	186432	Saint Peter's University	Jersey City	NJ	30.7001	7	1	R	44
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	186432	Saint Peter's University	Jersey City	NJ	30.7102	7	1	R	35
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	186584	Seton Hall University	South Orange	NJ	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	186584	Seton Hall University	South Orange	NJ	30.7102	7	1	R	30
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	190044	Clarkson University	Potsdam	NY	30.7001	7	1	R	13
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	190044	Clarkson University	Potsdam	NY	30.7101	7	1	R	9
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	190150	Columbia University in the City of New York	New York	NY	30.7001	7	1	R	240
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	190150	Columbia University in the City of New York	New York	NY	30.7102	7	1	R	231
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	190512	CUNY Bernard M Baruch College	New York	NY	30.7102	7	1	R	137
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	191241	Fordham University	Bronx	NY	30.7001	7	1	R	35
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	191241	Fordham University	Bronx	NY	30.7102	7	1	R	102
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	192448	Long Island University	Brookville	NY	30.7101	7	1	R	24
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	193900	New York University	New York	NY	30.7102	7	1	R	52
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	193900	New York University	New York	NY	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	194310	Pace University	New York	NY	30.7102	7	1	R	30
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	195003	Rochester Institute of Technology	Rochester	NY	30.7104	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	195164	St Bonaventure University	Saint Bonaventure	NY	30.7102	7	1	R	9
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	196060	University at Albany	Albany	NY	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	196088	University at Buffalo	Buffalo	NY	30.7001	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	196097	Stony Brook University	Stony Brook	NY	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	196130	SUNY Buffalo State University	Buffalo	NY	30.7101	7	1	R	14
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	196246	SUNY College at Plattsburgh	Plattsburgh	NY	30.7101	7	1	R	13
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	198419	Duke University	Durham	NC	30.7001	7	1	R	38
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	198464	East Carolina University	Greenville	NC	30.7001	7	1	R	9
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	198695	High Point University	High Point	NC	30.7102	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	199102	North Carolina A & T State University	Greensboro	NC	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	199218	University of North Carolina Wilmington	Wilmington	NC	30.7104	7	1	R	19
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	199412	Queens University of Charlotte	Charlotte	NC	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	199847	Wake Forest University	Winston-Salem	NC	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7001	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7101	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	200800	University of Akron Main Campus	Akron	OH	30.7102	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7001	7	1	R	5
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7101	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	202806	Franklin University	Columbus	OH	30.7101	7	1	R	26
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	202806	Franklin University	Columbus	OH	30.7102	7	1	R	18
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	203517	Kent State University at Kent	Kent	OH	30.7001	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	204857	Ohio University-Main Campus	Athens	OH	30.7102	7	1	R	117
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	206604	Wright State University-Main Campus	Dayton	OH	30.7102	7	1	R	12
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	206622	Xavier University	Cincinnati	OH	30.7102	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	210401	Willamette University	Salem	OR	30.7001	7	1	R	10
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	211352	Cabrini University	Radnor	PA	30.7001	7	1	R	11
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7101	7	1	R	15
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7103	7	1	R	10
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	212054	Drexel University	Philadelphia	PA	30.7001	7	1	R	13
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	212054	Drexel University	Philadelphia	PA	30.7102	7	1	R	64
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	212133	Eastern University	Saint Davids	PA	30.7001	7	1	R	468
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	212133	Eastern University	Saint Davids	PA	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	213251	Juniata College	Huntingdon	PA	30.7001	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	213543	Lehigh University	Bethlehem	PA	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	213543	Lehigh University	Bethlehem	PA	30.7102	7	1	R	31
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	213987	Mercyhurst University	Erie	PA	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	214157	Moravian University	Bethlehem	PA	30.7101	7	1	R	8
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	215062	University of Pennsylvania	Philadelphia	PA	30.7104	7	1	R	182
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	215293	University of Pittsburgh-Pittsburgh Campus	Pittsburgh	PA	30.7102	7	1	R	75
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	216852	Widener University	Chester	PA	30.7101	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217059	York College of Pennsylvania	York	PA	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217156	Brown University	Providence	RI	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217165	Bryant University	Smithfield	RI	30.7104	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217484	University of Rhode Island	Kingston	RI	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217688	Charleston Southern University	Charleston	SC	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	217819	College of Charleston	Charleston	SC	30.7001	7	1	R	5
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	219833	Christian Brothers University	Memphis	TN	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	220792	Meharry Medical College	Nashville	TN	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	220792	Meharry Medical College	Nashville	TN	30.7099	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	220862	University of Memphis	Memphis	TN	30.7001	7	1	R	44
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	221661	Southern Adventist University	Collegedale	TN	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	221838	Tennessee State University	Nashville	TN	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	222628	Amberton University	Garland	TX	30.7102	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	222831	Angelo State University	San Angelo	TX	30.7102	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	223232	Baylor University	Waco	TX	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	224554	Texas A & M University-Commerce	Commerce	TX	30.7102	7	1	R	173
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	225432	University of Houston-Downtown	Houston	TX	30.7101	7	1	R	55
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	225502	University of Houston-Victoria	Victoria	TX	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	225511	University of Houston	Houston	TX	30.7102	7	1	R	40
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	225511	University of Houston	Houston	TX	30.7104	7	1	R	92
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	226091	Lamar University	Beaumont	TX	30.7104	7	1	R	22
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	226471	University of Mary Hardin-Baylor	Belton	TX	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	226833	Midwestern State University	Wichita Falls	TX	30.7102	7	1	R	24
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	227216	University of North Texas	Denton	TX	30.7101	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	227216	University of North Texas	Denton	TX	30.7102	7	1	R	318
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	227368	The University of Texas Rio Grande Valley	Edinburg	TX	30.7102	7	1	R	69
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	227757	Rice University	Houston	TX	30.7001	7	1	R	42
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	228246	Southern Methodist University	Dallas	TX	30.7001	7	1	R	91
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	228723	Texas A & M University-College Station	College Station	TX	30.7001	7	1	R	13
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	228778	The University of Texas at Austin	Austin	TX	30.7001	7	1	R	84
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	228787	The University of Texas at Dallas	Richardson	TX	30.7102	7	1	R	595
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	228875	Texas Christian University	Fort Worth	TX	30.7102	7	1	R	38
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	229027	The University of Texas at San Antonio	San Antonio	TX	30.7101	7	1	R	71
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	229115	Texas Tech University	Lubbock	TX	30.7001	7	1	R	81
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	229160	Texas Wesleyan University	Fort Worth	TX	30.7102	7	1	R	16
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	230852	Champlain College	Burlington	VT	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	231420	Averett University	Danville	VA	30.7102	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	231651	Regent University	Virginia Beach	VA	30.7102	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	232982	Old Dominion University	Norfolk	VA	30.7001	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	234030	Virginia Commonwealth University	Richmond	VA	30.7101	7	1	R	45
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	234076	University of Virginia-Main Campus	Charlottesville	VA	30.7001	7	1	R	157
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	234915	City University of Seattle	Seattle	WA	30.7001	7	1	R	7
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	235316	Gonzaga University	Spokane	WA	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	236595	Seattle University	Seattle	WA	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	237525	Marshall University	Huntington	WV	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	238616	Concordia University-Wisconsin	Mequon	WI	30.7102	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	239105	Marquette University	Milwaukee	WI	30.7199	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240189	University of Wisconsin-Whitewater	Whitewater	WI	30.7102	7	1	R	15
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	30.7001	7	1	R	17
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240277	University of Wisconsin-Green Bay	Green Bay	WI	30.7001	7	1	R	28
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240329	University of Wisconsin-La Crosse	La Crosse	WI	30.7001	7	1	R	23
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	30.7001	7	1	R	15
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240426	University of Wisconsin-Superior	Superior	WI	30.7001	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	30.7001	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	30.7102	7	1	R	0
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	240480	University of Wisconsin-Stevens Point	Stevens Point	WI	30.7001	7	1	R	10
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	414878	Trine University-Regional/Non-Traditional Campuses	Angola	IN	30.7102	7	1	R	206
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	446640	Harrisburg University of Science and Technology	Harrisburg	PA	30.7102	7	1	R	4
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	459727	Touro University Worldwide	Los Alamitos	CA	30.7102	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	482149	Augusta University	Augusta	GA	30.7001	7	1	R	2
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	482936	Florida Polytechnic University	Lakeland	FL	30.7001	7	1	R	1
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	486840	Kennesaw State University	Kennesaw	GA	30.7001	7	1	R	16
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	489779	Purdue University Global	West Lafayette	IN	30.7101	7	1	R	3
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	489937	Carolina University	Winston-Salem	NC	30.7001	7	1	R	6
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	490133	Westcliff University	Irvine	CA	30.7101	7	1	R	36
+2023	ipeds-c2023	C2023_a_RV.csv	ipeds-hd2023	HD2023.csv	498571	Pennsylvania Western University	California	PA	30.7001	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	100751	The University of Alabama	Tuscaloosa	AL	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	104151	Arizona State University Campus Immersion	Tempe	AZ	30.7101	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	104179	University of Arizona	Tucson	AZ	30.7001	7	1	R	43
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	105330	Northern Arizona University	Flagstaff	AZ	30.7102	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	109785	Azusa Pacific University	Azusa	CA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	110583	California State University-Long Beach	Long Beach	CA	30.7104	7	1	R	22
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	110680	University of California-San Diego	La Jolla	CA	30.7001	7	1	R	73
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	110705	University of California-Santa Barbara	Santa Barbara	CA	30.7001	7	1	R	28
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	110705	University of California-Santa Barbara	Santa Barbara	CA	30.7099	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	115083	Golden Gate University	San Francisco	CA	30.7102	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	117140	University of La Verne	La Verne	CA	30.7101	7	1	R	26
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	120166	San Francisco Bay University	Fremont	CA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	120166	San Francisco Bay University	Fremont	CA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	120883	University of the Pacific	Stockton	CA	30.7001	7	1	R	32
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	120883	University of the Pacific	Stockton	CA	30.7102	7	1	R	63
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	122436	University of San Diego	San Diego	CA	30.7001	7	1	R	47
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	122436	University of San Diego	San Diego	CA	30.7102	7	1	R	40
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	122728	William Jessup University	Rocklin	CA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	122755	San Jose State University	San Jose	CA	30.7001	7	1	R	171
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	123554	Saint Mary's College of California	Moraga	CA	30.7102	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	123961	University of Southern California	Los Angeles	CA	30.7102	7	1	R	208
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	125231	Walden University	Minneapolis	MN	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	126775	Colorado School of Mines	Golden	CO	30.7001	7	1	R	20
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	129020	University of Connecticut	Storrs	CT	30.7001	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	129020	University of Connecticut	Storrs	CT	30.7102	7	1	R	216
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	129020	University of Connecticut	Storrs	CT	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	129242	Fairfield University	Fairfield	CT	30.7001	7	1	R	7
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	129242	Fairfield University	Fairfield	CT	30.7102	7	1	R	42
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130183	Post University	Waterbury	CT	30.7102	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130226	Quinnipiac University	Hamden	CT	30.7102	7	1	R	48
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130943	University of Delaware	Newark	DE	30.7001	7	1	R	26
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130943	University of Delaware	Newark	DE	30.7102	7	1	R	31
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130943	University of Delaware	Newark	DE	30.7104	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	130989	Goldey-Beacom College	Wilmington	DE	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	131159	American University	Washington	DC	30.7001	7	1	R	31
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	131159	American University	Washington	DC	30.7104	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	131520	Howard University	Washington	DC	30.7001	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	132903	University of Central Florida	Orlando	FL	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	132903	University of Central Florida	Orlando	FL	30.7104	7	1	R	56
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7001	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	133553	Embry-Riddle Aeronautical University-Daytona Beach	Daytona Beach	FL	30.7102	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	133669	Florida Atlantic University	Boca Raton	FL	30.7001	7	1	R	66
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	133669	Florida Atlantic University	Boca Raton	FL	30.7102	7	1	R	61
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	134079	Florida Southern College	Lakeland	FL	30.7102	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	134097	Florida State University	Tallahassee	FL	30.7001	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	134097	Florida State University	Tallahassee	FL	30.7102	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	136172	University of North Florida	Jacksonville	FL	30.7102	7	1	R	41
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	140447	Mercer University	Macon	GA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	141334	University of West Georgia	Carrollton	GA	30.7102	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	141644	Hawaii Pacific University	Honolulu	HI	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	143358	Bradley University	Peoria	IL	30.7001	7	1	R	63
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	143358	Bradley University	Peoria	IL	30.7102	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	144050	University of Chicago	Chicago	IL	30.7101	7	1	R	246
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	144740	DePaul University	Chicago	IL	30.7102	7	1	R	100
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	145637	University of Illinois Urbana-Champaign	Champaign	IL	30.7001	7	1	R	21
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	145637	University of Illinois Urbana-Champaign	Champaign	IL	30.7102	7	1	R	95
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	145725	Illinois Institute of Technology	Chicago	IL	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	145725	Illinois Institute of Technology	Chicago	IL	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	145813	Illinois State University	Normal	IL	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	146612	Lewis University	Romeoville	IL	30.7001	7	1	R	122
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	146719	Loyola University Chicago	Chicago	IL	30.7001	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	150163	Butler University	Indianapolis	IN	30.7101	7	1	R	21
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	152390	Saint Mary's College	Notre Dame	IN	30.7001	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	152600	Valparaiso University	Valparaiso	IN	30.7102	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	153269	Drake University	Des Moines	IA	30.7101	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	153427	Orion Technical College	Davenport	IA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	153658	University of Iowa	Iowa City	IA	30.7001	7	1	R	7
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	153825	Loras College	Dubuque	IA	30.7101	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	155317	University of Kansas	Lawrence	KS	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	155335	Newman University	Wichita	KS	30.7001	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	156125	Wichita State University	Wichita	KS	30.7001	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	157085	University of Kentucky	Lexington	KY	30.7001	7	1	R	7
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	157216	Lindsey Wilson College	Columbia	KY	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	161554	University of Southern Maine	Portland	ME	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	161873	University of Baltimore	Baltimore	MD	30.7104	7	1	R	7
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	163286	University of Maryland-College Park	College Park	MD	30.7104	7	1	R	46
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164368	Hult International Business School	Cambridge	MA	30.7102	7	1	R	250
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164580	Babson College	Wellesley	MA	30.7102	7	1	R	77
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164924	Boston College	Chestnut Hill	MA	30.7101	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164988	Boston University	Boston	MA	30.7001	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164988	Boston University	Boston	MA	30.7102	7	1	R	226
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	164988	Boston University	Boston	MA	30.7104	7	1	R	153
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	165699	Endicott College	Beverly	MA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7001	7	1	R	55
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	166629	University of Massachusetts-Amherst	Amherst	MA	30.7102	7	1	R	271
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	166869	MGH Institute of Health Professions	Boston	MA	30.7101	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	167987	University of Massachusetts-Dartmouth	North Dartmouth	MA	30.7101	7	1	R	40
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168148	Tufts University	Medford	MA	30.7001	7	1	R	21
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168148	Tufts University	Medford	MA	30.7101	7	1	R	27
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168227	Wentworth Institute of Technology	Boston	MA	30.7001	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168227	Wentworth Institute of Technology	Boston	MA	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168254	Western New England University	Springfield	MA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7001	7	1	R	48
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7102	7	1	R	10
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	168421	Worcester Polytechnic Institute	Worcester	MA	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	169080	Calvin University	Grand Rapids	MI	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	169479	Davenport University	Grand Rapids	MI	30.7102	7	1	R	14
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	169798	Eastern Michigan University	Ypsilanti	MI	30.7102	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	169910	Ferris State University	Big Rapids	MI	30.7101	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	170082	Grand Valley State University	Allendale	MI	30.7001	7	1	R	40
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7001	7	1	R	63
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	30.7104	7	1	R	76
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	171128	Michigan Technological University	Houghton	MI	30.7001	7	1	R	28
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	172608	Walsh College	Troy	MI	30.7101	7	1	R	8
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	172644	Wayne State University	Detroit	MI	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	172699	Western Michigan University	Kalamazoo	MI	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	173328	Concordia University-Saint Paul	Saint Paul	MN	30.7101	7	1	R	68
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7001	7	1	R	26
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7099	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	174066	University of Minnesota-Twin Cities	Minneapolis	MN	30.7102	7	1	R	78
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	174358	Minnesota State University Moorhead	Moorhead	MN	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	174817	Saint Mary's University of Minnesota	Winona	MN	30.7102	7	1	R	42
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	176017	University of Mississippi	University	MS	30.7101	7	1	R	45
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	176080	Mississippi State University	Mississippi State	MS	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7001	7	1	R	71
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	178059	Maryville University of Saint Louis	Saint Louis	MO	30.7101	7	1	R	26
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	178341	Missouri Southern State University	Joplin	MO	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	178402	University of Missouri-Kansas City	Kansas City	MO	30.7001	7	1	R	17
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	178615	Truman State University	Kirksville	MO	30.7001	7	1	R	16
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	179043	Rockhurst University	Kansas City	MO	30.7102	7	1	R	29
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	180814	Bellevue University	Bellevue	NE	30.7001	7	1	R	109
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	180814	Bellevue University	Bellevue	NE	30.7102	7	1	R	29
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	181464	University of Nebraska-Lincoln	Lincoln	NE	30.7102	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	182281	University of Nevada-Las Vegas	Las Vegas	NV	30.7101	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	182290	University of Nevada-Reno	Reno	NV	30.7102	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	183044	University of New Hampshire-Main Campus	Durham	NH	30.7102	7	1	R	16
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	184348	Drew University	Madison	NJ	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	185572	Monmouth University	West Long Branch	NJ	30.7001	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	185590	Montclair State University	Montclair	NJ	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	185828	New Jersey Institute of Technology	Newark	NJ	30.7001	7	1	R	201
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	186201	Ramapo College of New Jersey	Mahwah	NJ	30.7001	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	186432	Saint Peter's University	Jersey City	NJ	30.7001	7	1	R	154
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	186432	Saint Peter's University	Jersey City	NJ	30.7102	7	1	R	206
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	186584	Seton Hall University	South Orange	NJ	30.7001	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	186584	Seton Hall University	South Orange	NJ	30.7102	7	1	R	14
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190044	Clarkson University	Potsdam	NY	30.7001	7	1	R	27
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190044	Clarkson University	Potsdam	NY	30.7101	7	1	R	8
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190150	Columbia University in the City of New York	New York	NY	30.7001	7	1	R	203
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190150	Columbia University in the City of New York	New York	NY	30.7102	7	1	R	184
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190150	Columbia University in the City of New York	New York	NY	30.7199	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	190512	CUNY Bernard M Baruch College	New York	NY	30.7102	7	1	R	149
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	191241	Fordham University	Bronx	NY	30.7001	7	1	R	30
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	191241	Fordham University	Bronx	NY	30.7102	7	1	R	130
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	191241	Fordham University	Bronx	NY	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	192448	Long Island University	Brookville	NY	30.7101	7	1	R	17
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	192749	Manhattanville University	Purchase	NY	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	193308	Monroe University	Bronx	NY	30.7001	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	193900	New York University	New York	NY	30.7001	7	1	R	167
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	193900	New York University	New York	NY	30.7102	7	1	R	49
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	193900	New York University	New York	NY	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	194310	Pace University	New York	NY	30.7102	7	1	R	55
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	195003	Rochester Institute of Technology	Rochester	NY	30.7104	7	1	R	16
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	195164	St Bonaventure University	Saint Bonaventure	NY	30.7102	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196060	University at Albany	Albany	NY	30.7102	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196088	University at Buffalo	Buffalo	NY	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196097	Stony Brook University	Stony Brook	NY	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196130	SUNY Buffalo State University	Buffalo	NY	30.7101	7	1	R	22
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196176	State University of New York at New Paltz	New Paltz	NY	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196246	State University of New York at Plattsburgh	Plattsburgh	NY	30.7101	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	196264	Empire State University	Saratoga Springs	NY	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	197045	Utica University	Utica	NY	30.7001	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	197984	Belmont Abbey College	Belmont	NC	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	198419	Duke University	Durham	NC	30.7001	7	1	R	36
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	198464	East Carolina University	Greenville	NC	30.7001	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	198695	High Point University	High Point	NC	30.7102	7	1	R	14
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	199102	North Carolina A & T State University	Greensboro	NC	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	199218	University of North Carolina Wilmington	Wilmington	NC	30.7104	7	1	R	50
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	199412	Queens University of Charlotte	Charlotte	NC	30.7104	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	199847	Wake Forest University	Winston-Salem	NC	30.7104	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	200280	University of North Dakota	Grand Forks	ND	30.7001	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7001	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	200697	Air Force Institute of Technology-Graduate School of Engineering & Management	Wright-Patterson AFB	OH	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	200800	University of Akron Main Campus	Akron	OH	30.7102	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7001	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	201441	Bowling Green State University-Main Campus	Bowling Green	OH	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	202806	Franklin University	Columbus	OH	30.7101	7	1	R	35
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	202806	Franklin University	Columbus	OH	30.7102	7	1	R	48
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	203517	Kent State University at Kent	Kent	OH	30.7001	7	1	R	29
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	203517	Kent State University at Kent	Kent	OH	30.7102	7	1	R	89
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	204857	Ohio University-Main Campus	Athens	OH	30.7102	7	1	R	74
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	206604	Wright State University-Main Campus	Dayton	OH	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	206604	Wright State University-Main Campus	Dayton	OH	30.7102	7	1	R	30
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	206622	Xavier University	Cincinnati	OH	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	207263	Northeastern State University	Tahlequah	OK	30.7104	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	207458	Oklahoma City University	Oklahoma City	OK	30.7101	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	207458	Oklahoma City University	Oklahoma City	OK	30.7104	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	210401	Willamette University	Salem	OR	30.7001	7	1	R	27
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7001	7	1	R	17
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7101	7	1	R	20
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7103	7	1	R	17
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	211440	Carnegie Mellon University	Pittsburgh	PA	30.7199	7	1	R	64
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212054	Drexel University	Philadelphia	PA	30.7001	7	1	R	57
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212054	Drexel University	Philadelphia	PA	30.7102	7	1	R	70
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212054	Drexel University	Philadelphia	PA	30.7104	7	1	R	22
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212133	Eastern University	Saint Davids	PA	30.7001	7	1	R	664
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212133	Eastern University	Saint Davids	PA	30.7101	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	212133	Eastern University	Saint Davids	PA	30.7102	7	1	R	15
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213020	Indiana University of Pennsylvania-Main Campus	Indiana	PA	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213251	Juniata College	Huntingdon	PA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213367	La Salle University	Philadelphia	PA	30.7102	7	1	R	21
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213543	Lehigh University	Bethlehem	PA	30.7001	7	1	R	10
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213543	Lehigh University	Bethlehem	PA	30.7102	7	1	R	42
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	213987	Mercyhurst University	Erie	PA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	214157	Moravian University	Bethlehem	PA	30.7101	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	215062	University of Pennsylvania	Philadelphia	PA	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	215062	University of Pennsylvania	Philadelphia	PA	30.7104	7	1	R	255
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	215293	University of Pittsburgh-Pittsburgh Campus	Pittsburgh	PA	30.7102	7	1	R	50
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	215947	Seton Hill University	Greensburg	PA	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	216852	Widener University	Chester	PA	30.7101	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217059	York College of Pennsylvania	York	PA	30.7102	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217156	Brown University	Providence	RI	30.7001	7	1	R	45
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217165	Bryant University	Smithfield	RI	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217165	Bryant University	Smithfield	RI	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217165	Bryant University	Smithfield	RI	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217484	University of Rhode Island	Kingston	RI	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217633	Anderson University	Anderson	SC	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	217819	College of Charleston	Charleston	SC	30.7001	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	218663	University of South Carolina-Columbia	Columbia	SC	30.7199	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	219356	South Dakota State University	Brookings	SD	30.7001	7	1	R	20
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	219471	University of South Dakota	Vermillion	SD	30.7102	7	1	R	11
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	219709	Belmont University	Nashville	TN	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	219833	Christian Brothers University	Memphis	TN	30.7001	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220075	East Tennessee State University	Johnson City	TN	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220631	Lincoln Memorial University	Harrogate	TN	30.7102	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220792	Meharry Medical College	Nashville	TN	30.7001	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220792	Meharry Medical College	Nashville	TN	30.7099	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220862	University of Memphis	Memphis	TN	30.7001	7	1	R	98
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	220978	Middle Tennessee State University	Murfreesboro	TN	30.7001	7	1	R	9
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	221661	Southern Adventist University	Collegedale	TN	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	221838	Tennessee State University	Nashville	TN	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	222628	Amberton University	Garland	TX	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	222831	Angelo State University	San Angelo	TX	30.7102	7	1	R	29
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	223232	Baylor University	Waco	TX	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	224554	East Texas A&M University	Commerce	TX	30.7102	7	1	R	257
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	225414	University of Houston-Clear Lake	Houston	TX	30.7104	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	225432	University of Houston-Downtown	Houston	TX	30.7101	7	1	R	58
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	225502	University of Houston-Victoria	Victoria	TX	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	225511	University of Houston	Houston	TX	30.7102	7	1	R	47
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	225511	University of Houston	Houston	TX	30.7104	7	1	R	102
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	226091	Lamar University	Beaumont	TX	30.7104	7	1	R	24
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	226471	University of Mary Hardin-Baylor	Belton	TX	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	226833	Midwestern State University	Wichita Falls	TX	30.7102	7	1	R	44
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	227216	University of North Texas	Denton	TX	30.7001	7	1	R	344
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	227216	University of North Texas	Denton	TX	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	227216	University of North Texas	Denton	TX	30.7102	7	1	R	356
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	227368	The University of Texas Rio Grande Valley	Edinburg	TX	30.7102	7	1	R	59
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	227757	Rice University	Houston	TX	30.7001	7	1	R	52
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228246	Southern Methodist University	Dallas	TX	30.7001	7	1	R	69
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228459	Texas State University	San Marcos	TX	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228459	Texas State University	San Marcos	TX	30.7102	7	1	R	49
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228723	Texas A&M University-College Station	College Station	TX	30.7001	7	1	R	28
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228769	The University of Texas at Arlington	Arlington	TX	30.7101	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228769	The University of Texas at Arlington	Arlington	TX	30.7102	7	1	R	100
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228778	The University of Texas at Austin	Austin	TX	30.7001	7	1	R	174
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228778	The University of Texas at Austin	Austin	TX	30.7102	7	1	R	184
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228778	The University of Texas at Austin	Austin	TX	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228787	The University of Texas at Dallas	Richardson	TX	30.7102	7	1	R	1033
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228802	The University of Texas at Tyler	Tyler	TX	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	228875	Texas Christian University	Fort Worth	TX	30.7102	7	1	R	40
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	229027	The University of Texas at San Antonio	San Antonio	TX	30.7101	7	1	R	29
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	229115	Texas Tech University	Lubbock	TX	30.7001	7	1	R	107
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	229160	Texas Wesleyan University	Fort Worth	TX	30.7102	7	1	R	18
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	230782	Weber State University	Ogden	UT	30.7001	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	230852	Champlain College	Burlington	VT	30.7102	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	230852	Champlain College	Burlington	VT	30.7104	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	231420	Averett University	Danville	VA	30.7102	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	231651	Regent University	Virginia Beach	VA	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	232982	Old Dominion University	Norfolk	VA	30.7001	7	1	R	8
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	234030	Virginia Commonwealth University	Richmond	VA	30.7101	7	1	R	47
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	234076	University of Virginia-Main Campus	Charlottesville	VA	30.7001	7	1	R	120
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	234155	Virginia State University	Petersburg	VA	30.7101	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	234915	City University of Seattle	Seattle	WA	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	235316	Gonzaga University	Spokane	WA	30.7102	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	236595	Seattle University	Seattle	WA	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	236948	University of Washington-Seattle Campus	Seattle	WA	30.7099	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	237312	University of Charleston	Charleston	WV	30.7102	7	1	R	26
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	237525	Marshall University	Huntington	WV	30.7001	7	1	R	1
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	238616	Concordia University-Wisconsin	Mequon	WI	30.7102	7	1	R	3
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	239105	Marquette University	Milwaukee	WI	30.7199	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240189	University of Wisconsin-Whitewater	Whitewater	WI	30.7102	7	1	R	24
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	30.7001	7	1	R	16
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240277	University of Wisconsin-Green Bay	Green Bay	WI	30.7001	7	1	R	22
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240329	University of Wisconsin-La Crosse	La Crosse	WI	30.7001	7	1	R	17
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	30.7001	7	1	R	15
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240426	University of Wisconsin-Superior	Superior	WI	30.7001	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240444	University of Wisconsin-Madison	Madison	WI	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	30.7001	7	1	R	7
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	30.7102	7	1	R	32
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	240480	University of Wisconsin-Stevens Point	Stevens Point	WI	30.7001	7	1	R	5
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	243780	Purdue University-Main Campus	West Lafayette	IN	30.7001	7	1	R	0
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	414878	Trine University-Regional/Non-Traditional Campuses	Angola	IN	30.7102	7	1	R	737
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	446640	Harrisburg University of Science and Technology	Harrisburg	PA	30.7102	7	1	R	4
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	459727	Touro University Worldwide	Los Alamitos	CA	30.7102	7	1	R	6
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	482149	Augusta University	Augusta	GA	30.7001	7	1	R	2
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	482936	Florida Polytechnic University	Lakeland	FL	30.7001	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	484613	University of Phoenix-Arizona	Phoenix	AZ	30.7001	7	1	R	34
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	486840	Kennesaw State University	Kennesaw	GA	30.7001	7	1	R	12
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	489779	Purdue University Global	West Lafayette	IN	30.7101	7	1	R	23
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	489937	Carolina University	Winston-Salem	NC	30.7001	7	1	R	14
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	490133	Westcliff University	Irvine	CA	30.7101	7	1	R	82
+2024	ipeds-c2024	C2024_a.csv	ipeds-hd2024	HD2024.csv	498571	Pennsylvania Western University	California	PA	30.7001	7	1	R	6

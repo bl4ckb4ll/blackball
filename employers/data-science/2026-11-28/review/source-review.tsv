@@ -1,0 +1,110 @@
+source_id	disposition	evidence_or_limit
+amazon-us-000	enumeration page	Reconciled against returned total and source identifiers in job-counts.tsv.
+amazon-nest	posting unavailable	Amazon states the requested listing is unavailable. Excluded from counts.
+apple-us-01	partial broad search	Unquoted US keyword; first two pages only, sorted newest.
+apple-ads	not found in capture	Publisher returned its not-found page. No substantive record projected.
+apple-pay	not found in capture	Publisher returned its not-found page. No substantive record projected.
+asa-series	published degree table	Table 1, first PDF page. Preserve its own year-by-year series and differences from retrieved federal files.
+asa-report	access or site rejection	The returned body is an access-denied or site-unavailable page. No claim projected from this response.
+michigan-mads	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+michigan-report	not found in capture	Publisher returned its not-found page. No substantive record projected.
+michigan-report2025	access or site rejection	The returned body is an access-denied or site-unavailable page. No claim projected from this response.
+springboard-index	terms index	Data Science Career Track link led to the cohort-specific terms retained separately.
+springboard-terms	published terms	Inspected PDF; the parties, conditions and remedy are recorded separately from earnings and cohort outcomes.
+insight-illinois	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+michigan-careers	protocol rejection	Response text says Upgrade Required. No substantive record.
+michigan-catalog	not found in capture	Publisher returned its not-found page. No substantive record projected.
+insight-vanderbilt	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+aws-partner	access or site rejection	The returned body is an access-denied or site-unavailable page. No claim projected from this response.
+oracle-analytics	access or site rejection	The returned body is an access-denied or site-unavailable page. No claim projected from this response.
+apple-quoted-02	enumeration page	Reconciled against returned total and source identifiers in job-counts.tsv.
+amazon-category-end	verified empty continuation	Publisher returned correct request offset, total and an empty jobs array.
+apple-detail-1	verified employer detail	Structured jobsData ID and employer posting number; see work.tsv for selected positions.
+apple-detail-2	verified employer detail	Structured jobsData ID and employer posting number; see work.tsv for selected positions.
+apple-detail-3	verified employer detail	Structured jobsData ID and employer posting number; see work.tsv for selected positions.
+apple-detail-4	verified employer detail	Structured jobsData ID and employer posting number; see work.tsv for selected positions.
+uber-sitemap	discovery index	Sitemap index points to the English jobs sitemap.
+uber-science-team	team description	Official employer description; identifies a function, not a numerical denominator.
+amazon-us-end	verified empty continuation	Publisher returned correct request offset, total and an empty jobs array.
+amazon-category	enumeration page	Reconciled against returned total and source identifiers in job-counts.tsv.
+apple-quoted-01	enumeration page	Reconciled against returned total and source identifiers in job-counts.tsv.
+apple-page-02	partial broad search	Unquoted US keyword; first two pages only, sorted newest.
+uber-dept-01	unfiltered server shell	Embedded data repeated page one of all jobs despite different URL filters or page; excluded from counts.
+uber-team-01	unfiltered server shell	Embedded data repeated page one of all jobs despite different URL filters or page; excluded from counts.
+uber-all-02	unfiltered server shell	Embedded data repeated page one of all jobs despite different URL filters or page; excluded from counts.
+uber-tech	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+ipeds-2025-ed	protocol rejection	Response text says Upgrade Required. No substantive record.
+ipeds-2025-lower	not found in capture	Publisher returned its not-found page. No substantive record projected.
+ipeds-2025-tabledocs	empty response	Empty response bytes; availability of the annual federal file unresolved.
+ipeds-dictionary2024	code documentation	IPEDS dictionary or CIP description; provides definitions only.
+nc-cip	code documentation	IPEDS dictionary or CIP description; provides definitions only.
+berkeley-2013	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+berkeley-2014	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+berkeley-2017	not found in capture	Publisher returned its not-found page. No substantive record projected.
+bls-oews	occupational estimate	National stock and projection context, kept separate from employer requisitions and cohort awards.
+ipeds-hd2020	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-hd2021	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-hd2022	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-hd2023	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-hd2025	not found in capture	Publisher returned its not-found page. No substantive record projected.
+ipeds-c2020	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-c2021	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-c2022	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-c2023	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-c2024	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+ipeds-c2025	not found in capture	Publisher returned its not-found page. No substantive record projected.
+ipeds-new-c2025	empty response	Empty response bytes; availability of the annual federal file unresolved.
+ipeds-hd2024	federal survey archive	Retained whole ZIP; projection chooses revised member if present and matches annual institution locations.
+michigan-2026	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+michigan-tuition	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+michigan-faq	protocol rejection	Response text says Upgrade Required. No substantive record.
+ipeds-catalog	protocol rejection	Response text says Upgrade Required. No substantive record.
+bls-ooh	occupational estimate	National stock and projection context, kept separate from employer requisitions and cohort awards.
+berkeley-outcomes2016	provider or university record	Inspected; structured facts and original scope in review/education.tsv.
+berkeley-careerreport2016	not found in capture	Publisher returned its not-found page. No substantive record projected.
+berkeley-2u-agreement	published terms	Inspected PDF; the parties, conditions and remedy are recorded separately from earnings and cohort outcomes.
+aws-cosell	general partner sales material	AWS re:Invent partner co-sell checklist; product-specific remembered SageMaker document unverified.
+oracle-overview	access or site rejection	The returned body is an access-denied or site-unavailable page. No claim projected from this response.
+uber-id-303438	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-301149	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-301705	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-302866	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-302537	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-302436	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-304375	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-304618	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-302589	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-303719	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-301681	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-302786	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-304104	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-id-301146	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-api-all-01	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-science-01	enumeration page	Reconciled against returned total and source identifiers in job-counts.tsv.
+uber-api-dept-01	ignored filter	The department parameter returned the broad 848-job frame including Sales; excluded from filtered counts.
+uber-api-all-02	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-03	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-04	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-05	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-06	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-07	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-08	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-api-all-09	enumeration page	One page of the unfiltered 100-record global search. All nine pages and sitemap cross-checked.
+uber-script-1	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-2	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-3	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-4	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-5	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-6	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-7	public interface asset	GET /api/jobs/search/ is the client search route.
+uber-script-8	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-9	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-10	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-11	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-script-12	public interface asset	Public jobs-site asset inspected while identifying the ordinary search route.
+uber-positions-sitemap	enumeration cross-check	English job sitemap; compare full set of numeric job IDs to public JSON search.
+uber-science	unfiltered server shell	Embedded data repeated page one of all jobs despite different URL filters or page; excluded from counts.
+uber-marketplace	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-segmentation	unresolved detail	Next error shell without a matching JobPosting record; excluded.
+uber-pricing	verified employer detail	Matched JobPosting identifier. Save-button accessibility text is not posting status.
+uber-legacy	request rejected	Response body says Not Acceptable.

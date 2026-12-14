@@ -1,0 +1,4 @@
+source_id	url
+uber-api-all-01	https://jobs.uber.com/api/jobs/search/?page=1&pagesize=100
+uber-api-science-01	https://jobs.uber.com/api/jobs/search/?team=Science&page=1&pagesize=100
+uber-api-dept-01	https://jobs.uber.com/api/jobs/search/?department=Data+Science&page=1&pagesize=100
