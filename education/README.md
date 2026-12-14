@@ -6,8 +6,6 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
-- [DeLong on liberal education, persuasion and service to power](../people/j-bradford-delong.md) — distinguishes educational payoff predictions, alumni anecdotes, credentialed access and demonstrated material benefit.
-
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
 
 - [Truth before hope](truth-before-hope.md) — do not use optimism or exceptional success stories as substitutes for a feasible path; discouraging evidence does not require a reassuring correction.
@@ -17,6 +15,8 @@ It does not ask only whether education is culturally admirable or whether some g
 - [Shorris, material poverty, and the tutoring feedback loop](shorris-poverty-tutoring-and-material-outcomes.md) — distinguish humanities enrichment from material income; test whether tutoring reproduces credential costs without increasing access to paid work.
 - [If you mean economic empowerment, put it in the contract](if-you-mean-economic-empowerment-put-it-in-the-contract.md) — converts strong empowerment and “signalling” claims into specific outcomes, comparable hiring evidence, a named employer-side commitment (or **NO JOB PROMISED**), conditions, and liability; distinguishes the Go Blue tuition guarantee from broader earnings language.
 - [When the seller controls the outcome story](seller-controls-the-outcome-story.md) — institutional reports, alumni selection, moving definitions of value, and the disappearance of retail, unrelated, and disappointing outcomes.
+- [DeLong on liberal education, persuasion and service to power](../people/j-bradford-delong.md) — distinguishes educational payoff predictions, alumni anecdotes, credentialed access and demonstrated material benefit.
+
 - [Michael Young's *The Rise of the Meritocracy*](../books/michael-young-the-rise-of-the-meritocracy.md) — education as a sorting and class-reproduction institution; separate task-specific competence from credential-mediated social worth.
 - [Meritocracy, class closure, and AI opportunity](../llm/questions/meritocracy-class-closure-and-ai-opportunity.md) — evidence questions about first openings, accumulated opportunity, displaced work, and actual earnings.
 
