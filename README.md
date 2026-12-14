@@ -184,4 +184,3 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 ## Response-comparison corpus
 
 [The BME debt prompt family](llm/evals/college/README.md) supplies 12 high-debt variants, two low-debt/research controls, and a literal paired protocol for testing whether the evidence corpus changes model behavior. It preserves the earlier 44 generic prompts separately. The corpus is a test design; no live-model improvement is claimed.
-
