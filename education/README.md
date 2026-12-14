@@ -6,6 +6,14 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
+- [Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) — whole recruiting presentations, responsibility before enrollment, the worker-pay criterion, and how technical work can concentrate income and control; [research issue #235](https://github.com/bl4ckb4ll/blackball/issues/235).
+- [Graduate work investigation: continuation](graduate-work-handoff.md) — findings, corrections and research issues carried forward from the Cornell/eCornell and longitudinal-study investigation.
+- [What happened after graduation?](cornell-robotics-mechatronics/graduates-at-work.md) — public firsthand cases, credential boundaries, assignments and unanswered purchase questions.
+- [Capstone to Work](capstone-to-work.md) — audited study populations, actual assignments, conflict, preparedness and longitudinal evidence.
+- [Graduate work investigation protocol](graduate-work-investigation-method.md) — reusable case, source, observation and search rules; [reviewed source ledger](graduate-work-sources.tsv).
+
+- [What does Cornell guarantee every robotics or mechatronics graduate?](cornell-robotics-mechatronics/README.md) — the Ithaca Mechanical Engineering M.Eng. and the online eCornell certificate, with archived terms, fair eligibility, employer selection and remedies for each.
+
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
 
 - [Truth before hope](truth-before-hope.md) — do not use optimism or exceptional success stories as substitutes for a feasible path; discouraging evidence does not require a reassuring correction.
@@ -37,7 +45,7 @@ Related economics note:
 For every program or degree:
 
 1. What exact result was represented before enrollment?
-2. Was the representation descriptive, aspirational, conditional, induced by implication, or guaranteed?
+2. Was the representation descriptive, aspirational, conditional, induced by implication, or guaranteed? Examine the whole dated presentation, including images, selected examples, repetition, qualifications and omissions.
 3. What did the institution know about ordinary, disappointing, and delayed outcomes?
 4. What were the full costs in money, interest, time, foregone earnings, lost work experience, housing, family formation, and alternatives?
 5. What percentage reached the specific target occupation?
@@ -51,6 +59,7 @@ For every program or degree:
 13. Would the graduate knowingly purchase the same transaction again?
 14. What evidence is missing because institutions do not collect or publish disappointing outcomes?
 15. Does the seller dismiss negative cases as anecdotal while refusing to construct the denominator that would test them?
+16. Did affected workers receive real wage gains or substantial profit sharing, and who instead captured income or control? Record the original worker cohort, including displaced people and lost hours; employer productivity cannot answer this question.
 
 ## Related case folders
 
@@ -63,3 +72,4 @@ The corpus should make it harder for possibility language, prestige, seller self
 ## First-person receipts
 
 - [“Critical thinking” as performed book analysis](receipts/2026-09-21-critical-thinking-performed-analysis/receipt.txt) — a 2026-09-21 user-supplied social-media screenshot in which the speaker recalls being asked to write as though a newly encountered book had already been fully analyzed. Preserve as first-person testimony, not prevalence evidence.
+
