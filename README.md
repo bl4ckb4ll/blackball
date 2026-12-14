@@ -37,6 +37,12 @@ A credential, ranking, institutional label, or professional title carries only t
 
 Blackball does not impose optimism as an evidentiary requirement. An encouraging possibility is not a usable path until openings, selection, costs, constraints, probability, actual work, and loss-bearing are made concrete. Accuracy forbids both false hope and unsupported hopelessness.
 
+## Editorial purpose and evidence
+
+Blackball takes the side of people whose labor, knowledge, losses, and needs disappear from prestigious accounts of education, technology, and progress. Every account selects people, events, outcomes, and explanations. This information product makes those choices explicit and its factual claims reproducibly verifiable.
+
+[Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) records the author's December 6 corrections and connects the project's educational, historical, and workplace evidence. Experience directs attention; records, testimony, and research make the resulting account inspectable. A paper is a source to assess, not the authority that brings a condition of life into existence. Selection and explanation are part of the factual work. An unresolved detail belongs to its particular claim and does not erase the documented account around it.
+
 ## Audits
 
 - [September 1–7, 2026 conversation-to-repository forensic audit](audits/2026-09-01--07-conversation-repository/README.md) — all 131 project conversations visible at the Sep 7 20:22 UTC snapshot plus recovered outside-snapshot history mapped to a 109-item substantive ledger, graded by research quality and default-branch/PR/branch state without filling the identified gaps.
