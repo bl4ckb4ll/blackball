@@ -95,6 +95,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Economics
 
+- [The Epicurean Dealmaker](sources/epicurean-dealmaker/README.md) — a verified 498-entry blog inventory, attributed readings of investment-banking work and incentives, a documentary check, and paired questions for later model evaluation.
 - [Economics index](economics/README.md) — evidence and source records for Maddison, Keynes, Painter, Marx and Engels, Engels's working-class analysis, Adam Smith, and related economic history and political economy.
 - [Entrepreneurship](economics/entrepreneurship/README.md) — separates household livelihood enterprise, owner-operator business, family enterprise, franchise, growth firm, and venture-backed startup; applies a common capital, labor, household-return, downside, succession, and accountability analysis.
 
