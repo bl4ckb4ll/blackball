@@ -4,6 +4,12 @@
 
 Earll Murman tours the New Balance shoe factory with Claudio Gelman in Lawrence, Massachusetts. The film’s title card dates the visit to October 8, 2008. MIT lists the film as session 1-7 of the January 2008 edition of *Introduction to Lean Six Sigma Methods* and session 1-4 of the 2012 edition. The film credits Irene Kneeland / IllustraVisions for production. [Original MIT upload](https://www.youtube.com/watch?v=pfZ6CTEPc9s)
 
+## Blackball analysis
+
+[The factory on the other side of the camera](camera-and-curriculum.md) · [Timestamp and testimony ledger](annotations.json) · [Annotation format and review protocol](ANNOTATION-FORMAT.md)
+
+The analysis compares the transcript with the 2012 curriculum, preserves the initiating viewer's reading, and distinguishes prior visual notes from independently inspected documents.
+
 ## Two moments to watch
 
 At [23:05](https://www.youtube.com/watch?v=pfZ6CTEPc9s&t=1385s), Murman asks whether workers are happy with the way they identify defects. Gelman answers with his account of feedback management received. On the left of the shot a worker is at a station beneath a display for production goals, actual output and deviation.
