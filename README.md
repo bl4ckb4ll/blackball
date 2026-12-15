@@ -49,6 +49,8 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Current question surfaces
 
+- [Who gets to decide what to do with an afternoon?](history/patronage/ambition/README.md) follows the Blackball argument from school fees and the labor behind intellectual work to the formation of ambition. Two cases examine students at elite colleges and James Truslow Adams’s turn to history.
+
 - [What do people do in Manhattan's office towers?](llm/questions/what-do-people-do-in-office-towers.md) — building-by-building investigation of who is paid to do what, who benefits or loses, and whether the paid work creates value or harm; includes advertising, recruiters and a link to bankruptcy cases.
 - [Shorris, material poverty, and tutoring](education/shorris-poverty-tutoring-and-material-outcomes.md) — test whether cultural enrichment yields the cash, employment and security poor people actually need, and when tutoring recycles credential costs.
 
@@ -102,7 +104,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 ## History and training institutions
 
 - [History index](history/README.md) — inspectable source trails for labor, organization, coercion, technology, and historical institutions.
-- [Higher-education history](history/higher-education/README.md) — a provisional Roger L. Geiger bibliography and acquisition map; no book-length Geiger text has yet been inspected.
+- [Higher-education history](history/higher-education/README.md) — selected [Geiger pages and their sources](history/higher-education/roger-l-geiger/AMBITION-AND-ATHLETICS.md), a bibliography and an acquisition map.
 - [Johns Hopkins founding lead](history/higher-education/roger-l-geiger/JOHNS-HOPKINS.md) — preserves the remembered “students were an afterthought” formulation as an unverified retrieval target.
 - [Apprenticeship](history/apprenticeship/README.md) — applies the same accountability test to apprenticeship that Blackball applies to college and graduate education: actual training, contract enforcement, exit, deferred benefits, exclusion, wages, and outcomes rather than the surface appeal of “earn while you learn.”
 
