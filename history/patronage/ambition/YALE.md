@@ -18,6 +18,8 @@ That reversal is the point of the scene. **Relief from earning wages can leave a
 | Membership changed what the student wanted. | Accounts before and after name a new aim and the people or occasions that made it attractive. Ask what changed for comparable students elsewhere. |
 | Someone made an existing ambition practicable. | Identify the introduction, offer, stipend, use of equipment, hours bought from someone else or offer to pay rent. Date it relative to the attempt. |
 
+One way to follow Trow’s third point is to look for an actual office, a list of names and the conditions under which someone can use it. See [Groton’s present-day referral registry](https://www.groton.org/alumni) (B7). Its existence today is evidence about a service offered to alumni of that school. It supplies no evidence that the same service was available at Yale in Stover’s day.
+
 ## Two students on the same campus
 
 Geiger, pp. 366–367 (G11), describes the use of athlete Amos Alonzo Stagg as evidence that Yale was open to people of modest means. Look up who spent whose time. [Erin McCarthy, pp. 43–44 and p. 110 n. 15](https://fileserver-az.core.ac.uk/download/pdf/323271994.pdf#page=49) (G12) reports that Stagg earned $5 standing in line at 4:30 in the morning for glee club tickets for his classmate Bill Seward. Stagg did the waiting. The account leaves open who handed him the money, how Seward spent the time and what Stagg would otherwise have done.

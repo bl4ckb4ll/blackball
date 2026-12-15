@@ -69,3 +69,12 @@ A	prior_business_entry	A5
 A	prior_paid_writing	A6
 A	biographer_qualification	A7
 A1	earlier_use_checked	A8
+B	same_project	B2
+B2	seed_tuition	B3
+B2	seed_school_history	B5
+B2	seed_alumni_office	B7
+B3	fee_schedule	B4
+B5	attendance_check	B6
+B6	maternal_family	R1
+G18	modern_school_comparison	B7
+B5	current_price_comparison	B3

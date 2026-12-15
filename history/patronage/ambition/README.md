@@ -11,6 +11,14 @@ Those scenes come from different kinds of evidence. One is Owen Johnson’s nove
 - [Reading beside future authority figures](../../../READING-BESIDE-FUTURE-AUTHORITY-FIGURES.md) asks what changes when a future judge is a classmate. [Family career insurance](../../../llm/questions/family-career-insurance-and-intellectual-defection.md) asks how a course intended to secure a livelihood can introduce someone to the pursuit that eventually replaces it. [Professional inheritance](../../../llm/questions/professional-class-career-inheritance.md) follows access to jobs. These are different things a school can do for different families.
 - [Whose future does the advice assume?](https://github.com/bl4ckb4ll/blackball/issues/254) brings the question back to the decision before enrollment. Would the same advice be useful to a family safeguarding an existing position and to a student who needs the first paycheck?
 
+## What the price itself tells us
+
+[Blackball issue 65](https://github.com/bl4ckb4ll/blackball/issues/65) preserves the method of the $53,000 project. Put a school’s present advertised price beside the people it chooses to hold up to its pupils. The price answers one question directly. How much would a family have to find each year to buy that education at full price today?
+
+For 2026–27, [Groton](https://www.groton.org/admission/tuition-affordability) lists $62,740 for boarding and $48,850 for day students, before [separate fees](https://www.groton.org/about/fast-facts). It reports 40% receiving aid. Its [history](https://www.groton.org/about/history) selects Franklin D. Roosevelt, Form of 1900. His [presidential library](https://www.fdrlibrary.org/en_US/fdr-biography) confirms his attendance from 1896 to 1900. The deliberate comparison is between the present price of admission to this environment and the lives the school presents today. It assigns no 2026 bill to an 1896 household.
+
+The school also describes a concrete way to act on a new ambition. An alumnus contemplating a different occupation can ask the [alumni office](https://www.groton.org/alumni) for contacts from a registry of parents and graduates willing to offer meetings and referrals. That is a documented offer of introductions. Who used it, which introductions produced work, and how a student’s own aspirations changed are separate questions. B2–B7 record the sources as of 14 December 2026.
+
 ## Two examples to understand before training
 
 1. [How does rowing become worth an afternoon?](YALE.md) Follow Geiger to Trow, then compare the institutional account with Johnson’s fictional student and an actual exchange of time between two Yale students. Separate what entrants wanted already, what their peers encouraged and what other people made possible.
