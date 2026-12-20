@@ -4,6 +4,10 @@ This folder evaluates education as a transaction imposed on real people with lim
 
 It does not ask only whether education is culturally admirable or whether some graduates become successful. It asks what was represented, what the student paid, what the institution guaranteed, what the student actually received, and who kept the loss when the expected result failed.
 
+## English literature
+
+[What would you read in an English major?](english/README.md) covers three possible course selections, a school directory and links to archived evidence.
+
 ## Core notes
 
 - [Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) — whole recruiting presentations, responsibility before enrollment, the worker-pay criterion, and how technical work can concentrate income and control; [research issue #235](https://github.com/bl4ckb4ll/blackball/issues/235).
