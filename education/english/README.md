@@ -2,6 +2,8 @@
 
 [Search the HTML reader](https://raw.githack.com/bl4ckb4ll/blackball/english-major/education/english/index.html) · [Browse all 175 schools](schools.md) · [MIT Literature](mit.md) · [Scraping and assembly code](https://github.com/isomorphisms/flexible-pipes/tree/english-common-crawl/scripts/english-crawl)
 
+If raw.githack.com shows an external content notice, choose **Open the page**. You can also read the course lists here on GitHub.
+
 Three possible selections follow. Each course links to the university’s original address. Instructors and years vary. No individual student’s transcript is implied. A current university page may have moved or changed.
 
 Across ten Common Crawl snapshots and a separate 38-snapshot search for two Sul Ross courses, 1,857 distinct documents on 46 school domains passed the syllabus screen. Of these, 347 have a possible place in a reviewed curriculum, covering 153 school, subject and number combinations. Some are electives or conditional matches. Different sections and versions can share a course number.
