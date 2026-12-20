@@ -9,6 +9,7 @@ It does not ask only whether education is culturally admirable or whether some g
 - [Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) — whole recruiting presentations, responsibility before enrollment, the worker-pay criterion, and how technical work can concentrate income and control; [research issue #235](https://github.com/bl4ckb4ll/blackball/issues/235).
 - [Graduate work investigation: continuation](graduate-work-handoff.md) — findings, corrections and research issues carried forward from the Cornell/eCornell and longitudinal-study investigation.
 - [What happened after graduation?](cornell-robotics-mechatronics/graduates-at-work.md) — public firsthand cases, credential boundaries, assignments and unanswered purchase questions.
+- [What happened after a diesel shop hired three UTI graduates?](../economics/automotive-technician-pay/uti-carlson-2018.md) — one employer’s account of school referrals, tool use and what a placement count misses.
 - [Capstone to Work](capstone-to-work.md) — audited study populations, actual assignments, conflict, preparedness and longitudinal evidence.
 - [Graduate work investigation protocol](graduate-work-investigation-method.md) — reusable case, source, observation and search rules; [reviewed source ledger](graduate-work-sources.tsv).
 
