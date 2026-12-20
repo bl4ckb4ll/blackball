@@ -13,3 +13,7 @@ The other 340 documents came from supplemental university searches. [Download ch
 ## Reading evidence
 
 [Reviewed assignments and catalog evidence](readings/README.md) distinguish dated assignments from other material and retain the original discovery ledger above.
+
+## Philosophy majors
+
+[Compare 383 additional program outlines with the earlier major rules and see the national gaps](curricula/README.md).
