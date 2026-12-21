@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eee1">
+  <title>A Town at Work</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="delivery.js"></script>
+  <script defer src="exploration.js"></script>
+  <script defer src="scene.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#explore">Skip to the story</a>
+  <main class="page">
+    <header class="masthead">
+      <p class="eyebrow">Blackball · Everyday work</p>
+      <h1>A Town at Work</h1>
+      <p class="intro">Who brought the parcel? Who picked the corn? Tap an object or a person and follow the work behind it.</p>
+    </header>
+    <div class="workspace">
+      <section class="scene-column" aria-labelledby="scene-title">
+        <h2 id="scene-title" class="visually-hidden">Explore the scene</h2>
+        <figure class="scene">
+          <div class="picture">
+            <img src="scene.svg" width="1000" height="600" alt="An illustrated block with a delivery worker at a front door, a produce stand, an open repair shop, and household paper on a shelf.">
+            <div class="hotspots" id="hotspots" role="group" aria-label="Interactive points in the picture"></div>
+          </div>
+          <figcaption>
+            <nav id="scene-choices" aria-label="Explore the objects and people"></nav>
+          </figcaption>
+        </figure>
+        <ul class="legend" aria-label="Evidence key">
+          <li class="documented"><span class="evidence-dot"></span><b>Documented</b><small>Backed by a cited record</small></li>
+          <li class="illustrative"><span class="evidence-dot"></span><b>Example</b><small>A possible situation</small></li>
+          <li class="open"><span class="evidence-dot"></span><b>Open question</b><small>A link still to trace</small></li>
+        </ul>
+      </section>
+      <section id="explore" class="reader" aria-labelledby="node-title" tabindex="-1">
+        <article id="record"></article>
+        <div class="reader-toolbar">
+          <button id="back" type="button" hidden>Back a step</button>
+          <button id="return-scene" type="button">Go to scene</button>
+        </div>
+        <noscript><p>Turn on JavaScript to explore the picture and follow the questions.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <template id="record-template">
+    <div class="record-meta">
+      <p class="record-kind"></p>
+      <p class="status"><span class="evidence-dot" aria-hidden="true"></span><span id="node-status" class="status-label"></span></p>
+    </div>
+    <h2 id="node-title" aria-describedby="node-status" tabindex="-1"></h2>
+    <p class="record-body"></p>
+    <div class="sources" hidden>
+      <h3>Source records</h3>
+      <ul></ul>
+    </div>
+    <div class="follow" hidden>
+      <h3>Follow a question</h3>
+      <ul></ul>
+    </div>
+  </template>
+</body>
+</html>
