@@ -1,0 +1,60 @@
+batch	query	domains	results	leads	status
+s001	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	adelphi.edu|albion.edu|albright.edu|alverno.edu|assumption.edu|binghamton.edu|calstatela.edu	16	11	returned
+s002	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	carleton.edu|charlotte.edu|cornellcollege.edu|csuchico.edu|csueastbay.edu|csun.edu|fresnostate.edu	16	4	returned
+s003	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	gallaudet.edu|hampshire.edu|haverford.edu|hunter.cuny.edu|jjay.cuny.edu|kings.edu|miami.edu	16	10	returned
+s004	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	morris.umn.edu|plattsburgh.edu|principiacollege.edu|purchase.edu|scranton.edu|scrippscollege.edu|southwestern.edu	16	10	returned
+s005	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	stmarys-ca.edu|tcu.edu|tulane.edu|ucf.edu|uconn.edu|ucr.edu|uic.edu	16	11	returned
+s006	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	uidaho.edu|unl.edu|unomaha.edu|unt.edu|utah.edu|utdallas.edu|uwec.edu	16	11	returned
+s007	Latin American Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	washu.edu|westminstercollege.edu|westminsteru.edu|wheaton.edu	15	13	returned
+s008	Japanese Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	adrian.edu|depaul.edu|earlham.edu|furman.edu|gettysburg.edu|hilo.hawaii.edu|hofstra.edu	14	8	returned
+s009	Japanese Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	hope.edu|ucsd.edu|uwosh.edu|uww.edu|willamette.edu	15	9	returned
+s010	African Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	agnesscott.edu|barnard.edu|claflin.edu|davidson.edu|duke.edu|duq.edu|fandm.edu	16	8	returned
+s011	African Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	gwu.edu|howard.edu|kennesaw.edu|ku.edu|lafayette.edu|lehigh.edu|lincoln.edu	16	10	returned
+s012	African Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	lynchburg.edu|morehouse.edu|rowan.edu|simmons.edu|stlawu.edu|uchicago.edu	13	7	returned
+s013	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	albany.edu|arizona.edu|austincollege.edu|bloomington.iu.edu|brandeis.edu|brown.edu|brynmawr.edu	16	6	returned
+s014	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	colby.edu|columbia.edu|conncoll.edu|denison.edu|eckerd.edu|georgetown.edu|hamline.edu	16	8	returned
+s015	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	harvard.edu|illinois.edu|jhu.edu|kzoo.edu|miamioh.edu|middlebury.edu|mnstate.edu	16	8	returned
+s016	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	mtholyoke.edu|newbrunswick.rutgers.edu|northcentralcollege.edu|nyu.edu|oberlin.edu|owu.edu|oxy.edu	16	10	returned
+s017	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	princeton.edu|qc.cuny.edu|rhodes.edu|rochester.edu|stanford.edu|ucdavis.edu|uci.edu	16	12	returned
+s018	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	ung.edu|unm.edu|ursinus.edu|usc.edu|valpo.edu|wayne.edu|wesleyan.edu	15	10	returned
+s019	East Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	wittenberg.edu|wwu.edu|yale.edu	16	9	returned
+s020	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	american.edu|amherst.edu|asu.edu|augustana.edu|baylor.edu|belmont.edu|bennington.edu	16	14	returned
+s021	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	berea.edu|berkeley.edu|bgsu.edu|buffalo.edu|calvin.edu|carthage.edu|case.edu	16	8	returned
+s022	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	clarku.edu|cmc.edu|coe.edu|cornell.edu|csbsju.edu|csudh.edu|csulb.edu	16	6	returned
+s023	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	csus.edu|dartmouth.edu|depauw.edu|etown.edu|fiu.edu|gonzaga.edu|holycross.edu	16	10	returned
+s024	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	hws.edu|iup.edu|kean.edu|knox.edu|lakeforest.edu|lclark.edu|lmu.edu	16	8	returned
+s025	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	louisville.edu|macalester.edu|manoa.hawaii.edu|marietta.edu|nd.edu|newpaltz.edu|northeastern.edu	16	11	returned
+s026	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	odu.edu|ohio.edu|pace.edu|pacific.edu|pomona.edu|psu.edu|purdue.edu	16	9	returned
+s027	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	redlands.edu|rice.edu|rmc.edu|saintpeters.edu|sdsu.edu|seattleu.edu|sewanee.edu	16	11	returned
+s028	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	shu.edu|simons-rock.edu|sju.edu|skidmore.edu|smcm.edu|stjohns.edu|stonybrook.edu	16	7	returned
+s029	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	tacoma.uw.edu|temple.edu|trincoll.edu|ua.edu|uc.edu|ucla.edu|ucsb.edu	16	9	returned
+s030	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	udel.edu|ufl.edu|uiowa.edu|umb.edu|umbc.edu|umgc.edu|umich.edu	16	10	returned
+s031	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	umt.edu|unc.edu|unco.edu|unlv.edu|uoregon.edu|usfca.edu|usna.edu	16	10	returned
+s032	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	usu.edu|utexas.edu|utoledo.edu|vanderbilt.edu|vassar.edu|washington.edu|whitman.edu	16	9	returned
+s033	Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	wku.edu|wp.stolaf.edu|wpunj.edu|wsu.edu|www2.naz.edu	16	12	returned
+s034	German Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	anselm.edu|charleston.edu|hamilton.edu|hmc.edu|kutztown.edu|nmu.edu|pitt.edu	16	14	returned
+s035	German Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	swarthmore.edu|ucsc.edu	9	4	returned
+s036	French Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	arcadia.edu|bradley.edu|coloradocollege.edu|emory.edu|fordham.edu|moravian.edu|muhlenberg.edu	15	11	returned
+s037	French Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	osu.edu|pitzer.edu|ric.edu|smu.edu|spu.edu|suny.oneonta.edu|tufts.edu	16	11	returned
+s038	French Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	unf.edu|up.edu|wfu.edu|wooster.edu	16	11	returned
+s039	European Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	bates.edu|byu.edu|fullerton.edu|georgetowncollege.edu|goucher.edu|hillsdale.edu|illinoisstate.edu	11	10	returned
+s040	European Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	millsaps.edu|pepperdine.edu|sau.edu	12	7	returned
+s041	Russian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	bc.edu|colorado.edu|gmu.edu|iastate.edu|lawrence.edu|mercyhurst.edu|richmond.edu	16	9	returned
+s042	Russian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	umd.edu|wlu.edu	9	4	returned
+s043	Spanish and Iberian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	bowdoin.edu|dickinson.edu|emoryhenry.edu|laverne.edu|wabash.edu	10	9	returned
+s044	Caribbean Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	brooklyn.edu|gc.cuny.edu	13	9	returned
+s045	Near and Middle Eastern Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	bu.edu|ciu.edu|cmu.edu|fsu.edu|hood.edu|marquette.edu|mcdaniel.edu	14	9	returned
+s046	Near and Middle Eastern Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	northwestern.edu|syracuse.edu|upenn.edu|wellesley.edu|westpoint.edu|williams.edu	12	8	returned
+s047	Italian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	bucknell.edu|catholic.edu|csi.cuny.edu|jcu.edu|luc.edu|sandiego.edu|wheatoncollege.edu	16	13	returned
+s048	Pacific Area/Pacific Rim Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	byuh.edu|cwu.edu|uog.edu	12	6	returned
+s049	Russian and East European Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	colgate.edu|smith.edu|stetson.edu|umass.edu|union.edu	13	8	returned
+s050	Chinese Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	d.umn.edu|drew.edu|oakland.edu|plu.edu|sc.edu|slu.edu|uh.edu	16	15	returned
+s051	Chinese Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	und.edu|wm.edu	11	8	returned
+s052	Latin American and Caribbean Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	gustavus.edu|lehman.edu|linfield.edu|new.trinity.edu|rollins.edu|uga.edu|uvm.edu	16	9	returned
+s053	Latin American and Caribbean Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	uwm.edu	16	5	returned
+s054	Scandinavian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	mnsu.edu|northpark.edu	11	9	returned
+s055	South Asian Studies undergraduate course syllabus history literature philosophy required readings weekly schedule	wisc.edu	16	10	returned
+s056	Ukrainian studies undergraduate syllabus assigned texts literature history readings	umich.edu|utexas.edu|illinois.edu|columbia.edu|indiana.edu|berkeley.edu|pitt.edu	16	13	returned
+s057	Polish studies undergraduate syllabus assigned texts literature history readings	pitt.edu|uic.edu|illinois.edu|umich.edu|indiana.edu|wisc.edu|buffalo.edu	16	11	returned
+s058	Lithuanian studies undergraduate syllabus assigned texts literature history readings	washington.edu|uic.edu|indiana.edu|utexas.edu	13	10	returned
+s059	Near Eastern studies undergraduate syllabus assigned texts literature history readings	cornell.edu|jhu.edu|princeton.edu|harvard.edu|yale.edu|ucla.edu|gwu.edu	16	14	returned
