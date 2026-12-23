@@ -100,10 +100,10 @@ def unpack(data, row, index):
     return BeautifulSoup(payload, "html.parser")
 
 
-def original(doc):
+def original(doc, thread="6082", title=TITLE, forum="Off-Topic"):
     link = doc.select_one('a[id$="LinkPost"]')
-    require(link and plain(link) == TITLE and link["href"].endswith("PostIDKey=6082")
-            and plain(doc.select_one('a[id$="LinkForum"]')) == "Off-Topic", "wrong thread")
+    require(link and plain(link) == title and link["href"].endswith("PostIDKey=" + thread)
+            and plain(doc.select_one('a[id$="LinkForum"]')) == forum, "wrong thread")
     table = doc.select_one("#PostView1__ctl0_PostList")
     posts = table.select('tr[class^="PostRow"]')
     require(0 < len(posts) == len(table.select('tr[class^="PostActionsRow"]'))
@@ -111,7 +111,10 @@ def original(doc):
     for post in posts:
         action = post.find_next_sibling("tr")
         require(action["class"][0].startswith("PostActionsRow"), "missing actions")
-        href = action.select_one('a[href*="Create%20Post.aspx"]')["href"]
+        reply = action.select_one('a[href*="Create%20Post.aspx"], a[href*="Create Post.aspx"]')
+        require(reply and re.fullmatch(r"/(?:beta/)?Create(?:%20| )Post[.]aspx[?]PostIDKey=\d+&mode=flat",
+                                       reply["href"]), "missing reply ID")
+        href = reply["href"]
         key = re.search(r"PostIDKey=(\d+)", href)[1]
         author = plain(post.select_one("td.AuthorCell a"))
         stamp = plain(post.select_one('tr[class^="PostHeaderRow"] span:nth-of-type(2)'))
@@ -167,39 +170,126 @@ def collect(cache, fetch=False):
     return records, locations, eyes
 
 
-def verify(cache, fetch=False):
-    records, locations, eyes = collect(cache, fetch)
-    seen_mirror, seen_original = set(), set()
+def check_wayback(row, index, data, kind):
+    name = row["file"]
+    _, stamp, url, mime, status, digest, _ = index
+    require(status == row["status"] == "200" and mime == kind and
+            stamp == re.sub(r"\D", "", row["capture_utc"]) and url == row["original"]
+            and row["url"] == row["effective_url"] == f"https://web.archive.org/web/{stamp}id_/{url}",
+            name + " index identity")
+    require(len(data) == int(row["bytes"]) and sha(data) == row["sha256"]
+            and base64.b32encode(hashlib.sha1(data).digest()).decode() ==
+            digest == row["sha1_base32"], name + " body")
+
+
+def wayback_bytes(cache, row, index, fetch, attachment=False):
+    name = row["file"]
+    path = cache / name
+    if attachment:
+        require(re.fullmatch(r"bonus[01][.]jpg", name) and row["original"] ==
+                "http://nuclearphynance.com/User%20Files/195/cash.jpg", name)
+    else:
+        require(re.fullmatch(r"IA\d{3}[.]html", name) and row["capture"] ==
+                f'IA{int(row["cdx_row"]):03d}' == path.stem and re.fullmatch(
+                    r"https?://(?:www[.])?nuclearphynance[.]com(?::80)?/Show%20Post[.]aspx"
+                    r"[?]PostIDKey=6082(?:&PageIndex=\d+)?", row["original"]), name)
+    missing = not path.exists()
+    if missing and fetch:
+        stamp = re.sub(r"\D", "", row["capture_utc"])
+        url = f'https://web.archive.org/web/{stamp}id_/{row["original"]}'
+        require(re.fullmatch(r"\d{14}", stamp) and row["url"] == url, name)
+        with urlopen(Request(url, headers={"User-Agent": "BlackballArchiveResearch/1.0 "
+                                          "(source verification)"}), timeout=90) as response:
+            require(response.status == 200 and response.url == url, name + " redirect")
+            data = response.read()
+    else:
+        data = path.read_bytes()
+    check_wayback(row, index, data, "image/jpeg" if attachment else "text/html")
+    if missing:
+        with path.open("xb") as stream:
+            stream.write(data)
+    return data
+
+
+def collect_wayback(cache, fetch=False):
+    records, locations = {}, defaultdict(list)
+    index = json.loads((ROOT / "wayback.cdx").read_bytes())
+    captures = rows("wayback.tsv")
+    require(len({r["capture"] for r in captures}) == len(captures) == 17, "Wayback selection")
+    image_sources = set()
+    for row in captures:
+        key = row["capture"]
+        data = wayback_bytes(cache, row, index[int(row["cdx_row"])], fetch)
+        doc = BeautifulSoup(data, "html.parser")
+        require(plain(doc.select_one('#PostView1__ctl0_Pager2 .normalTextSmallBold')) ==
+                row["pager"], key + " pager")
+        found = list(original(doc))
+        require(len({k for k, _ in found}) == len(found) == int(row["posts"]), key)
+        for (k, entry), post in zip(found, doc.select('tr[class^="PostRow"]'), strict=True):
+            require(k not in records or records[k] == entry, "Wayback conflict " + k)
+            records[k] = entry
+            locations[k].append(key)
+            if k == "148830":
+                image_sources.update(img["src"] for img in post.select('tr[class^="PostBodyRow"] img[src]'))
+    index = json.loads((ROOT / "bonus.cdx").read_bytes())
+    attachments = rows("attachments.tsv")
+    require([x["cdx_row"] for x in attachments] == ["1", "2"] and
+            len({x["file"] for x in attachments}) == 2, "image records")
+    for row in attachments:
+        require(row["post_id_key"] == "148830" and row["original"] in image_sources,
+                "unlinked attachment")
+        wayback_bytes(cache, row, index[int(row["cdx_row"])], fetch, True)
+    return records, locations
+
+
+def check_pairs(cc, locations, eyes, archived, sources, posts):
+    seen_mirror, seen_original, variants = set(), set(), set()
     counts = Counter()
-    for row in rows("posts.tsv"):
+    require(cc.items() <= archived.items(), "Common Crawl and Wayback disagree")
+    for row in posts:
         key, ident = row["post_id_key"], row["eye51_id"]
         require(row["form"] in KINDS and row["reading"].strip(), row)
-        if key != "-":
-            who, stamp, text = records[key]
-            require(key not in seen_original and who == row["handle"]
-                    and stamp == row["display_time"] and sha(text.encode()) == row["cc_sha256"]
-                    and ",".join(locations[key]) == row["captures"], key)
-            seen_original.add(key)
+        require(key in archived and key not in seen_original, key)
+        who, stamp, text = archived[key]
+        require(who == row["handle"] and stamp == row["display_time"] and
+                sha(text.encode()) == row["wayback_sha256"] and
+                ",".join(sources[key]) == row["wayback_captures"], key)
+        seen_original.add(key)
+        if key in cc:
+            require(row["cc_sha256"] == row["wayback_sha256"] and
+                    ",".join(locations[key]) == row["captures"], key)
+        else:
+            require(row["cc_sha256"] == row["captures"] == "-", key)
         if ident != "-":
+            require(ident in eyes and ident not in seen_mirror, ident)
             author, day, body, link = eyes[ident]
-            require(ident not in seen_mirror and author == row["handle"]
-                    and day == row["display_time"][:10] and link == row["eye51_url"]
+            require(author == who and day == stamp[:10] and link == row["eye51_url"]
                     and sha(body.encode()) == row["eye51_sha256"], ident)
             seen_mirror.add(ident)
-        if key == "-":
-            require(ident != "-" and row["cc_sha256"] == row["captures"] == "-", row)
-            expected = "mirror_only"
-        elif ident == "-":
-            require(row["eye51_url"] == row["eye51_sha256"] == "-", row)
-            expected = "cc_only"
-        else:
             expected = "same_text" if text == body else "variant"
-        require(row["match"] == expected, row)
+            if expected == "variant":
+                variants.add((key, ident))
+        else:
+            require(row["eye51_url"] == row["eye51_sha256"] == "-", row)
+            expected = "original_only"
+        require(row["match"] == expected, key)
         counts[expected] += 1
-    require(seen_original == set(records) and seen_mirror == set(eyes), "missing records")
-    print(f"{len(records)} original IDs, {len(eyes)} mirror IDs, {sum(counts.values())} combined",
-          dict(counts))
-    return records, eyes
+    require(seen_original == set(archived) and seen_mirror == set(eyes), "missing records")
+    notes = rows("variants.tsv")
+    require(len(notes) == len(variants) and
+            {(r["post_id_key"], r["eye51_id"]) for r in notes} == variants, "variant index")
+    for r in rows("relations.tsv"):
+        require(r["post_id_key"] in archived and r["related_id"] in seen_original | {"-"}
+                and r["post_id_key"] != r["related_id"], r)
+    print(f"{len(cc)} CC, {len(archived)} Wayback, {len(eyes)} Eye51, "
+          f"{sum(counts.values())} distinct posts", dict(counts))
+
+
+def verify(cache, fetch=False):
+    cc, locations, eyes = collect(cache, fetch)
+    archived, sources = collect_wayback(cache, fetch)
+    check_pairs(cc, locations, eyes, archived, sources, rows("posts.tsv"))
+    return archived, eyes
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-from replay import ROOT, original, read_bytes, rows, unpack, verify
+from replay import check_wayback, check_pairs, ROOT, original, read_bytes, rows, unpack, verify
 
 
 def reject(call, *args):
@@ -18,7 +18,7 @@ def reject(call, *args):
 
 def test(cache):
     orig, eyes = verify(cache)
-    if len(orig) != 106 or len(eyes) != 212:
+    if len(orig) != 218 or len(eyes) != 212:
         raise RuntimeError("wrong index size")
     if "staffing" not in orig["35635"][2] or "staffing" in eyes["np_p1055"][2]:
         raise RuntimeError("lost the difference between the sources")
@@ -43,7 +43,36 @@ def test(cache):
     reject(list, original(wrong))
     doc.select_one('tr[class^="PostActionsRow"]').decompose()
     reject(list, original(doc))
-    print("Rejected six bad inputs including a wrong thread and a missing post ID row.")
+
+    ia = json.loads((ROOT / 'wayback.cdx').read_bytes())
+    r = next(x for x in rows("wayback.tsv") if x["capture"] == "IA019")
+    entry = ia[int(r["cdx_row"])]
+    html = (cache / r["file"]).read_bytes()
+    check_wayback(r, entry, html, "text/html")
+    reject(check_wayback, r, ia[20], html, "text/html")
+    reject(check_wayback, r, entry, html + b" ", "text/html")
+    reject(check_wayback, dict(r, effective_url=r["url"].replace("17", "18")),
+           entry, html, "text/html")
+    if "<unintelligible>" not in orig["152939"][2] or "unintelligible" in eyes["np_p1165"][2]:
+        raise RuntimeError("lost the missing stage direction")
+    image = rows("attachments.tsv")[0]
+    reject(check_wayback, image, json.loads((ROOT / "bonus.cdx").read_bytes())[1],
+           b"not a JPEG", "image/jpeg")
+
+    # Two same-day AndyM entries cannot be paired by author and day alone.
+    posts = rows("posts.tsv")
+    a, b = [r for r in posts if r["post_id_key"] in {"121509", "121510"}]
+    cc = {r["post_id_key"]: orig[r["post_id_key"]] for r in posts if r["captures"] != "-"}
+    locations = {r["post_id_key"]: r["captures"].split(",") for r in posts}
+    sources = {r["post_id_key"]: r["wayback_captures"].split(",") for r in posts}
+    args = cc, locations, eyes, orig, sources
+    reject(check_pairs, *args, posts[:-1])
+    reject(check_pairs, *args, [*posts, posts[0]])
+    reject(check_pairs, {**cc, "6082": orig["6101"]}, *args[1:], posts)
+    for field in ("eye51_id", "eye51_url", "eye51_sha256"):
+        a[field], b[field] = b[field], a[field]
+    reject(check_pairs, *args, posts)
+    print("Rejected 14 damaged inputs, including a same-day swap and a neighboring capture.")
 
 
 if __name__ == "__main__":
