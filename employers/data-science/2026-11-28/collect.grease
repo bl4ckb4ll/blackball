@@ -1,0 +1,27 @@
+#!/usr/bin/env grease
+# Pass absolute paths so collection works from any directory.
+set -eu -o pipefail
+if (len(ARGV) !== 5) {
+  echo 'usage: grease collect.grease ABS_BLACKBALL ABS_GREASE ABS_ICU ABS_NATIVE_DIR ABS_NEW_RUNS' >&2
+  exit 2
+}
+var repo = ARGV[0]
+var grease = ARGV[1]
+var icu = ARGV[2]
+var native_dir = ARGV[3]
+var fresh_runs = ARGV[4]
+for path in @ARGV {
+  if (len(path) === 0 or path[0] !== '/') { exit 2 }
+}
+var base = "$repo/employers/data-science/2026-11-28"
+var replay = "$repo/employers/michigan-trades/pilot-2026-11-28/replay.grease"
+test -x "$grease"
+test -x "$icu"
+test -f "$native_dir/libicu_transport.so"
+test -r "$replay"
+umask 077
+mkdir -m 700 "$fresh_runs"
+for manifest in @(find "$base/searches" -maxdepth 1 -type f -name '*.tsv' | env LC_ALL=C sort) {
+  var group = $(basename "$manifest" .tsv)
+  "$grease" "$replay" "$icu" "$native_dir" "$manifest" "$fresh_runs/$group"
+}
