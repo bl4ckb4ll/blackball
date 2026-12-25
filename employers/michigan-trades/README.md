@@ -4,6 +4,7 @@ This collection measures what work local ads describe, which requirements employ
 
 The [November 28, 2026 pilot](pilot-2026-11-28/README.md) covers six wage-blind searches for welding, electrical work, HVAC, plumbing, robotics and auto repair in each of two cities. It contains 353 distinct job-board IDs across 275 advertiser labels. All 61 welding results were read for duties. Eight recent hands-on welding or fabrication ads with hourly pay had street-verified driving times within an hour of Ann Arbor City Hall. Five of those eight display a lower hourly endpoint from $20 to under $25. The other five trades still have search-card inventories and selected full-ad examples.
 
+- [Would a basic welding certificate change the answer for a diesel mechanic?](experience/README.md) Compare work histories against the experience clauses in seven captured ads.
 - [Eight commute-verified welding ads, with pay, duties and entry gates](pilot-2026-11-28/welding-duties/commute-welding.tsv)
 - [Work and pay distributions, including missing wage amounts](pilot-2026-11-28/welding-duties/work-and-pay.tsv)
 - [Employer and site evidence](pilot-2026-11-28/employer.tsv) and [advertiser research queue](pilot-2026-11-28/employer_queue.tsv)
