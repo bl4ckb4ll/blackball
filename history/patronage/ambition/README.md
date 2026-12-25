@@ -26,6 +26,10 @@ The school also describes a concrete way to act on a new ambition. An alumnus co
 
 Each page gives an ordinary question, the relevant passages, an answer to examine and a change in evidence that should change the answer. The two pages are public development examples. This is the Blackball source collection for them. A later Fuego Ironworks experiment can cite a specific revision and separately test whether an explanation transfers to an unfamiliar life. No benchmark result, training run or general estimate follows from them.
 
+## Imagining a business
+
+[What did the founders of Whole Foods imagine opening?](SAFER-WAY.md) Follow a grocery worker home at closing time. The sources let us compare his proposal to a partner with what he later said had been their purpose from the beginning (S–S3).
+
 ## Where to follow each trail
 
 Use the IDs in [sources.tsv](sources.tsv) for the work, locator, finding, limit, access route and form of evidence. [links.tsv](links.tsv) runs from the record under discussion to the next record. A relation can indicate a cited work, another edition, a comparison, an archive inventory or a rejected match. Only a stated citation represents a bibliographic dependency. For the next step, [open-references.tsv](open-references.tsv) lists the cited items that still need direct inspection. The [Geiger note](../../higher-education/roger-l-geiger/AMBITION-AND-ATHLETICS.md) records the remaining references and page gaps. The records below are background for the two examples.

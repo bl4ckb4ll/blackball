@@ -78,3 +78,6 @@ B5	attendance_check	B6
 B6	maternal_family	R1
 G18	modern_school_comparison	B7
 B5	current_price_comparison	B3
+S	same_speaker_on_purpose	S1
+S	same_speaker_on_assortment	S2
+S	company_chronology	S3
