@@ -51,6 +51,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 - [Who gets to decide what to do with an afternoon?](history/patronage/ambition/README.md) follows the Blackball argument from school fees and the labor behind intellectual work to the formation of ambition. Two cases examine students at elite colleges and James Truslow Adams’s turn to history.
 
+- [Where do you go with a question about a line made of points?](llm/questions/line-of-points.md) follows a reader from a Wikipedia passage to a book suggestion and a later question about Euclid. The reader’s objection survives in an old revision.
 - [What do people do in Manhattan's office towers?](llm/questions/what-do-people-do-in-office-towers.md) — building-by-building investigation of who is paid to do what, who benefits or loses, and whether the paid work creates value or harm; includes advertising, recruiters and a link to bankruptcy cases.
 - [Shorris, material poverty, and tutoring](education/shorris-poverty-tutoring-and-material-outcomes.md) — test whether cultural enrichment yields the cash, employment and security poor people actually need, and when tutoring recycles credential costs.
 
