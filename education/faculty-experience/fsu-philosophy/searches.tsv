@@ -1,0 +1,43 @@
+date	search_id	scope	surface	exact_query	returned_items_recorded	result
+2026-11-28	ph-pinit-01	USF lead	web_index	site:usf.edu University of South Florida English Literature syllabus LIT ENL instructor pdf	0	no_attributed_results_shown
+2026-11-28	ph-pinit-02	USF lead	web_index	site:usf.edu University of South Florida Philosophy syllabus PHI filetype:pdf	0	no_attributed_results_shown
+2026-11-28	ph-pinit-03	USF lead	web_index	site:usf.edu USF philosophy course syllabus professor syllabus phl	6	returned_listed_results
+2026-11-28	ph-pinit-04	USF lead	web_index	site:catalog.usf.edu University of South Florida syllabus archive English literature	0	no_attributed_results_shown
+2026-11-28	ph-pinit-05	USF lead	web_index	site:usf.edu USF syllabus access instructor public search english	4	returned_listed_results
+2026-11-28	ph-p2-01	USF lead	web_index	“syllabus” “University of South Florida” “Greg McCreery”	2	returned_listed_results
+2026-11-28	ph-p2-02	USF lead	web_index	“syllabus” “University of South Florida” philosophy “Morris”	6	returned_listed_results
+2026-11-28	ph-p2-03	USF lead	web_index	“syllabus” “University of South Florida” “Colin Heydt”	0	no_attributed_results_shown
+2026-11-28	ph-p2-04	USF lead	web_index	“syllabus” “University of South Florida” “Mor Segev”	1	returned_listed_results
+2026-11-28	ph-p2-05	USF lead	web_index	“syllabus” “University of South Florida” “English” “literature” instructor pdf	1	returned_listed_results
+2026-11-28	ph-p2-06	USF lead	web_index	site:usf.simplesyllabus.com PHI philosophy	0	no_attributed_results_shown
+2026-11-28	ph-pm1-01	FSU David McNaughton	web_index	"David McNaughton" Florida State University curriculum vitae CV	0	no_attributed_results_shown
+2026-11-28	ph-pm1-02	FSU David McNaughton	web_index	"David McNaughton" Florida State University CV Oxford degree	10	returned_listed_results
+2026-11-28	ph-pm1-03	FSU David McNaughton	web_index	"David McNaughton" philosopher CV filetype:pdf	1	returned_listed_results
+2026-11-28	ph-pm1-04	FSU David McNaughton	web_index	"David McNaughton" "David McNaughton" philosopher degree career non academic work	4	returned_listed_results
+2026-11-28	ph-pm1-05	FSU David McNaughton	web_index	"David McNaughton" "PHI 3670" OR "PHI 3700" Florida State syllabus	0	no_attributed_results_shown
+2026-11-28	ph-pm2-01	FSU David McNaughton	web_index	"David McNaughton" philosopher Edinburgh Florida State retired biography Keele	14	returned_listed_results
+2026-11-28	ph-pm2-02	FSU David McNaughton	web_index	"David McNaughton" Keele Oxford Newcastle Florida State professor 1970 before university education non academic	0	no_attributed_results_shown
+2026-11-28	ph-pm2-03	FSU David McNaughton	web_index	"David McNaughton" philosopher editor consulting charity professional work experience	1	returned_listed_results
+2026-11-28	ph-pm2-04	FSU David McNaughton	web_index	"David McNaughton" "PHI 3670" OR "PHI 3700"	0	no_attributed_results_shown
+2026-11-28	ph-pm3-01	FSU David McNaughton	web_index	"David McNaughton" "Ethical Theory" syllabus Florida State	4	returned_listed_results
+2026-11-28	ph-pm3-02	FSU David McNaughton	web_index	"David McNaughton" "Philosophy of Religion" "Fall 2006" syllabus	0	no_attributed_results_shown
+2026-11-28	ph-pm3-03	FSU David McNaughton	web_index	"9069e23b480dab77c016dcf0d4789cae" OR "6bada3c0d1243a63cf917563d5d03e18"	0	no_attributed_results_shown
+2026-11-28	ph-pm3-04	FSU David McNaughton	web_index	"David McNaughton" "Keele" publisher author ethics Edinburgh	6	returned_listed_results
+2026-11-28	ph-pm3-05	FSU David McNaughton	web_index	"David McNaughton" philosophy chaired editor Keele Newcastle professional service work	3	returned_listed_results
+2026-11-28	ph-mc-cv	FSU David McNaughton	web_index	"David McNaughton" Florida State University curriculum vitae CV	6	returned_listed_results
+2026-11-28	ph-mc-affil	FSU David McNaughton	web_index	"David McNaughton" Edinburgh University honorary professor philosophy	6	returned_listed_results
+2026-11-28	ph-mc-roles	FSU David McNaughton	web_index	"David McNaughton" Keele Oxford Newcastle philosopher employment before 1970 work	6	returned_listed_results
+2026-11-28	ph-mc-outside	FSU David McNaughton	web_index	"David McNaughton" philosophy editor consulting charity professional experience	6	returned_listed_results
+2026-11-28	ph-mc-phi3670	FSU David McNaughton	web_index	"David McNaughton" "Ethical Theory" syllabus Florida State	6	returned_listed_results
+2026-11-28	ph-mc-phi3700	FSU David McNaughton	web_index	"David McNaughton" "Philosophy of Religion" "Fall 2006" syllabus	4	returned_listed_results
+2026-11-28	ph-mc-instruction	FSU David McNaughton	web_index	"David McNaughton" "PHI 3670" OR "PHI 3700" Florida State	4	returned_listed_results
+2026-11-28	ph-mc-examining	FSU David McNaughton	web_index	"David McNaughton" "Examining Chaplains" Episcopal	8	returned_listed_results
+2026-11-28	ph-mc-episcopal	FSU David McNaughton	web_index	"David McNaughton" philosophy Episcopal St John Tallahassee diocese	8	returned_listed_results
+2026-11-28	ph-mc-ethical-soc	FSU David McNaughton	web_index	British Society for Ethical Theory David McNaughton founded 1995	8	returned_listed_results
+2026-11-28	ph-mc-butler	FSU David McNaughton	web_index	David McNaughton Joseph Butler Sermons Oxford University Press editor	8	returned_listed_results
+2026-11-28	ph-mc-forgiveness	FSU David McNaughton	web_index	Eve Garrard David McNaughton Forgiveness Routledge general reader	8	returned_listed_results
+2026-11-28	ph-mc-activities	FSU David McNaughton	web_index	"David McNaughton" philosophy work consulting chaplain board ethics experience	8	returned_listed_results
+2026-11-28	ph-mc-bset	FSU David McNaughton	web_index	site:bset.org.uk "McNaughton" history British Society for Ethical Theory	1	returned_listed_results
+2026-11-28	ph-mc-edinburgh	FSU David McNaughton	web_index	site:ed.ac.uk "David McNaughton" honorary philosophy	6	returned_listed_results
+2026-11-28	ph-mc-oup-analogy	FSU David McNaughton	web_index	site:oup.com "David McNaughton" "The Analogy of Religion" Joseph Butler	0	no_attributed_results_shown
+2026-11-28	ph-mc-oup-sermons	FSU David McNaughton	web_index	site:oup.com "David McNaughton" "Fifteen Sermons" Joseph Butler	1	returned_listed_results

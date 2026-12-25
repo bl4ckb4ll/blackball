@@ -1,0 +1,7 @@
+search_id	date	provider	exact_query_or_path	result
+H01	2026-11-28	GitHub repository API	https://api.github.com/repos/bl4ckb4ll/syllabus/pulls/40/files	Merged queue has Yale HIST 119 (David W. Blight), Yale HIST 202 (John Merriman), Grinnell History 100-02 (Edward Cohn); all are prior reviewed sources awaiting original-byte capture.
+H02	2026-11-28	public web search	David Blight Yale CV high school teacher Flint Michigan 1970s work biography history 119	Found Yale History CV and biographies; inspected listed CV, department biography, and 2019 Yale News.
+H03	2026-11-28	public web search	site:oyc.yale.edu history 119 David Blight syllabus civil war reconstruction era Yale spring 2008	Found university course page and assignment PDFs; inspected course page.
+H04	2026-11-28	public web search	"David Blight" "Northern High School" Flint teacher interviewed worked jobs before academia 1971	Found Genesee County Historical Society profile, encyclopedia mirrors and wiki mirrors; opened local society profile, omitted derivative mirrors.
+H05	2026-11-28	public web search	David Blight interview first job worked grocery factory Flint before Yale historian David Blight summer job high school	Found UW interview, MSU profile, and 2023 Q&A; inspected all three. Sources inspected in this search document high-school teaching; no other early job established by these reads.
+H06	2026-11-28	public web search	PBS Death and the Civil War David Blight historical consultant writer American Experience credits	Found PBS original project credits and transcript; opened both.

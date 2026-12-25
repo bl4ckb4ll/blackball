@@ -2,6 +2,8 @@
 
 Five public CVs show the difference between doing production work, holding a second job over the summer, consulting for an identifiable client, and appearing on a list of research affiliates. The question is what work the person did and what the document lets us say about it.
 
+The [course-linked Florida pilot](faculty-experience/README.md) starts with five existing syllabus records and preserves instructor histories, search coverage, and acquisition receipts.
+
 ## Five answers
 
 | Person | What the CV documents | Sustained outside responsibility |
