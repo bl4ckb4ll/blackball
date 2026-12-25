@@ -147,6 +147,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Source dossiers
 
+- [Hegel on having to prove yourself](sources/g-w-f-hegel/philosophy-of-right/README.md) pairs §§251–254 with an Oregon reading assignment. See what survives when you keep only the first sentence or only words beginning with G, in German and English.
 - [Nuclear Phynance, *Heard on the trading floor*](sources/nuclear-phynance/heard-on-the-trading-floor/README.md) — 218 posts traced to original forum captures, 33 differences from Eye51 and 29 additional replies known only from listings or feeds. Compare 15 posts from four related threads.
 - [Alexandre Grothendieck — *Récoltes et Semailles*: anguish, vanity, and discovery](sources/alexandre-grothendieck/recoltes-et-semailles/README.md) — original French, Roy Lisker translation, 1986 preface context, exact quotation, competing interpretations, and Blackball evidence ledger.
 - [Jerome Karabel — *The Chosen*](books/jerome-karabel-the-chosen.md) — rights-safe source record for the 2005 history of admission and exclusion at Harvard, Yale, and Princeton, with lawful reading links, late-chapter retrieval targets, and a cross-link to the Ivy/MIT financial-aid antitrust record.
