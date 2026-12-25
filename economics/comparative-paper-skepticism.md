@@ -117,7 +117,7 @@ If the universe remains undefined, **do exploratory work and label it explorator
 
 ## First pilot, without prejudgment
 
-Candidate lead: Qingzhao Yu, Elizabeth A. Stasny and Bin Li, 2008, *“Bayesian models to adjust for response bias in survey data for estimating rape and domestic violence rates from the NCVS”*, *Annals of Applied Statistics*. This is a possible starting case, not proof of a model defect and not yet established to be the exact source previously remembered by the user.
+Candidate lead: Qingzhao Yu, Elizabeth A. Stasny and Bin Li (2008), [*Bayesian models to adjust for response bias in survey data…*](https://doi.org/10.1214/08-AOAS160) (title shortened), *The Annals of Applied Statistics* 2(2), 665–686. This is a possible starting case, not proof of a model defect and not yet established to be the exact source previously remembered by the user.
 
 Potential research questions, **not accusations**:
 
