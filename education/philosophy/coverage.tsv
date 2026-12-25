@@ -1,0 +1,168 @@
+school	domain	checked	selected
+Auburn University	auburn.edu	6	0
+University of Alaska Fairbanks	uaf.edu	7	0
+University of Arizona	arizona.edu	11	0
+Northern Arizona University	nau.edu	8	1
+University of Arkansas at Monticello	uamont.edu	7	0
+California Institute of Technology	caltech.edu	12	2
+California State University-East Bay	csueastbay.edu	9	0
+California State University-Los Angeles	calstatela.edu	12	0
+California State University-Sacramento	csus.edu	7	2
+University of California-Santa Barbara	ucsb.edu	9	0
+Point Loma Nazarene University	pointloma.edu	10	4
+San Diego State University	sdsu.edu	5	0
+San Jose State University	sjsu.edu	10	6
+Westmont College	westmont.edu	10	0
+University of Colorado Boulder	colorado.edu	17	14
+Colorado State University-Fort Collins	colostate.edu	13	2
+Colorado Mesa University	coloradomesa.edu	1	0
+University of Connecticut	uconn.edu	9	1
+Trinity College	trincoll.edu	6	0
+Yale University	yale.edu	13	4
+University of Delaware	udel.edu	12	2
+American University	american.edu	9	0
+University of Central Florida	ucf.edu	11	10
+Florida Agricultural and Mechanical University	famu.edu	4	3
+Florida Atlantic University	fau.edu	9	0
+Florida International University	fiu.edu	11	6
+Florida State University	fsu.edu	10	1
+University of Florida	ufl.edu	15	0
+University of North Florida	unf.edu	5	0
+University of South Florida	usf.edu	11	0
+University of West Florida	uwf.edu	3	0
+Berry College	berry.edu	9	0
+Emory University	emory.edu	4	0
+Georgia Institute of Technology-Main Campus	gatech.edu	10	7
+Wesleyan College	wesleyancollege.edu	3	3
+Chaminade University of Honolulu	chaminade.edu	11	7
+University of Hawaii at Hilo	hilo.hawaii.edu	4	0
+Boise State University	boisestate.edu	3	1
+University of Idaho	uidaho.edu	4	0
+University of Chicago	uchicago.edu	11	2
+University of Illinois Chicago	uic.edu	10	0
+Loyola University Chicago	luc.edu	12	0
+Southern Illinois University Edwardsville	siue.edu	7	1
+Hanover College	hanover.edu	7	1
+Indiana State University	indianastate.edu	6	2
+Grinnell College	grinnell.edu	14	0
+University of Iowa	uiowa.edu	13	0
+University of Northern Iowa	uni.edu	7	0
+University of Kansas	ku.edu	4	0
+University of Kentucky	uky.edu	10	5
+Lindsey Wilson University	lindsey.edu	4	0
+Western Kentucky University	wku.edu	12	3
+Loyola University New Orleans	loyno.edu	1	1
+Bowdoin College	bowdoin.edu	6	0
+Bowie State University	bowiestate.edu	7	2
+University of Maryland-Baltimore County	umbc.edu	12	6
+University of Maryland-College Park	umd.edu	15	5
+Boston University	bu.edu	16	3
+Clark University	clarku.edu	9	0
+Harvard University	harvard.edu	17	0
+College of the Holy Cross	holycross.edu	4	0
+University of Massachusetts-Amherst	umass.edu	14	6
+Massachusetts Institute of Technology	mit.edu	27	10
+Westfield State University	westfield.ma.edu	5	0
+Andrews University	andrews.edu	6	2
+Hope College	hope.edu	9	0
+University of Michigan-Ann Arbor	umich.edu	12	5
+Western Michigan University	wmich.edu	10	0
+Bethany Lutheran College	blc.edu	15	5
+Macalester College	macalester.edu	12	4
+University of Minnesota-Duluth	d.umn.edu	10	0
+Jackson State University	jsums.edu	4	0
+University of Mississippi	olemiss.edu	10	9
+Mississippi Valley State University	mvsu.edu	10	0
+Calvary University	calvary.edu	9	0
+Missouri Western State University	missouriwestern.edu	4	3
+University of Missouri-Columbia	missouri.edu	58	0
+Truman State University	truman.edu	10	0
+Missouri State University-Springfield	missouristate.edu	10	0
+Montana State University	montana.edu	7	3
+University of Nebraska-Lincoln	unl.edu	3	0
+University of Nevada-Las Vegas	unlv.edu	7	6
+University of New Hampshire-Main Campus	unh.edu	4	2
+New Jersey Institute of Technology	njit.edu	9	3
+Princeton University	princeton.edu	14	4
+Rutgers University-Camden	camden.rutgers.edu	8	0
+Rutgers University-New Brunswick	rutgers.edu	17	8
+Rutgers University-Newark	newark.rutgers.edu	10	0
+William Paterson University of New Jersey	wpunj.edu	9	1
+University of New Mexico-Main Campus	unm.edu	10	1
+CUNY Bernard M Baruch College	baruch.cuny.edu	3	0
+CUNY Hunter College	hunter.cuny.edu	7	0
+CUNY York College	york.cuny.edu	4	0
+University of Rochester	rochester.edu	12	4
+SUNY Buffalo State University	buffalostate.edu	9	0
+State University of New York at Cortland	cortland.edu	10	3
+Yeshiva University	yu.edu	6	2
+Fayetteville State University	uncfsu.edu	4	0
+University of North Carolina at Greensboro	uncg.edu	13	3
+University of North Dakota	und.edu	10	0
+Kent State University at Kent	kent.edu	13	0
+Kenyon College	kenyon.edu	9	0
+Miami University-Oxford	miamioh.edu	6	0
+Oberlin College	oberlin.edu	14	2
+Ohio State University-Main Campus	osu.edu	11	3
+University of Toledo	utoledo.edu	2	0
+Wright State University-Main Campus	wright.edu	6	0
+Youngstown State University	ysu.edu	2	1
+University of Oklahoma-Norman Campus	ou.edu	14	0
+Lewis & Clark College	lclark.edu	10	0
+University of Oregon	uoregon.edu	12	11
+Portland State University	pdx.edu	11	0
+Reed College	reed.edu	18	0
+Willamette University	willamette.edu	7	0
+Dickinson College	dickinson.edu	10	4
+King's College	kings.edu	9	2
+Moravian University	moravian.edu	9	4
+University of Pittsburgh-Pittsburgh Campus	pitt.edu	19	6
+University of Rhode Island	uri.edu	7	1
+College of Charleston	charleston.edu	11	3
+Northern State University	northern.edu	8	0
+University of South Dakota	usd.edu	9	0
+Middle Tennessee State University	mtsu.edu	7	6
+The University of Tennessee-Chattanooga	utc.edu	7	0
+Texas A & M University-Corpus Christi	tamucc.edu	3	1
+University of Houston-Clear Lake	uhcl.edu	4	0
+University of Houston-Downtown	uhd.edu	6	3
+University of Houston	uh.edu	15	4
+Texas A & M International University	tamiu.edu	1	1
+Midwestern State University	msutexas.edu	13	5
+University of North Texas	unt.edu	9	1
+Rice University	rice.edu	10	1
+Sam Houston State University	shsu.edu	6	1
+Southern Methodist University	smu.edu	10	0
+Stephen F Austin State University	sfasu.edu	10	8
+Texas State University	txst.edu	13	7
+Sul Ross State University	sulross.edu	8	0
+Texas A&M University-College Station	tamu.edu	9	0
+The University of Texas at Austin	utexas.edu	10	4
+The University of Texas at Dallas	utdallas.edu	22	6
+The University of Texas at El Paso	utep.edu	11	11
+The University of Texas at Tyler	uttyler.edu	8	0
+Texas Southern University	tsu.edu	6	0
+Southern Utah University	suu.edu	14	11
+Utah State University	usu.edu	6	0
+University of Utah	utah.edu	13	10
+Middlebury College	middlebury.edu	11	0
+George Mason University	gmu.edu	14	0
+Longwood University	longwood.edu	3	0
+Mary Baldwin University	marybaldwin.edu	5	0
+Norfolk State University	nsu.edu	2	0
+Old Dominion University	odu.edu	5	2
+University of Washington-Seattle Campus	washington.edu	11	6
+Marshall University	marshall.edu	6	0
+University of Wisconsin-Madison	wisc.edu	18	1
+University of Wisconsin-Milwaukee	uwm.edu	8	0
+University of Wyoming	uwyo.edu	11	0
+University of Guam	uog.edu	6	5
+University of Puerto Rico-Mayaguez	uprm.edu	4	0
+Purdue University-Main Campus	purdue.edu	11	10
+Florida Gulf Coast University	fgcu.edu	12	2
+Georgia Gwinnett College	ggc.edu	5	0
+American Public University System	apus.edu	11	6
+Texas A&M University-San Antonio	tamusa.edu	13	9
+University of North Georgia	ung.edu	7	0
+University of North Texas at Dallas	untdallas.edu	12	0
+Kennesaw State University	kennesaw.edu	11	0

@@ -8,8 +8,14 @@ This folder is not restricted to texts that would now be shelved in an economics
 
 - [Optimal for whom, and what did the model omit?](optimal-for-whom-and-what-the-model-omits.md) — separates description, prediction, private optimization, social-welfare claims, and moral justification; treats NPV as conditional arithmetic rather than a universal endorsement of whoever receives the positive cash flow.
 
+## Investment banking
+
+- [The Epicurean Dealmaker](../sources/epicurean-dealmaker/README.md) — the author's complete currently exposed feed/sitemap inventory, a first selection of attributed readings on advisory work, compensation, valuation and recruiting, and a disclosed-transaction check.
+- [Investment-banking evaluation cases](../llm/evals/investment-banking/README.md) — paired hypothetical questions about fees, rankings, fairness opinions, valuation, IPO proceeds, actual work, capital exposure, material outcomes and speaker attribution. Model execution has not been run.
+
 ## Economic field reports
 
+- [An ordinary lunch — firsthand account, 2026-10-16](field-reports/ordinary-lunch-and-hunger-2026-10-16.md) — a bounded account of buying food for a stranger, the contrast between abundant food and access to it, and the narrator's shift from job-search desperation toward a forthcoming wage job; hypotheses are separated from observations.
 - [Minnesota Implement — small fabrication shop versus public economic reports, 2026](field-reports/minnesota-implement-2026/README.md) — a West Concord, Minnesota small-business account matched against six months of steel, freight, farm-equipment, weather, regional-manufacturing, and national economic data to study how an individual firm's experience can diverge from aggregate reports.
 
 ## Work, pay, and career claims
@@ -61,3 +67,4 @@ This folder is not restricted to texts that would now be shelved in an economics
 
 - [Adam Smith people dossier](../people/adam-smith.md) — Glasgow moral-philosophy chair, career chronology, the reconstructed scale of the Scottish professoriate around 1759, and comparison with colonial American higher education.
 - [John Maynard Keynes people dossier](john-maynard-keynes.md) — economics-facing symlink to the canonical people dossier.
+
