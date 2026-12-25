@@ -1,0 +1,8 @@
+threshold_category	distinct_board_ids	search_page_appearances
+annual_only	2	2
+ceiling_or_point_below_30	11	12
+ceiling_reaches_30_floor_unknown	1	1
+floor_below_30_ceiling_unknown	2	3
+floor_or_point_at_least_30	11	14
+no_displayed_pay	21	23
+range_starts_below_reaches_30	13	18

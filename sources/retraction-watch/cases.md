@@ -1,6 +1,6 @@
 # Retraction Watch case ledger — failure mechanisms, not a shame list
 
-**Snapshot: 2026-10-16.** Selected published articles inspected through web reading and discovery. These are **not** rows from an analyzed copy of the full database; no completeness or prevalence claim. **R** = RW reporting of the cited information; **P** = a primary filing/retraction notice or institutional statement quoted or linked in that reporting, not necessarily separately audited here; **A** = allegation or investigation, not a proved violation. An article's headline is not an adjudication.
+**Snapshot: 2026-10-16.** Selected published articles inspected through web reading and discovery. These are **not** rows from an analyzed copy of the full database; no completeness or prevalence claim. **R** = RW reporting of the cited information; **R/P** = the reporter quotes or links a primary filing, retraction notice or institutional statement. The label alone does not establish independent inspection by Blackball. **A** = allegation or investigation, not a proved violation. An article's headline is not an adjudication.
 
 ## 1. Fabricating or selling the appearance of scholarship
 

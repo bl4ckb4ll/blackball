@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "source_id": "mit-ocw-new-balance-lawrence-2008",
+  "record_date": "2026-12-05",
+  "media": {
+    "file": "ocw-16.660-iap08-ses1-7_300k.mp4",
+    "sha256": "fb5cb3d29614d79eeb99f10ba6388a48f62a9d48b87bd043eb92dc6454c5c5ac",
+    "duration_seconds": 2227.63,
+    "sha256_provenance": "PR 227 prior verified archive; not recomputed",
+    "film_url": "https://www.youtube.com/watch?v=pfZ6CTEPc9s",
+    "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf",
+    "worksheet_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/c3bde0e5e1be5bf412bded03c74362d3_MIT16_660JIAP12_1-4.pdf",
+    "worksheet_pdf_pages": [
+      3,
+      7
+    ],
+    "prior_archive_url": "https://github.com/bl4ckb4ll/blackball/blob/341bf1285c6387ce617f4e706cf6b31343288caa/non-book%20media/mit-new-balance-plant-tour/README.md",
+    "viewer_issue_url": "https://github.com/bl4ckb4ll/blackball/issues/225"
+  },
+  "coverage": {
+    "transcript": "22-page untimed official transcript; named speaker labels Murman, Gelman, Munoz; unidentified/inaudible speech not resolved",
+    "worksheet": "slides 3 and 7 visually inspected",
+    "film": "not independently replayed; two prior viewing anchors",
+    "precise_anchor_count": 2,
+    "scene_endpoints_verified": 0
+  },
+  "viewer_interpretation": {
+    "attribution": "Blackball initiating viewer, December 4 and 5, 2026",
+    "source_url": "https://github.com/bl4ckb4ll/blackball/issues/225",
+    "status": "affirmed critical reading by viewer; not a tentative claim about whether expression can be read",
+    "reading": "Expressions in the film communicate the incongruity of outsiders explaining the workers' labor to another audience; a viewer can read these expressions and reactions as evidence.",
+    "not_a_worker_quote": true,
+    "independent_frame_verification": false
+  },
+  "records": [
+    {
+      "id": "NB-01",
+      "title": "Factory metrics and history",
+      "seek_window_seconds": {
+        "from": 0,
+        "to": 1385,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=1",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Factory and associates",
+      "work_described_in_transcript": "Two manufacturing arrangements; transformation and performance measures.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Gelman describes management history and the objectives of process changes."
+      ],
+      "claims_about_others": [
+        "Reported lead-time and output figures; not audited here."
+      ],
+      "blackball_reading": "Management's measures describe product movement, not the entire worker experience.",
+      "complicating_evidence": [
+        "Reduced product waiting may be a genuine improvement."
+      ],
+      "not_established": [
+        "Before/after labor conditions, comparable measurement denominators, underlying logs."
+      ]
+    },
+    {
+      "id": "NB-02",
+      "title": "Cutting, batching and 5S",
+      "seek_window_seconds": {
+        "from": 0,
+        "to": 1385,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=5",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Cutters and prefit operators",
+      "work_described_in_transcript": "Die placement, bins, organized tools and prefit.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Guide explains the work and its training requirements."
+      ],
+      "claims_about_others": [
+        "Guide says cutters acquire expertise over months."
+      ],
+      "blackball_reading": "A student acquires a vocabulary about work without demonstrating the skill.",
+      "complicating_evidence": [
+        "Tool organization and material placement can reduce unnecessary effort."
+      ],
+      "not_established": [
+        "Cutters' accounts, their adaptations, ergonomic outcomes; precise scene times."
+      ]
+    },
+    {
+      "id": "NB-03",
+      "title": "Coverage, material supply and computerized stitching",
+      "seek_window_seconds": {
+        "from": 0,
+        "to": 1385,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        9,
+        10,
+        11
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=9",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Operators, team leaders, material supply associate",
+      "work_described_in_transcript": "Coverage of interruptions; pallet loading, vision-guided stitching.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Guide explains coverage and pallet redesign."
+      ],
+      "claims_about_others": [
+        "Gelman credits operators with participating in redesign."
+      ],
+      "blackball_reading": "Support and pressure can coexist; the tour speaks about the busy associate through someone else.",
+      "complicating_evidence": [
+        "Reported relief coverage, consultation and safety aims."
+      ],
+      "not_established": [
+        "Operator account of coverage, workload and control; outcomes of particular design proposals."
+      ]
+    },
+    {
+      "id": "NB-04",
+      "title": "Visual work limits and defect labels",
+      "seek_window_seconds": {
+        "from": 0,
+        "to": 1385,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        12,
+        13
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=12",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Stitching operators and flow coordinators",
+      "work_described_in_transcript": "Small buffers, markings for rework.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Gelman explains deviation detection and qualifies the possible origin of labels."
+      ],
+      "claims_about_others": [
+        "Employees are said to identify and take responsibility for defects."
+      ],
+      "blackball_reading": "A manager's ability to observe a defect does not exhaust operator knowledge.",
+      "complicating_evidence": [
+        "Defect marking can facilitate correction; origin is not asserted as certain."
+      ],
+      "not_established": [
+        "Specific proposer, worker evaluation, disciplinary treatment, precise start."
+      ]
+    },
+    {
+      "id": "NB-05",
+      "title": "Question about happiness",
+      "seek_window_seconds": {
+        "from": 1385,
+        "to": null,
+        "basis": "prior_viewing_anchor_only",
+        "anchor": 1385
+      },
+      "transcript_pages": [
+        13
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=13",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Associates identifying defects and doing standardized work",
+      "work_described_in_transcript": "Defect ownership and standardization discussion.",
+      "visual_observations": [
+        {
+          "description": "A worker is at the station on the left beneath a production-goal/actual/deviation display while the interview proceeds.",
+          "provenance": "prior_archive_viewing_note",
+          "source_url": "https://github.com/bl4ckb4ll/blackball/blob/341bf1285c6387ce617f4e706cf6b31343288caa/non-book%20media/mit-new-balance-plant-tour/README.md",
+          "independently_viewed_in_this_pass": false
+        }
+      ],
+      "direct_testimony": [
+        "Murman asks about happiness; Gelman answers about feedback received by management."
+      ],
+      "claims_about_others": [
+        "Gelman reports favorable employee feedback after standardization."
+      ],
+      "blackball_reading": "The question concerns workers but the guide supplies their answer; the concurrent work is part of the viewer's evidence.",
+      "complicating_evidence": [
+        "Favorable feedback is reported; predictable instructions can be valued."
+      ],
+      "not_established": [
+        "Worker's response to this question, feedback sample or wording, individual shot endpoint, fresh expression verification."
+      ]
+    },
+    {
+      "id": "NB-06",
+      "title": "Continuous improvement and pressure",
+      "seek_window_seconds": {
+        "from": 1385,
+        "to": 1746,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        13,
+        14
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=13",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Managers and associates",
+      "work_described_in_transcript": "Repetition, coaching and ongoing improvement.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Gelman characterizes pressure as part of the management approach."
+      ],
+      "claims_about_others": [
+        "Repetition is said to yield suggestions."
+      ],
+      "blackball_reading": "A management practice can produce both improvements and demands on worker time.",
+      "complicating_evidence": [
+        "Standardization can give a repeatable basis for problem solving."
+      ],
+      "not_established": [
+        "Actual distribution and amount of pressure; whether changes relieve or increase it."
+      ]
+    },
+    {
+      "id": "NB-07",
+      "title": "Deviation board and broken thread",
+      "seek_window_seconds": {
+        "from": 1385,
+        "to": 1746,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        14,
+        15,
+        16
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=14",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman / Rose Mary Munoz",
+      "answerer": "Claudio Gelman / Rose Mary Munoz",
+      "subject": "Flow coordinators and affected operators",
+      "work_described_in_transcript": "Production shortfall and broken thread discussed.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Munoz identifies a thread problem; Gelman explains current-shift deviation information."
+      ],
+      "claims_about_others": [
+        "Guide describes the upstream problem and log system."
+      ],
+      "blackball_reading": "Information systems can make failures legible while other dimensions remain unseen.",
+      "complicating_evidence": [
+        "Frontline supervisor supplies operational knowledge; the film includes a disruption."
+      ],
+      "not_established": [
+        "Operator's account of the interruption, repair and its consequences; precise shot times."
+      ]
+    },
+    {
+      "id": "NB-08",
+      "title": "Rhea and suggestions",
+      "seek_window_seconds": {
+        "from": 1746,
+        "to": null,
+        "basis": "prior_viewing_anchor_only",
+        "anchor": 1746
+      },
+      "transcript_pages": [
+        17,
+        18
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=17",
+      "questioner": "Earll Murman; Claudio Gelman",
+      "addressee": "Rose Mary Munoz",
+      "answerer": "Rose Mary Munoz",
+      "subject": "Rhea and associates who offer ideas",
+      "work_described_in_transcript": "Suggestion discussion at team display.",
+      "visual_observations": [
+        {
+          "description": "Murman indicates Rhea's photograph on an ideas board; Munoz answers.",
+          "provenance": "prior_archive_viewing_note",
+          "source_url": "https://github.com/bl4ckb4ll/blackball/blob/341bf1285c6387ce617f4e706cf6b31343288caa/non-book%20media/mit-new-balance-plant-tour/README.md",
+          "independently_viewed_in_this_pass": false
+        }
+      ],
+      "direct_testimony": [
+        "Munoz describes her efforts to implement suggestions and support their originators."
+      ],
+      "claims_about_others": [
+        "Associates originate ideas; involvement is characterized by supervisor and interviewer."
+      ],
+      "blackball_reading": "Representation on a board is not the same as speaking for oneself or specifying one's own problem.",
+      "complicating_evidence": [
+        "Supervisor credits worker-generated ideas and is a direct witness to her own work."
+      ],
+      "not_established": [
+        "What Rhea proposed, her own evaluation, implementation outcome, endpoint of shot."
+      ]
+    },
+    {
+      "id": "NB-09",
+      "title": "Time to think and one-second improvement",
+      "seek_window_seconds": {
+        "from": 1746,
+        "to": 2227.63,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        17,
+        18
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=17",
+      "questioner": "Claudio Gelman; Earll Murman",
+      "addressee": "Rose Mary Munoz",
+      "answerer": "Rose Mary Munoz",
+      "subject": "Unspecified associates; do not identify the coached worker as Rhea",
+      "work_described_in_transcript": "Example of coaching to alter placement and save time.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Supervisor recounts her coaching and emphasizes teamwork."
+      ],
+      "claims_about_others": [
+        "Some workers reportedly say they lack time to think."
+      ],
+      "blackball_reading": "A second gained in the operation is not necessarily a second at the operator's discretion.",
+      "complicating_evidence": [
+        "Supervisor reports trying changes with associates; saving a reach could improve work."
+      ],
+      "not_established": [
+        "Identity of coached worker, inaudible object, actual saved time, distribution of benefit, precise timestamp."
+      ]
+    },
+    {
+      "id": "NB-10",
+      "title": "Stitching, pull and synchronization",
+      "seek_window_seconds": {
+        "from": 1746,
+        "to": 2227.63,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        18,
+        19
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=18",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Stitching operators",
+      "work_described_in_transcript": "Handoffs and pauses when buffer is full.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Murman and Gelman describe the observed handoff."
+      ],
+      "claims_about_others": [
+        "Guide interprets discipline and understanding."
+      ],
+      "blackball_reading": "An orderly handoff can be seen without settling the participants' experience of the rhythm.",
+      "complicating_evidence": [
+        "Transcript itself records pauses and cooperation, not uninterrupted motion."
+      ],
+      "not_established": [
+        "Direct operator testimony, actual durations and causes of pauses beyond described examples."
+      ]
+    },
+    {
+      "id": "NB-11",
+      "title": "Assembly, packing and customer benefit",
+      "seek_window_seconds": {
+        "from": 1746,
+        "to": 2227.63,
+        "basis": "chronological_search_window_not_scene_bounds",
+        "anchor": null
+      },
+      "transcript_pages": [
+        20,
+        21,
+        22
+      ],
+      "transcript_url": "https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/bb78b1786a42a480232edcea35949fcd_pfZ6CTEPc9s.pdf#page=20",
+      "questioner": "Earll Murman",
+      "addressee": "Claudio Gelman",
+      "answerer": "Claudio Gelman",
+      "subject": "Assembly and packing associates; customer",
+      "work_described_in_transcript": "Lasting, cement, bonding, inspection and packing.",
+      "visual_observations": [],
+      "direct_testimony": [
+        "Guide describes the replenishment and assembly process."
+      ],
+      "claims_about_others": [
+        "Guide attributes competitive advantages to shortened replenishment."
+      ],
+      "blackball_reading": "Customer benefit and worker benefit are separate outcomes.",
+      "complicating_evidence": [
+        "Technical detail and fast fulfillment may be educationally and commercially useful."
+      ],
+      "not_established": [
+        "Measured delivery outcomes, operator conditions, safety data and actual distribution of gains."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+trade	declared_cells	board_cells	other_cells	completed_requests	board_cells_with_verified_results	board_appearances	distinct_board_keys	advertiser_labels	keys_with_displayed_pay	matched_detail_observations
+automotive-service	23	21	2	25	21	912	314	236	230	0
+cross-trade	7	0	7	7	0	0	0	0	0	0
+electrician	21	19	2	23	19	739	222	185	160	0
+hvac-refrigeration	22	21	1	24	21	761	209	159	154	0
+plumbing-pipefitting	23	19	4	25	19	778	217	173	166	0
+robotics-mechatronics	24	21	3	26	21	856	259	197	155	0
+welding-fabrication	25	21	4	27	21	753	198	166	133	1
+all-trades	145	122	23	157	122	4799	1052	695	711	1

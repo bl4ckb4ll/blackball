@@ -1,0 +1,56 @@
+#!/usr/bin/env grease
+# Grease sequences the capture, projection, and publication of each attempt.
+set -eu -o pipefail
+if (len(ARGV) !== 6) {
+  echo 'usage: grease ABS_COLLECT_GREASE run|resume ABS_PYTHON ABS_ICU ABS_NATIVE_DIR ABS_MANIFEST ABS_RUN_DIR' >&2
+  exit 2
+}
+var mode = ARGV[0]
+var python = ARGV[1]
+var icu = ARGV[2]
+var native = ARGV[3]
+var manifest = ARGV[4]
+var run = ARGV[5]
+var script_dir = $(dirname -- "$0")
+var here = $(cd -- "$script_dir" && pwd -P)
+var script = "$here/collect.grease"
+var state = "$here/collector-state.py"
+var pilot = "$here/pilot-2026-11-28"
+var grease = $(printenv BLACKBALL_GREASE || printf 'grease')
+var delay = $(printenv BLACKBALL_REQUEST_DELAY_SECONDS || printf '1')
+
+for path in "$python" "$icu" "$native" "$manifest" "$run" {
+  if (len(path) === 0 or path[0] !== '/') {
+    echo "expected absolute path: $path" >&2
+    exit 2
+  }
+}
+
+if test "$mode" = run || test "$mode" = resume {
+  var grease_path = $(command -v "$grease")
+  "$python" "$state" init "$mode" "$manifest" "$run" "$python" "$icu" "$native" "$grease_path"
+  exec flock -n -- "$run/.lock" "$grease" "$script" --locked "$python" "$icu" "$native" "$manifest" "$run"
+}
+if (mode !== '--locked') {
+  echo "unknown collector mode: $mode" >&2
+  exit 2
+}
+
+"$python" "$state" recover "$run"
+for cell in @(awk -F '\t' 'NR > 1 {print $1}' "$run/manifest.tsv") {
+  var policy = $(awk -F '\t' -v id="$cell" '$1 == id {print $9}' "$run/manifest.tsv")
+  var kind = 'indeed-index'
+  if (policy === 'source_probe') { setvar kind = 'unparsed' }
+  if (policy === 'indeed_ad') { setvar kind = 'indeed-ad' }
+  while true {
+    var target = $("$python" "$state" prepare "$run" "$cell")
+    if test -z "$target" { break }
+    var pending = "$run/cells/$cell/.pending"
+    "$grease" "$pilot/replay.grease" "$icu" "$native" "$pending/request.tsv" "$pending/transfer"
+    mv "$pending/transfer/$cell" "$pending/capture"
+    "$python" "$here/project-page.py" "$pilot" "$kind" "$cell" "$target" "$pending/capture" "$pending/projection"
+    "$python" "$state" commit "$run" "$cell"
+    sleep "$delay"
+  }
+}
+"$python" "$state" report "$run"

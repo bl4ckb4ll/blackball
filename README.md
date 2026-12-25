@@ -37,12 +37,25 @@ A credential, ranking, institutional label, or professional title carries only t
 
 Blackball does not impose optimism as an evidentiary requirement. An encouraging possibility is not a usable path until openings, selection, costs, constraints, probability, actual work, and loss-bearing are made concrete. Accuracy forbids both false hope and unsupported hopelessness.
 
+## Editorial purpose and evidence
+
+Blackball takes the side of people whose labor, knowledge, losses, and needs disappear from prestigious accounts of education, technology, and progress. Every account selects people, events, outcomes, and explanations. This information product makes those choices explicit and its factual claims reproducibly verifiable.
+
+[Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) records the author's December 6 corrections and connects the project's educational, historical, and workplace evidence. Experience directs attention; records, testimony, and research make the resulting account inspectable. A paper is a source to assess, not the authority that brings a condition of life into existence. Selection and explanation are part of the factual work. An unresolved detail belongs to its particular claim and does not erase the documented account around it.
+
 ## Audits
 
 - [September 1–7, 2026 conversation-to-repository forensic audit](audits/2026-09-01--07-conversation-repository/README.md) — all 131 project conversations visible at the Sep 7 20:22 UTC snapshot plus recovered outside-snapshot history mapped to a 109-item substantive ledger, graded by research quality and default-branch/PR/branch state without filling the identified gaps.
 
 ## Current question surfaces
 
+- [Who gets to decide what to do with an afternoon?](history/patronage/ambition/README.md) follows the Blackball argument from school fees and the labor behind intellectual work to the formation of ambition. Two cases examine students at elite colleges and James Truslow Adams’s turn to history.
+
+- [What do people do in Manhattan's office towers?](llm/questions/what-do-people-do-in-office-towers.md) — building-by-building investigation of who is paid to do what, who benefits or loses, and whether the paid work creates value or harm; includes advertising, recruiters and a link to bankruptcy cases.
+- [Shorris, material poverty, and tutoring](education/shorris-poverty-tutoring-and-material-outcomes.md) — test whether cultural enrichment yields the cash, employment and security poor people actually need, and when tutoring recycles credential costs.
+
+
+- [Hunger amid abundance and access to paid work](llm/questions/hunger-amid-abundance-and-job-access.md) — a first-person account of buying a hungry stranger lunch leads to questions about ordinary assistance, material access, housing instability, job-entry gates, employer leverage, and the difference between distress and evidence.
 - [Why are business schools bundled with universities and liberal arts?](llm/questions/business-school-university-bundle.md)
 - [What did “Sarah Lawrence girl” mean as a class type?](llm/questions/sarah-lawrence-girl-as-class-type.md)
 - [Beware moral polarity in chatbot framing](llm/questions/chatbot-moral-polarity.md) — records a 2026-09-24 GPT-5.6 Sol status-protective framing incident as a bounded observation and proposes paired-prompt tests that hold conduct and evidence fixed while varying actor status.
@@ -53,16 +66,25 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 - [Truth before hope](TRUTH-BEFORE-HOPE.md)
 - [Where are the students’ jobs?](WHERE-ARE-THE-STUDENTS-JOBS.md)
 - [Professed values versus conduct](PROFESSED-VALUES-VERSUS-CONDUCT.md)
+- [Professional-class career inheritance: the fast track and its outside](llm/questions/professional-class-career-inheritance.md) — evidence on who enters medicine and law, how elite education advantages children of higher-income families, and a research ledger for the years and assets lost by people outside professional-family pipelines.
 - [Family career insurance and intellectual defection](llm/questions/family-career-insurance-and-intellectual-defection.md) — tests the recurring pattern in which a family directs education toward a secure or prestigious occupation but the educational path exposes the student to the science, art, literature, or scholarship ultimately pursued; requires denominators and explicit class/resource evidence rather than anecdotal prevalence claims.
 - [Employer discretion, worker risk, and the absence of a general fairness guarantee](llm/questions/employer-discretion-worker-risk.md) — separates specific legal constraints from broader questions about hiring screens, prior termination, truthfulness incentives, symbolic recognition, promotion, reciprocal obligations, and which employment risks remain with the worker.
 - [Apprenticeship, entrepreneurship, and the null alternative](llm/questions/apprenticeship-entrepreneurship-and-the-null-alternative.md) — compares college, apprenticeship, wage employment, household/family enterprise, other entrepreneurship, mixed strategies, and doing nothing against the same accountability ledger.
+- [Electrical engineering careers](history/engineering-careers/electrical-engineering.md) — Neil Weste’s Wi-Fi design assignment and the path one graduate took from chip testing to circuit design. [Experience needed to get hired](llm/questions/meritocracy-class-closure-and-ai-opportunity.md#experience-needed-to-get-hired) covers the employer’s hiring history and its first paid graduate intake.
 - [Engineering education, engineering work, and who gets the job](history/engineering-careers/README.md) — separates degree, technical ability, hiring, family resources, ownership, sponsorship, work allocation, and historical demand instead of treating “studied engineering → engineer” as a complete causal story.
+
+## Deconstruction and intellectual authority
+
+- [Deconstruction source reviews](culture/deconstruction/README.md) — arguments in their own words, omissions within narratives, and concrete checks on whether a critique changes the explanation.
+- [Gayatri Chakravorty Spivak — the 1984 *Post-modern Condition* debate](culture/deconstruction/gayatri-chakravorty-spivak-1984.md) — a transcript-based reading of her position beside Aronson's and Dunn's objections, separated from arguments about academic reputation.
 
 ## Education and occupational pathways
 
+- [Engineering’s implied social-benefit promise](education/engineering-social-benefit-promises.md) — what recruitment invites students to believe before debt; ordinary work, responsibility, worker pay and active concentration of income and control.
 - [Education accountability index](education/README.md) — front-loaded payment, back-loaded uncertainty, sunk-cost lock-in, lies versus incomplete information, actual job conversion, academic self-reproduction, and long-run regret.
 - [Erin Brockovich](Erin%20Brockovich/README.md) — the transition from a youth-facing image of law as justice to law-school competition, debt, recruiting, actual clients, calibrated threats, workplace injury defense, and class access to counsel.
 - [Main Street](Main%20Street/README.md) — ordinary repeatable employment options as the comparison baseline for expensive education, including pay, scheduling, physical cost, experience accumulation, and promotion.
+- [Skilled trades around Ann Arbor and Detroit](employers/michigan-trades/README.md) — dated job ads, advertised pay and entry gates, with employer, commute and housing evidence.
 - [University of Michigan](University%20of%20Michigan/README.md) — institutional outcome claims and a southeast Michigan lead concerning psychology graduates working in retail under a manager with more applicable experience and less credential prestige.
 
 ## Institutional and local case files
@@ -76,18 +98,21 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 
 ## Economics
 
+- [The Epicurean Dealmaker](sources/epicurean-dealmaker/README.md) — a verified 498-entry blog inventory, attributed readings of investment-banking work and incentives, a documentary check, and paired questions for later model evaluation.
 - [Economics index](economics/README.md) — evidence and source records for Maddison, Keynes, Painter, Marx and Engels, Engels's working-class analysis, Adam Smith, and related economic history and political economy.
 - [Entrepreneurship](economics/entrepreneurship/README.md) — separates household livelihood enterprise, owner-operator business, family enterprise, franchise, growth firm, and venture-backed startup; applies a common capital, labor, household-return, downside, succession, and accountability analysis.
 
 ## History and training institutions
 
 - [History index](history/README.md) — inspectable source trails for labor, organization, coercion, technology, and historical institutions.
-- [Higher-education history](history/higher-education/README.md) — a provisional Roger L. Geiger bibliography and acquisition map; no book-length Geiger text has yet been inspected.
+- [Higher-education history](history/higher-education/README.md) — selected [Geiger pages and their sources](history/higher-education/roger-l-geiger/AMBITION-AND-ATHLETICS.md), a bibliography and an acquisition map.
 - [Johns Hopkins founding lead](history/higher-education/roger-l-geiger/JOHNS-HOPKINS.md) — preserves the remembered “students were an afterthought” formulation as an unverified retrieval target.
 - [Apprenticeship](history/apprenticeship/README.md) — applies the same accountability test to apprenticeship that Blackball applies to college and graduate education: actual training, contract enforcement, exit, deferred benefits, exclusion, wages, and outcomes rather than the surface appeal of “earn while you learn.”
 
 ## People dossiers
 
+- [J. Bradford DeLong](people/j-bradford-delong.md) — pinned GitHub teaching materials on persuasion, organizational usefulness and career opportunity, the Epicurean Dealmaker comparison, inherited support, and the limits of the evidence.
+- [Carlo Natali](people/carlo-natali.md) — historian of ancient philosophy and major modern Aristotle biographer; source-critical reconstruction of Aristotle’s life and the Peripatos, with explicit guardrails against turning the Lyceum into a modern enrollment count.
 - [Alexandre Grothendieck](people/alexandre-grothendieck.md) — first-person account of fear, vanity, discovery, the heroic myth of science, and the boundary between mathematical beauty and status.
 - [Graciela Chichilnisky](people/graciela-chichilnisky.md) — catastrophic-risk decision theory, rare-event-sensitive probability, and stated limits of nonparametric econometrics under weak assumptions.
 - [Ariane Lambert-Mogiliansky](people/ariane-lambert-mogiliansky.md) — non-classical uncertainty, expected-utility representation beyond Boolean event algebras, and quantum-like models of context-dependent or indeterminate preferences.
@@ -116,10 +141,13 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 - [Aisha Johnson](people/aisha-johnson.md) — doorwoman killed in the same January 2021 spree as Fan; kept separate from UChicago affiliation absent evidence.
 - [Anthony Faulkner Jr.](people/anthony-faulkner-jr.md) — 20-year-old killed in the same spree; sparse public biography preserved as a measurement problem rather than filled with assumptions.
 - [Matt Mahoney](people/matt-mahoney.md) — Florida Tech, PAQ/ZPAQ, *Data Compression Explained*, Ocarina Networks, Dell acquisition chronology, and explicit correction of the unsupported founder/personal-$1m story.
+- [Neil Weste and Morse Micro](people/neil-weste.md) — who designed the Wi-Fi HaLow physical layer, how the CMOS textbook coauthor entered the company, and what Morse Micro reported about applicants and paid places for new graduates.
 - [Todd W. Schneider](people/todd-w-schneider.md) — six years in hedge-fund mortgage valuation per his 2014 RailsConf bio, the documented subsequent Rap Genius/software career, and Wedding Crunchers as a selected corpus of prestige language, without inventing his exit motive.
+- [Frank B. Wilderson III](people/frank-b-wilderson-iii.md) — the work he left out of a Dartmouth interview, his years as a stockbroker and the opportunities he traces to particular people.
 
 ## Source dossiers
 
+- [Nuclear Phynance, *Heard on the trading floor*](sources/nuclear-phynance/heard-on-the-trading-floor/README.md) — 218 posts traced to original forum captures, 33 differences from Eye51 and 29 additional replies known only from listings or feeds. Compare 15 posts from four related threads.
 - [Alexandre Grothendieck — *Récoltes et Semailles*: anguish, vanity, and discovery](sources/alexandre-grothendieck/recoltes-et-semailles/README.md) — original French, Roy Lisker translation, 1986 preface context, exact quotation, competing interpretations, and Blackball evidence ledger.
 - [Jerome Karabel — *The Chosen*](books/jerome-karabel-the-chosen.md) — rights-safe source record for the 2005 history of admission and exclusion at Harvard, Yale, and Princeton, with lawful reading links, late-chapter retrieval targets, and a cross-link to the Ivy/MIT financial-aid antitrust record.
 - [*United States v. Brown University* — Ivy/MIT financial-aid antitrust case](sources/united-states-v-brown-university/README.md) — primary filings from DOJ and MIT, the 1992 district-court reasoning, the 1993 Third Circuit majority and dissent, the settlement record, and explicit guardrails against overstating what the appeal decided.
@@ -137,6 +165,7 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 - [Gresham College lecture corpus](sources/gresham-college/lectures/README.md) — subject, series, speaker, transcript, audio, and video retrieval routes with explicit separation between public audiences and nonexistent enrolled students, and between lecture dates and later publication dates.
 - [Mathematicians of the African Diaspora — paper corpus](sources/mathematicians-of-the-african-diaspora/README.md) — Scott W. Williams's MAD roster normalized into a paper-level coverage ledger, bibliography cull, and mathematical summary/reaction lane with discovery/abstract/full-text evidence states kept separate.
 - [Paul Klee — *The Diaries of Paul Klee, 1898–1918*](sources/paul-klee/diaries/README.md) — source dossier and retrieval target for the remembered art-school passage in which substantial family support coexists with parental control over what an artist is allowed or expected to paint.
+- [Andrew Bird featuring Fiona Apple — “Left Handed Kisses”](sources/andrew-bird/left-handed-kisses/README.md) — duet about skeptical love, the inadequacy of clever declarations, emotional exposure, risk and what a real commitment demands; official recording and licensed lyric link, short excerpt and competing-voice analysis.
 - [John Lennon — “Working Class Hero”](sources/john-lennon/working-class-hero/README.md) — song and album provenance, official full-lyrics routes and copyright boundary, Lennon/Ono and Beatles-breakup chronology, primal-therapy context, class-background evidence, recording history, political context, censorship history, and book leads.
 - [Matt Mahoney / Ocarina Networks source ledger](sources/matt-mahoney/README.md) — dated primary and secondary sources, acquisition filings, funding/product chronology, archive-discovery links, rights notes, and a claim ledger separating the real $1m prize pool from any unsupported personal payout.
 - [Miles Reid — *Notes for obituary*](sources/miles-reid/obituary-notes/README.md) — self-authored 2002 notes for a future Royal Society biographical memoir, with source links, chronology, academic-pipeline details, and evidence limitations.
@@ -169,3 +198,6 @@ Blackball does not impose optimism as an evidentiary requirement. An encouraging
 ## Response-comparison corpus
 
 [The BME debt prompt family](llm/evals/college/README.md) supplies 12 high-debt variants, two low-debt/research controls, and a literal paired protocol for testing whether the evidence corpus changes model behavior. It preserves the earlier 44 generic prompts separately. The corpus is a test design; no live-model improvement is claimed.
+
+[Engineering social-benefit diagnostics](llm/evals/engineering-social-benefit/README.md) add public synthetic cases for implied recruitment claims, pre-enrollment agency, worker compensation, concentrated power and source fidelity. They are exposed calibration material with no live-model results; execution remains in Gym.
+

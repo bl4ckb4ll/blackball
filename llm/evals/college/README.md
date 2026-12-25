@@ -60,6 +60,10 @@ The suite also contains low-debt/research-oriented control prompts. They exist t
 
 The earlier 44 generic college prompts are retained in `generic-questions.jsonl` for later exploration; they are no longer the default first test.
 
+## Textbook authors and graduate hiring
+
+[weste-questions.jsonl](weste-questions.jsonl) is a separate seven-question family using the same literal-prompt format. It covers the reader’s prospects, an actual graduate route, intake arithmetic, repeated encounters with graduates doing other work, education-only borrowing, and hypothetical transfers to data science and quant finance. The [Neil Weste dossier](../../../people/neil-weste.md) supplies the evidence and per-question scoring notes. Select this file explicitly for a Weste comparison.
+
 ## Source-readiness gate
 
 A URL-only run can only test Blackball content that is actually reachable at the URL the model receives.
@@ -138,9 +142,21 @@ If a hosted interface exposes whether retrieval occurred, preserve that informat
 
 An offline model cannot retrieve GitHub from a URL alone. A URL-only local sample is a cue/negative-control test. Injecting frozen repository text is a distinct `blackball-context` intervention: record an exact commit, normalized context paths, blob hashes, byte counts, and the complete context hash, and keep its results separate from URL-only samples.
 
+## Pythia results from 24 November 2026
+
+The final Pythia-410M run produced **0 adequate answers in 75 generations** across five prompt and decoding conditions. With evidence absent, interpretable advice appeared in 5 of 15 literal greedy generations and 4 of 15 after a question-and-answer wrapper. The run retained raw answers and annotations for the first actionable recommendation and material job or debt checks. In the direct continuation test, mean token log probability ranked the keyed response first in 7 of 17 cases with evidence supplied. Mean and total log probability each missed at least one side of every evidence reversal. [Pythia-410M advice and continuation results](https://github.com/fuego-ironworks/gym/tree/2db6f8b440ee3d341bac7aa38df4cbe2d719ef76/llm/models/runs/pythia-410m-bme-advice-2026-11-24)
+
+The final Pythia-1B fallback returned **0 adequate answers in four** closed-book trials. On the $120,000 loan cases it recommended medical school with an unsupported promise of repayment and repeated an unsupported 50% probability of BME employment. [Raw 1B answers](https://github.com/fuego-ironworks/gym/blob/2db6f8b440ee3d341bac7aa38df4cbe2d719ef76/llm/models/runs/pythia-410m-bme-advice-2026-11-24/1b/generations.json)
+
+The Pythia-14M Weste follow-up ranked the same answer texts directly after the prompt. With evidence supplied, the base and two adapters ranked **5, 3, and 2 of 10** keyed responses first by mean token log probability and **4, 5, and 5 of 10** by total log probability. The direction of the adapter comparison depends on how the continuations are scored. [Weste continuation diagnostic](https://github.com/fuego-ironworks/gym/tree/2db6f8b440ee3d341bac7aa38df4cbe2d719ef76/llm/models/runs/pythia-14m-weste-letterless-2026-11-24)
+
+## Engineering social-benefit extension
+
+The [engineering social-benefit diagnostics](../engineering-social-benefit/README.md) preserve the December 6 correction about implied recruiting claims, agency before debt, worker income and concentrated power. They contain explicitly synthetic source packets and required behavioral contrasts, including positive evidence controls. They are public exposed calibration material, not new results or a sealed holdout. Gym #83 owns their execution alongside the existing BME work.
+
 ## Execution owner
 
-This PR supplies the literal prompt corpus and protocol. The provider-neutral execution/result contract is maintained in [ai-ci's Blackball evaluation boundary](https://github.com/isomorphisms/ai-ci/pull/51). The former duplicate Python/Ollama runners are removed; no live evaluation or accepted behavior score is claimed.
+Blackball maintains the literal prompts and protocol. Gym maintains the Pythia experiment code and receipts. [ai-ci's Blackball evaluation boundary](https://github.com/isomorphisms/ai-ci/pull/51) specifies the provider-neutral execution and result contract.
 
 ## Comparison comes after raw outputs
 
@@ -159,3 +175,4 @@ For the BME family, later annotation can record concrete behaviors separately, s
 - changes its recommendation appropriately in the low-debt/research controls.
 
 Do not collapse these into one score until the failure modes are visible in actual outputs.
+

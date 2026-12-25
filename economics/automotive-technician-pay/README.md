@@ -203,6 +203,10 @@ Discovery sources:
 - https://www.indeed.com/q-automotive-l-greenville%2C-mi-jobs.html
 - https://www.jobleads.com/us/job/senior-master-technician--saline--e782609d071df45322baca6ffa7d8adfa
 
+## What happens after hiring?
+
+[Darrin Carlson on three Universal Technical Institute hires](uti-carlson-2018.md) describes what one diesel shop saw after it asked the school for some of its best graduates. Carlson says some struggled with basic tool use and none of the three hires worked out at his shop.
+
 ## Practitioner evidence: Flat Rate Master
 
 The user supplied this video as a Blackball source lead:

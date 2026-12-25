@@ -23,7 +23,7 @@ These are mechanisms to **test**, not allegations automatically proved whenever 
 
 ## What was inspected
 
-A broad *selected reading* of Retraction Watch reports from 2011 through October 2026 spanning paper mills, authorship markets, generated text, manipulated peer review, citation systems, fake journals, editorial control, subscription and author-fee models, statistical failures, finance, medicine, clinical machine learning, and psychology. The source-level docket is in [cases.md](cases.md); [publishing-economics.md](publishing-economics.md) follows actual payers and receipts; [validity-audit.md](validity-audit.md) proposes independent tests for plausible technical claims.
+A broad *selected reading* of Retraction Watch reports from 2010 through October 2026 spanning paper mills, authorship markets, generated text, manipulated peer review, citation systems, fake journals, editorial control, subscription and author-fee models, statistical failures, finance, medicine, clinical machine learning, and psychology. The source-level docket is in [cases.md](cases.md); [publishing-economics.md](publishing-economics.md) follows actual payers and receipts; [validity-audit.md](validity-audit.md) proposes independent tests for plausible technical claims.
 
 This is **not** a claim that every Retraction Watch post, or every row in the full Retraction Watch Database, has been read. Bulk ingest and denominator-based population estimates have **not** been completed. The published database and its caveats are linked below. An article found on the site is not equivalent to inspecting all original data, code and case records; the ledger marks that boundary.
 
@@ -44,6 +44,7 @@ This is **not** a claim that every Retraction Watch post, or every row in the fu
 ## Evidence hierarchy / refusal to launder a source into fact
 
 - **P — primary**: independently read original retraction notice, funding or contract statement, public filing, code, dataset, correction, or attributable admission; preserve its exact limited claim.
+- **R/P — reported with a primary source**. The reporter quotes or links the underlying record. Independent review of that record still needs its own entry.
 - **R — reported**: Retraction Watch independently reports and interviews, perhaps quoting primary documents; this documents *what the reporter established*, not all underlying facts by independent replication here.
 - **A — allegation/investigation**: somebody has identified a red flag; an inquiry may be open; no adjudicated misconduct inferred.
 - **M — methodological assessment**: our own proof, calculation, code replication, falsifying example or benchmark. **No M-level technical adjudication has yet been executed by this reading exercise.**
