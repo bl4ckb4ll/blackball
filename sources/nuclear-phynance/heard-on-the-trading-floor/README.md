@@ -6,6 +6,12 @@ A junior hears a portfolio manager ask to buy five million in bonds. Hours later
 
 The [29 additional reply IDs](pointers.tsv) lack post bodies. The [15 related readings](adjacent.tsv) come from four other threads. Neither set is included in the 218.
 
+## Who is talking?
+
+[FDAXHunter and the Dutch school story](../fdaxhunter.md) follows a bond dispute, checks an order-entry incident against exchange and court records and separates a charity joke from a report about school mathematics. [The Blank Swan](../blank-swan.md) traces numbersix’s argument with other posters and three holes in the mirror.
+
+The [post-to-account index](post-authors.tsv) joins to [posts.tsv](posts.tsv) on `post_id_key`. Each original page pairs the author’s `UserIDKey` with the following reply action’s `PostIDKey`. There are 75 account keys. The 2,214 occurrences count the same posts each time they appear, including Wayback replays of Common Crawl records. They tell us how often we can check the link. They do not give us 2,214 witnesses. The key identifies a forum account. No attempt was made to identify private users.
+
 ## What the original pages restore
 
 * In [p1165](https://www.eye51.com/np_archive/viewtopic.php?t=23&start=150#p1165), a junior thinks a senior is claiming Apple is up. The junior objects that the price is down five dollars. Original 152939 explicitly marks part of the mutter as unintelligible. The gap matters to the joke. The post gives no basis for identifying the writer as a witness.
@@ -70,3 +76,5 @@ The form column describes how a post presents itself. A firsthand account places
 [replay.py](replay.py) uses Python 3.12 and beautifulsoup4 4.15.0. Pass a cache directory as its positional argument. With an existing snapshot it works offline. With the optional `--fetch` flag it retrieves missing objects using the recorded byte ranges and mirror URLs. Use a fresh directory to check for change. Live Eye51 session markup can vary, so this mode reports HTML differences and still requires matching post metadata and text. [test_replay.py](test_replay.py) takes the same populated directory and checks fourteen damaged inputs. The replay now includes the Wayback pages and the two copies of the bonus image. Archive redirects, changed payloads and inconsistent source pairings are rejected.
 
 The raw responses, private text export and index blocks stay outside Git. Offline replay checks the saved evidence. A change to a remote archive can prevent a fresh fetch from reproducing it.
+
+[authors.mjs](authors.mjs) checks the account links offline. Use the same populated cache as for replay. With Node 24, run `node authors.mjs CACHE` here to compare the index, or append `--print` to emit the reconstructed TSV on standard output. The reader verifies file lengths and digests, including WARC and payload digests for Common Crawl, then checks every expected post, capture, handle and time. It reads only the recorded page layout. Keep the separate body checks in replay.py. Run `node --test authors.test.mjs` for [small tests](authors.test.mjs) that need no cache. They include misleading quoted links, a reassigned account, missing pages and edited bytes.
