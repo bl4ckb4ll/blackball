@@ -7,6 +7,7 @@ person:
 
 status_terms:
   metadata_checked: bibliographic data checked against an author, publisher, journal, or library record
+  selected_pages_inspected: selected passages documented in AMBITION-AND-ATHLETICS.md, with limits per passage
   full_text_not_inspected: no page-level Blackball note exists
   official_full_text_route: an author or publisher supplies a readable or downloadable copy
   unresolved: a material bibliographic or textual question remains
@@ -83,7 +84,7 @@ works:
     pages: 584
     isbn: ["9780691149394", "9780691173061"]
     themes: [national_history, colonial_colleges, land_grants, universities, students, knowledge, careers, culture]
-    status: [metadata_checked, full_text_not_inspected]
+    status: [metadata_checked, selected_pages_inspected]
     priority: 1
     url: https://press.princeton.edu/books/hardcover/9780691149394/the-history-of-american-higher-education
     retrieval_targets:
@@ -103,7 +104,7 @@ works:
     year: 2019
     pages: 400
     themes: [national_history, gi_bill, mass_higher_education, desegregation, coeducation, research, stratification, costs]
-    status: [metadata_checked, full_text_not_inspected]
+    status: [metadata_checked, selected_pages_inspected]
     priority: 2
     url: https://press.princeton.edu/books/hardcover/9780691179728/american-higher-education-since-world-war-ii
 

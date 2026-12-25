@@ -1,6 +1,6 @@
 # Chris Voss, Harvard, and evidence of customer outcomes
 
-**Proposed source record. Inspected through 5 December 2026.**
+**Source record. Inspected through 5 December 2026.**
 
 Read the [essay](../../../education/chris-voss-expert-performance-and-customer-outcomes.md), [claim ledger](claims.tsv), [source register](sources.tsv), [search and retrieval history](searches.tsv), and [download fingerprints](source-fingerprints.tsv).
 
@@ -10,9 +10,9 @@ This record responds to [Blackball issue #226, “Who buys the expert’s story?
 
 Repository context was read at `bl4ckb4ll/blackball` main commit `c61fbf70581150bc2ca882dd93ec91b8d5842225`. The [business-school dossier](https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/llm/questions/business-school-university-bundle.md), [education index](https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/education/README.md), and existing seller-accountability notes supply the analytical framework; they are not independent verification of Voss's history.
 
-The related [bl4ckb4ll/blackball PR #227, “Preserve MIT’s 2008 New Balance factory tour in Lawrence”](https://github.com/bl4ckb4ll/blackball/pull/227) was open when inspected, with head `341bf1285c6387ce617f4e706cf6b31343288caa`. Its archive is not assumed to be on main. This packet links the existing work and does not duplicate its film or the [separate worker-perspective annotation in issue #225](https://github.com/bl4ckb4ll/blackball/issues/225).
+The related [bl4ckb4ll/blackball PR #227, “Preserve MIT’s 2008 New Balance factory tour in Lawrence”](https://github.com/bl4ckb4ll/blackball/pull/227) was open when inspected, with head `341bf1285c6387ce617f4e706cf6b31343288caa`. The [archive joined the default branch](https://github.com/bl4ckb4ll/blackball/commit/5cc26eeb0aca532dbc7af942779114c02f55c5e4) after that review. This packet links the existing work and does not duplicate its film or the [separate worker-perspective annotation in issue #225](https://github.com/bl4ckb4ll/blackball/issues/225).
 
-No repository branch, commit, issue, comment, pull request, or publication was created remotely. No participant or seller was contacted. The files are a proposal against the recorded base, not a claim of integration.
+The 5 December research pass made no remote changes and contacted no participant or seller. The [21 December commit](https://github.com/bl4ckb4ll/blackball/commit/49d6e6cc969b2ea80283cca3e81f686757d5c6e8) preserved the essay and source tables.
 
 ## Findings by evidence class
 

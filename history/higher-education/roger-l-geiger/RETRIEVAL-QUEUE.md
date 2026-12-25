@@ -9,6 +9,8 @@
 
 ## Priority 1 — the Johns Hopkins passage
 
+[Page 324 and note 15](JOHNS-HOPKINS.md) now establish the distinction between graduate and undergraduate provision. The original formulation remains unverified. Use the checklist below to trace the local opposition and test the wording against further records.
+
 1. Obtain lawful access to *The History of American Higher Education*.
 2. Inspect chapter 8 and the index entries for Johns Hopkins and Daniel Coit Gilman.
 3. Search the actual text for `afterthought`, `students`, `undergraduates`, `college`, `graduate`, `faculty`, and `professors`.
@@ -31,6 +33,8 @@ PASS only if exact Geiger page + wording/paraphrase boundary + upstream citation
 ```
 
 ## Priority 2 — two-volume national history
+
+Start from the [pages already inspected](AMBITION-AND-ATHLETICS.md). Open items include Trow’s 2010 reprint p. 150, the precise referent of the law practice quotation on p. 224, Canby’s memoir, full postwar pp. 64–67 and the 1947 NCAA guide. Keep the latter as an independent lead unless a citation from Geiger can be established.
 
 For each chapter of:
 

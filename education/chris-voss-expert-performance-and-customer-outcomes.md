@@ -1,6 +1,6 @@
 # Chris Voss at Harvard: expert performance and the customer's outcome
 
-**Proposed Blackball essay. Research closed 5 December 2026.**
+**Blackball essay. Research closed 5 December 2026.**
 
 Companion: [evidence record and search history](../sources/chris-voss/never-split-the-difference/README.md). Origin: [Blackball issue #226][G01].
 
