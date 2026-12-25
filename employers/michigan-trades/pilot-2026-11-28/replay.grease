@@ -1,0 +1,36 @@
+#!/usr/bin/env grease
+# Replay the discovery and source URLs through the HTTP/1.1 ICU command.
+set -eu -o pipefail
+if (len(ARGV) !== 4) {
+  echo 'usage: grease replay.grease ABS_ICU ABS_NATIVE_DIR ABS_SOURCE_TSV ABS_NEW_RUN_DIR' >&2
+  exit 2
+}
+var icu = ARGV[0]
+var native_dir = ARGV[1]
+var manifest = ARGV[2]
+var run_dir = ARGV[3]
+for path in "$icu" "$native_dir" "$manifest" "$run_dir" {
+  if (len(path) === 0 or path[0] !== '/') { exit 2 }
+}
+test -x "$icu"
+test -f "$native_dir/libicu_transport.so"
+test -r "$manifest"
+awk -F '\t' 'NR == 1 {if ($0 != "source_id\turl") exit 2; next} NF != 2 || $1 !~ /^[a-z0-9][a-z0-9-]*$/ || seen[$1]++ || $2 !~ /^https:\/\// {exit 2} END {if (NR < 2) exit 2}' "$manifest"
+umask 077
+mkdir -m 700 "$run_dir"
+sha256sum "$icu" "$native_dir/libicu_transport.so" "$manifest" > "$run_dir/inputs.sha256"
+for source_id in @(awk -F '\t' 'NR > 1 { print $1 }' "$manifest") {
+  var url = $(awk -F '\t' -v id="$source_id" '$1 == id { print $2 }' "$manifest")
+  var dest = "$run_dir/$source_id"
+  mkdir -m 700 "$dest"
+  date -u +%FT%TZ > "$dest/started.utc"
+  printf '%s\n' "$icu" '--http1.1' 'get' "$url" | tee "$dest/argv.txt" >/dev/null
+  {
+    try { env LD_LIBRARY_PATH="$native_dir" timeout 45 "$icu" --http1.1 get "$url" 2> "$dest/stderr" }
+    var fetch_exit = _error.code
+    printf '%s\n' "$fetch_exit" > "$dest/fetch.exit"
+  } | tee "$dest/stdout.bin" >/dev/null
+  printf '0\n' > "$dest/tee.exit"
+  date -u +%FT%TZ > "$dest/finished.utc"
+  sha256sum "$dest/stdout.bin" > "$dest/stdout.sha256"
+}

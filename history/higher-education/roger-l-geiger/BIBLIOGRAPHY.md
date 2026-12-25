@@ -3,6 +3,7 @@
 Status vocabulary:
 
 - **metadata checked** — title and publication data checked against a publisher, journal, library catalog, or author page;
+- **selected pages inspected** — only the passages named in a linked note have been checked
 - **full text not inspected** — no page-level note yet;
 - **official full-text route** — the author or publisher supplies a readable/downloadable copy; redistribution rights still require checking;
 - **citation spider pending** — notes and bibliography have not yet been followed backward;
@@ -70,8 +71,8 @@ This is a seed ledger, not yet a claim of complete bibliography. Geiger's archiv
 - Extent: 584 pages
 - ISBNs: 9780691149394; 9780691173061
 - Scope: Harvard's founding in 1636 through World War II; knowledge, careers, culture, religion, sectional development, land grants, professionalization, students, and the creation of the standard American university.
-- Status: metadata and table of contents checked; full text not inspected in this repository; highest acquisition priority; citation spider pending.
-- Johns Hopkins is expected in chapter 8, “The Creation of American Universities.”
+- Status: metadata checked, [selected pages inspected](AMBITION-AND-ATHLETICS.md). Follow-up references remain open.
+- [Johns Hopkins, chapter 8, p. 324, n. 15](JOHNS-HOPKINS.md) distinguishes the original plan from the undergraduate provision.
 - Access records:
   - https://press.princeton.edu/books/hardcover/9780691149394/the-history-of-american-higher-education
   - https://www.jstor.org/stable/j.ctt7ztpf4
@@ -84,7 +85,7 @@ This is a seed ledger, not yet a claim of complete bibliography. Geiger's archiv
 - Year: 2019
 - Extent: approximately 400 pages in publisher/ebook records
 - Scope: GI Bill expansion, mass higher education, research, the 1960s and 1970s, desegregation, coeducation, stratification, costs, preparedness, standards, and the post-1980 research-university revival.
-- Status: metadata checked; full text not inspected; second acquisition priority; citation spider pending.
+- Status: metadata checked, [selected pages inspected](AMBITION-AND-ATHLETICS.md). Follow-up references remain open.
 - Access records:
   - https://press.princeton.edu/books/hardcover/9780691179728/american-higher-education-since-world-war-ii
   - https://www.jstor.org/stable/j.ctv9hvtbz

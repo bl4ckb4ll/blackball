@@ -20,6 +20,7 @@ Evidence states used here:
 | Jim Farley, *Office Hours: Business Edition* | Nov. 2025 | primary speaker — original episode still to freeze | source of 5,000-openings / $120k / ~5-years-to-learn remarks as repeatedly excerpted downstream | distribution of salaries unless Ford supplies it |
 | WSJ, “The $160,000 Mechanic Job That Ford Can't Fill” | 2026 | reported case / secondary analysis | high-earner Senior Master case; starting/tool/retention problems; contextualizes Farley | population-wide causal estimate |
 | *The Journal.*, “Why People Aren't Lining Up for This $120,000 Job” | 2026-04-16 | reported cases / transcript | flat-rate mechanism in specific workers; Ted Hummel and Russell Wickham contrasts; reporter explicitly says $160k is elite and dealer median near $60k | representative cohort estimate |
+| [Darrin Carlson on Universal Technical Institute hires](uti-carlson-2018.md) | 2018-03-04 | primary speaker, transcript | one shop owner reports three unsuccessful hires and tool-use problems among some hires | how many lacked tool skills, why each job ended, graduate earnings or retention across UTI |
 | Flat Rate Master, “Auto Tech Pay Is Still F***ed up” | 2025-04-16 | lead / practitioner source | verified public complaint exists before Farley remarks | exact spoken claims until captions/transcript frozen |
 | Mike Rowe Detroit skilled-trades remarks | 2025-06 | secondary reporting / advocate claim | public skilled-trade-shortage framing including auto/collision | exact denominator/source for every quoted shortage number until upstream source is inspected |
 | Current Michigan technician job indexes | 2026 snapshots | secondary discovery | real current ranges/requirements worth freezing at first-party source | stable distribution, guaranteed pay, actual hires |
@@ -44,6 +45,7 @@ Evidence states used here:
 
 ### Videos / audio
 
+- BundysGarage, [Darrin Carlson on hiring](https://www.youtube.com/watch?v=4NHKXE0VqXc&t=60s) and [UTI referrals](https://www.youtube.com/watch?v=4NHKXE0VqXc&t=154s) in the same interview
 - Flat Rate Master: https://www.youtube.com/watch?v=JCwFvrdIvlM
 - *The Journal.* episode: https://podcasts.apple.com/us/podcast/why-people-arent-lining-up-for-this-%24120-000-job/id1469394914?i=1000761877812
 

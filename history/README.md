@@ -4,7 +4,8 @@ Blackball history material is organized as inspectable source trails rather than
 
 ## Higher education
 
-- [Higher-education history](higher-education/README.md) — provisional Roger L. Geiger bibliography and lawful-access queue covering national chronology, research-university development, finance, knowledge, careers, culture, and institutional form; no book-length text has yet been inspected.
+- [Higher-education history](higher-education/README.md) — selected pages from both national histories by Roger L. Geiger, with further acquisitions pending.
+- [Who gets to decide what to do with an afternoon?](patronage/ambition/README.md) connects ambition, intellectual work, labor and access to the historical record.
 - [Roger L. Geiger dossier](higher-education/roger-l-geiger/README.md) — core books and edited series, a machine-readable works ledger, current acquisition status, citation-spider queue, and strict separation between inspected text and discovery metadata.
 - [Johns Hopkins founding case](higher-education/roger-l-geiger/JOHNS-HOPKINS.md) — tests the remembered “students were an afterthought” formulation against Geiger, Daniel Coit Gilman's 1876 address, and focused institutional history; exact Geiger wording remains unverified.
 
