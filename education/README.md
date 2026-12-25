@@ -31,6 +31,7 @@ It does not ask only whether education is culturally admirable or whether some g
 - [When the seller controls the outcome story](seller-controls-the-outcome-story.md) — institutional reports, alumni selection, moving definitions of value, and the disappearance of retail, unrelated, and disappointing outcomes.
 - [DeLong on liberal education, persuasion and service to power](../people/j-bradford-delong.md) — distinguishes educational payoff predictions, alumni anecdotes, credentialed access and demonstrated material benefit.
 
+- [Chris Voss at Harvard: expert performance and the customer's outcome](chris-voss-expert-performance-and-customer-outcomes.md) — separates a reported classroom price from commercial consequences, teachable skill, and the buyer's return; preserves contrary evidence, original-instruction gaps, and the MIT comparison.
 - [Michael Young's *The Rise of the Meritocracy*](../books/michael-young-the-rise-of-the-meritocracy.md) — education as a sorting and class-reproduction institution; separate task-specific competence from credential-mediated social worth.
 - [Meritocracy, class closure, and AI opportunity](../llm/questions/meritocracy-class-closure-and-ai-opportunity.md) — evidence questions about first openings, accumulated opportunity, displaced work, and actual earnings.
 
