@@ -15,6 +15,8 @@ It does not ask only whether education is culturally admirable or whether some g
 
 - [What does Cornell guarantee every robotics or mechatronics graduate?](cornell-robotics-mechatronics/README.md) — the Ithaca Mechanical Engineering M.Eng. and the online eCornell certificate, with archived terms, fair eligibility, employer selection and remedies for each.
 
+- [College recruiting claims beside local job ads](recruiting-claims/README.md) — WCC welding and mechatronics, Macomb skilled trades, and the advertised wages and entry requirements behind each example.
+
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
 
 - [Truth before hope](truth-before-hope.md) — do not use optimism or exceptional success stories as substitutes for a feasible path; discouraging evidence does not require a reassuring correction.
