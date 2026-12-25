@@ -4,6 +4,8 @@
 
 Before you pay for a course, try one explanation. Pick a subject you want to learn. Read up to the first place where the instructor expects you to supply a step. Can you tell what to do next? If you get stuck, can you find another explanation, a worked solution or a way to get feedback?
 
+[When am I expected to have an opinion?](essay-prompts.md) Compare a quiz and a paper on the same argument, check the interval between reading and deadline, and read a Lowell mill worker’s objection to the official account of her testimony.
+
 ## Will I spend the period copying?
 
 **A week on the pendulum.** In his [teaching statement, p. 2](https://www2.oberlin.edu/faculty/jcalcut/jacktch.pdf#page=2), Jack Calcut recalls using 14 pages of handouts in a differential equations class. His [teaching archive](https://www2.oberlin.edu/faculty/jcalcut/teaching.htm) identifies UT Austin in 2006. Here are the pages.
