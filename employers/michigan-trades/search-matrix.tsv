@@ -1,0 +1,146 @@
+cell_id	trade	query	geography	channel	window	url	page_limit	cursor_policy
+index-welder-ann-arbor	welding-fabrication	welder	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-welder-detroit	welding-fabrication	welder	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-detroit%2C-mi-jobs.html	2	indeed
+index-electrician-ann-arbor	electrician	electrician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-electrician-detroit	electrician	electrician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-detroit%2C-mi-jobs.html	2	indeed
+index-hvac-technician-ann-arbor	hvac-refrigeration	HVAC technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-hvac-technician-detroit	hvac-refrigeration	HVAC technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-detroit%2C-mi-jobs.html	2	indeed
+index-plumber-ann-arbor	plumbing-pipefitting	plumber	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-plumber-detroit	plumbing-pipefitting	plumber	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-detroit%2C-mi-jobs.html	2	indeed
+index-robotics-technician-ann-arbor	robotics-mechatronics	robotics technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-robotics-technician-detroit	robotics-mechatronics	robotics technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-detroit%2C-mi-jobs.html	2	indeed
+index-automotive-technician-ann-arbor	automotive-service	automotive technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-ann-arbor%2C-mi-jobs.html	2	indeed
+index-automotive-technician-detroit	automotive-service	automotive technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-detroit%2C-mi-jobs.html	2	indeed
+index-welder-ypsilanti	welding-fabrication	welder	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-electrician-ypsilanti	electrician	electrician	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-hvac-technician-ypsilanti	hvac-refrigeration	HVAC technician	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-plumber-ypsilanti	plumbing-pipefitting	plumber	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-robotics-technician-ypsilanti	robotics-mechatronics	robotics technician	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-automotive-technician-ypsilanti	automotive-service	automotive technician	Ypsilanti, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-ypsilanti%2C-mi-jobs.html	1	indeed
+index-welder-belleville	welding-fabrication	welder	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-belleville%2C-mi-jobs.html	1	indeed
+index-electrician-belleville	electrician	electrician	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-belleville%2C-mi-jobs.html	1	indeed
+index-hvac-technician-belleville	hvac-refrigeration	HVAC technician	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-belleville%2C-mi-jobs.html	1	indeed
+index-plumber-belleville	plumbing-pipefitting	plumber	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-belleville%2C-mi-jobs.html	1	indeed
+index-robotics-technician-belleville	robotics-mechatronics	robotics technician	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-belleville%2C-mi-jobs.html	1	indeed
+index-automotive-technician-belleville	automotive-service	automotive technician	Belleville, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-belleville%2C-mi-jobs.html	1	indeed
+index-welder-van-buren-township	welding-fabrication	welder	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-electrician-van-buren-township	electrician	electrician	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-hvac-technician-van-buren-township	hvac-refrigeration	HVAC technician	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-plumber-van-buren-township	plumbing-pipefitting	plumber	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-robotics-technician-van-buren-township	robotics-mechatronics	robotics technician	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-automotive-technician-van-buren-township	automotive-service	automotive technician	Van Buren Township, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-van-buren-township%2C-mi-jobs.html	1	indeed
+index-welder-romulus	welding-fabrication	welder	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-romulus%2C-mi-jobs.html	1	indeed
+index-electrician-romulus	electrician	electrician	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-romulus%2C-mi-jobs.html	1	indeed
+index-hvac-technician-romulus	hvac-refrigeration	HVAC technician	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-romulus%2C-mi-jobs.html	1	indeed
+index-plumber-romulus	plumbing-pipefitting	plumber	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-romulus%2C-mi-jobs.html	1	indeed
+index-robotics-technician-romulus	robotics-mechatronics	robotics technician	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-romulus%2C-mi-jobs.html	1	indeed
+index-automotive-technician-romulus	automotive-service	automotive technician	Romulus, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-romulus%2C-mi-jobs.html	1	indeed
+index-welder-dearborn	welding-fabrication	welder	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-dearborn%2C-mi-jobs.html	1	indeed
+index-electrician-dearborn	electrician	electrician	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-dearborn%2C-mi-jobs.html	1	indeed
+index-hvac-technician-dearborn	hvac-refrigeration	HVAC technician	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-dearborn%2C-mi-jobs.html	1	indeed
+index-plumber-dearborn	plumbing-pipefitting	plumber	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-dearborn%2C-mi-jobs.html	1	indeed
+index-robotics-technician-dearborn	robotics-mechatronics	robotics technician	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-dearborn%2C-mi-jobs.html	1	indeed
+index-automotive-technician-dearborn	automotive-service	automotive technician	Dearborn, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-dearborn%2C-mi-jobs.html	1	indeed
+index-welder-canton	welding-fabrication	welder	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-canton%2C-mi-jobs.html	1	indeed
+index-electrician-canton	electrician	electrician	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-canton%2C-mi-jobs.html	1	indeed
+index-hvac-technician-canton	hvac-refrigeration	HVAC technician	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-canton%2C-mi-jobs.html	1	indeed
+index-plumber-canton	plumbing-pipefitting	plumber	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-canton%2C-mi-jobs.html	1	indeed
+index-robotics-technician-canton	robotics-mechatronics	robotics technician	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-canton%2C-mi-jobs.html	1	indeed
+index-automotive-technician-canton	automotive-service	automotive technician	Canton, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-canton%2C-mi-jobs.html	1	indeed
+index-welder-plymouth	welding-fabrication	welder	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-plymouth%2C-mi-jobs.html	1	indeed
+index-electrician-plymouth	electrician	electrician	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-plymouth%2C-mi-jobs.html	1	indeed
+index-hvac-technician-plymouth	hvac-refrigeration	HVAC technician	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-plymouth%2C-mi-jobs.html	1	indeed
+index-plumber-plymouth	plumbing-pipefitting	plumber	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-plymouth%2C-mi-jobs.html	1	indeed
+index-robotics-technician-plymouth	robotics-mechatronics	robotics technician	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-plymouth%2C-mi-jobs.html	1	indeed
+index-automotive-technician-plymouth	automotive-service	automotive technician	Plymouth, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-plymouth%2C-mi-jobs.html	1	indeed
+index-welder-livonia	welding-fabrication	welder	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-livonia%2C-mi-jobs.html	1	indeed
+index-electrician-livonia	electrician	electrician	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-livonia%2C-mi-jobs.html	1	indeed
+index-hvac-technician-livonia	hvac-refrigeration	HVAC technician	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-livonia%2C-mi-jobs.html	1	indeed
+index-plumber-livonia	plumbing-pipefitting	plumber	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-livonia%2C-mi-jobs.html	1	indeed
+index-robotics-technician-livonia	robotics-mechatronics	robotics technician	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-livonia%2C-mi-jobs.html	1	indeed
+index-automotive-technician-livonia	automotive-service	automotive technician	Livonia, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-livonia%2C-mi-jobs.html	1	indeed
+index-welder-taylor	welding-fabrication	welder	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-taylor%2C-mi-jobs.html	1	indeed
+index-electrician-taylor	electrician	electrician	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-taylor%2C-mi-jobs.html	1	indeed
+index-hvac-technician-taylor	hvac-refrigeration	HVAC technician	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-taylor%2C-mi-jobs.html	1	indeed
+index-plumber-taylor	plumbing-pipefitting	plumber	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-taylor%2C-mi-jobs.html	1	indeed
+index-robotics-technician-taylor	robotics-mechatronics	robotics technician	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-taylor%2C-mi-jobs.html	1	indeed
+index-automotive-technician-taylor	automotive-service	automotive technician	Taylor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-taylor%2C-mi-jobs.html	1	indeed
+index-welder-saline	welding-fabrication	welder	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-saline%2C-mi-jobs.html	1	indeed
+index-electrician-saline	electrician	electrician	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-saline%2C-mi-jobs.html	1	indeed
+index-hvac-technician-saline	hvac-refrigeration	HVAC technician	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-saline%2C-mi-jobs.html	1	indeed
+index-plumber-saline	plumbing-pipefitting	plumber	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-saline%2C-mi-jobs.html	1	indeed
+index-robotics-technician-saline	robotics-mechatronics	robotics technician	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-saline%2C-mi-jobs.html	1	indeed
+index-automotive-technician-saline	automotive-service	automotive technician	Saline, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-saline%2C-mi-jobs.html	1	indeed
+index-welder-dexter	welding-fabrication	welder	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-welder-l-dexter%2C-mi-jobs.html	1	indeed
+index-electrician-dexter	electrician	electrician	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-l-dexter%2C-mi-jobs.html	1	indeed
+index-hvac-technician-dexter	hvac-refrigeration	HVAC technician	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-technician-l-dexter%2C-mi-jobs.html	1	indeed
+index-plumber-dexter	plumbing-pipefitting	plumber	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumber-l-dexter%2C-mi-jobs.html	1	indeed
+index-robotics-technician-dexter	robotics-mechatronics	robotics technician	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-robotics-technician-l-dexter%2C-mi-jobs.html	1	indeed
+index-automotive-technician-dexter	automotive-service	automotive technician	Dexter, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-automotive-technician-l-dexter%2C-mi-jobs.html	1	indeed
+index-fitter-fabricator-ann-arbor	welding-fabrication	fitter fabricator	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-fitter-fabricator-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-fitter-fabricator-detroit	welding-fabrication	fitter fabricator	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-fitter-fabricator-l-detroit%2C-mi-jobs.html	1	indeed
+index-mig-welder-ann-arbor	welding-fabrication	MIG welder	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-mig-welder-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-mig-welder-detroit	welding-fabrication	MIG welder	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-mig-welder-l-detroit%2C-mi-jobs.html	1	indeed
+index-tig-welder-ann-arbor	welding-fabrication	TIG welder	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-tig-welder-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-tig-welder-detroit	welding-fabrication	TIG welder	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-tig-welder-l-detroit%2C-mi-jobs.html	1	indeed
+index-production-welding-ann-arbor	welding-fabrication	production welding	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-production-welding-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-production-welding-detroit	welding-fabrication	production welding	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-production-welding-l-detroit%2C-mi-jobs.html	1	indeed
+index-electrical-helper-ann-arbor	electrician	electrical helper	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrical-helper-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-electrical-helper-detroit	electrician	electrical helper	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrical-helper-l-detroit%2C-mi-jobs.html	1	indeed
+index-electrician-apprentice-ann-arbor	electrician	electrician apprentice	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-apprentice-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-electrician-apprentice-detroit	electrician	electrician apprentice	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-electrician-apprentice-l-detroit%2C-mi-jobs.html	1	indeed
+index-industrial-electrician-ann-arbor	electrician	industrial electrician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-industrial-electrician-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-industrial-electrician-detroit	electrician	industrial electrician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-industrial-electrician-l-detroit%2C-mi-jobs.html	1	indeed
+index-hvac-installer-ann-arbor	hvac-refrigeration	HVAC installer	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-installer-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-hvac-installer-detroit	hvac-refrigeration	HVAC installer	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-installer-l-detroit%2C-mi-jobs.html	1	indeed
+index-hvac-service-technician-ann-arbor	hvac-refrigeration	HVAC service technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-service-technician-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-hvac-service-technician-detroit	hvac-refrigeration	HVAC service technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-hvac-service-technician-l-detroit%2C-mi-jobs.html	1	indeed
+index-refrigeration-mechanic-ann-arbor	hvac-refrigeration	refrigeration mechanic	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-refrigeration-mechanic-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-refrigeration-mechanic-detroit	hvac-refrigeration	refrigeration mechanic	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-refrigeration-mechanic-l-detroit%2C-mi-jobs.html	1	indeed
+index-boiler-service-ann-arbor	hvac-refrigeration	boiler service	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-boiler-service-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-boiler-service-detroit	hvac-refrigeration	boiler service	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-boiler-service-l-detroit%2C-mi-jobs.html	1	indeed
+index-plumbing-apprentice-ann-arbor	plumbing-pipefitting	plumbing apprentice	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumbing-apprentice-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-plumbing-apprentice-detroit	plumbing-pipefitting	plumbing apprentice	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plumbing-apprentice-l-detroit%2C-mi-jobs.html	1	indeed
+index-commercial-plumber-ann-arbor	plumbing-pipefitting	commercial plumber	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-commercial-plumber-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-commercial-plumber-detroit	plumbing-pipefitting	commercial plumber	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-commercial-plumber-l-detroit%2C-mi-jobs.html	1	indeed
+index-pipefitter-ann-arbor	plumbing-pipefitting	pipefitter	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-pipefitter-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-pipefitter-detroit	plumbing-pipefitting	pipefitter	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-pipefitter-l-detroit%2C-mi-jobs.html	1	indeed
+index-mechatronics-ann-arbor	robotics-mechatronics	mechatronics	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-mechatronics-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-mechatronics-detroit	robotics-mechatronics	mechatronics	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-mechatronics-l-detroit%2C-mi-jobs.html	1	indeed
+index-machine-builder-ann-arbor	robotics-mechatronics	machine builder	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-machine-builder-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-machine-builder-detroit	robotics-mechatronics	machine builder	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-machine-builder-l-detroit%2C-mi-jobs.html	1	indeed
+index-controls-technician-ann-arbor	robotics-mechatronics	controls technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-controls-technician-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-controls-technician-detroit	robotics-mechatronics	controls technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-controls-technician-l-detroit%2C-mi-jobs.html	1	indeed
+index-plc-maintenance-ann-arbor	robotics-mechatronics	PLC maintenance	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plc-maintenance-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-plc-maintenance-detroit	robotics-mechatronics	PLC maintenance	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-plc-maintenance-l-detroit%2C-mi-jobs.html	1	indeed
+index-auto-mechanic-ann-arbor	automotive-service	auto mechanic	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-auto-mechanic-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-auto-mechanic-detroit	automotive-service	auto mechanic	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-auto-mechanic-l-detroit%2C-mi-jobs.html	1	indeed
+index-tire-technician-ann-arbor	automotive-service	tire technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-tire-technician-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-tire-technician-detroit	automotive-service	tire technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-tire-technician-l-detroit%2C-mi-jobs.html	1	indeed
+index-lube-technician-ann-arbor	automotive-service	lube technician	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-lube-technician-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-lube-technician-detroit	automotive-service	lube technician	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-lube-technician-l-detroit%2C-mi-jobs.html	1	indeed
+index-fleet-mechanic-ann-arbor	automotive-service	fleet mechanic	Ann Arbor, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-fleet-mechanic-l-ann-arbor%2C-mi-jobs.html	1	indeed
+index-fleet-mechanic-detroit	automotive-service	fleet mechanic	Detroit, MI	indeed	2025-11-29/2026-11-28	https://www.indeed.com/q-fleet-mechanic-l-detroit%2C-mi-jobs.html	1	indeed
+probe-michigan-talent-connect	cross-trade	Job search	Michigan (filter to corridor at source)	state	observed-live	https://jobs.mitalent.org/job-search	1	source_probe
+probe-detroit-public-jobs	cross-trade	Public city jobs	Detroit, MI	public	observed-live	https://www.governmentjobs.com/careers/detroit	1	source_probe
+probe-a2-public-jobs	cross-trade	Public city jobs	Ann Arbor, MI	public	observed-live	https://www.a2gov.org/human-resources/careers-at-the-city-of-ann-arbor/	1	source_probe
+probe-um-skills-trades	cross-trade	Skilled trades	University of Michigan system	public	observed-live	https://careers.umich.edu/browse-jobs/career_interests/740	1	source_probe
+probe-michigan-apprenticeship	cross-trade	Registered Apprenticeship discovery	Michigan (filter to corridor at source)	apprenticeship	observed-live	https://www.michigan.gov/leo/bureaus-agencies/wd/apprenticeships/career-seekers	1	source_probe
+probe-ibew252-apprenticeship	electrician	Electrical apprenticeship	Ann Arbor and Washtenaw County, MI	apprenticeship	observed-live	https://www.ibewneca252.org/join-our-team	1	source_probe
+probe-local190-apprenticeship	plumbing-pipefitting	Pipe trades apprenticeship	Ann Arbor and Washtenaw County, MI	apprenticeship	observed-live	https://ua190.org/apprentice-application.aspx	1	source_probe
+probe-local98-apprenticeship	plumbing-pipefitting	Plumbing apprenticeship	Metro Detroit, MI	apprenticeship	observed-live	https://www.plumbers98tc.org/apprenticeship	1	source_probe
+probe-wca-directory	cross-trade	Trade contractor directory	Washtenaw County, MI	directory	observed-live	https://members.wcaonline.org/directory	1	source_probe
+probe-gabletek-ats	robotics-mechatronics	Company job index	Metro Detroit, MI	direct	observed-live	https://gabletek.applytojob.com/apply/	1	source_probe
+target-um-electrician	electrician	Electrician	Ann Arbor, MI	targeted-direct	observed-live	https://careers.umich.edu/job_detail/285635/electrician	1	source_probe
+target-um-pipefitter-285174	plumbing-pipefitting	Plumber pipefitter	Ann Arbor, MI	targeted-direct	observed-live	https://careers.umich.edu/job_detail/285174/plumber-pipefitter	1	source_probe
+target-um-pipefitter-285730	plumbing-pipefitting	Plumber pipefitter	Ann Arbor, MI	targeted-direct	observed-live	https://careers.umich.edu/job_detail/285730/plumber-pipefitter	1	source_probe
+target-trusted-hvac	hvac-refrigeration	HVAC service technician	Ann Arbor and Pinckney headings, MI	targeted-direct	observed-live	https://www.trustedhvacsolutions.com/about-us/careers/	1	source_probe
+target-ford-welder-pool	welding-fabrication	Welder General	Dearborn heading, southeast Michigan sites	targeted-direct	observed-live	https://www.careers.ford.com/en/job/dearborn/skilled-trade-welder-general-se-mi-locations/48560/95089590672	1	source_probe
+target-express-dexter-welder	welding-fabrication	MIG welder	Dexter, MI	targeted-staffing	observed-live	https://jobs.expresspros.com/job/13470626	1	source_probe
+target-gabletek-robotics	robotics-mechatronics	Robotics technician	Novi, MI	targeted-direct	observed-live	https://gabletek.applytojob.com/apply/LOP4ClQjEp/Robotics-Technician	1	source_probe
+target-cbre-state-mechatronics	robotics-mechatronics	Mechatronics apprentice	Romulus, MI	targeted-state	observed-live	https://jobs.mitalent.org/job-seeker/job-details/JobCode/410854819	1	source_probe
+target-detroit-auto-5426464	automotive-service	General auto mechanic	Detroit, MI	targeted-public	observed-live	https://www.governmentjobs.com/careers/detroit/jobs/newprint/5426464	1	source_probe
+target-detroit-auto-5341568	automotive-service	Automotive fleet technician 2	Detroit, MI	targeted-public	observed-live	https://www.governmentjobs.com/careers/detroit/jobs/5341568-0/automotive-fleet-technician-2-dwsd	1	source_probe
+probe-common-crawl-catalog	cross-trade	Public crawl index collections	Exact posting URLs, independent of route	archive	archive-recovery	https://index.commoncrawl.org/collinfo.json	1	source_probe
+target-watson-indeed-ad	welding-fabrication	Manual MIG and TIG and production robot welding	Taylor, MI	targeted-board	observed-live	https://www.indeed.com/viewjob?jk=e0c2bb4366c6a81d	1	indeed_ad
+target-watson-career-mirror	welding-fabrication	Manual MIG and TIG mirror	Taylor, MI	targeted-board-mirror	observed-live	https://www.career.com/job/watson-engineering/welders-needed-manual-mig-tig/j202610161421090932222	1	source_probe

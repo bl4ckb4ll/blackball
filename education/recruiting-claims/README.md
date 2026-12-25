@@ -2,7 +2,7 @@
 
 | Place and program | What the recruiting material puts in front of you | What the work records show |
 |---|---|---|
-| [Washtenaw, welding](washtenaw/welding-medal-and-starting-pay/README.md) | The May 2026 newspaper pairs a general claim about family-sustaining wages with a profile of Mikala Sposito. WCC covered the same competitor three times. | A Taylor shop advertised manual MIG at $20–$23/hour. The reviewed publications leave the share of graduates getting a middle-class welding job unknown. |
+| [Washtenaw, welding](washtenaw/welding-medal-and-starting-pay/README.md) | The May 2026 newspaper pairs a general claim about family-sustaining wages with a profile of Mikala Sposito. WCC featured the same competitor in three stories and on the [Winter 2027 *Launch* cover](washtenaw/welding-medal-and-starting-pay/2026-12-08-extension.md). | A Taylor shop advertised manual MIG at $20–$23/hour. The reviewed publications leave the share of graduates getting a middle-class welding job unknown. |
 | [Washtenaw, mechatronics](washtenaw/quantum-signal-repeat-hire/README.md) | An old Quantum Signal AI hire appears again in the college's anniversary series and on its program page. | One man describes an instructor shortlist that led to his job. A later posting asks for two to five years of experience. |
 | [Macomb, skilled trades](macomb/trades-earnings-and-warren-welder/README.md) | An associate dean named welding among seven trades with earning potential from about $60,000 to well above $100,000. | A Warren heavy-plate shop advertised from $20/hour and expected about 55 hours a week. |
 
