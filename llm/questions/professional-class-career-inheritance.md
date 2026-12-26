@@ -92,6 +92,10 @@ The comparison with the general workforce is **not** a cohort- and age-matched p
 **Supported:** lawyer entry in that cohort was disproportionately associated with parental professional status and family legal ties.  
 **Not supported:** that 69% of fathers were lawyers, or that 69% of all current lawyers entered through nepotism.
 
+### Who gets a law firm interview?
+
+[Rivera and Tilcsik’s résumé experiment](../../education/horses-and-yachts.md#they-actually-used-polo) measures a different way class can affect entry. With grades and work history held fixed, law firms invited James Cabot to interview 13 times in 80 applications and James Clark once in 78. The researchers varied apparent class background without arranging a single parental introduction. The corresponding difference for women was statistically inconclusive. [The work behind the rankings](../../Erin%20Brockovich/law-firm-clients.md) follows named firms into court and into a bond sale.
+
 ### Elite higher education — evidence on *institutional* advantage
 
 Chetty, Deming and Friedman, *Diversifying Society's Leaders?* (2023 working paper; published *Quarterly Journal of Economics*, **February 2026**). In the reported Ivy-Plus admissions data, children of **top-1%-income** parents were about **twice as likely to attend** as children from middle-income families with comparable standardized-test scores. The authors attribute differences to admissions, application, and matriculation; they identify legacy admissions, nonacademic ratings, and athletic recruitment as contributors. They also estimate a **60% relative increase** in the chance of top-1% adult earnings for marginal students attending Ivy-Plus rather than an average highly selective public flagship, with smaller effects on average earnings.
