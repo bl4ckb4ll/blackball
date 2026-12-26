@@ -6,6 +6,8 @@ This folder is not restricted to texts that would now be shelved in an economics
 
 ## Model and decision accountability
 
+- [Getting the counterfactual wrong in Pony, Montana](elpel-illich-housing-counterfactual.md) tests Thomas J. Elpel's $150,000 interest claim against the house he passed up. Ivan Illich's house in Ocotepec raises a second question about the help a reader can count on.
+
 - [Optimal for whom, and what did the model omit?](optimal-for-whom-and-what-the-model-omits.md) — separates description, prediction, private optimization, social-welfare claims, and moral justification; treats NPV as conditional arithmetic rather than a universal endorsement of whoever receives the positive cash flow.
 
 ## Investment banking
