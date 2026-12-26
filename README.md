@@ -98,6 +98,8 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Economics
 
+- [What if Tom and Renee Elpel had bought the $20,000 house?](economics/elpel-illich-housing-counterfactual.md) compares the same couple's options in Pony, Montana, and asks whose work and friendships made Ivan Illich's advice on self-building practicable.
+
 - [The Epicurean Dealmaker](sources/epicurean-dealmaker/README.md) — a verified 498-entry blog inventory, attributed readings of investment-banking work and incentives, a documentary check, and paired questions for later model evaluation.
 - [Economics index](economics/README.md) — evidence and source records for Maddison, Keynes, Painter, Marx and Engels, Engels's working-class analysis, Adam Smith, and related economic history and political economy.
 - [Entrepreneurship](economics/entrepreneurship/README.md) — separates household livelihood enterprise, owner-operator business, family enterprise, franchise, growth firm, and venture-backed startup; applies a common capital, labor, household-return, downside, succession, and accountability analysis.
