@@ -20,6 +20,35 @@ I looked at what rich people buy their children and took it for instructions on 
 
 *Opening lines by the project author, December 26, 2026. College version by Blackball.*
 
+## They actually used polo
+
+James Clark finished his first year of law school in the top 1% of his class. He made law review and interned at the U.S. Attorney’s Office in Washington, D.C.
+
+So did James Cabot.
+
+In August 2014, Lauren Rivera and András Tilcsik sent one fictitious application for a summer associate position to each of 316 offices of 147 law firms in 14 U.S. cities. Within each city they randomly assigned the applicant’s first name (James or Julia) and a set of details signaling social class. They held the applicants’ academic records and work experience constant. All four profiles placed the student at a selective law school outside the top tier.
+
+The Cabot résumés listed sailing, polo and classical music. The Clark résumés listed relay racing, pickup soccer and country music. Both mentioned an athletic award. Only Clark’s specified that the award went to athletes on financial aid. Cabot mentored first-year students. Clark mentored first-generation students.
+
+| Applicant | Interview invitations / applications | Invitation rate |
+| --- | ---: | ---: |
+| James Cabot | 13 / 80 | 16.25% |
+| James Clark | 1 / 78 | 1.28% |
+| Julia Cabot | 3 / 79 | 3.80% |
+| Julia Clark | 5 / 79 | 6.33% |
+
+James Cabot’s interview rate was **12.7 times** James Clark’s, a gap of **14.97 percentage points**. That ratio comes straight from (13/80) ÷ (1/78). With only one invitation for James Clark, one more would have halved the ratio. The difference for women ran the other way and was statistically inconclusive.
+
+Neither man had a father who could put in a good word for him. Neither man existed. The firms did the sorting themselves, before either applicant could demonstrate any legal skill in an interview.
+
+The experiment changed five résumé details together. It can’t tell us what polo alone was worth, what a family referral would have done or who would have received an offer. The researchers declined every invitation.
+
+**Which course should James Clark have taken to become James Cabot?**
+
+Lauren A. Rivera and András Tilcsik, [*Class Advantage, Commitment Penalty*](https://doi.org/10.1177/0003122416668154), *American Sociological Review* 81 (2016), 1097–1131. In the copy hosted by Wharton, compare [the common qualifications, Figure 1](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=7), [the first names](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=8), [the class signals, Figure 2](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=9), [the mailing procedure](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=12) and [the interview counts, Table 2](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=13).
+
+[What work was Clark trying to get?](../Erin%20Brockovich/law-firm-clients.md) The offices reporting summer pay averaged $2,920 a week. Who pays firms on the Am Law 100 and Vault Law 100, and what do the clients want done?
+
 <details>
 <summary>What would make “borrow more and go back” good advice? A worked example</summary>
 
