@@ -6,11 +6,22 @@
 
 > I should borrow money to buy a yacht. Aristocrats have yachts.
 
-*The project author’s thought experiment, December 26, 2026.*
+---
 
-Suppose I wanted to be an aristocrat because I wanted to spend my afternoons riding. I now work Saturdays to pay the man who exercises my horses.
+Rich people go to college. If I go to college, I’ll get rich.
 
-I took my failure to become an aristocrat as evidence that I should buy a second horse. By the time I get to the yacht I have a whole method for deciding what to buy next. Just go back to the aristocrat’s house and see what else he’s got.
+Wait. Plenty of rich people have **advanced** degrees. The reason college didn’t work is that I didn’t go to enough of it.
+
+I should borrow more money and go back.
+
+**How come the first time I told you this story you laughed, and the second time it sounded like responsible career advice?**
+
+I looked at what rich people buy their children and took it for instructions on how to get rich.
+
+*Opening lines by the project author, December 26, 2026. College version by Blackball.*
+
+<details>
+<summary>What would make “borrow more and go back” good advice? A worked example</summary>
 
 ## I went back and looked at the staff directory
 
@@ -29,7 +40,9 @@ In A, earning the degree would get my application past a real obstacle. I still 
 
 In B, **I’m proposing to go into debt to buy something the employer bought for the people who got the job.** I still haven’t found out why they turned me down. For all I know, the eight people with master’s degrees would have been turned down too if they’d applied with my work history.
 
-## Whose afternoons?
+## Who gets the afternoon off?
+
+Suppose I wanted to be an aristocrat because I wanted to spend my afternoons riding. I now work Saturdays to pay the man who exercises my horses.
 
 Even if the degree gets me the job, suppose the person whose life I hoped to reproduce could afford to take a year off, study, then wait for an interesting offer. I borrowed to spend the year alongside her. At graduation she can still wait. How long can I?
 
@@ -40,3 +53,5 @@ For a particular program, ask for the hiring rule **when each person entered**, 
 [Blackball’s Cornell case notes](cornell-robotics-mechatronics/graduates-at-work.md) give an example of evidence worth hearing. One respondent reported that an employer paid them 10% more at entry for the master’s than it would have paid with the bachelor’s alone. That tells us something about how this graduate understood the employer’s pay scale. Whether the employer would have hired the respondent either way is a separate question.
 
 Related reading · [Professional-class career inheritance](../llm/questions/professional-class-career-inheritance.md) · [Who gets to decide what to do with an afternoon?](../history/patronage/ambition/README.md) · [Sunk-cost lock-in and lies](sunk-cost-lock-in-and-lies.md)
+
+</details>
