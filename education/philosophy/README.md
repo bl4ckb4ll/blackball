@@ -1,6 +1,6 @@
 # Philosophy course evidence
 
-[What would I read and write as a philosophy major?](2026-12-27/README.md) Explore eleven Florida courses, compare instructor questions and check dated reading evidence at 92 of 167 schools.
+[What would I read and write as a philosophy major?](2026-12-27/README.md) Compare assignments and readings at Florida and Hilo, then check dated reading evidence at 116 of 167 schools.
 
 ## Original collection · 19 December 2026
 

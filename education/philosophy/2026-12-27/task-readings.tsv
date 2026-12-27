@@ -1,0 +1,118 @@
+key	task_id	reading_id	basis	note
+fau3420	t-ecd79c7298f7002f2058	r-1c970cc53ed352efe583	number	Reading 1. Quiz 1 specifies 1–4.
+fau3420	t-ecd79c7298f7002f2058	r-b68942be320df1960b4d	number	Reading 2. Quiz 1 specifies 1–4.
+fau3420	t-ecd79c7298f7002f2058	r-eb56b2bea7ed5179b146	number	Reading 3. Quiz 1 specifies 1–4.
+fau3420	t-ecd79c7298f7002f2058	r-acc19645154548b3866c	number	Reading 4. Quiz 1 specifies 1–4.
+fau3420	t-0592fe7c4c38f6bb7279	r-f7d8ebad67068a9c798d	number	Reading 11. Quiz 3 specifies 10–14. The schedule identifies only 10, 11 and 12.
+fau3420	t-0592fe7c4c38f6bb7279	r-544cb4cacbe3d625a371	number	Reading 10. Quiz 3 specifies 10–14. The schedule identifies only 10, 11 and 12.
+fau3420	t-0592fe7c4c38f6bb7279	r-a891783e8d0f140e238f	number	Reading 12. Quiz 3 specifies 10–14. The schedule identifies only 10, 11 and 12.
+fau3420	t-5a0e2e31caf01264dce9	r-f7d8ebad67068a9c798d	number	Reading 11. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-5a0e2e31caf01264dce9	r-a891783e8d0f140e238f	number	Reading 12. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-5a0e2e31caf01264dce9	r-8b7fb870b88bca3f6212	number	Reading 15. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-5a0e2e31caf01264dce9	r-f54c57ab52757e124459	number	Reading 15. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-5a0e2e31caf01264dce9	r-b9c23b272a56789d9119	number	Reading 17. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-5a0e2e31caf01264dce9	r-dcd800f0ad754a6e03f3	number	Reading 18. Quiz 4 specifies 11–18. Two entries carry 15, and no entries carry 13, 14 or 16.
+fau3420	t-71c668b1a633216f91d4	r-dcd800f0ad754a6e03f3	number	Reading 18. Quiz 5 specifies 18–21. Zabel is 22 and belongs to quiz 6.
+fau3420	t-71c668b1a633216f91d4	r-db57c7e7131a64ea1f84	number	Reading 19. Quiz 5 specifies 18–21. Zabel is 22 and belongs to quiz 6.
+fau3420	t-71c668b1a633216f91d4	r-0a15b924a8c17365f0e1	number	Reading 20. Quiz 5 specifies 18–21. Zabel is 22 and belongs to quiz 6.
+fau3420	t-71c668b1a633216f91d4	r-19dd1df526457496d9d3	number	Reading 21. Quiz 5 specifies 18–21. Zabel is 22 and belongs to quiz 6.
+fau3420	t-0a5963cf8d61f1cda4cc	r-b16863dc98668894c5d3	number	Reading 22. Quiz 6 specifies 22–26.
+fau3420	t-0a5963cf8d61f1cda4cc	r-39d8462b137f9b485cdb	number	Reading 23. Quiz 6 specifies 22–26.
+fau3420	t-0a5963cf8d61f1cda4cc	r-0092fcfc3925fd076ada	number	Reading 24. Quiz 6 specifies 22–26.
+fau3420	t-0a5963cf8d61f1cda4cc	r-e2ebb443d914415d608b	number	Reading 25. Quiz 6 specifies 22–26.
+fau3420	t-0a5963cf8d61f1cda4cc	r-8536797a62c53ef9df8a	number	Reading 26. Quiz 6 specifies 22–26.
+fau3420	t-4f744e3b918d1b747d4f	r-2642c2ba4ed3cee46f40	number	Reading 27. Quiz 7 specifies 27–30.
+fau3420	t-4f744e3b918d1b747d4f	r-917c53dbb1aa52ce3b35	number	Reading 28. Quiz 7 specifies 27–30.
+fau3420	t-4f744e3b918d1b747d4f	r-1320f91ce5048fae78ee	number	Reading 29. Quiz 7 specifies 27–30.
+fau3420	t-4f744e3b918d1b747d4f	r-8e0f8a377ee84107a548	number	Reading 30. Quiz 7 specifies 27–30.
+fau3420	t-4dc28f25a21b205d59eb	r-8e0f8a377ee84107a548	number	Reading 30. Quiz 8 specifies 30–34. Reading 30 recurs.
+fau3420	t-4dc28f25a21b205d59eb	r-d52cca6045c740c2f408	number	Reading 31. Quiz 8 specifies 30–34. Reading 30 recurs.
+fau3420	t-4dc28f25a21b205d59eb	r-a038a23033cc3ddf505c	number	Reading 32. Quiz 8 specifies 30–34. Reading 30 recurs.
+fau3420	t-4dc28f25a21b205d59eb	r-ecd4258d1a987077ec5c	number	Reading 33. Quiz 8 specifies 30–34. Reading 30 recurs.
+fau3420	t-4dc28f25a21b205d59eb	r-0ed21aa9b9d0604a58e1	number	Reading 34. Quiz 8 specifies 30–34. Reading 30 recurs.
+fau3420	t-7d85406ca3c35e4a51c7	r-84b7f511de4884060247	number	Reading 35. Quiz 9 specifies 35–39.
+fau3420	t-7d85406ca3c35e4a51c7	r-974442cd2e4eff969a31	number	Reading 36. Quiz 9 specifies 35–39.
+fau3420	t-7d85406ca3c35e4a51c7	r-4945129d8710e54b51a3	number	Reading 37. Quiz 9 specifies 35–39.
+fau3420	t-7d85406ca3c35e4a51c7	r-967e9aa45be41f0eeb68	number	Reading 38. Quiz 9 specifies 35–39.
+fau3420	t-7d85406ca3c35e4a51c7	r-be7155b117d338edfabe	number	Reading 39. Quiz 9 specifies 35–39.
+fau3420	t-088495116546b2278713	r-fdd28c59c9c899174cc6	number	Reading 40. Quiz 10 specifies 40–43.
+fau3420	t-088495116546b2278713	r-f08c6f1860cd968ccaa7	number	Reading 41. Quiz 10 specifies 40–43.
+fau3420	t-088495116546b2278713	r-2fa80991080b6d911b8b	number	Reading 42. Quiz 10 specifies 40–43.
+fau3420	t-088495116546b2278713	r-e49656c8042bfc8fc6ea	number	Reading 43. Quiz 10 specifies 40–43.
+fau3320	t-46fab8555ef9405da1a4	r-f52ade656830f72c662c	number	Quiz 7 names readings 31–33. The numbering skips 18 earlier in the semester.
+fau3320	t-46fab8555ef9405da1a4	r-ab00f3d6a2d8202352f2	number	Quiz 7 names readings 31–33. The numbering skips 18 earlier in the semester.
+fau3320	t-46fab8555ef9405da1a4	r-aac8072eddcb931af35f	number	Quiz 7 names readings 31–33. The numbering skips 18 earlier in the semester.
+fau3320	t-58f4a4531fc81bf54e4c	r-d918d1130a9ebeb9ac29	work	Quiz 8 includes these two readings on qualia.
+fau3320	t-58f4a4531fc81bf54e4c	r-5e0800691a6a64b9bdbd	work	Quiz 8 includes these two readings on qualia.
+kent24	t-bd7b10a71e13c677c752	r-4f54b1eca2b5e92a3dd6	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-41494b62aef09470dac6	r-2995a437698b73e8295e	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-bd04dccd9bf6f94968dc	r-8985c9c8243f9ed4113d	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-0243687a326e61759e15	r-09017ccf3dfe1b24960a	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-72a9cb45c86b5b2ede42	r-4d8b07e5913ad66c5346	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-7f5ca3cc026af4e0e0a7	r-001a91398fbdce6f2dc9	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-d21736819ceff3ec24a1	r-0108ea9e39be6f67a8ce	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-d21736819ceff3ec24a1	r-f14bff783df1917c4f70	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-472bdc094389e55ed9d7	r-6c018ac84dfb0fc281b9	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-6c1cdb092497745ed04f	r-f2a67cd701df5c3c0c0f	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-52d3d9d9301814ce0736	r-18a97fd297cb9d6029d4	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-8f65c4a0211398e5afed	r-8355bf19b788854da564	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+kent24	t-4198481fb747662863da	r-b21114f323b78fabbabc	section	The assigned exercises and the reading share a numbered textbook section. The section may span two meetings.
+hope450	t-8c327bc79aad15178fd8	r-ae6e68dc68b7a0f447df	section	The dialogue instructions call for the method in chapter 9. The October 10 entry also covers chapter 10.
+ne-mi215	t-9fcc0a48c44a701e7852	r-6dcb1bef2d39e8081933	work	The technology comparison pairs Chiang’s story with Vold’s article on phones. A video also accompanies the assignment.
+ne-mi215	t-9fcc0a48c44a701e7852	r-0744acde835deae41fab	work	The technology comparison pairs Chiang’s story with Vold’s article on phones. A video also accompanies the assignment.
+ne-mi220	t-73f96ab30eefb961c497	r-96e0629b76f067a28224	work	Chiang’s story is required in the reflection instructions themselves.
+ne-mi220	t-73f96ab30eefb961c497	r-6bb238632922b29c6702	work	The schedule and the reflection give different titles for the Lewis piece on time travel. See the course note.
+sd344	t-ce4d4425c043a5e8104a	r-f57385bb40c5555b8689	work	First two-page reflection, based on Pogge.
+sd344	t-e974c01caaa0337d6810	r-d6c7fa1c5db545a55c64	work	Second two-page reflection, based on Sen.
+sd344	t-5869532f5db548bcddbd	r-8b4c52e2711a3f9826bc	work	Third two-page reflection, based on Young.
+uttyler3301	t-678d2955fcf2b0462c39	r-4c84514cddb7103d73cb	work	The short essay asks about eros in the Symposium and requires secondary sources as well.
+hilo211	t-383d9102d9cf3ab1bb6b	r-50f5e15ca6892963ca68	work	The oracle story in the Apology is an essay option.
+hilo211	t-fd6ed084915c3dc487ec	r-5be8eb1dcf9698edc94b	work	The option asks about the ending of the Phaedo. The schedule covers the dialogue twice.
+hilo211	t-fd6ed084915c3dc487ec	r-57fb1e3c87781f80b49c	work	The option asks about the ending of the Phaedo. The schedule covers the dialogue twice.
+hilo211	t-d907ec44f27561463e9a	r-8e70fbcb590236435c08	work	An essay option asks about the ascent in the Symposium.
+hilo211	t-88d7f4c0adb16b7b4ade	r-e5e04be892747301316b	section	The cave is in Republic VII. This entry spans books V–VII.
+hilo211	t-a27aca67554eead0ed60	r-8e70fbcb590236435c08	work	One term paper option calls for comparison of the two dialogues. The schedule splits Phaedrus over three dates.
+hilo211	t-a27aca67554eead0ed60	r-15676210e57755d6d630	work	One term paper option calls for comparison of the two dialogues. The schedule splits Phaedrus over three dates.
+hilo211	t-a27aca67554eead0ed60	r-5e1327485f6930da8114	work	One term paper option calls for comparison of the two dialogues. The schedule splits Phaedrus over three dates.
+hilo211	t-a27aca67554eead0ed60	r-935a10986e8f308ca52f	work	One term paper option calls for comparison of the two dialogues. The schedule splits Phaedrus over three dates.
+hilo340	t-d9cf5ac01343e58f578b	r-de9f1f0b013465497b81	work	The story forms part of the first term paper option.
+hilo360	t-f907ff6881d17bd89cbd	r-1e5b02971ffd1b824c4a	work	An option turns on the account of despair in this work.
+hilo360	t-2875591a9bdbf9dfa035	r-88b7127e57513d5204f8	work	The essay option specifies Notes from Underground.
+hilo360	t-74f13ce9ee7a2e4606ba	r-6fedc305224084fa8b32	work	Essay 1, fifth option, on the temptations.
+hilo360	t-68b2e68453e81248af73	r-6fedc305224084fa8b32	work	The final sheet offers this topic as an example.
+hilo300	t-0e060d1f50cd25984bd4	r-3987c220d356800c9d8b	work	The first sample topic compares the yoga texts and asks about the Sāṃkhya account behind Patañjali.
+hilo300	t-0e060d1f50cd25984bd4	r-40f42019d398e4cc50f2	work	The first sample topic compares the yoga texts and asks about the Sāṃkhya account behind Patañjali.
+hilo300	t-0e060d1f50cd25984bd4	r-3fff46d6e5aef1a312bd	work	The first sample topic compares the yoga texts and asks about the Sāṃkhya account behind Patañjali.
+hilo300	t-94303348f4c1b6055895	r-e1f99996c1238b8a2d8b	section	The second sample topic singles out Nāgārjuna’s chapters 24 and 25.
+hilo320	t-00fa2c930b62e6f2cd2d	r-fe9d531e5ce86fada629	work	The first short reflection offers a question on Plato’s Republic.
+hilo320	t-1f4fe33055211752b6e9	r-840372e8eee23e7acbe0	work	The third option on sheet 2 asks about Rousseau’s opening claim.
+hilo320	t-82f6054e7f07d0ab9928	r-a3b5ed196830c56f6d75	work	An option on sheet 3 asks how Mill grounds his liberty principle.
+hilo320	t-4e7e8b192738228df1a9	r-d1691bbde69463a48427	work	The economic justice option names the Smith and Marx texts. It also asks about Locke.
+hilo320	t-4e7e8b192738228df1a9	r-6d28a1673afebf42cf13	work	The economic justice option names the Smith and Marx texts. It also asks about Locke.
+hilo320	t-b0a7939b7bd50411eaaa	r-ae864b33cc60675f7e22	work	The civil disobedience topic takes up both Thoreau and King.
+hilo320	t-b0a7939b7bd50411eaaa	r-2922977c35099cd42ad6	work	The civil disobedience topic takes up both Thoreau and King.
+hilo320	t-e8f43faa98955668a443	r-d17247afd566c54fd598	work	The final offers a topic on racism and feminism that addresses Beauvoir’s book.
+hilo430	t-b5a39fbd315ba01ca608	r-4d53c99602bb68bf4d66	work	The midterm names the Pali Canon and the two Daoist works among its sources.
+hilo430	t-b5a39fbd315ba01ca608	r-bd99c6473691ddb1c701	work	The midterm names the Pali Canon and the two Daoist works among its sources.
+hilo430	t-b5a39fbd315ba01ca608	r-b1f025572cc5ea438ddf	work	The midterm names the Pali Canon and the two Daoist works among its sources.
+hilo430	t-788f2bb7fbe5c1dba24e	r-2b8b974241d77bbdc145	option	These meetings cover the Dōgen option. Students may instead take up a contemporary text from Part IV.
+hilo430	t-788f2bb7fbe5c1dba24e	r-c3c3a048b7d9dd0bed54	option	These meetings cover the Dōgen option. Students may instead take up a contemporary text from Part IV.
+hilo430	t-788f2bb7fbe5c1dba24e	r-81af646a09cefe2be4da	option	These meetings cover the Dōgen option. Students may instead take up a contemporary text from Part IV.
+hilo430	t-788f2bb7fbe5c1dba24e	r-8f097bf3af68b8b74574	option	These meetings cover the Dōgen option. Students may instead take up a contemporary text from Part IV.
+hilo480	t-d15ee1e185535a097ba7	r-0f6517e1957db2732cd6	work	The first suggestion concerns The Birth of Tragedy across its opening, discussion of Socrates and ending.
+hilo480	t-d15ee1e185535a097ba7	r-45d8886d023b391c2f0b	work	The first suggestion concerns The Birth of Tragedy across its opening, discussion of Socrates and ending.
+hilo480	t-d15ee1e185535a097ba7	r-ef79108ab5452aab1161	work	The first suggestion concerns The Birth of Tragedy across its opening, discussion of Socrates and ending.
+hilo480	t-ba3878efdf7772798db4	r-7984df0ad07ec0f024ce	work	The second suggestion pairs Nietzsche on truth and language with Derrida.
+hilo480	t-ba3878efdf7772798db4	r-ee384dc3c119ce331218	work	The second suggestion pairs Nietzsche on truth and language with Derrida.
+hilo480	t-01c6c0dc3082fd009d2b	r-a29d81362be998e5b512	work	Suggested final topic on Zarathustra. The schedule lists selections without identifying their precise extent.
+hilo480	t-01c6c0dc3082fd009d2b	r-e5223d09d848365e1b99	work	Suggested final topic on Zarathustra. The schedule lists selections without identifying their precise extent.
+hilo480	t-01c6c0dc3082fd009d2b	r-669e984fa988148cca00	work	Suggested final topic on Zarathustra. The schedule lists selections without identifying their precise extent.
+hilo480	t-01c6c0dc3082fd009d2b	r-e3b51be1fcaf76572ff0	work	Suggested final topic on Zarathustra. The schedule lists selections without identifying their precise extent.
+hilo480	t-e86f5b46d2033c06be8d	r-d2b6742b5bd4f28ebcf5	work	Suggested final topic on Beyond Good and Evil §259. The schedule lists selections without identifying their precise extent.
+hilo480	t-e86f5b46d2033c06be8d	r-92e91b5330ea6ef679df	work	Suggested final topic on Beyond Good and Evil §259. The schedule lists selections without identifying their precise extent.
+hilo480	t-3428c666fee89efd1222	r-2d41f03ac7c8fbb4c0eb	work	Suggested final topic on Twilight of the Idols. The schedule lists selections without identifying their precise extent.
+hilo480	t-3428c666fee89efd1222	r-ec7f9fdbaddd91dc0bf5	work	Suggested final topic on Twilight of the Idols. The schedule lists selections without identifying their precise extent.
+hilo480	t-49db0a7077cdec99fa43	r-e25a878d014781f6b53f	work	Suggested final topic on the Genealogy. The schedule lists selections without identifying their precise extent.
+hilo480	t-49db0a7077cdec99fa43	r-f6aa8b6f27905056b65d	work	Suggested final topic on the Genealogy. The schedule lists selections without identifying their precise extent.
+hilo480	t-b401192d80b021e94371	r-d704aaf2b2a2b621a85a	work	Suggested final topic on The Antichrist §18. The schedule lists selections without identifying their precise extent.
+hilo480	t-b401192d80b021e94371	r-a67a283c7626672b4801	work	Suggested final topic on The Antichrist §18. The schedule lists selections without identifying their precise extent.

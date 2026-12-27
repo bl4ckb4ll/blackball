@@ -1,10 +1,10 @@
 # Philosophy assignments by college
 
-[Coverage and comparisons](README.md) · [All readings](readings.tsv) · [Florida by course](florida.md) · [Download the task table](tasks.tsv)
+[Coverage and comparisons](README.md) · [Questions paired with readings](assignments.md) · [Hilo by requirement](hilo.md) · [All readings](readings.tsv) · [Florida by course](florida.md) · [Download the task table](tasks.tsv)
 
 Each course starts with the source of the reading list. The links below it lead to the particular assignment, rubric or syllabus. These are paraphrases. Some are alternative topics on one paper. No recorded task means that the writing or problem instructions remain uncollected here.
 
-[Auburn University](#auburn-university) · [CUNY Bernard M Baruch College](#cuny-bernard-m-baruch-college) · [Emory University](#emory-university) · [Florida State University](#florida-state-university) · [George Mason University](#george-mason-university) · [Kent State University at Kent](#kent-state-university-at-kent) · [Lewis & Clark College](#lewis--clark-college) · [Loyola University Chicago](#loyola-university-chicago) · [Oberlin College](#oberlin-college) · [Reed College](#reed-college) · [Rutgers University-Camden](#rutgers-university-camden) · [Southern Illinois University Edwardsville](#southern-illinois-university-edwardsville) · [Texas A&M University-College Station](#texas-am-university-college-station) · [University of Arizona](#university-of-arizona) · [University of California-Santa Barbara](#university-of-california-santa-barbara) · [University of Florida](#university-of-florida) · [University of Hawaii at Hilo](#university-of-hawaii-at-hilo) · [University of Illinois Chicago](#university-of-illinois-chicago) · [University of Nebraska-Lincoln](#university-of-nebraska-lincoln) · [University of North Florida](#university-of-north-florida) · [University of Northern Iowa](#university-of-northern-iowa) · [University of South Florida](#university-of-south-florida) · [University of Toledo](#university-of-toledo) · [University of Wisconsin-Milwaukee](#university-of-wisconsin-milwaukee)
+[Auburn University](#auburn-university) · [CUNY Bernard M Baruch College](#cuny-bernard-m-baruch-college) · [CUNY Hunter College](#cuny-hunter-college) · [Emory University](#emory-university) · [Florida Atlantic University](#florida-atlantic-university) · [Florida State University](#florida-state-university) · [George Mason University](#george-mason-university) · [Harvard University](#harvard-university) · [Hope College](#hope-college) · [Kennesaw State University](#kennesaw-state-university) · [Kent State University at Kent](#kent-state-university-at-kent) · [Kenyon College](#kenyon-college) · [Lewis & Clark College](#lewis--clark-college) · [Loyola University Chicago](#loyola-university-chicago) · [Middlebury College](#middlebury-college) · [Oberlin College](#oberlin-college) · [Reed College](#reed-college) · [Rice University](#rice-university) · [Rutgers University-Camden](#rutgers-university-camden) · [Rutgers University-Newark](#rutgers-university-newark) · [San Diego State University](#san-diego-state-university) · [Southern Illinois University Edwardsville](#southern-illinois-university-edwardsville) · [Southern Methodist University](#southern-methodist-university) · [Sul Ross State University](#sul-ross-state-university) · [Texas A & M International University](#texas-a--m-international-university) · [Texas A&M University-College Station](#texas-am-university-college-station) · [The University of Tennessee-Chattanooga](#the-university-of-tennessee-chattanooga) · [The University of Texas at Tyler](#the-university-of-texas-at-tyler) · [Trinity College](#trinity-college) · [University of Arizona](#university-of-arizona) · [University of California-Santa Barbara](#university-of-california-santa-barbara) · [University of Connecticut](#university-of-connecticut) · [University of Florida](#university-of-florida) · [University of Hawaii at Hilo](#university-of-hawaii-at-hilo) · [University of Illinois Chicago](#university-of-illinois-chicago) · [University of Iowa](#university-of-iowa) · [University of Missouri-Columbia](#university-of-missouri-columbia) · [University of Nebraska-Lincoln](#university-of-nebraska-lincoln) · [University of North Carolina at Greensboro](#university-of-north-carolina-at-greensboro) · [University of North Florida](#university-of-north-florida) · [University of Northern Iowa](#university-of-northern-iowa) · [University of Oklahoma-Norman Campus](#university-of-oklahoma-norman-campus) · [University of Puerto Rico-Mayaguez](#university-of-puerto-rico-mayaguez) · [University of South Florida](#university-of-south-florida) · [University of Toledo](#university-of-toledo) · [University of Wisconsin-Milwaukee](#university-of-wisconsin-milwaukee) · [Western Michigan University](#western-michigan-university) · [Wright State University-Main Campus](#wright-state-university-main-campus)
 
 ## Auburn University
 
@@ -27,6 +27,17 @@ Version 1.1. Required portions are grouped by teaching week. The recommended Ste
 
 - [p. 7, Philosophy Paper Grading Rubric and p. 2, Course Requirements](https://blogs.baruch.cuny.edu/19thcenturyphilosophy2024s/files/2024/03/2024S_PHI_3145_Syllabus_1.1.pdf) · Define the problem and sort the relevant evidence (35 points). Defend a thesis against competing arguments (35). Make the structure and prose easy to follow (30). The paper counts for 25% of the course.
 
+## CUNY Hunter College
+
+### PHIL 38080 · Wittgenstein · Fall 2025
+
+[Daniel Harris](https://danielwharris.com/teaching/38080/Syllabus.pdf) · PDF p. 1, Hunter heading, p. 3, schedule · 25 reading records
+
+The instructor warns that the schedule will change and the course site controls. The records follow the dated PDF.
+
+- [Critical-Feedback Assignments, PDF pp. 1–2](https://danielwharris.com/teaching/38080/Syllabus.pdf) · By the night before class, post a paragraph engaging the reading. One option is to explain a difficulty in detail, another is to argue for an interpretation or raise an objection.
+- [Papers, PDF p. 2](https://danielwharris.com/teaching/38080/Syllabus.pdf) · Write two papers, one at midterm and one at the end, that critically examine course material alongside other scholarship on your chosen topic.
+
 ## Emory University
 
 ### PHIL 115 · Introduction to Ethics · Fall 2019
@@ -39,6 +50,33 @@ Instructor-hosted syllabus. Dates follow the printed schedule even where Novembe
 - [p. 2, Peer-Feedback](https://catherinefullarton.com/wp-content/uploads/2019/12/cfullarton-phil-115-introduction-to-ethics-syllabus-fall-2019.pdf) · By Friday morning, question a classmate’s submission and suggest ways to develop it. The instructor grades the care and support evident in your feedback.
 - [p. 2, Mid-Semester Paper](https://catherinefullarton.com/wp-content/uploads/2019/12/cfullarton-phil-115-introduction-to-ethics-syllabus-fall-2019.pdf) · Write a three- to four-page midterm paper that engages closely with at least one assigned work.
 - [p. 2, Final Assignment](https://catherinefullarton.com/wp-content/uploads/2019/12/cfullarton-phil-115-introduction-to-ethics-syllabus-fall-2019.pdf) · Choose between revising your midterm, writing a new paper drawing on the second half of the course or taking a comprehensive oral exam. All three require sustained attention to at least one course text.
+
+## Florida Atlantic University
+
+### PHH 3420 · Early Modern Philosophy · Fall 2017
+
+[Marina P. Banchetti](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Course heading, Textbooks Required and Course Outline, August 23–December 8, 2017 · 42 reading records · [Philosophy BA (prescribed)](https://www.fau.edu/uupc/documents/materials/2024/february-26-2024/philosophy-ba-change.pdf#page=8)
+
+Dates follow the syllabus in the 2019 archive. Four meetings in September and quiz 2 were canceled due to a hurricane. The outline prints Friday for Wednesday, December 6. The outline skips reading numbers and labels both Jones and Spinoza as 15. The gaps in quizzes 3 and 4 remain unresolved. The 2024 curriculum change lists PHH 3420 in both versions. The roster records the same core requirement for 2024–25. The readings are from 2017.
+
+- [Course Outline, August 30, quiz 1](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 1. Use readings 1–4 on early modern philosophy and perception, including Ihde and the camera obscura, with lecture notes.
+- [Course Outline, September 27, quiz 3](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 3. Review readings 10–14, both Descartes videos and lecture notes. The outline identifies only readings 10, 11 and 12 of that range.
+- [Course Outline, October 4, quiz 4](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 4. Review readings 11–18, the second Descartes video and lecture notes. The outline leaves 13, 14 and 16 unresolved and uses 15 twice.
+- [Course Outline, September 29–October 11, quiz 5](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Prepare for quiz 5 on October 11 using the lecture notes and readings 18–21, which include Parts II–IV of Spinoza’s Ethics and Melamed’s account of the highest good.
+- [Course Outline, October 18, quiz 6](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 6. Review readings 22–26, both videos numbered 3 and 4, and lecture notes. The reading range begins with Zabel on Spinoza and ends with Leibniz’s Monadology.
+- [Course Outline, November 1, quiz 7](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 7. Review readings 27–30 and lecture notes. The range crosses from Leibniz to Jones on Locke.
+- [Course Outline, November 8, quiz 8](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 8. Review readings 30–34 on Locke with lecture notes. The last selection from Locke, reading 35, is reserved for quiz 9.
+- [Course Outline, November 3–22, quiz 9](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · For quiz 9 on November 22, review the lecture notes and readings 35–39, from the final Locke selection through the first assigned pages of Berkeley’s Dialogues.
+- [Course Outline, December 1, quiz 10](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phh-3420-syll.pdf) · Quiz 10. Review readings 40–43 and lecture notes. Start with Berkeley’s Dialogues, pp. 250–305, and continue through the second selection from Jones on Hume.
+
+### PHI 3320 · Philosophy of Mind · Spring 2016
+
+[Marina P. Banchetti](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phi-3320-syll.pdf) · Course heading, Textbooks and dated outline, January 13–May 4, 2016 · 53 reading records · [Philosophy BA, prior curriculum (choose-one)](https://www.fau.edu/uupc/documents/materials/2024/february-26-2024/philosophy-ba-change.pdf#page=3)
+
+The archive path is from 2019. The outline dates the course to 2016 and jumps from reading 17 to 19. Only numbered assignments are included. The earlier rule names PHI 3320. The proposed replacement elective list prints PHH 3320. This match uses only the earlier wording. Its applicability in Spring 2016 remains open.
+
+- [Course outline, March 16–18, quiz 7](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phi-3320-syll.pdf) · Use the lecture notes and readings 31–33 to prepare for the March 18 quiz on Churchland, Block and Nagel.
+- [Course outline, March 18–25, quiz 8](https://www.fau.edu/uupc/documents/materials/2019/april-29-2019/phi-3320-syll.pdf) · For the March 25 quiz, review Dennett on qualia, Jackson on epiphenomenal qualia and the lecture notes.
 
 ## Florida State University
 
@@ -64,6 +102,43 @@ Only independently required readings. Alternative items on September 2 and 11 ar
 
 - [List of readings, September 2, item 2](https://mason.gmu.edu/~rcherubi/phil301.html) · For September 2, study at least one account of how to make felt. Choose Gleason’s Fine Woolies or the Outback Fibers instructions.
 - [List of readings, September 11, items 2–3](https://mason.gmu.edu/~rcherubi/phil301.html) · For September 11, read either Singh on Herakleitos and natural law or Granger on Heraclitus and polymathy. Each article is optional if you read the other.
+
+## Harvard University
+
+### PHIL 169 · Nozick’s Philosophical Explanations · Spring 2024
+
+[Selim Berker](https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf) · PDF p. 1, proseminar enrollment and text, p. 4, meeting schedule · 12 reading records · [Philosophy concentration (distribution)](https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf)
+
+Undergraduate proseminar open to graduate students. Only graduate distribution credit depends on the paper topic. Concentrators may use the course for either contemporary metaphysics and epistemology or moral and political philosophy and aesthetics. The paper topic does not restrict the undergraduate choice.
+
+- [Response paragraphs, PDF p. 2](https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf) · Before each seminar, write 250–300 words on the reading. Options include interpreting a passage, objecting to an argument or defending it. Skip the first meeting and one other meeting of your choice.
+- [Term paper, PDF p. 2](https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf) · Select part of Nozick’s book for a 12–18 page term paper due May 7.
+
+## Hope College
+
+### PHIL 450-01 · Open-mindedness · Fall 2025
+
+[Julia Smith](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · PHIL 450 01, Required Resources and Materials, schedule Parts I–III · 31 reading records · [Philosophy major (prescribed)](https://hope.edu/academics/philosophy/off-campus-study.html)
+
+Tentative schedule. The Word file retains revisions. Entries follow the unstruck readings and omit optional items. The schedule moves the dialogue deadline to November 5 while the instructions still mention October 27. The printed chapter 4 ranges overlap at p. 100. The department requires the senior fall capstone. The seminar topic changes.
+
+- [Course Description, section overview, and Part III](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Can keeping an open mind ever become an intellectual failing?
+- [Précis Papers and October 10](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Choose three papers from the syllabus. For each, submit a short summary before the class that covers it. Finish all three by October 10.
+- [Open-minded Dialogue Assignment, October 15 and November 5](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Use McRaney’s chapter 9 method for a half-hour conversation about a disputed issue with someone outside the class. Describe the exchange and assess it in two pages.
+- [October 22, Project Proposal Brainstorming Exercise](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Propose at least three research questions on one page. Write a short paragraph on the answer you expect for each.
+- [Final Research Paper Project, Annotated Bibliography](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Identify at least five relevant papers outside the syllabus. In two or three pages, explain what each could contribute to your project.
+- [Final Research Paper Project, draft and final paper](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Develop a philosophical question of your choice into a draft of at least 2,800 words. Revise it into a 3,000–4,000-word paper.
+- [Final Research Paper Project, Research Paper Presentation](https://docs.google.com/document/d/1KeIXl1Pg-yREyxSLwGdnVmMcRA-x-xC9/edit?ouid=104700066783135310718&rtpof=true&sd=true&usp=drive_link) · Present your research in three to five minutes and give the class a one-page handout.
+
+## Kennesaw State University
+
+### PHIL 2200 · Ways of Knowing · Fall 2019
+
+[Gabriel Soldatenko](https://radow.kennesaw.edu/historyphilosophy/docs/syllabi/fall_2019_syllabi/soldatenko_phil_2200_tr_11am.pdf) · Tuesdays and Thursdays, 11:00, Evaluation, Critical Thinking Summaries and Schedule of Readings, pp. 3–6 · 21 reading records
+
+Continuation days without a new selection are omitted.
+
+- [Evaluation and Critical Thinking Summaries](https://radow.kennesaw.edu/historyphilosophy/docs/syllabi/fall_2019_syllabi/soldatenko_phil_2200_tr_11am.pdf) · How well does a film represent a philosophical issue from the course? Cite a philosopher, explain the issue with examples and defend your verdict. Write three such analyses of 2–3 pages each.
 
 ## Kent State University at Kent
 
@@ -97,6 +172,18 @@ Exercises are graded in class. The schedule gives exercise identifiers, without 
 [Deborah Smith](https://philosophy.kent.edu/iframe/pdf/2024-2025/FALL24/Smith41038.pdf) · PDF p. 1, PHIL/CS/MATH 4/51038 and p. 3, graduate requirements · 18 reading records · [Philosophy BA (choose-one)](https://catalog.kent.edu/colleges/as/phil/philosophy-ba/philosophy-ba.pdf#page=1)
 
 Undergraduate schedule only. Readings marked 51038 are excluded. The schedule is tentative. The three-credit logic choice is PHIL 21002 or PHIL 41038. This catalog postdates the syllabus. No task entered for this document.
+
+## Kenyon College
+
+### PHIL 100-03 · Introduction to Philosophy · Fall 2001
+
+[Victoria I. Burke](https://studylib.net/doc/8047714/introduction-to-philosophy) · StudyLib transcription of Kenyon syllabus, heading, Course Texts and weeks 1–16 · 38 reading records · [Philosophy major (elective)](https://www.kenyon.edu/offices-and-services/registrar/kenyon-college-course-catalog/requirements-for-departments-and-programs/philosophy/)
+
+Third-party transcription. The conflicting October 29 entry pairs Mill with Grounding and is omitted. Young’s October 17 title and Merleau-Ponty’s abbreviated title follow the copy. The questions come from the introduction, while the essay topics were distributed separately. The catalog names Introduction to Philosophy as an elective. Students normally start with it, but the major does not require it. This rule is separate from the 2001 section.
+
+- [Introduction, Unit I overview, pp. 1–2](https://studylib.net/doc/8047714/introduction-to-philosophy) · Could a soul survive the death of a body? What would explain the apparent influence each has on the other?
+- [Introduction, Unit II overview, p. 2](https://studylib.net/doc/8047714/introduction-to-philosophy) · Does giving up absolute values also mean giving up moral commitment? What changes if ethics begins with difference instead of similarity?
+- [Course Requirements and Deadlines, weeks 9 and 16](https://studylib.net/doc/8047714/introduction-to-philosophy) · Write one five- to seven-page essay for each unit. The first covers embodiment and is due October 26. The second covers value and is due December 10.
 
 ## Lewis & Clark College
 
@@ -155,6 +242,49 @@ Readings supplied through Perusall. The schedule specifies selections. Editions 
 - [PDF p. 2, Perusall Annotations](https://ialves.sites.luc.edu/docs/PHIL%20182%20Syllabus.pdf) · Make at least three substantive annotations on each reading. Tie each to a passage, raising a discussion question, explaining a point or replying to a classmate. Fewer than three earn no credit.
 - [PDF p. 2, Expert of the Day](https://ialves.sites.luc.edu/docs/PHIL%20182%20Syllabus.pdf) · Recap the last class, present the current reading for 3–5 minutes and lead discussion. Students may do this once on each side of spring break.
 
+## Middlebury College
+
+### PHIL 0180 · Introduction to Modern Logic · Fall 2023
+
+[Tim Juvshik](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0180-logic-syllabus-fall-2023.pdf) · PDF p. 1, heading, p. 2, Reading Materials, pp. 5–6, Provisional Course Schedule · 14 reading records · [Philosophy major (prescribed)](https://www.middlebury.edu/college/academics/philosophy/requirements)
+
+The syllabus anticipates changes in pace. The dates below follow the provisional reading deadlines. Take PHIL 0180 by the end of sophomore year.
+
+- [Homework Exercises/Problem Sets, PDF p. 2, collaboration policy, p. 3](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0180-logic-syllabus-fall-2023.pdf) · Complete eight sets drawn from the odd-numbered textbook problems. Submit your own answers even when working with classmates.
+
+### PHIL 0215 · Philosophy of Technology · Fall 2023
+
+[Tim Juvshik](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · PDF p. 1, course and instructor, pp. 5–8, Provisional Course Schedule · 27 reading records
+
+Week 7 assigns readings for written work despite canceled classes. The November 16 background item could be watched or read and is excluded.
+
+- [Emerging Technology Paper, PDF p. 3](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · Apply course theories to an emerging technology in 3–4 pages. Explain the ethical difficulties and recommend how designers, researchers, users and policymakers should address them.
+- [Comparative Technology Assignment, PDF p. 3 and Week 7, p. 7](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · Compare the two technologies in Chiang’s story. Weigh their effects on relationships and society, then connect your judgment to Vold’s argument about phones in 2–3 pages.
+- [Tech Abstention Assignment, PDF p. 3](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · Go without one technology for a week. Keep a 2–3 page journal about how the absence changes your routine.
+- [Technology and Education Assignment, PDF p. 3](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · Pick a technology used in your education and devise a way to use it that preserves the intellectual work of learning.
+- [3-2-1 Reading Notes, PDF p. 4](https://timjuvshik.com/wp-content/uploads/2023/09/phil-0215-philosophy-of-technology-syllabus-f23.pdf) · For each reading, bring three central claims, two connections to the world beyond the reading and one question to class.
+
+### PHIL 0220 · Knowledge and Reality · Spring 2024
+
+[Tim Juvshik](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0220-knowledge-and-reality-syllabus-spring-2024.pdf) · PDF p. 1, course and instructor, pp. 4–7, Provisional Course Schedule · 30 reading records
+
+The time travel assignment calls the Lewis paper The Possibility of Time Travel. The entry uses the schedule’s title. Chiang’s story is assigned for the reflection without a meeting date.
+
+- [Short Papers, PDF p. 2](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0220-knowledge-and-reality-syllabus-spring-2024.pdf) · Write two short papers. Depending on the prompt, defend a position or reconstruct an argument, raise an objection, and show how the author might reply. Use course texts and discussion.
+- [Short Reflections, PDF p. 2 and Week 5, p. 5](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0220-knowledge-and-reality-syllabus-spring-2024.pdf) · Connect Lewis’s treatment of time travel to Ted Chiang’s The Merchant and the Alchemist’s Gate and the Futurama episode Roswell That Ends Well.
+- [Short Reflections, PDF p. 2 and Week 12, p. 6](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0220-knowledge-and-reality-syllabus-spring-2024.pdf) · Use The Joy of Sect from The Simpsons to reflect on the course discussions of echo chambers, conspiracy theories and cults.
+
+### PHIL 0256 · Environmental Ethics · Spring 2024
+
+[Tim Juvshik](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0256-environmental-ethics-syllabus-spring-2024.pdf) · PDF p. 1, course and instructor, pp. 4–7, Provisional Course Schedule · 26 reading records
+
+The provisional schedule uses the spellings Sinott-Armstrong and Mitiga. Week 8 is a film screening with no reading.
+
+- [Sustainability Journal, PDF p. 2](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0256-environmental-ethics-syllabus-spring-2024.pdf) · Starting in week 3, keep ten weekly entries recording changes to your routine for sustainability and reflecting on an encounter with the nonhuman environment.
+- [Short Reflection, PDF p. 2](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0256-environmental-ethics-syllabus-spring-2024.pdf) · Use your journal, the readings and the film Tomorrow to explain what sustainability means, what it aims to do and where it figures in your life and in society.
+- [Case Studies, PDF p. 2](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0256-environmental-ethics-syllabus-spring-2024.pdf) · Analyze two real cases, one about animals and one about climate change. Identify the facts that matter ethically, apply a theory from class and recommend a course of action.
+- [Final Paper, PDF p. 3](https://timjuvshik.com/wp-content/uploads/2024/02/phil-0256-environmental-ethics-syllabus-spring-2024.pdf) · Research a central issue from the course and defend an ethical position. Consider objections and develop replies.
+
 ## Oberlin College
 
 ### Philosophy 120 · Knowledge and Reality · Spring 2010
@@ -187,6 +317,14 @@ Poundstone is recommended as a book. Chapters 11 and 12 appear in Part 1. The sc
 - [Required work, items 2–3](https://people.reed.edu/~mab/courses/phil410/2003fall/syllabus.html) · Present a computer experiment, individually or in a group. Write an individual 7–10 page report using the experiment and library research.
 - [Required work, items 4–5](https://people.reed.edu/~mab/courses/phil410/2003fall/syllabus.html) · Present philosophical research and submit an individual 10–15 page paper on a philosophical topic.
 
+## Rice University
+
+### PHIL 363 · Ancient Moral Psychology · Spring 2024
+
+[Joy Chen](https://philosophy.rice.edu/sites/g/files/bxs3151/files/2023-10/UNDERGRADPHILCOURSESSpring24.pdf) · Spring 2024 Undergraduate Courses, PHIL 363, second paragraph · 2 reading records
+
+The department identifies two main texts. It mentions occasional reading from the Timaeus and Eudemian Ethics separately. No dates or portions are specified. No task entered for this document.
+
 ## Rutgers University-Camden
 
 ### 50:730:226:01 · Ethics · Fall 2022
@@ -196,6 +334,32 @@ Poundstone is recommended as a book. Chapters 11 and 12 appear in Part 1. The sc
 The first eleven weeks use Wolff. Week 11 contains a misprinted date. Week numbers preserve the assignment sequence. Also carries the Ethics and Values general education designation. Camden 50 prefix and section 01 in syllabus. Earlier direct review in programs.tsv, confirmed by the indexed department page.
 
 - [Semester Essay, Ethical Thinking and Acting, weeks 5, 12 and finals](https://philosophyandreligion.camden.rutgers.edu/files/Ethics-Syllabus-Fall-2022.pdf) · Choose an ethical problem, a tentative conclusion and an activity. Apply a classical theory in 1,000–1,500 words. In the 2,500–3,000 word final draft, explain where you agree with that theory and consider objections to your initial conclusion. Only the last version earns a grade.
+
+## Rutgers University-Newark
+
+### 21:730:212:90 · Introduction to Ethics · Fall 2023
+
+[Steven Kang](https://sasn.rutgers.edu/sites/default/files/2023-11/Intro.%20to%20Ethics%20-%20Kang.pdf) · PDF p. 1, course heading and Reading Materials, p. 3, Canvas course number · 1 reading records · [Philosophy BA (choose-one)](https://sasn.rutgers.edu/ba-philosophy)
+
+Online section. The grade summary and team instructions disagree about team size. The exam weekday and date also conflict. The Newark BA lists 730:212 or 730:205 for three credits. The course identifier adds the Newark school prefix and section.
+
+- [Grade Determinants, Essay, PDF p. 2](https://sasn.rutgers.edu/sites/default/files/2023-11/Intro.%20to%20Ethics%20-%20Kang.pdf) · Get an abstract and bibliography approved, then defend a position on an issue from class in 7–10 pages.
+- [Team Report, PDF p. 2 and team leader duties, p. 4](https://sasn.rutgers.edu/sites/default/files/2023-11/Intro.%20to%20Ethics%20-%20Kang.pdf) · Lead a discussion of an applied ethics case. Collect the answers, try to reach agreement by argument, and report any unresolved differences.
+- [Individual Reports, PDF pp. 2 and 4](https://sasn.rutgers.edu/sites/default/files/2023-11/Intro.%20to%20Ethics%20-%20Kang.pdf) · Read each module and watch its lecture before answering the module questions in an individual report.
+
+## San Diego State University
+
+### PHIL 344 · Global Justice · Fall 2014
+
+[David Barzilai](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · StudyLib copy, San Diego State heading, Required Textbooks and Course Topics · 7 reading records · [Philosophy major (distribution)](https://philosophy.sdsu.edu/_resources/docs/undergraduate-checksheet-2025-26.pdf#page=2)
+
+Third-party transcription. The grading section and schedule disagree on the midterm date. Three essays identify the texts to use. The other links in the introductory list alone do not establish assignments. The final question was on Blackboard. Choose at least seven from the upper-division list, with a maximum of two at the 300 level. The checklist postdates the syllabus.
+
+- [First assignment, Sep 11](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · Use Pogge to explain what it means to call justice global. Write two pages.
+- [Second assignment, Oct 28](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · Use Sen on human rights to decide how far global justice extends and where it stops. Write two pages.
+- [Third assignment, Nov 25](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · Who is responsible for injustice across borders? Give a two-page account using Young’s social connection model.
+- [Course requirements and grading, item 3 and Week XVI](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · Submit a 10–12 page final paper worth 40%. The syllabus gives the date but redirects readers to Blackboard for the prompt.
+- [Guidelines for analytical and critical reading and writing, points 1–6](https://studylib.net/doc/6721150/phil-344-global-justice--barzilai---f-2014-) · State the premises the writer takes for granted. Locate the argument in a debate, say whether you accept its consequences and find examples to strengthen or challenge it. These are general guidelines for reading and writing.
 
 ## Southern Illinois University Edwardsville
 
@@ -208,6 +372,46 @@ American Philosophical Association copy of the SIUE syllabus. Despite a five-wee
 - [PDF p. 6, Position Paper and p. 9, Unit 6](https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf) · Choose a position, support it with course texts and address at least one objection. Submit a full draft by Dec 7, peer review by Dec 9 and the finished paper by Dec 11.
 - [PDF p. 6, Reflective Journal Entries](https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf) · Write four 1–2 page journal entries. Apply a course concept or text to a class discussion, reading, event, media example or personal experience. Revise an unsuccessful entry to earn credit.
 - [PDF p. 6, instructions above the schedule](https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf) · Bring a significant point from the assigned text to every class.
+
+## Southern Methodist University
+
+### PHIL 1305 · Introduction to Philosophy · May Term 2018
+
+[Matthew Lockard](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1183_1184/phil_1305_1183_lockard.pdf) · Syllabus pp. 1–3, Textbook, Assignments and Schedule · 13 reading records
+
+The heading and footers give PHIL 1305. A curriculum statement on p. 1 says 1301. Dates mark tentative spans for whole units.
+
+- [p. 1, Empirical knowledge, guiding questions](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1183_1184/phil_1305_1183_lockard.pdf) · Can you tell whether all your sensory experiences are misleading? How far does perception justify belief in an external world?
+- [p. 1, Ethics and morality, guiding questions](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1183_1184/phil_1305_1183_lockard.pdf) · Could doing what morality requires ever be irrational? Consider how ethical action bears on your own interests.
+- [p. 1, God, goodness, and evil, guiding questions](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1183_1184/phil_1305_1183_lockard.pdf) · Could a being with perfect goodness and supreme power coexist with evil?
+
+### PHIL 1317 · Business Ethics · J-Term 2020
+
+[Ken Daley](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1201/phil_1317_daley.pdf) · Syllabus pp. 1–2, Required Text, Requirements and Tentative Schedule · 8 reading records
+
+The schedule gives author names and pages in the anthology. Students choose the five readings for their précis.
+
+- [p. 1, Requirements, Précis](https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1201/phil_1317_daley.pdf) · Choose five readings, at most two from the introductory unit. For each, explain the author’s position and reasoning in one page or 300 words. Submit by the day of discussion.
+
+## Sul Ross State University
+
+### PHIL 2306 · Introduction to Ethics · Spring 2025
+
+[Kenneth Noe](https://srinfo.sulross.edu/hb2504/uploads/syllabi/202520/PHIL_2306_EP2.pdf) · MW 8:35, Required Course Textbook and Tentative Course Reading Schedule, p. 4 · 18 reading records
+
+Week 14 labels April 13 and 15 as Monday and Wednesday. They fall on Sunday and Tuesday in 2025. Week numbers follow the syllabus.
+
+- [p. 2, Reflection Questions Assignments and grade weights](https://srinfo.sulross.edu/hb2504/uploads/syllabi/202520/PHIL_2306_EP2.pdf) · In six online reflection sets, connect ideas from the readings, assess them and trace their implications. The lowest score drops out.
+
+## Texas A & M International University
+
+### PHIL 1301-283 · Introduction to Philosophy · Spring 2025
+
+[David Koepsell](https://catalog.tamiu.edu/syllabi/2025-spring/phil-1301-283-27101/syllabi-202520-phil-1301-283-27101.pdf) · CRN 27101, pp. 1–3, Course Materials and Schedule of Topics and Assignments · 21 reading records
+
+Chapter authors in the schedule refer to essays about the named primary works. The course is online although the essay rows say in class.
+
+- [p. 3, short essays 1 and 2, April 14 and May 12](https://catalog.tamiu.edu/syllabi/2025-spring/phil-1301-283-27101/syllabi-202520-phil-1301-283-27101.pdf) · Write two short essays. For each, the instructor assigns a topic at random from material the class has covered by that point.
 
 ## Texas A&M University-College Station
 
@@ -243,6 +447,88 @@ Page numbers follow the course calendar. Ariew and Watkins, Readings in Modern P
 
 - [Calendar, Sep 17, Oct 8, Nov 12 and 26, grade breakdown](https://people.tamu.edu/~sdaniel/412500sy17c.pdf) · Write 500 words each on Descartes, his contemporaries, and Leibniz and his contemporaries. A separate ten-page research paper is due November 12. The syllabus supplies subjects only.
 
+## The University of Tennessee-Chattanooga
+
+### PHIL 3110 · Symbolic Logic · Spring 2024
+
+[Dennis Plaisted](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=79) · Department self-study, printed pp. 79–80, Required Text and Topics We Will Cover · 1 reading records · [Philosophy and Religion BA, philosophy concentration (choose-one)](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=30)
+
+The syllabus groups chapters by topic without dates. Choose PHIL 2110 or PHIL 3110 for logic in this concentration.
+
+- [Printed p. 79, Course Requirements and Grading, three exams](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=79) · Solve problems modeled on class work and homework on each of three exams. The final is noncumulative.
+
+### PHIL 3510 · Ancient Greek and Roman Philosophy · Fall 2023
+
+[Robert Austin Kippes](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=83) · Department self-study, printed pp. 83–89, course heading, assignments and weekly schedule · 21 reading records · [Philosophy and Religion BA, philosophy concentration (prescribed)](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=30)
+
+Dates indicate the start of each week. The syllabus marks Charmides optional and leaves Frank’s page range open. The philosophy concentration requires both PHIL 3510 and PHIL 3530.
+
+- [Printed pp. 85 and 88, Paper One and week 7](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=83) · Choose a Presocratic thinker. Explain that thinker’s theory and Plato’s, then identify where they agree and disagree. Write 900–1,000 words, due October 8.
+- [Printed p. 85, Class discussion and participation](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=83) · Post a reasoned answer to the weekly question and reply to two classmates.
+- [Printed pp. 85, 89–90, Term Paper and weeks 13 and 15](https://www.utc.edu/sites/default/files/2025-09/fall-2024-philosophy-religion-self-study-report-final-version.pdf#page=83) · Choose a course theme from the term paper options. Submit a 150-word abstract with a thesis by November 19 and a 6–8 page paper by December 3.
+
+## The University of Texas at Tyler
+
+### PHIL 3301-060 · Ancient Philosophy · Spring 2026
+
+[Griffin T. Nelson](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/political-science/files/spring-2026/phil3301-nelson-spring2026.pdf) · Sections 6, 8 and 11, Required Texts, Assignments and Calendar of Topics · 9 reading records
+
+The tentative calendar overlaps Book II of the Ethics across weeks 13 and 14 and skips IV. The Cohen, Curd and Reeve fifth edition applies only to students choosing print.
+
+- [§8, Paper 1 and Paper Information, §11, week 8](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/political-science/files/spring-2026/phil3301-nelson-spring2026.pdf) · Write 4–5 pages on Plato’s account of eros in the Symposium. Use JSTOR articles and scholarly web sources, with Chicago citations.
+- [§8, Research Paper and Paper 2, §11, weeks 13–15](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/political-science/files/spring-2026/phil3301-nelson-spring2026.pdf) · Choose a different topic covered in class for an 8–10 page paper. In week 13 argue that the proposed project is feasible and worthwhile. Submit a thesis with sources in week 14 and finish in week 15.
+
+### PHIL 3331-001 and 061 · Modern Philosophy · Fall 2024
+
+[Gregory L. Bock](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/literature-languages/files/fall2024/phil-3331-syllabus-fall-24.pdf) · Required Textbooks, p. 1, and Discussion Board Assignment, pp. 2–3 · 6 reading records
+
+Term from the departmental Fall 2024 list and PDF path. See https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/literature-languages/litlang-syllabi/
+
+- [p. 2, Initiator Posts](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/literature-languages/files/fall2024/phil-3331-syllabus-fall-24.pdf) · Start a thread for each of six modules. Defend a position in at least 500 words. Cite and interpret three or more passages from the relevant book and list references in Chicago style.
+- [pp. 2–3, Discussion Board Assignment and Response Posts](https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/literature-languages/files/fall2024/phil-3331-syllabus-fall-24.pdf) · Across at least three days, contribute the opening post and five or more replies to peers. Write at least 50 words per reply and close each with a relevant question.
+
+### PHIL 4330-061 and 001 · Comparative Religious Philosophy · Spring 2024
+
+[Gregory L. Bock](https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/literature-languages/spring-2024/phil-4330-syllabus-spring-24.pdf) · Required Textbook, p. 1, and Comparative Analysis Assignment, pp. 4–5 · 1 reading records
+
+Term from the departmental Spring 2024 list and PDF path. Online and classroom students have different assignments. See https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/literature-languages/litlang-syllabi/
+
+- [pp. 4–5, Comparative Analysis, online section and Paper Outline](https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/literature-languages/spring-2024/phil-4330-syllabus-spring-24.pdf) · Online section only. Compare two authors from the textbook in 2,000–2,500 words. Introduce a thesis, devote a paragraph to each author, compare their views directly, then conclude.
+- [p. 4, Comparative Analysis, on-ground section](https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/literature-languages/spring-2024/phil-4330-syllabus-spring-24.pdf) · Classroom section only. Give an oral presentation that draws out similarities and differences between at least two assigned readings.
+- [pp. 2–3, Discussion Board Assignment](https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/literature-languages/spring-2024/phil-4330-syllabus-spring-24.pdf) · Begin each discussion by defending your position in at least 500 words. Supply at least three citations to Eshleman’s anthology and contribute five replies. Spread the posts over three or more days.
+
+## Trinity College
+
+### PHIL 205 · Symbolic Logic · Fall 2019
+
+[Peter Antich](https://internet3.trincoll.edu/FacProfiles/Syllabi/12013167REG.pdf) · PDF p. 1, course and Required Text, pp. 2–3, semester header, p. 3, Course Schedule · 24 reading records · [Philosophy BA (choose-one)](https://bulletin.trincoll.edu/programs/PHIL/requirements-krhha)
+
+The schedule asks students to read each section before class and do its problems afterward. Choose PHIL 205 or PHIL 255 for the logic course in the twelve-course major.
+
+- [Course Schedule, PDF p. 3, note above dates](https://internet3.trincoll.edu/FacProfiles/Syllabi/12013167REG.pdf) · Work the homework problems for each assigned section after the class that covers it.
+
+### PHIL 219 · Technology and the Future of Humanity · Fall 2022
+
+[Benjamin Berger](https://internet3.trincoll.edu/FacProfiles/Syllabi/12313545REG.pdf) · PDF p. 1, course heading, pp. 2–3, assessments, pp. 5–6, weekly schedule · 22 reading records
+
+Repeated passages reflect separate assigned meetings.
+
+- [Participation, PDF pp. 2–3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12313545REG.pdf) · Post a point for discussion on the week’s reading before Thursday’s class. Develop an issue other students can dispute, then respond to their proposals in class.
+- [Presentations, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12313545REG.pdf) · Give a charitable reconstruction of a classmate’s midterm argument on November 8 or 10 and respond to other presentations.
+- [Writing Workshop, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12313545REG.pdf) · Bring a detailed outline of the final paper to the December 8 workshop and comment on classmates’ projects.
+- [Final Paper, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12313545REG.pdf) · Discuss the chosen topic with the instructor before drafting the 8–10 page final paper due December 20.
+
+### PHIL 251 · Phenomenology · Fall 2022
+
+[Benjamin Berger](https://internet3.trincoll.edu/FacProfiles/Syllabi/12312723REG.pdf) · PDF p. 1, course heading, pp. 2–3, assessments, pp. 5–6, weekly schedule · 21 reading records
+
+Repeated passages reflect separate assigned meetings.
+
+- [Participation, PDF pp. 2–3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12312723REG.pdf) · Post a point for discussion on the week’s reading before Thursday’s class. Develop an issue other students can dispute, then respond to their proposals in class.
+- [Midterm Paper, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12312723REG.pdf) · Propose your own midterm topic and discuss it with Berger before writing. Argue from a close reading of one or two course texts in 4–5 pages by November 4.
+- [Presentations, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12312723REG.pdf) · Walk the class through the argument of your final paper step by step on December 6 or 8. Question other presenters about their arguments.
+- [Final Paper, PDF p. 3](https://internet3.trincoll.edu/FacProfiles/Syllabi/12312723REG.pdf) · Agree on an original topic with the instructor before beginning the 8–10 page final paper. Submit it by December 20.
+
 ## University of Arizona
 
 ### INDV 101 · Philosophical Perspectives on the Individual · Spring 2003
@@ -266,6 +552,26 @@ INDV prefix. No major credit established. Provisional schedule, with separate re
 The instructor gives a provisional topic sequence without dates. Explicit recommendations are excluded, including a different passage from Lewis in topic 2. Choose three courses for 12 units from Philosophy 100A through 100F and 116. The sheet postdates the Summer 2009 course.
 
 - [PDF p. 2, Assignments, item 3](https://www.joshdmay.com/wp-content/media/syllabus-phl100e-metaphysics.pdf) · Submit a 5–7 page term paper in week 5. The syllabus assigns it 35% of the grade and gives no question.
+
+## University of Connecticut
+
+### PHIL 1101 · Problems of Philosophy · Spring 2020
+
+[Heather Muraviov](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2021/05/Muraviov_Syllabus_1101.pdf) · PDF p. 1, HPL 25 section and semester, pp. 5–6, Reading Schedule · 26 reading records
+
+The schedule groups readings by week and permits revisions. January 25 falls outside the listed Monday, Wednesday and Friday meeting pattern. The final permits a choice of exam or paper/project.
+
+- [Reading Responses, PDF p. 3](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2021/05/Muraviov_Syllabus_1101.pdf) · Write three 400–500 word responses. Summarize one text assigned that week, make two comments and pose one question. Bring the response on Monday.
+- [Discussion Leading, PDF p. 3](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2021/05/Muraviov_Syllabus_1101.pdf) · With a partner, present the week’s reading for about 15 minutes. Prepare at least three discussion questions, a short class activity or both.
+
+### PHIL 1107 · Philosophy and Gender · Spring 2017
+
+[Alycia LaGuardia-LoBianco](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2017/02/AlyciaS17-PHIL-1107-Syllabus.pdf) · PDF p. 1, BRON 124 section and semester, pp. 4–6, Schedule · 24 reading records
+
+Week 4 gives a choice of writing topic. The syllabus schedules all three readings. It uses Women in the title of Wollstonecraft’s work.
+
+- [Weekly Writing, PDF p. 2 and Schedule, Week 4, p. 4](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2017/02/AlyciaS17-PHIL-1107-Syllabus.pdf) · For week 4, write one paragraph on Fausto-Sterling or the encyclopedia entry on trans issues. You may challenge a claim, explain a puzzle or connect it to another text. Submit by Monday noon.
+- [Participation, PDF pp. 1–2](https://philosophy.uconn.edu/wp-content/uploads/sites/365/2017/02/AlyciaS17-PHIL-1107-Syllabus.pdf) · Try drawing out a consequence of the author’s argument, putting it into different words or checking one passage against another. Participate in person, at office hours or online.
 
 ## University of Florida
 
@@ -371,6 +677,15 @@ The schedule leaves the Pateman and Mills selections open. The course specifies 
 
 ## University of Hawaii at Hilo
 
+### PHIL 101 · Introduction to Asian Philosophy · Fall 2018
+
+[Timothy J. Freeman](https://www.tfreeman.net/Philosophy/101/) · Course heading, Grading and Course Schedule · 44 reading records
+
+Koller’s page spans overlap, including two meetings with pp. 217–224. The syllabus lists three short essays plus a final. Two matching sheets are included.
+
+- [Midterm PDF p. 1, Oct 10](https://www.tfreeman.net/resources/Phil-101/101-Mid-Term-Essay.pdf) · Use primary texts to compare what Hindu, Jain and Buddhist accounts of enlightenment each take the problem to be. How does each proposed solution follow, and what still matters today? Write 4–5 pages.
+- [Final PDF p. 1, Dec 10](https://www.tfreeman.net/resources/Phil-101/Final-Exam-Essay-Assignment.pdf) · Trace Buddhist and Daoist contributions to Chinese Chan, follow the argument through Huineng and Dōgen, then use Thich Nhat Hanh to address the ecological crisis. Write 4–5 pages.
+
 ### PHIL 211 · History of Ancient Philosophy · Fall 2024
 
 [Timothy J. Freeman](https://tfreeman.net/Philosophy/211/) · Heading, Catalogue Course Description, Required Texts and Course Schedule · 42 reading records · [Philosophy BA, traditional (prescribed)](https://hilo.hawaii.edu/catalog/ba_phil)
@@ -388,6 +703,42 @@ The same pages accompany Phaedo and Symposium in the schedule. Both are preserve
 - [Term paper, PDF p. 1, option 2](https://tfreeman.net/resources/Phil-211/Phil-211-Term-Paper-Assignment.pdf) · Use Raphael’s School of Athens to compare Plato with Aristotle on reality, knowledge, ethics, soul and human purpose. Discuss Socrates’s last words and Aristotle’s account of happiness and virtue.
 - [Term paper, PDF p. 1, option 3](https://tfreeman.net/resources/Phil-211/Phil-211-Term-Paper-Assignment.pdf) · Explain Plato’s ranking of regimes and doubts about democracy. Contrast Aristotle on happiness and friendship, consider the difficulty of friendship and assess the implications for politics today.
 - [Term paper, PDF p. 1, option 4](https://tfreeman.net/resources/Phil-211/Phil-211-Term-Paper-Assignment.pdf) · Compare Epicurean, Stoic and skeptical positions. Defend the one you find most convincing and evaluate their present relevance.
+
+### PHIL 300 · History of Indian Philosophy · Fall 2019
+
+[Timothy J. Freeman](https://tfreeman.net/Philosophy/300/) · Course heading, Grading and Course Schedule · 36 reading records · [Philosophy BA, traditional (distribution)](https://hilo.hawaii.edu/catalog/ba_phil)
+
+The linked midterms identify Fall 2023 and are excluded. The term paper matches Fall 2019. Anthology readings may overlap with individual works. The second half of the term uses some school and teacher names without naming texts. Select two courses from eleven for six credits. This catalog postdates the syllabus.
+
+- [Term paper PDF p. 1, sample 1](https://tfreeman.net/resources/Phil-300/Phil-300-Term-Paper-Topics.pdf) · Both paths culminate in samādhi. Does it mean the same thing in Patañjali and Yogācāra? Compare Sāṃkhya’s account of liberation with Vasubandhu on consciousness and the practice each implies. Choose one topic for 6–10 pages.
+- [Term paper PDF p. 1, sample 2](https://tfreeman.net/resources/Phil-300/Phil-300-Term-Paper-Topics.pdf) · Does the distinction between two truths in Nāgārjuna do the same work as Śaṅkara’s two levels of reality? Use chapters 24 and 25 to connect the comparison to enlightenment.
+- [Term paper PDF p. 1, sample 3](https://tfreeman.net/resources/Phil-300/Phil-300-Term-Paper-Topics.pdf) · Contrast Sāṃkhya with Vedānta. Where do Śaṅkara, Rāmānuja and Madhva part company about reality? What changes for someone seeking liberation?
+
+### PHIL 320 · Social and Political Philosophy · Fall 2024
+
+[Timothy J. Freeman](https://www.tfreeman.net/Philosophy/320/) · Course heading, Grading and Course Schedule · 37 reading records · [Philosophy BA, Ethics and Social Justice concentration (distribution)](https://hilo.hawaii.edu/catalog/ba_phil)
+
+One schedule covers sections 001 and 002. Grading says five of seven short essays of 2–3 pages and a 6–10 page final. The three linked short sheets ask for 2–3, 3–4 and 4–5 pages. The final asks for 7–10. The schedule mentions number 3 twice. The sheet is counted once. Select three courses from the interdisciplinary list for nine credits. This catalog postdates the syllabus.
+
+- [Short essay 1 PDF p. 1, option 1, Sep 9](https://www.tfreeman.net/resources/Phil-320/Short-essay-1.pdf) · Follow the analogy between justice in a person and in a city through Plato’s account of how democracy falls into tyranny. Assess his case for rule by philosophers. Choose one topic for 2–3 pages.
+- [Short essay 1 PDF p. 1, option 2, Sep 9](https://www.tfreeman.net/resources/Phil-320/Short-essay-1.pdf) · What does Aristotle think a city exists for? Distinguish the three sound constitutions from their corrupt forms and judge his practical advice for democracies.
+- [Short essay 2 PDF p. 1, option 1, Oct 7](https://www.tfreeman.net/resources/Phil-320/Short-Essay-2.pdf) · Who gives the most convincing picture of people without government? Explain where Hobbes, Locke and Rousseau disagree. Choose one topic for 3–4 pages.
+- [Short essay 2 PDF p. 1, option 2, Oct 7](https://www.tfreeman.net/resources/Phil-320/Short-Essay-2.pdf) · Compare the power of the sovereign under Hobbes’s and Locke’s contracts. Pick the government you would live under and defend the choice.
+- [Short essay 2 PDF p. 1, option 3, Oct 7](https://www.tfreeman.net/resources/Phil-320/Short-Essay-2.pdf) · Explain how Rousseau proposes to reconcile social constraint and freedom. Compare his compact with Locke’s, find the disagreement in contemporary party politics and take a position.
+- [Short essay 3 PDF p. 1, option 1, Dec 2](https://www.tfreeman.net/resources/Phil-320/Phil-320-Short-Essay-3.pdf) · Assess constitutional remedies for faction and majority rule. Why should the law bind a president? Draw on Madison, rights and the separation of powers. Choose one topic for 4–5 pages.
+- [Short essay 3 PDF p. 1, option 2, Dec 2](https://www.tfreeman.net/resources/Phil-320/Phil-320-Short-Essay-3.pdf) · How does Mill defend speech that people dislike? Test his principle against freedom to pursue a way of life.
+- [Short essay 3 PDF p. 1, option 3, Dec 2](https://www.tfreeman.net/resources/Phil-320/Phil-320-Short-Essay-3.pdf) · How far does Locke let someone accumulate property? Explain Smith on specialization and the sovereign’s duties, then Marx on the alienation of workers.
+- [Term paper PDF p. 1, democracy and Plato](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · For the 7–10 page final, connect a course text to current events. Would present levels of education and representative institutions answer Plato’s worry that democracy tends toward tyranny?
+- [Term paper PDF p. 1, Aristotle](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Why is Aristotle more hopeful about popular rule? Could his conditions for a good limited democracy hold today?
+- [Term paper PDF p. 1, consent and wealth](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Why would Rousseau see Locke’s contract as favoring the wealthy? Decide whether unlimited accumulation threatens democracy and how to repair the harm while preserving freedom.
+- [Term paper PDF p. 1, faction](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · What remedies do a republic, political rights and separated powers offer against factions and majorities? Decide whether they suffice.
+- [Term paper PDF p. 1, Mill](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Explain Mill’s case for making room for unpopular ideas. What does his liberty principle demand of those who reject them?
+- [Term paper PDF pp. 1–2, Smith and Marx](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Compare the gains from dividing up work with Marx’s account of alienation. Would you expand government’s responsibilities in light of the distribution of wealth?
+- [Term paper PDF p. 2, Thoreau and King](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · When can disobeying a law be patriotic? Compare Thoreau’s grounds for refusal with King’s argument for direct action and consider the difficulty of practicing it.
+- [Term paper PDF p. 2, war](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Compare three positions on the ethics of war. Separate the tests for going to war from the tests for conduct in it and address the realist objection.
+- [Term paper PDF p. 2, Singer and Barry](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Start with Singer’s case for helping distant strangers. What could we owe people who have yet to be born? Assess Barry’s argument.
+- [Term paper PDF p. 2, racism and feminism](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Assess the extent of racism and sexism in the United States. Examine Beauvoir’s claim about women’s status and Jaggar’s defense of socialist feminism.
+- [Term paper PDF p. 2, environmental crisis](https://www.tfreeman.net/resources/Phil-320/Phil-320-Fall-2024-Final-Term-Paper.pdf) · Connect Nietzsche’s demand for fidelity to this world to present ecological danger. Consider Klein’s criticism of capitalism and the lessons of the Mālama Honua voyages.
 
 ### PHIL 329 · Environmental Ethics · Spring 2026
 
@@ -433,6 +784,44 @@ The term paper calls for 7–9 pages, within the syllabus range of 6–10. Stude
 - [Term paper, PDF p. 1, option 4](https://www.tfreeman.net/resources/Phil-340/2026-Term-paper-topics.pdf) · Compare four accounts of selfhood and the kinds of afterlife they permit. Assess immortality arguments alongside The Sun My Heart.
 - [Term paper, PDF p. 2, option 5](https://www.tfreeman.net/resources/Phil-340/2026-Term-paper-topics.pdf) · Trace Nietzsche’s critique of Christianity and his account of recurrence. Evaluate his interpretation of Christ and subsequent theology in Robbins.
 - [Term paper, PDF p. 2, option 6](https://www.tfreeman.net/resources/Phil-340/2026-Term-paper-topics.pdf) · Compare White, Thich Nhat Hanh, Rosemary Radford Ruether and Pope Francis. Can ecological responsibility coexist with hope for heavenly reward?
+
+### PHIL 343 · Comparative Philosophy · Spring 2022
+
+[Timothy J. Freeman](https://www.tfreeman.net/Philosophy/343/) · Course heading, Grading and Course Schedule · 15 reading records · [Philosophy BA, traditional (distribution)](https://hilo.hawaii.edu/catalog/ba_phil)
+
+The syllabus asks for three of four essays and separately calls the final a paper. Their relationship is unclear. The graduation reminder says 2021. The schedule repeats Part Two on two dates. Select two courses from eleven for six credits. This catalog postdates the syllabus.
+
+- [Grading, Essay assignments](https://www.tfreeman.net/Philosophy/343/) · Complete three of four essays, 3–4 pages apiece. Each is worth 30%. The syllabus gives no individual questions here.
+
+### PHIL 430 · Philosophy of Zen · Fall 2025
+
+[Timothy J. Freeman](https://www.tfreeman.net/Philosophy/430/) · Course heading, Grading and Course Schedule · 43 reading records · [Philosophy BA, traditional (distribution)](https://hilo.hawaii.edu/catalog/ba_phil)
+
+Both essay sheets confirm the term. The schedule includes outdated administrative dates. PHIL 302 is recommended. A repeated text on a second date counts again. Select two courses from eleven for six credits. This catalog postdates the syllabus.
+
+- [Midterm PDF p. 1, Oct 20](https://www.tfreeman.net/resources/Phil-430/430-Mid-Term-Exam.pdf) · In 4–6 pages trace Indian Buddhist and Chinese Daoist contributions to Chan. Explain how emptiness and the Fire Sermon enter the story. Use Bodhidharma and Huineng, then identify what you question. Half the grade is for understanding the texts, 30% for reflection and 20% for writing.
+- [Final PDF p. 1, Dec 15](https://www.tfreeman.net/resources/Phil-430/Philosophy-of-Zen-Final-F2025.pdf) · In 6–8 pages take Dōgen or at least one contemporary writer from Part IV as your focus. How does art bear on enlightenment? What can Zen offer in a global crisis, and what questions remain for you?
+
+### PHIL 480 · Nietzsche · Spring 2019
+
+[Timothy J. Freeman](https://tfreeman.net/Philosophy/480/) · Course heading, Grading and Course Schedule · 39 reading records
+
+The Course Content paragraph describes Zen. The course heading, catalog description, reading schedule and both essay sheets identify Nietzsche. Two dates list the same pages of Solomon. The essay sheets offer suggestions.
+
+- [Midterm PDF p. 1, suggestion 1](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · Reconstruct the two artistic impulses behind Greek tragedy. Test Nietzsche’s claim about Socrates and Euripides against the 1977 film. Suggested topic for a 5–6 page midterm.
+- [Midterm PDF p. 1, suggestion 2](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · What happens to philosophy’s claim to truth if the language it depends on consists of forgotten metaphors? Read Nietzsche’s opening fable alongside Derrida.
+- [Midterm PDF p. 1, suggestion 3](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · Follow the philosopher as artist into Nietzsche’s middle writings. How do perspectives and lucid dreams change the original contrast between two kinds of art?
+- [Midterm PDF p. 1, suggestion 4](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · Reconstruct Nietzsche’s account of how morality develops. How much work does psychology do in it, and what could humans become?
+- [Midterm PDF p. 1, suggestion 5](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · Use Nietzsche’s interpretation of the dying Socrates to explain his objection to Plato and later Western thought.
+- [Midterm PDF p. 1, suggestion 6](https://tfreeman.net/resources/Phil-480/Mid-term-Exam.pdf) · How could the loss of belief in God be both a catastrophe and a reason for cheer? Explain what Nietzsche thinks follows.
+- [Final PDF p. 1, suggestion 1](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Read The Gay Science §54 with the notebooks. Why keep dreaming once you know it is a dream? Relate the answer to the role of art in Nietzsche’s early work. Suggested topic for a 7–10 page final.
+- [Final PDF p. 1, suggestion 2](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Why did Nietzsche attach so much importance to Zarathustra? Interpret the announcement in §342 and relate the overhuman, will to power and recurrence.
+- [Final PDF p. 1, suggestion 3](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Interpret Beyond Good and Evil §259. Why would Nietzsche put exploitation among the features of life itself?
+- [Final PDF p. 1, suggestion 4](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Reconstruct the history of philosophy as an error in Twilight of the Idols. What does the hammer in the subtitle do?
+- [Final PDF p. 1, suggestion 5](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · How can the third essay of the Genealogy serve as a reading of one aphorism? Include Nietzsche’s case for finding asceticism even in science.
+- [Final PDF p. 1, suggestion 6](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Explain why the death of God can inspire both dismay and cheerfulness. How does Nietzsche respond to nihilism?
+- [Final PDF p. 2, critique of Christianity](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Read The Antichrist §18. Why does Nietzsche connect Christianity with hostility to life and with ressentiment?
+- [Final PDF p. 2, exegesis alternatives](https://www.tfreeman.net/resources/Phil-480/Final-Essay-Assignment.pdf) · Choose one aphorism for sustained interpretation. Possibilities include Human, All Too Human §483 on convictions and lies, The Gay Science §276 on necessity, and the close of Ecce Homo.
 
 ### Philosophy 100 · Introduction to Philosophy · Fall 2026
 
@@ -497,6 +886,30 @@ The syllabus shares CRN 81950 with Philosophy 301, though it gives a different c
 
 Instructor site. The week 12 recommendation by Jennifer Hornsby is excluded. Week 13 prints Doston for Dotson. Week numbers follow the table despite the misplaced Labor Day note. Choose two courses for six credits from the group containing PHIL 206. Each course may count toward only one requirement. No task entered for this document.
 
+## University of Iowa
+
+### PHIL:1861 · Introduction to Philosophy · Fall 2022
+
+[Cassie Finley](https://drive.google.com/file/d/1mCysGjji_ka6IxUWbBpP_i2FnOTHb247/view?usp=share_link) · Syllabus p. 1, schedule pp. 2–4 and grading p. 5 · 21 reading records · [Philosophy BA (elective)](https://catalog.registrar.uiowa.edu/liberal-arts-sciences/philosophy/philosophy-ba/philosophy-ba_requirementstext.pdf#page=1)
+
+The weekly list was tentative. The instructor assigned exact portions day by day. Gettier’s title follows the wording in week 4. Week 17 calls the December 11 submission a draft, while the grading section calls it the final paper. PHIL:1861 is an eligible three-hour option. At most six semester hours from this level count toward the major.
+
+- [Grading, p. 5, Paper draft and Final Paper](https://drive.google.com/file/d/1mCysGjji_ka6IxUWbBpP_i2FnOTHb247/view?usp=share_link) · Submit a question or proposed topic. Develop it through writing exercises and a 1,000–2,000-word draft, then use the instructor’s comments to revise the paper to 2,000–3,000 words.
+- [Grading, p. 5, Close-reading assignments](https://drive.google.com/file/d/1mCysGjji_ka6IxUWbBpP_i2FnOTHb247/view?usp=share_link) · Complete three close readings on ICON tied to the texts under discussion that week.
+- [Grading, p. 5, Self-Evaluations & Meetings](https://drive.google.com/file/d/1mCysGjji_ka6IxUWbBpP_i2FnOTHb247/view?usp=share_link) · Reflect in writing on how you are learning midway through the course and again at the end. Meet individually with the instructor during the final week.
+
+## University of Missouri-Columbia
+
+### PHIL 1150 · Introductory Bioethics · Spring 2025
+
+[Tianqin Ren](https://www.rentianqin.com/_files/ugd/86ab43_3e290baaf0bd49138cfd2a3c25a9f597.pdf#page=1) · February 18 revision, pp. 1–3 · 8 reading records
+
+The schedule groups readings by week. Week 14 still has no named reading. Weekly announcements supplied final instructions.
+
+- [Evaluation, p. 3, Group project, and p. 2, week 16](https://www.rentianqin.com/_files/ugd/86ab43_3e290baaf0bd49138cfd2a3c25a9f597.pdf#page=1) · Form a group of three or four to defend or assess an argument about a course topic. Present the work together in ten minutes.
+- [Evaluation, p. 3, Group project, and p. 2, week 16](https://www.rentianqin.com/_files/ugd/86ab43_3e290baaf0bd49138cfd2a3c25a9f597.pdf#page=1) · Write an individual three- to five-page essay for the group project. Submit it by May 11.
+- [Evaluation, p. 3, Exams](https://www.rentianqin.com/_files/ugd/86ab43_3e290baaf0bd49138cfd2a3c25a9f597.pdf#page=1) · Complete three one-hour take-home exams online. You may use notes. Each covers three or four weeks.
+
 ## University of Nebraska-Lincoln
 
 ### PHIL 480 · Classical German Idealism · Fall 2021
@@ -522,6 +935,14 @@ Undergraduate side of the joint seminar. Term from dated weekly posts at https:/
 - [Second Passage Analysis, Oct 8, 2021, passages 1–2](https://phil880.colinmclear.net/assignments/analysis-2/) · In at most 500 words explain one of two Fichte passages to a nonspecialist. The choices concern taking oneself as an object and whether reflection already assumes a self.
 - [Third Passage Analysis, Nov 12, 2021, passages 1–2](https://phil880.colinmclear.net/assignments/analysis-3/) · Explain one of two passages by Schelling in plain language within 500 words. Choose between the standpoint of reason and the difficulty of deriving a science from the absolute.
 - [Fourth Passage Analysis, Dec 3, 2021, passages 1–2](https://phil880.colinmclear.net/assignments/analysis-4/) · In 500 words or fewer explain one Hegel passage to someone outside philosophy. Why must logic establish its own rules, or why can science not simply dismiss rival claims to knowledge?
+
+## University of North Carolina at Greensboro
+
+### PHI 494 · Senior Capstone · Spring 2024
+
+[Heather Gert](https://philosophy.uncg.edu/wp-content/uploads/2023/11/PHI-Course-Descriptions-Spring-2024_Booklet.pdf) · Spring 2024 Course Descriptions, PHI 494, sections 01 and 02 · 1 reading records · [Philosophy BA (prescribed)](https://www.catalog.uncg.edu/arts-sciences/philosophy/philosophy-ba/philosophy-ba.pdf#page=1)
+
+The department names the central text for both sections. It gives no page range or assignment prompt. The catalog requires the capstone. Gert chose Kripke for Spring 2024. No task entered for this document.
 
 ## University of North Florida
 
@@ -567,6 +988,34 @@ The printed semester and source URL agree. The indexed document title says S26. 
 - [PDF p. 4, Mid-Term Essay, Oct 14](https://syllabus.uni.edu/sites/default/files/inline-files/syllabus-phil-rels-1059-ethics-for-professional-life-university-of-northern-iowa-fall-2026_2.pdf) · Choose a business ethics problem, get approval, and examine it in 5–8 pages using one of the four approaches from the first unit.
 - [PDF p. 4, Final Essay, Dec 14](https://syllabus.uni.edu/sites/default/files/inline-files/syllabus-phil-rels-1059-ethics-for-professional-life-university-of-northern-iowa-fall-2026_2.pdf) · Get approval for a concrete problem in your own field. Analyze it and defend your response in 7–10 pages using your own ethical approach, which may draw on the first unit.
 - [PDF p. 3, Weekly Reading Question](https://syllabus.uni.edu/sites/default/files/inline-files/syllabus-phil-rels-1059-ethics-for-professional-life-university-of-northern-iowa-fall-2026_2.pdf) · For 13 weeks, send one question of your own arising from the reading. Give the author, title and page. The two examples about Schur are off limits.
+
+## University of Oklahoma-Norman Campus
+
+### PHIL 3313/001 · History of Ancient Philosophy · Fall 2019
+
+[Jones](https://www.ou.edu/content/dam/cas/philosophy/docs/course-descriptions/PHIL-fall-2019-course-descriptions.pdf#page=6) · Department course descriptions, p. 6, CRN 23618, Assignments and Texts · 4 reading records · [Philosophy BA (choose-one)](https://ou-public.courseleaf.com/dodge-arts-sciences/patwardhan-philosophy/philosophy-bachelor-arts/philosophy-bachelor-arts.pdf#page=1)
+
+The department gives the texts for this section and mentions further readings without naming them. No weekly breakdown appears. Choose PHIL 3313 or PHIL 3813 for ancient philosophy. At least two 38XX courses for majors must come from the core or distribution groups. The rule postdates the 2019 offering.
+
+- [PHIL 3313/001, p. 6, Assignments](https://www.ou.edu/content/dam/cas/philosophy/docs/course-descriptions/PHIL-fall-2019-course-descriptions.pdf#page=6) · Complete several short writing exercises, a paper of about five to seven pages and two exams.
+
+## University of Puerto Rico-Mayaguez
+
+### FILO 3001 · Introducción a la Filosofía: Enfoque Temático · Spring 2018
+
+[José Atiles-Osoria](https://www.uprm.edu/cms/index.php?a=file&fid=17917) · Prontuario, sections 016 and 116, pp. 1–3 and Temario y Calendario de la Clase, pp. 6–8 · 25 reading records
+
+Page 6 also says Fall 2017. The running headers and February–May dates agree on Spring 2018. The February 22 Descartes entry retains the schedule’s wording.
+
+- [pp. 2–3, §4.2, Presentaciones Orales](https://www.uprm.edu/cms/index.php?a=file&fid=17917) · Present one assigned text without digital aids in ten minutes or less. Introduce the author and argument, then concentrate on your own critical assessment. Submit 500–600 words as a Word file at least an hour before class.
+
+### FILO 3166-100 · Filosofía Contemporánea · Spring 2018
+
+[José Atiles-Osoria](https://www.uprm.edu/cms/index.php?a=file&fid=17919) · Prontuario, pp. 1–2, Temario y Calendario de la Clase, pp. 6–7 · 18 reading records
+
+The calendar dates run from February 14 through May 23. The two Dussel excerpts follow the order printed for the final meeting.
+
+- [p. 2, §4.2, oral presentation](https://www.uprm.edu/cms/index.php?a=file&fid=17919) · Present a reading in at most ten minutes without slides. Introduce the author, reconstruct the argument and offer your own criticism. Email a 500–600 word account at least one hour before class.
 
 ## University of South Florida
 
@@ -615,3 +1064,53 @@ Instructor site. The syllabus distinguishes the assigned textbook chapters from 
 Instructor site. Each assignment spans two dates in the required column. Supplemental texts are excluded.
 
 - [PDF p. 1, Assessment & Grading and p. 3, Reading Responses](https://www.ericwilkinson.ca/uploads/1/2/9/1/129180079/philos_101_-_introduction_to_philosophy.pdf) · Starting September 10, respond on Canvas each week in about 250 words. Pose questions, comment or argue against the assigned text in a way that shows you read it.
+
+## Western Michigan University
+
+### PHIL 3340 · Biomedical Ethics · Spring 2006
+
+[Fritz Allhoff](https://files.allhoff.org/teaching/Biomedical_Ethics_S%2706.pdf#page=1) · Course reader and grading, pp. 1–2, tentative reading assignments, pp. 3–4 · 22 reading records · [Philosophy major, Professional and Applied Ethics concentration (distribution)](https://files.wmich.edu/s3fs-public/attachments/u520/2020/UG%202020-21%20catalog_0.pdf#page=270)
+
+The numbered entries are class sessions. Warren’s title uses “Embryo” and the Childress and Siegler title uses “of Autonomy” in this syllabus. Choose three of eleven listed courses in this concentration. Biomedical Ethics is one option. The catalog rule postdates the 2006 section.
+
+- [Grading, p. 1, and Papers, p. 2](https://files.allhoff.org/teaching/Biomedical_Ethics_S%2706.pdf#page=1) · Submit a 1,200–1,500-word term paper on April 20. The instructor will distribute topics separately.
+- [Exams, p. 2](https://files.allhoff.org/teaching/Biomedical_Ethics_S%2706.pdf#page=1) · Write a cumulative final with essay questions and possible short answers. Expect extra attention to the material after the midterm.
+
+### PHIL 3550 · Philosophy of Science · Fall 2006
+
+[Fritz Allhoff](https://files.allhoff.org/teaching/Philosophy_Science_F%2706.pdf) · Course description and texts, p. 1, tentative lecture schedule, p. 2 · 17 reading records
+
+The optional DeWitt text is omitted. The schedule skips chapters 8, 9 and 14 of Theory and Reality.
+
+- [Course Description, p. 1](https://files.allhoff.org/teaching/Philosophy_Science_F%2706.pdf) · Does the success of science give us reason to credit its methods with rationality and its conclusions with truth?
+- [Take-home assignments, p. 1](https://files.allhoff.org/teaching/Philosophy_Science_F%2706.pdf) · Complete three typed take-home assignments using only course texts and class notes. Each is issued one week before the deadline.
+- [Final Exam, p. 1](https://files.allhoff.org/teaching/Philosophy_Science_F%2706.pdf) · Prepare for cumulative essay questions, possibly with short answers. Expect particular attention to work since the third assignment.
+
+### PHIL 4800 · Senior Seminar: New Atheism · Spring 2010
+
+[Fritz Allhoff](https://files.allhoff.org/teaching/New_Atheism.pdf) · Course description and texts, p. 1, assignments and tentative reading schedule, p. 2 · 17 reading records · [Philosophy major (prescribed)](https://files.wmich.edu/s3fs-public/attachments/u520/2020/UG%202020-21%20catalog_0.pdf#page=269)
+
+The instructor specifies editions for shared pagination. The major rule is from a later catalog. The catalog requires the senior seminar. New Atheism was the topic in spring 2010.
+
+- [Course Description, p. 1](https://files.allhoff.org/teaching/New_Atheism.pdf) · Do the leading atheist critiques address beliefs people actually hold? Could religious belief be dispelled, and would doing so be desirable?
+- [Presentations, p. 2](https://files.allhoff.org/teaching/New_Atheism.pdf) · Lead a seminar presentation with PowerPoint. Explain how the author’s argument fits together and pose questions for discussion.
+- [Grading, p. 1, and Annotated research bibliography, p. 2](https://files.allhoff.org/teaching/New_Atheism.pdf) · By week 11, compile at least 20 references. At least half must date from after 2005. Add a 100-word summary to each citation.
+- [Research paper, p. 2](https://files.allhoff.org/teaching/New_Atheism.pdf) · Use the annotated bibliography in a 6,000–9,000-word research paper due by noon on Friday of exam week.
+
+## Wright State University-Main Campus
+
+### PHL 3990-01 · Shakespeare & Philosophy · Spring 2018
+
+[Linda Farmer and Carol Mejia-LaPerle](https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Spr2018-Courses_11.pdf#page=4) · Spring 2018 schedule, p. 4, Shakespeare & Philosophy · 4 reading records
+
+The department names four plays for analysis and leaves the additional philosophy readings unspecified. The section was cross-listed with PHL 5990-01 and ENG 4200-01.
+
+- [Spring 2018, p. 4, Shakespeare & Philosophy](https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Spr2018-Courses_11.pdf#page=4) · Analyze the four plays from literary and philosophical perspectives. Take part in debates and presentations and complete a research paper.
+
+### PHL 3990-02 · Philosophy, Literature, Film · Fall 2017
+
+[Donovan Miyasaki](https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Fall2017-Courses_4.pdf#page=4) · Fall 2017 schedule, p. 4, Philosophy, Literature, Film · 3 reading records · [Philosophy major (distribution)](https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Fall2017-Courses_4.pdf#page=4)
+
+The undergraduate section shared its listing with PHL 5990-02. The section description names the three literary works. Films and philosophers without named texts are omitted. This section could count toward either History of Philosophy or Value Theory. Other PHL 3990 sections carry different designations.
+
+- [Fall 2017, p. 4, Philosophy, Literature, Film, first pairing](https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Fall2017-Courses_4.pdf#page=4) · Is freedom a matter of reason or passion? Consider Hegel and Nietzsche alongside Mann’s Tonio Kröger and the films by Lang and Herzog.

@@ -80,7 +80,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Education and occupational pathways
 
-- [What would I read and write as a philosophy major?](education/philosophy/2026-12-27/README.md) Follow eleven Florida syllabi or compare two papers on Dostoevsky’s *Grand Inquisitor* at Hawaiʻi at Hilo.
+- [What would I read and write as a philosophy major?](education/philosophy/2026-12-27/README.md) Follow eleven Florida syllabi, trace seven courses through the Hilo major, or compare what two professors ask students to do with the same text.
 - [What would I have to write?](education/teaching/liberal-arts/README.md) pairs syllabi with writing assignments at 15 liberal arts colleges. Compare two first papers on the same translation of *Gilgamesh*, or try reconstructing a research proposal from a published study.
 - [Engineering’s implied social-benefit promise](education/engineering-social-benefit-promises.md) — what recruitment invites students to believe before debt; ordinary work, responsibility, worker pay and active concentration of income and control.
 - [Education accountability index](education/README.md) — front-loaded payment, back-loaded uncertainty, sunk-cost lock-in, lies versus incomplete information, actual job conversion, academic self-reproduction, and long-run regret.

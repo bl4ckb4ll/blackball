@@ -6,7 +6,7 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
-- [What would I read and write as a philosophy major?](philosophy/2026-12-27/README.md) Follow an example covering 33 credits at Florida or compare questions across 53 dated course documents.
+- [What would I read and write as a philosophy major?](philosophy/2026-12-27/README.md) Explore 33 credits at Florida, 21 of 30 credits at Hilo, and 57 tasks linked to specific readings.
 
 - [What would I have to write?](teaching/liberal-arts/README.md) Compare the books, essay choices, deadlines and chances to revise in 38 course offerings at 15 liberal arts colleges.
 - [What will I get to work with in class?](teaching/README.md) — check instructors’ accounts against dated syllabi, handouts, worked examples and assignments.
