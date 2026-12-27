@@ -1,4 +1,8 @@
-# Philosophy course evidence · 19 December 2026
+# Philosophy course evidence
+
+[What would I read and write as a philosophy major?](2026-12-27/README.md) Explore eleven Florida courses, compare instructor questions and check dated reading evidence at 92 of 167 schools.
+
+## Original collection · 19 December 2026
 
 [Course documents](syllabi.tsv) link to 349 distinct downloads from 83 of the 167 schools with history paths. [Coverage](coverage.tsv) includes all 84 unresolved schools. A zero means this search did not establish a match. It says nothing about availability elsewhere.
 
