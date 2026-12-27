@@ -23,14 +23,19 @@ A business can employ its own lawyers and hire an outside firm for a particular 
 | Cravath, Swaine & Moore | 52 | $614 million | 2 | Air Products, the bidder for Airgas |
 | Gibson, Dunn & Crutcher | 11 | $1,386.5 million | 12 | Wal-Mart |
 | Simpson Thacher & Bartlett | 20 | $1,128.5 million | 7 | Banks underwriting Apple’s bonds |
+| Debevoise & Plimpton | 42 | $688 million | 13 | Members of the Mortimer Sackler branch of the family |
 
 Wachtell topped the prestige poll while 53 firms took in more money. To check the years, use Vault’s **2014 edition**, released June 25, 2013, and the U.S. table reprinted by *Leaders League*, [p. 34](https://assets.leadersleague.com/guides/top100/2015-en-top100.pdf#page=34) and [p. 35](https://assets.leadersleague.com/guides/top100/2015-en-top100.pdf#page=35). Read the columns headed **Rank 2014** and **Revenue 2013**. The neighboring columns give the following year.
+
+Three more firms in the wage cases below appear in the same U.S. revenue table. Akin Gump ranked 32nd ($828.5 million), Proskauer Rose 36th ($768.5 million) and Littler Mendelson 63rd ($487 million). The rankings describe the firms in the hiring study’s year. The cases span several years.
 
 ### Why a summer interview matters
 
 In [Rivera and Tilcsik’s experiment](../education/horses-and-yachts.md#they-actually-used-polo), 67.7% of the **316 offices** belonged to Vault firms and 66.1% to Am Law firms. A firm can appear on both lists and have several offices. [Table 1](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=13) gives separate percentages. It doesn’t tell us how many offices were on both lists or which firms called James Cabot.
 
 The offices reporting pay averaged **$2,920 a week** for summer associates (270 offices) and **$152,707 a year** in starting salary for full-time associates (298 offices). These were figures from the study period. In a [separate National Association for Law Placement survey](https://www.nalp.org/uploads/Research/2020SummerOutcomesReport.pdf#page=4), 91.6% of the students in the surveyed 2013 summer programs received offers for associate positions. That figure starts **after** the firm has picked its summer class. It tells a student applying to law school very little about the odds of getting in the door.
+
+In [separate interviews](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=22), the researchers gave each lawyer one of the four résumés to read aloud. One lawyer predicted that Julia Clark would sound [“immature on the phone”](https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Rivera-Tilcsik-2016.pdf#page=24) to clients. **The lawyer had never heard her speak.** The researchers had invented Julia Clark. Another lawyer thought polo, sailing and classical music would give Julia Cabot things to talk about with people.
 
 The cases below document work done by ranked firms. There is no basis here for assigning any particular callback or rejection to a named firm, or for saying which tasks went to summer students. [Read the case records](law-firm-cases.tsv) or follow the briefs, decisions and financial filings below.
 
@@ -62,6 +67,47 @@ The Pennsylvania court [explained why *Dukes* did not settle this case, p. 15](h
 For Wal-Mart and Sam’s East, the same Gibson Dunn lawyer, Theodore Boutrous, [opened a request for U.S. Supreme Court review with *Dukes*](https://www.uschamber.com/assets/documents/Cert20Petition20-20Wal-Mart20v.20Braun2C20Hummel2C20et20al.2028U.S.20Supreme20Court29.pdf#page=2). He wanted the Court to treat the Pennsylvania method as the very procedure the Court had rejected. The Court declined both petitions on April 4, 2016 ([14-1123](https://www.supremecourt.gov/docketfiles/14-1123.htm), [14-1124](https://www.supremecourt.gov/docketfiles/14-1124.htm)). That left the state result in place without a new ruling on the merits.
 
 The jury sided with the workers on missed rest breaks and off-the-clock work, and with Wal-Mart on meal periods. In its [filing with the Securities and Exchange Commission, under *Wage-and-Hour Class Action*](https://www.sec.gov/Archives/edgar/data/104169/000010416916000119/R16.htm), Wal-Mart reported paying **about $242 million** on June 15, 2016, for the judgment and interest owed to the class. That payment belongs to the Pennsylvania case. It tells us neither what each worker received nor what Gibson Dunn charged.
+
+## Which side of the search line gets the time clock?
+
+*Integrity Staffing Solutions v. Busk*, U.S. Supreme Court, 13-433 (2014). *Busk v. Integrity Staffing Solutions*, Sixth Circuit, 17-5784 and 17-5785 (2018).
+
+Jesse Busk and Laurie Castro filled orders for Amazon. Their employer, Integrity Staffing, required them to clock out and then queue for a theft check before they could leave. They [put the wait and search at about 25 minutes a day](https://www.opn.ca6.uscourts.gov/opinions.pdf/18a0207p-06.pdf#page=3). They said Integrity could shorten the line by hiring more screeners or staggering the ends of shifts.
+
+[Paul Clement of Bancroft and lawyers from Littler Mendelson](https://www.uschamber.com/assets/documents/Reply20of20Petitioner20-20Integrity20Staffing20Solutions20v.20Busk2028U.S.20Supreme20Court29.pdf#page=1) argued for Integrity that the warehouse could dispense with the search and still fill orders. [Hiring more screeners](https://www.uschamber.com/assets/documents/Reply20of20Petitioner20-20Integrity20Staffing20Solutions20v.20Busk2028U.S.20Supreme20Court29.pdf#page=28) might shorten the line, they said, but that wouldn’t change whether federal law required pay. The [Supreme Court agreed](https://www.law.cornell.edu/supremecourt/text/13-433) that the federal Fair Labor Standards Act allowed this time to go unpaid.
+
+The U.S. Chamber of Commerce, the National Association of Manufacturers and three other groups also weighed in. [Footnote 4 on page 19 of Proskauer Rose’s brief](https://documents.nam.org/law/amicusbriefs/2014/IntegrityStaffing_v_Busk_SCt_060414.pdf#page=28) lists an expense their members might incur if the workers won. They might have to move the time clocks to the other side of the checkpoint.
+
+The workers also had a claim under Nevada law. On appeal, Morgan Lewis represented Amazon, Littler represented Integrity and Thierman Buck represented the workers. The companies argued that waiting in line involved [“no exertion.”](https://www.opn.ca6.uscourts.gov/opinions.pdf/18a0207p-06.pdf#page=15) The court pointed out that an employer can hire somebody to wait. It [revived the Nevada claims](https://www.opn.ca6.uscourts.gov/opinions.pdf/18a0207p-06.pdf#page=2). The Arizona workers lost on a separate requirement about hours and pay over a workweek.
+
+The judge approved the Nevada settlement on July 22, 2021. **To get a check, a worker had to file a claim. To give up the right to sue over the covered claims, a worker could simply do nothing.** Compare [the payment rule on page 5](https://thiermanbuck.com/wp-content/uploads/delightful-downloads/2021/07/Busk-v.-Integrity-Staffing-Amazon-Order-Granting-Final-Approval.pdf#page=5) with [the release on page 11, paragraph 6](https://thiermanbuck.com/wp-content/uploads/delightful-downloads/2021/07/Busk-v.-Integrity-Staffing-Amazon-Order-Granting-Final-Approval.pdf#page=11). The release applied to every class member who hadn’t properly opted out in time.
+
+- [By May 24, 2021](https://thiermanbuck.com/wp-content/uploads/delightful-downloads/2021/07/Busk-v.-Integrity-Staffing-Amazon-Order-Granting-Final-Approval.pdf#page=2), 4,189 of the 42,253 people sent notices had filed claims (9.91%). The court reported 820 undeliverable notices.
+- Claimants had requested just over 31% of the net fund, averaging $641.73. The [$13.5 million ceiling](https://thiermanbuck.com/wp-content/uploads/delightful-downloads/2021/07/Busk-v.-Integrity-Staffing-Amazon-Order-Granting-Final-Approval.pdf#page=2) included [$4.5 million in fees for class counsel](https://thiermanbuck.com/wp-content/uploads/delightful-downloads/2021/07/Busk-v.-Integrity-Staffing-Amazon-Order-Granting-Final-Approval.pdf#page=11) and other expenses. The order doesn’t say how much workers ultimately collected.
+
+## A minute every night at Starbucks
+
+*Troester v. Starbucks*, California Supreme Court, S234969 (2018).
+
+Douglas Troester showed that the software required him to clock out before he could send Starbucks the day’s figures. He still had to set the alarm, lock up and walk coworkers to their cars. Over 17 months those minutes came to [12 hours and 50 minutes](https://www.uschamber.com/assets/documents/Opinion20-20Troester20v.20Starbucks20Corporation2028California20Supreme20Court29.pdf#page=3), worth **$102.67** at the $8 minimum wage.
+
+Troester asked why an employer should pay for four hours worked all at once but get to disregard a minute a day for 250 days. The latter adds up to four hours and ten minutes. [Akin Gump, writing for Starbucks on pp. 35–36](https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/3-s234969-resp-answer-brief-merits-012517.pdf), argued that recording one block might be practical while recording 250 separate minutes might be impractical. [Troester’s lawyers](https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/4-s234969-app-reply-brief-merits-031717.pdf) pointed to evidence that Starbucks had already changed the way two systems worked together so it could record the time.
+
+[California’s Supreme Court](https://law.justia.com/cases/california/supreme-court/2018/s234969m.html) rejected that defense for the minutes of closing work Starbucks routinely required. It left open what happens with exceptionally brief or irregular tasks. The [federal appeals court](https://cdn.ca9.uscourts.gov/datastore/memoranda/2018/09/25/14-55530.pdf#page=3) sent the case back. The parties settled. The [September 2020 dismissal order](https://docs.justia.com/cases/federal/district-courts/california/cacdce/2:2012cv07677/541919/120) gives no amount. The $102.67 figure tells us what the minutes were worth at minimum wage. How much Troester collected remains unknown.
+
+## Whose bankruptcy was it?
+
+*Harrington v. Purdue Pharma*, U.S. Supreme Court, 23-124 (2024).
+
+Compare the covers of [Integrity’s 2014 warehouse brief](https://www.uschamber.com/assets/documents/Reply20of20Petitioner20-20Integrity20Staffing20Solutions20v.20Busk2028U.S.20Supreme20Court29.pdf#page=1) and [the 2023 brief for members of the Mortimer Sackler branch](https://www.supremecourt.gov/DocketPDF/23/23-124/285722/20231020160045002_2023-10-20%20Final%20Harrington%20v.%20Purdue%20Pharma%20Side%20A%20Brief.pdf#page=1). Both list Paul Clement as counsel of record. This time Clement & Murphy worked with Debevoise & Plimpton. [Latham & Watkins and Davis Polk](https://www.supremecourt.gov/DocketPDF/23/23-124/285728/20231020162712854_2023-10-20%20-%20SCT%20No.%2023-124%20-%20Debtor%20Respondents%20Merits%20Br.pdf#page=1) represented Purdue and its affiliated debtors.
+
+Purdue filed for bankruptcy. The Sacklers didn’t. The family offered [$5.5 billion to $6 billion under the proposal before the Court](https://www.supremecourt.gov/DocketPDF/23/23-124/285728/20231020162712854_2023-10-20%20-%20SCT%20No.%2023-124%20-%20Debtor%20Respondents%20Merits%20Br.pdf#page=23). In exchange they wanted an order barring even people who rejected the deal from pursuing covered opioid claims against them personally.
+
+[Page 12 of the family brief](https://www.supremecourt.gov/DocketPDF/23/23-124/285722/20231020160045002_2023-10-20%20Final%20Harrington%20v.%20Purdue%20Pharma%20Side%20A%20Brief.pdf#page=20) explains how far that protection would reach. The lawyers said the Royal Court of Jersey had authorized trustees to participate only if the settlement also protected the trusts, the people managing them and the beneficiaries. [They argued](https://www.supremecourt.gov/DocketPDF/23/23-124/285722/20231020160045002_2023-10-20%20Final%20Harrington%20v.%20Purdue%20Pharma%20Side%20A%20Brief.pdf#page=26) that separate suits would jeopardize both the family contribution and the agreement on who would get how much.
+
+[White & Case and ASK](https://www.supremecourt.gov/DocketPDF/23/23-124/285742/20231020185002099_23-124_Respondents%20Brief.pdf#page=10) supported the deal on behalf of a group of victims. The proposed plan provided up to $750 million for direct personal injury payments. Other claimants wanted to keep the right to sue. The [Supreme Court rejected the forced release](https://www.supremecourt.gov/opinions/23pdf/23-124new_nkp1.pdf#page=23) without deciding the underlying injury claims.
+
+Under the [replacement plan, pp. 56–57](https://www.nysb.uscourts.gov/sites/default/files/opinions/296030_8270_opinion.pdf#page=57), an eligible claimant could take a distribution from Purdue and keep the right to sue the Sacklers. [Releasing the family](https://www.nysb.uscourts.gov/sites/default/files/opinions/296030_8270_opinion.pdf#page=11) gave access to additional funds. The [$7.4 billion agreement that took effect in May 2026](https://www.mass.gov/news/74-billion-settlement-with-purdue-pharma-and-sackler-family-goes-into-effect) combined payments from the company and the family over time. Only part of that money was for individuals.
 
 ## Who could stop a shareholder from selling at $70?
 
