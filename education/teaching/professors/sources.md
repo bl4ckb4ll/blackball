@@ -12,7 +12,7 @@ The [introductions](introductions.tsv) use the existing profile identifiers. A s
 
 We checked names against the course, institution and source links. For example, the [Wesleyan credit](by-name/j-tucker.md) stays J. Tucker on the course even though the teaching materials identify Jennifer Tucker. [Susan Feldman](by-name/feldman.md) at Dickinson and [Fred Feldman](by-name/fred-feldman.md) at Massachusetts have separate pages. The Oklahoma record for [Jones](by-name/jones.md) gives no first name. [T. J. Berry](by-name/t-j-berry.md) keeps the initials from the sample syllabus. The entries for both describe the teaching material. A document’s host alone does not establish where a person taught.
 
-Reviewed December 27, 2026. These short notes cover the 380 names indexed here, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory is a selection of teaching evidence, not a roster of everyone employed by the colleges.
+Reviewed December 27, 2026. These short notes cover the 392 names indexed here, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory covers the teachers whose work appears in these collections.
 
 ## Where to check a course
 
@@ -21,7 +21,15 @@ Reviewed December 27, 2026. These short notes cover the 380 names indexed here, 
 - [Further philosophy assignments](https://github.com/bl4ckb4ll/blackball/blob/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27/README.md) include [specific links between tasks and readings](https://github.com/bl4ckb4ll/blackball/blob/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27/assignments.md) and [the Michigan corrections](https://github.com/bl4ckb4ll/blackball/blob/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27/michigan.tsv). A link to the same work can cover several meetings without requiring every passage.
 - [Section records](../../faculty-experience/course-sections.tsv) identify a class even when the collection has only a section listing. [Class examples](../checks.tsv) link to the inspected materials. The comments about these examples are Blackball’s. For people with only a [teaching statement](../compare.md), the index links to it without inferring a course.
 
-The totals count records with an instructor credit. The source tables retain 43 records with no named instructor. We use the credited names, including initials and partial names. Authors of readings and names mentioned in the discovery ledger do not establish instructor identity. A joint course belongs on each instructor’s page. The credits distinguish chairs and visiting artists. The totals describe documents and tasks, including choices. They tell us nothing about completion or what any particular student learned.
+### Who taught the courses with missing names?
+
+The [review of 43 documents](instructor-review.md) links each original to the records we used to check it. Fourteen matches come from university records and course pages. Two rely on outside sources for the name. Blackball labels those on the course. The sixteen matches add twelve new people and extend three existing profiles. They bring another 179 reading entries and six tasks into the directory.
+
+Four leads and twelve other classes still need evidence. Eleven more documents are shared outlines, undated references or templates without a class we can identify. We left all 27 out of the profile totals. For example, Southern Utah names Sean T. Murphy for its summer online section. Two other calendars mention Sean. We kept those leads in the review.
+
+The [review table](instructor-review.tsv) keeps the original catalog intact. A row is keyed to one document, its source URL and its recorded term. Only `university` and `secondary` rows supply an instructor. Use the existing profile name where available. A new match also needs an introduction if the person has no profile. Append recovered documents after the original courses to preserve their links. The evidence concerns who taught the class. A teacher can use someone else’s syllabus.
+
+The totals count records with an instructor credit. We use the credited names, including initials and partial names. Authors of readings and names mentioned in the discovery ledger do not establish instructor identity. A joint course belongs on each instructor’s page. The credits distinguish chairs and visiting artists. The totals describe documents and tasks, including choices. They tell us nothing about completion or what any particular student learned.
 
 ## Which records belong together?
 
@@ -39,4 +47,4 @@ For a new teacher, add a row to [introductions.tsv](introductions.tsv) with the 
 
 Edit the underlying tables. Review ambiguous identities and repeated courses in [catalog.mjs](catalog.mjs) before rebuilding. From this directory, run `node build.mjs --write` and `node --test test.mjs` with Node 22 or later. The build uses only the standard library and resolves files relative to its own location. Running `node build.mjs` without flags checks the committed pages against the tables. It flags obsolete profiles for review.
 
-The optional [offline reader](reader.cjs) uses the same profiles. With Marked available to Node, run `node reader.cjs /absolute/path/to/Blackball-Professors.html` to make a single searchable file. Opening the original course documents requires a connection.
+The optional [offline reader](reader.cjs) uses the same profiles. With Marked available to Node, run `node reader.cjs /absolute/path/to/Blackball-Professors.html` to make a single searchable file. Add `--review` after the destination to open the file at the instructor review. Opening the original course documents requires a connection.

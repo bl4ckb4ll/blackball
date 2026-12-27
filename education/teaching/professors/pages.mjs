@@ -1,4 +1,4 @@
-import { profiles, attributed, reading_count, task_count, slug, surname } from './catalog.mjs';
+import { profiles, attributed, reviews, reading_count, task_count, slug, surname } from './catalog.mjs';
 import assert from 'node:assert/strict';
 
 const basis = {
@@ -93,8 +93,13 @@ function course(c, person, i) {
   const credit = other.length ? 'Also listed with ' + other.map(n => name_link(n)).join(', ') : '';
   const info = join([c.school, summary(c)]);
   const blocks = [anchor('course-' + (i + 1)), '## ' + text(label(c)), bold(info || 'Term unavailable'),
-    join([text(c.credit), credit]), join(c.links.map(([name, url]) => source(name, url))), text(c.locator)];
-  if (c.note) blocks.push('> ' + text(c.note));
+    join([text(c.attribution ? person.display : c.credit), credit]),
+    join(c.links.map(([name, url]) => source(name, url))), text(c.locator)];
+  if (c.note) blocks.push('> ' + (c.attribution ? 'Original catalog note. ' : '') + text(c.note));
+  if (c.attribution) {
+    const heading = c.attribution.status === 'secondary' ? 'Match from an outside source' : 'How we identified the instructor';
+    blocks.push('### ' + heading, text(c.attribution.basis));
+  }
   if (c.examples.length) blocks.push('### What Blackball found in the materials', ...c.examples.map(example));
   if (c.assignments.length) {
     blocks.push('### Questions and assignments', ...c.assignments.map(assignment));
@@ -124,6 +129,37 @@ export function page(p) {
   return result.join('\n\n') + '\n';
 }
 
+export function instructor_review() {
+  const groups = [
+    ['university', 'Matches from universities and course pages'],
+    ['secondary', 'Matches from outside sources'],
+    ['lead', 'Leads that still need a section match'],
+    ['open', 'Classes still missing a name'],
+    ['general', 'Documents without a specific class']
+  ];
+  const people = new Map(profiles.map(p => [p.name, p]));
+  const matches = reviews.filter(r => r.name);
+  const out = ['# Who taught these courses?',
+    'We started with ' + reviews.length + ' documents that had no instructor in the catalog. ' +
+    'We could connect ' + matches.length + ' to ' + new Set(matches.map(r => r.name)).size +
+    ' teachers. Open a name to see the class. The other documents stay out of the teacher index.',
+    'A schedule can tell us who taught a section. The teacher may have used a shared syllabus.'];
+  for (const [status, heading] of groups) {
+    const rows = reviews.filter(r => r.status === status);
+    out.push('## ' + heading + ' · ' + rows.length);
+    for (const r of rows) {
+      const c = r.course;
+      const p = people.get(r.name);
+      const teacher = r.name && local(p.display, 'by-name/' + p.id + '.md#course-' + (p.entries.indexOf(c) + 1));
+      const title = join([c.code, c.title]);
+      out.push(join([teacher, bold(title), text(c.term)]),
+        text(c.school) + ' · ' + text(r.basis),
+        join(c.links.map(([name, url]) => source(name, url))));
+    }
+  }
+  return out.join('\n\n') + '\n';
+}
+
 export function directory() {
   const groups = new Map();
   for (const p of profiles) {
@@ -143,7 +179,8 @@ export function directory() {
     join([...groups.keys()].map(l => local(l, '#' + l.toLowerCase()))),
     count(profiles.length) + ' names · ' + count(attributed.length) + ' course records · ' +
       count(reading_count(attributed)) + ' reading entries · ' + count(task_count(attributed)) + ' questions and tasks',
-    'A joint course appears under each named instructor and counts once above. Records include samples, versions and class materials. A question can be one choice on a paper. A zero means we have no entry here. [Sources, name matches and coverage](sources.md) · [By college](../liberal-arts/prompts.md)'];
+    'A joint course appears under each named instructor and counts once above. Records include samples, versions and class materials. A question can be one choice on a paper. A zero means we have no entry here.',
+    '[Who taught the courses with missing names?](instructor-review.md) · [Sources, name matches and coverage](sources.md) · [By college](../liberal-arts/prompts.md)'];
   for (const [letter, rows] of groups) {
     intro.push('## ' + letter, ['| Professor | School or material | Records | Readings | Tasks |',
       '| --- | --- | ---: | ---: | ---: |', ...rows].join('\n'));

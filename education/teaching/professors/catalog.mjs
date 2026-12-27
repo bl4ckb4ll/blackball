@@ -249,6 +249,57 @@ for (const entry of records.values()) {
     person.entries.push(entry);
   }
 }
+// Append recovered courses so that existing numbered course links stay put.
+// A lead can mention a person in the explanation. Only a documented match
+// may supply a name to the profile index.
+export function review_instructors(entries, rows) {
+  const reviews = index(rows, 'document');
+  const reviewed = [];
+  for (const row of reviews.values()) {
+    const c = get(entries, row.document);
+    assert(!c.credit, 'Already credited ' + c.id);
+    assert.equal(c.links[0][1], row.document_url, 'Changed source ' + c.id);
+    assert.equal(row.source_term, c.term, 'Changed term ' + c.id);
+    assert(row.basis.trim(), 'Missing explanation ' + c.id);
+    assert(['university', 'secondary', 'lead', 'open', 'general'].includes(row.status), c.id);
+    const matched = ['university', 'secondary'].includes(row.status);
+    assert.equal(Boolean(row.name.trim()), matched, 'Invalid instructor ' + c.id);
+    if (matched) {
+      assert(row.evidence && row.evidence !== row.document_url, 'Missing instructor evidence ' + c.id);
+      assert(!['master', 'sample', 'variant'].includes(c.kind), 'Check document type ' + c.id);
+    }
+    if (row.additional) assert(row.evidence);
+    for (const url of [row.evidence, row.additional].filter(Boolean)) {
+      assert(/^https?:$/.test(new URL(url).protocol));
+    }
+    reviewed.push({ course: c, ...row });
+  }
+  return reviewed;
+}
+
+export const reviews = review_instructors(records, table('teaching/professors/instructor-review'));
+for (const review of reviews) {
+  const c = review.course;
+  if (review.evidence) c.links.push(['Evidence', review.evidence]);
+  if (review.additional) c.links.push(['Cross-check', review.additional]);
+  if (!review.name) continue;
+  if (c.id === '7c6cb07a5375cd9446ae') {
+    c.term = 'Summer Evening 2011';
+    c.kind = 'offering';
+  }
+  if (c.id === '1a96eb3452c4515bacce') {
+    c.school = 'UNC Chapel Hill (hosted by Oberlin College)';
+    c.term = 'Fall 2008';
+    c.kind = 'offering';
+  }
+  if (c.id === 'eb579f57c75f63df65b0') c.code = 'Phil 3332';
+  const person = profile(review.name);
+  c.credit = person.name;
+  c.credits = c.names = [person.name];
+  c.attribution = { status: review.status, basis: review.basis };
+  person.entries.push(c);
+}
+
 // Narrative belongs to a reviewed person ID, never to a guessed name match.
 const checked_source = (person, id) => {
   const row = get(sources, id);

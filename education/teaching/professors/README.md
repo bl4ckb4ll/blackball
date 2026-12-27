@@ -8,9 +8,11 @@ Who thought up that assignment? Open a name to read about the teacher’s own wo
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y) · [Z](#z)
 
-380 names · 489 course records · 8,386 reading entries · 698 questions and tasks
+392 names · 505 course records · 8,565 reading entries · 704 questions and tasks
 
-A joint course appears under each named instructor and counts once above. Records include samples, versions and class materials. A question can be one choice on a paper. A zero means we have no entry here. [Sources, name matches and coverage](sources.md) · [By college](../liberal-arts/prompts.md)
+A joint course appears under each named instructor and counts once above. Records include samples, versions and class materials. A question can be one choice on a paper. A zero means we have no entry here.
+
+[Who taught the courses with missing names?](instructor-review.md) · [Sources, name matches and coverage](sources.md) · [By college](../liberal-arts/prompts.md)
 
 ## A
 
@@ -56,6 +58,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Christopher J. Bishop](by-name/christopher-j-bishop.md) | Teaching statement | 0 | 0 | 0 |
 | [David W. Blight](by-name/david-w-blight.md) | Yale University | 1 | 0 | 0 |
 | [Gregory L. Bock](by-name/gregory-l-bock.md) | The University of Texas at Tyler | 2 | 7 | 5 |
+| [Edgar Boedeker](by-name/edgar-boedeker.md) | University of Northern Iowa | 1 | 1 | 0 |
 | [Ron Bombardi](by-name/ron-bombardi.md) | Middle Tennessee State University | 6 | 40 | 0 |
 | [Rodrigo Borges](by-name/rodrigo-borges.md) | University of Florida | 2 | 40 | 6 |
 | [Matt Bower](by-name/matt-bower.md) | Texas State University | 1 | 1 | 0 |
@@ -157,6 +160,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Cynthia V. Flores](by-name/cynthia-v-flores.md) | Teaching statement | 0 | 0 | 0 |
 | [Dan Flory](by-name/dan-flory.md) | Montana State University | 1 | 15 | 0 |
 | [Janet Folina](by-name/janet-folina.md) | Macalester College | 1 | 40 | 0 |
+| [David Forman](by-name/david-forman.md) | University of Nevada-Las Vegas | 1 | 2 | 0 |
 | [Jim Fowler](by-name/jim-fowler.md) | Teaching statement | 0 | 0 | 0 |
 | [Blake Francis](by-name/blake-francis.md) | University of Maryland-Baltimore County | 1 | 35 | 0 |
 | [Christopher Francisco](by-name/christopher-francisco.md) | Teaching statement | 0 | 0 | 0 |
@@ -171,6 +175,7 @@ A joint course appears under each named instructor and counts once above. Record
 
 | Professor | School or material | Records | Readings | Tasks |
 | --- | --- | ---: | ---: | ---: |
+| [Richard Gallimore](by-name/richard-gallimore.md) | University of North Carolina at Greensboro | 1 | 0 | 0 |
 | [Harold Gamble](by-name/harold-gamble.md) | Colorado State University-Fort Collins | 1 | 37 | 0 |
 | [Luciana Garbayo](by-name/luciana-garbayo.md) | University of Central Florida | 1 | 7 | 0 |
 | [Ariadna García-Bryce](by-name/ariadna-garcia-bryce.md) / Ariadna Garcia-Bryce | Reed College | 1 | 3 | 1 |
@@ -209,7 +214,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Chris Heathwood](by-name/chris-heathwood.md) | University of Colorado Boulder | 9 | 145 | 0 |
 | [Miles Hentrup](by-name/miles-hentrup.md) | Florida Gulf Coast University | 1 | 33 | 0 |
 | [Allison Hepola](by-name/allison-hepola.md) | Rutgers University-New Brunswick | 1 | 22 | 0 |
-| [Ned Hettinger](by-name/hettinger.md) / Hettinger | College of Charleston | 2 | 18 | 0 |
+| [Ned Hettinger](by-name/hettinger.md) / Hettinger | College of Charleston | 3 | 43 | 0 |
 | [Christopher Hitchcock](by-name/christopher-hitchcock.md) | California Institute of Technology | 1 | 21 | 0 |
 | [J. Britt Holbrook](by-name/j-britt-holbrook.md) | New Jersey Institute of Technology | 1 | 10 | 0 |
 | [Christopher L. Holland](by-name/christopher-l-holland.md) | Saint Louis | 1 | 0 | 0 |
@@ -232,11 +237,13 @@ A joint course appears under each named instructor and counts once above. Record
 | --- | --- | ---: | ---: | ---: |
 | [Nicholas Jacobs](by-name/nicholas-jacobs.md) | Colby College | 1 | 11 | 5 |
 | [Bruce Janz](by-name/bruce-janz.md) | University of Central Florida | 2 | 24 | 0 |
+| [Carl M. Johnson](by-name/carl-m-johnson.md) | Chaminade University of Honolulu | 1 | 12 | 0 |
 | [Clint Johnson](by-name/clint-johnson.md) | Georgia Institute of Technology-Main Campus | 2 | 58 | 0 |
 | [David Johnson](by-name/david-johnson.md) | Yeshiva University | 1 | 29 | 0 |
 | [James Johnson](by-name/james-johnson.md) | University of Rochester | 1 | 40 | 0 |
 | [Mark Johnston](by-name/mark-johnston.md) | Princeton University | 1 | 19 | 0 |
 | [David Jones](by-name/david-jones.md) | Massachusetts Institute of Technology | 1 | 49 | 0 |
+| [Janine Jones](by-name/janine-jones.md) | University of North Carolina at Greensboro | 1 | 0 | 0 |
 | [Jones](by-name/jones.md) | University of Oklahoma-Norman Campus | 1 | 4 | 1 |
 | [Tim Juvshik](by-name/tim-juvshik.md) | Middlebury College | 4 | 97 | 13 |
 
@@ -266,6 +273,7 @@ A joint course appears under each named instructor and counts once above. Record
 | Professor | School or material | Records | Readings | Tasks |
 | --- | --- | ---: | ---: | ---: |
 | [Alycia LaGuardia-LoBianco](by-name/alycia-laguardia-lobianco.md) | University of Connecticut | 1 | 24 | 2 |
+| [Reza Lahroodi](by-name/reza-lahroodi.md) | University of Northern Iowa | 1 | 10 | 0 |
 | [Joy Laine](by-name/joy-laine.md) | Macalester College | 1 | 26 | 0 |
 | [Carol Lasser](by-name/carol-lasser.md) | Oberlin College | 2 | 8 | 8 |
 | [Jiří Lebl](by-name/jiri-lebl.md) | Teaching statement | 0 | 0 | 0 |
@@ -306,6 +314,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Sarah Moss](by-name/sarah-moss.md) | University of Michigan-Ann Arbor | 3 | 149 | 0 |
 | [Heather Muraviov](by-name/heather-muraviov.md) | University of Connecticut | 1 | 26 | 2 |
 | [Benjamin Murphy](by-name/benjamin-murphy.md) | Florida State University | 1 | 1 | 0 |
+| [Sean T. Murphy](by-name/sean-t-murphy.md) | Southern Utah University | 1 | 12 | 0 |
 
 ## N
 
@@ -375,7 +384,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Tony Roark](by-name/tony-roark.md) | Boise State University | 1 | 14 | 0 |
 | [Jan Maximilian Robitzsch](by-name/jan-maximilian-robitzsch.md) | University of Florida | 1 | 27 | 1 |
 | [Neil Rogachevsky](by-name/neil-rogachevsky.md) | Yeshiva University | 1 | 31 | 0 |
-| [Katherin Rogers](by-name/k-rogers.md) / K. Rogers | University of Delaware | 1 | 8 | 0 |
+| [Katherin Rogers](by-name/k-rogers.md) / K. Rogers | University of Delaware | 2 | 16 | 0 |
 | [Sarah Rogers](by-name/sarah-rogers.md) | Middlebury College | 1 | 10 | 2 |
 | [Bernard E. Rollin](by-name/bernard-e-rollin.md) | Colorado State University-Fort Collins | 1 | 1 | 0 |
 | [Austin Rooney](by-name/austin-rooney.md) | Rutgers University-Camden | 1 | 13 | 1 |
@@ -384,6 +393,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Heather K. Ross](by-name/heather-k-ross.md) | Point Loma Nazarene University | 1 | 8 | 0 |
 | [Nathan Rothschild](by-name/nathan-rothschild.md) | University of Florida | 1 | 25 | 2 |
 | [Ina Roy-Faderman](by-name/ina-roy-faderman.md) | Source host only · Rice University | 1 | 0 | 0 |
+| [Andrew Ruble](by-name/andrew-ruble.md) | University of North Carolina at Greensboro | 1 | 0 | 0 |
 | [Kathryn Russell](by-name/kathryn-russell.md) | State University of New York at Cortland | 1 | 4 | 0 |
 | [Peter Rutland](by-name/peter-rutland.md) | Wesleyan University | 1 | 10 | 17 |
 | [Frank Ryan](by-name/frank-ryan.md) | Kent State University at Kent | 1 | 15 | 12 |
@@ -392,8 +402,10 @@ A joint course appears under each named instructor and counts once above. Record
 
 | Professor | School or material | Records | Readings | Tasks |
 | --- | --- | ---: | ---: | ---: |
+| [William Carlo Abad Sabillo](by-name/william-carlo-abad-sabillo.md) | University of Northern Iowa | 1 | 1 | 6 |
 | [Sonia Sabnis](by-name/sonia-sabnis.md) | Reed College | 1 | 13 | 21 |
 | [Said Saillant](by-name/said-saillant.md) | Massachusetts Institute of Technology | 1 | 31 | 0 |
+| [Paul Saka](by-name/paul-saka.md) | University of Houston | 2 | 42 | 0 |
 | [Peter Samuelson](by-name/peter-samuelson.md) | Teaching statement | 0 | 0 | 0 |
 | [Bob Sandmeyer](by-name/bob-sandmeyer.md) | University of Kentucky | 3 | 57 | 0 |
 | [Elizabeth Scarbrough](by-name/elizabeth-scarbrough.md) | Florida International University | 2 | 33 | 0 |
@@ -451,6 +463,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Glenn “boomer” Trujillo](by-name/glenn-boomer-trujillo.md) | The University of Texas at El Paso | 2 | 53 | 0 |
 | [Jonathan Tsou](by-name/jonathan-tsou.md) | The University of Texas at Dallas | 1 | 38 | 0 |
 | [Jennifer Tucker](by-name/j-tucker.md) / J. Tucker | Wesleyan University | 1 | 10 | 17 |
+| [Piers Turner](by-name/piers-turner.md) | Ohio State University-Main Campus | 1 | 26 | 0 |
 
 ## U
 
@@ -475,7 +488,7 @@ A joint course appears under each named instructor and counts once above. Record
 
 | Professor | School or material | Records | Readings | Tasks |
 | --- | --- | ---: | ---: | ---: |
-| [Meg Wallace](by-name/megan-wallace.md) / Megan Wallace / Meg Wallace | Oberlin College / UNC (hosted by Oberlin College) | 3 | 34 | 11 |
+| [Meg Wallace](by-name/megan-wallace.md) / Megan Wallace / Meg Wallace | Oberlin College / UNC (hosted by Oberlin College) / UNC Chapel Hill (hosted by Oberlin College) | 4 | 34 | 11 |
 | [Peter A. Warnek](by-name/peter-a-warnek.md) / Peter Warnek | University of Oregon | 2 | 14 | 0 |
 | [Chapman Waters](by-name/chapman-waters.md) | University of Utah | 3 | 4 | 0 |
 | [Aja Watkins](by-name/aja-watkins.md) | University of Wisconsin-Madison | 1 | 44 | 0 |
@@ -501,6 +514,7 @@ A joint course appears under each named instructor and counts once above. Record
 | --- | --- | ---: | ---: | ---: |
 | [Steven Yalowitz](by-name/s-yalowitz.md) / S. Yalowitz | University of Maryland-Baltimore County | 1 | 19 | 0 |
 | [Allan Yashinski](by-name/allan-yashinski.md) | Hawaii | 1 | 0 | 0 |
+| [Zane Yi](by-name/zane-yi.md) | Andrews University | 1 | 40 | 0 |
 
 ## Z
 
