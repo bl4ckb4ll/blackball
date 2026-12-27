@@ -4,6 +4,8 @@
 
 Before you pay for a course, try one explanation. Pick a subject you want to learn. Read up to the first place where the instructor expects you to supply a step. Can you tell what to do next? If you get stuck, can you find another explanation, a worked solution or a way to get feedback?
 
+[Try an essay question from eight liberal arts colleges.](liberal-arts/README.md) At Oberlin, one paper option asks whether holes exist. The next asks for a dialogue that puts the same arguments to work on something the class will never cover.
+
 ## Will I spend the period copying?
 
 **A week on the pendulum.** In his [teaching statement, p. 2](https://www2.oberlin.edu/faculty/jcalcut/jacktch.pdf#page=2), Jack Calcut recalls using 14 pages of handouts in a differential equations class. His [teaching archive](https://www2.oberlin.edu/faculty/jcalcut/teaching.htm) identifies UT Austin in 2006. Here are the pages.
