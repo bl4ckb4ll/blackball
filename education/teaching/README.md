@@ -4,7 +4,7 @@
 
 Before you pay for a course, try one explanation. Pick a subject you want to learn. Read up to the first place where the instructor expects you to supply a step. Can you tell what to do next? If you get stuck, can you find another explanation, a worked solution or a way to get feedback?
 
-[Try an essay question from eight liberal arts colleges.](liberal-arts/README.md) At Oberlin, one paper option asks whether holes exist. The next asks for a dialogue that puts the same arguments to work on something the class will never cover.
+[Browse essay questions from 15 liberal arts colleges.](liberal-arts/README.md) At Oberlin, one paper option asks whether holes exist. The next asks for a dialogue that puts the same arguments to work on something the class will never cover.
 
 ## Will I spend the period copying?
 

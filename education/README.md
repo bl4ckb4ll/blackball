@@ -6,7 +6,7 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
-- [What would I have to write?](teaching/liberal-arts/README.md) Compare the books, essay choices, deadlines and chances to revise in 18 liberal arts course offerings.
+- [What would I have to write?](teaching/liberal-arts/README.md) Compare the books, essay choices, deadlines and chances to revise in 38 course offerings at 15 liberal arts colleges.
 - [What will I get to work with in class?](teaching/README.md) — check instructors’ accounts against dated syllabi, handouts, worked examples and assignments.
 
 - [Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) — whole recruiting presentations, responsibility before enrollment, the worker-pay criterion, and how technical work can concentrate income and control; [research issue #235](https://github.com/bl4ckb4ll/blackball/issues/235).
