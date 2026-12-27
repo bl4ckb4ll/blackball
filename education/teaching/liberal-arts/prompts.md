@@ -1,12 +1,18 @@
-# Essay questions and other writing assignments
+# What would I write?
 
-[Compare the courses](README.md) · [Selected readings](readings.tsv) · [Questions with reading links](questions.tsv)
+[Compare the courses](README.md) · [Try a different point of view](README.md#who-gets-to-tell-the-story) · [Selected readings](readings.tsv) · [Questions with reading links](questions.tsv)
+
+[Mount Holyoke](#mount-holyoke) · [Carleton](#carleton) · [Macalester](#macalester) · [Grinnell](#grinnell)
+
+[Kenyon](#kenyon) · [Hamilton](#hamilton) · [Denison](#denison) · [Bowdoin](#bowdoin) · [Colby](#colby) · [Bates](#bates)
 
 [Bard](#bard) · [Smith](#smith) · [Pomona](#pomona) · [Scripps](#scripps) · [Oberlin](#oberlin) · [Reed](#reed) · [Williams](#williams) · [Swarthmore](#swarthmore)
 
 [Amherst](#amherst) · [Vassar](#vassar) · [Wesleyan](#wesleyan) · [Wellesley](#wellesley) · [Bryn Mawr](#bryn-mawr) · [Haverford](#haverford) · [Middlebury](#middlebury)
 
-These are paraphrases. Each assignment heading opens the instructor’s directions, where you can check the original wording, illustrations and choices. Dates fall within the term shown. The [questions table](questions.tsv) also preserves short excerpts in a separate column.
+Pick a question you already have an answer to. Which reading might give you second thoughts?
+
+The questions below are paraphrases. Each assignment heading opens the instructor’s directions, where you can check the original wording, illustrations and choices. Dates fall within the term shown. The [questions table](questions.tsv) also preserves short excerpts in a separate column.
 
 ## Bard
 
@@ -1109,3 +1115,796 @@ Imagine being the painter, a subject of the painting or someone else on the scen
 Find the two Vuillards on the first floor of the college museum. Pick one. The paper counts for 20%.
 
 How does this work by Édouard Vuillard express modernity in late nineteenth-century France? Build an argument from the subject, composition, formal choices and medium.
+
+## Mount Holyoke
+
+### Introduction to Creative Writing · Spring 2024
+
+English 201 · Stacie Cassarino · [Syllabus](https://commons.mtholyoke.edu/creativewriting2024/syllabus/) · [Course context](https://commons.mtholyoke.edu/creativewriting2024/contact/)
+
+The Tuesday and Wednesday sections share a syllabus. The portfolio pages distinguish pieces students submit from experiments they can try privately. Compare the letters in Cassarino’s Fall 2023 course at Smith.
+
+**[Opening letter](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Jan 29 · 1 single-spaced page
+
+Email the letter to Cassarino. Separately, put five goals for the semester in your notebook.
+
+After reading Didion, tell Cassarino how writing came into your life. What experiences shaped its importance to you, even if you have never thought of yourself as a writer?
+
+**[Travelogue](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Week 2 · Flash essay
+
+Work with one moment from a journey.
+
+Make a collage of the moment. What could a reader see, hear or feel there?
+
+**[Nonfiction essay](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Week 3 draft, Mar 1 portfolio · Length open
+
+Pick a subject you care enough about to keep revising. Use the assigned writing as models.
+
+Expand an earlier exercise or start fresh. Would your subject be best served by a remembered scene, reporting, a meditation or another form?
+
+**[Letter to another writer](https://commons.mtholyoke.edu/creativewriting2024/writing/peer-review-letters/)** · Nonfiction workshop · No length given
+
+Read the essay twice, mark the draft and send the writer a letter with a copy to Cassarino.
+
+In your own words, what is the essay doing? Where does it work? Identify at least two things to try in revision and point to the passages that led you to suggest them.
+
+**[Nonfiction portfolio](https://commons.mtholyoke.edu/creativewriting2024/writing/nonfiction-portfolio/)** · Mar 1 at noon · 1–2 pages for the memo
+
+Include the revision, marked draft and three peer responses that helped most. Close the memo by proposing a grade and accounting for the revisions.
+
+Has your sense of what makes an essay good changed? Which writer most affected your work? Describe what you tried after hearing from your readers and what you still want to solve.
+
+**[From nonfiction to fiction](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Week 6 · Two short exercises
+
+Try both changes of approach.
+
+- **Fantasy**  Take a few lines of your own nonfiction and turn them into the most fantastic story you can imagine.
+- **Third person**  Tell a scene you remember in the third person. Use an earlier scene or write a new one.
+
+**[One-sentence story](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Week 8 · One sentence, 250 words listed
+
+Return to Machado’s story. You may rework an earlier exercise. The syllabus is unclear about whether the word count is a minimum.
+
+Tell an entire story in a single sentence.
+
+**[Fiction portfolio](https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/)** · Apr 4 at 8 pm · 1–2 pages for the memo
+
+Include a revised story. In your memo, explain changes you made in response to criticism and propose a grade.
+
+What surprised you about your preferences as a reader of fiction? How did that discovery affect the story you wrote and the way you revised it?
+
+**[Optional fiction revisions](https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/)** · Fiction unit, private exercises · No submission
+
+These are two suggestions for experimenting with the story. You can keep the original version.
+
+- **Viewpoint**  Give a minor character the first page. After trying the new voice, would you let that character keep telling the story? Why?
+- **Tension**  Mark each moment of tension. Where do the language, setting, plot and characters do several jobs at once?
+
+**[Between the lines](https://commons.mtholyoke.edu/creativewriting2024/syllabus/)** · Week 11 · No length given
+
+Choose a favorite poem from the readings.
+
+Leave space between the lines of the poem and answer each line with one of your own. Remove the original lines. Can you make the ones that remain cohere?
+
+**[Poetry portfolio](https://commons.mtholyoke.edu/creativewriting2024/writing/poetry-portfolio/)** · May 3 · 1–2 pages for the memo
+
+Include a revised poem, at least three more poems and a grade proposal. Share the revision on the class blog.
+
+What drew a poem out of you? Did your idea of a good poem change during the unit? Name the poet or poem that mattered most to your work.
+
+**[Final project and letter](https://commons.mtholyoke.edu/creativewriting2024/writing/final-project/)** · Week 15 presentations · No length given
+
+Present and post the creative work. Return to the opening letter and notebook goals for the reflection. Propose a grade with reasons.
+
+- **Creative work**  What would stretch your range? Start a project or take earlier work much further. One possibility is to weave two scenes from different genres together.
+- **Letter**  Put the January letter beside your work now. Did writing poetry change your prose? How did you come to read your own drafts, and what will you keep writing after the course?
+
+### Introduction to Feminist Theory · Fall 2020 · Module 1
+
+POLIT-233 · Anna Daily · [Syllabus](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)
+
+The course document appears under a different title on Academia.edu. The syllabus gives two 3–4 page essays but places the questions on Moodle. The entries here cover public writing instructions. The field guide deadline pairs Thursday with October 14, a Wednesday in 2020.
+
+**[Feminist field guide](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)** · Throughout module, Oct 14 listed · No length given
+
+Students can complete missing entries and revise earlier ones before submitting the guide.
+
+What concepts would you want at hand when you return to these theories? Identify the central terms of different schools of thought, define them and explain why they matter.
+
+**[Feminism in action](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)** · Oct 12 at 11:59 pm · No length given
+
+Design and carry out a political action. Keep a record of it.
+
+Report what you did. What would another student at Mount Holyoke need to know to do it too? Write a guide that student could use.
+
+**[Revising an essay](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)** · Optional, no date given · 1-page memo plus revision
+
+Return to one paper after receiving comments. Submit both the revision and the memo on Moodle.
+
+Which changes did you make in response to the comments? Explain how they improve the paper.
+
+### First-Year Seminar: Socrates Meets Confucius · Spring 2009
+
+Philosophy 102 · James Harold · [Syllabus](https://www.academia.edu/10246095/First_Year_Seminar_Socrates_Meets_Confucius)
+
+Harold’s copy on Academia.edu gives the reading sequence and a portfolio exercise. It lists three graded essays without their questions. It calls for a first reading before the lecture and another afterward. The dates below group the paired meetings printed in the schedule.
+
+**[Portfolio cover sheet](https://www.academia.edu/10246095/First_Year_Seminar_Socrates_Meets_Confucius)** · End of semester · Under one page of discussion
+
+Keep all the drafts as well as the finished pieces. List each assignment and its grade where applicable.
+
+Looking back through the folder, how would you judge the quality of your work this semester?
+
+## Carleton
+
+### Culture and Politics in India · Fall 2020
+
+SOAN 257-00 · Meera Sehgal · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf)
+
+The overview gives each reflection 5–6 pages and the individual instructions allow about 5–7. The calendar lists a midterm paper for October 20 without identifying it as either reflection. Some suggested topics name authors absent from the dated reading list. The links identify only works located on that list.
+
+**[Reflection 1 · The Western lens](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf#page=4)** · No unambiguous date · about 5–7 double-spaced pages
+
+Address all three points using Singer, Sen, Narayan and Mohanty. Save notes on your own reactions for the final paper. This reflection counts for 15%.
+
+How has the modern West imagined South Asia? Evaluate those images, explain what shaped them and show how ideas about gender enter into them.
+
+**[Reflection 2](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf#page=4)** · End of the week devoted to the topic · about 5–7 double-spaced pages
+
+Choose one topic and clear your questions with the instructor. The four developed suggestions below accompany a broader list. Students can also propose their own. This paper counts for 15%.
+
+- **Caste and class**  Distinguish caste, varna and jaati. What does class explain about caste and what does it miss? Compare affirmative action in India and the United States using Omvedt, Shah, Jenkins and Sainath.
+- **Dalit movement**  Trace the Dalit movement’s history, aims and accomplishments. Explain Ambedkar’s role using Zelliot, Omvedt, Fisher and Panniah.
+- **Nationalism**  How does religious nationalism differ from secular nationalism in South Asia? What part did religious nationalism play in the partition of British India in 1947? Engage with Kaul, Menon and Bhasin, and Butalia.
+- **Globalization**  Define economic globalization in South Asia. How do governments and markets shape it, who experiences its effects differently and how have social movements responded?
+
+**[Final term paper](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf#page=5)** · Exam week · about 15 double-spaced pages
+
+Choose one of two routes. This essay counts for 30%. The syllabus refers to separate directions for the autobiography.
+
+- **A · Research**  Get approval on a one-page proposal. Explore course readings in greater depth and defend your own thesis through close analysis of the texts.
+- **B · Autobiography**  Write an autobiography of your progress through the course. Use the notes you saved while preparing the first reflection.
+
+### Animals & Society · Fall 2019
+
+SOAN 140 · Emily Bowman · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2019/10/SOAN140-F19-Animals-and-Society-Emily-Bowman.pdf)
+
+The public schedule shows the first two weeks of readings and selected later deadlines. The instructor planned to give out more detailed directions for both projects in class.
+
+**[Animal interaction log and essay](https://cdn.carleton.edu/uploads/sites/45/2019/10/SOAN140-F19-Animals-and-Society-Emily-Bowman.pdf#page=3)** · Sep 26, 4:59 pm · at most 750 words plus a log
+
+Select one day from September 19 to 25 and log every interaction with a nonhuman animal. Submit the log and reflection together on Moodle for 6%.
+
+What did you discover about your relations with animals by recording the encounters of a single day?
+
+**[Mini-ethnography](https://cdn.carleton.edu/uploads/sites/45/2019/10/SOAN140-F19-Animals-and-Society-Emily-Bowman.pdf#page=3)** · Oct 30 peer draft, Nov 5 final at 4:59 pm · No length given
+
+Spend at least two hours at one of the two listed zoos or another approved public site. Take handwritten notes without recording devices. The project counts for 18%.
+
+Analyze the site you observed in an ethnographic paper. Include both the original notes or a copy and a typed transcription with the final draft. Review a classmate’s paper as part of the project.
+
+### Global Minnesota: An Anthropology of Our State · Fall 2020
+
+SOAN 151 · Ahmed Ibrahim · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf)
+
+The online course uses a common set of questions for written responses to readings and films. Its midterm and final topics were to be distributed separately.
+
+**[Four reading responses](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3)** · Sign up for four meetings at the beginning of term · 1 page each, 1.5 spacing
+
+Choose a reading or a group on a common topic. Cite the course material and lead discussion on each chosen day. Together the responses count for 20%.
+
+What issue does the reading raise, and why should it matter? Explain how it affected your assumptions and your grasp of a course concept. Identify the source of power, who gained or lost and what you would change.
+
+**[Three film responses](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3)** · During the term · 1 page each, 1.5 spacing
+
+Use course materials in each response. Apply the same questions used for readings. The three responses count for 15%.
+
+Develop an argument about what a screening taught you. What in the film confirmed or challenged your expectations? Explain who exercised power, with what consequences, and suggest changes.
+
+## Macalester
+
+### The Study of History · Fall 2011
+
+HIST 379 · ADR Cremer · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)
+
+The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. Each set of lessons or formal paper counts for 20%. The instructor will comment on emailed drafts but requires paper copies of submissions.
+
+**[Five history lessons](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Sep 14, Oct 12 and 26, Nov 16 and 30 · 1–2 double-spaced pages each
+
+Present one of the five examples in ten minutes or less. Quotations are optional. Cite any passages you use.
+
+Where in ordinary life have you seen someone making a claim about history? Interpret what you saw in light of the questions that arose in class over the past two weeks.
+
+**[Essay 1 · Methods and applications](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Nov 9, start of class · 7–10 double-spaced pages
+
+Choose three historians studied in class. Cremer illustrates the exercise with Obama’s first term as Christine de Pisan, Marx and Braudel might each describe it. Cite in Chicago-Turabian notes.
+
+Tell the history of a single current event three times, adopting each historian’s purpose, style and method in turn. Bring the accounts together in the conclusion. What does each approach let you see or cause you to miss?
+
+**[Essay 2 · The next turn](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Dec 7, start of class · 7–10 double-spaced pages
+
+Review two monographs or four articles. A new approach within a familiar field qualifies. The handout suggests three models for the review.
+
+Where do you see a new direction emerging in historical research? Explain the researchers’ aims and methods and identify the dangers of concentrating on those questions.
+
+**[The historian’s path](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Sep 21 draft, Dec 15 revision by 5 pm in instructor’s mailbox · 7–10 double-spaced pages
+
+Start with an account of your own education. Revise it at the end of term as practice for personal statements.
+
+Where did you first encounter history and why did you keep studying it? Reconsider what becoming a historian means for your other classes, your relations with people and your future after Macalester.
+
+### Imperial Nature: The United States and the Global Environment · Fall 2015
+
+ENVI/HIST 343 · Chris Wells · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf)
+
+The schedule in the PDF is a draft. Wells directed students to Moodle for the official list. The grading table gives the book review 1,000 words, while the assignment description gives it 1–2 pages.
+
+**[Book review](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf#page=3)** · Oct 1, start of class · 1–2 pages in the assignment
+
+Choose a book on the United States and global environmental change. Wells planned to distribute a list of preapproved titles. The review counts for 10%.
+
+What case does the book make? Identify its strongest contribution and its most serious weakness.
+
+**[State of the field](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf#page=3)** · Oct 27, start of class · 4–5 pages plus bibliography
+
+Consult Storey for the annotated bibliography. Summarize at least ten sources across both parts. The assignment counts for 15%.
+
+Which three or four scholarly works matter most to your question? Assess them critically and supply annotations for another six or seven secondary sources.
+
+**[Primary documents collection](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf#page=3)** · Nov 12, start of class · Up to half a page per gloss and one page for the introduction
+
+Collect 10–12 documents with Chicago references. Limit each excerpt to two pages and take at most two from any one periodical. Group them under three or four headings and supply a working title. The collection counts for 20%.
+
+- **Gloss for each document**  What does each document say, what makes it valuable and where might it mislead? Relate each one to your other evidence.
+- **Introduction**  Where is the collection strongest and weakest as evidence? What would you collect if you could travel to archives or work in a language you cannot read now?
+
+**[Research paper](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf#page=3)** · Nov 24 full draft, Dec 17 final at 1:30 pm · 12–15 pages
+
+The draft earns 5% for completeness and form. The final earns 25% for its argument, ideas and execution.
+
+Investigate a historical question of your choice about the relationship between the United States and environmental change worldwide. Build the case from both primary materials and scholarship.
+
+### Introduction to Latin America and the Caribbean · Fall 2015
+
+HIST/LATI 181-01 · Ernesto Capello · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/Hist181.pdf)
+
+The calendar marks primary sources with PS. Students use two from the common readings, then find a third for their own project. The second midterm involved two essays, but the class was to help shape the prompts at a later forum.
+
+**[Three document analyses](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/Hist181.pdf#page=3)** · Sep 25, Oct 28 and Nov 24 · 2–3 pages each
+
+Apply the same questions to three documents. Use class readings for the first two and a primary source in your own bibliography for the third. The first two count for 5% each and the third for 10%.
+
+What does the source reveal when you consider its author’s perspective and intended audience? Explain its contents, the tensions it brings to light and its significance for the broader history discussed in class.
+
+**[Final paper](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/Hist181.pdf#page=4)** · Nov 18 proposal and preliminary bibliography, Dec 16 final by midnight · 7–9 pages
+
+Consult Capello about the topic. The paper replaces a final exam and counts for 20%.
+
+Investigate a topic you select. Analyze one primary document in the November 24 exercise, then show how you carried the research further in your paper.
+
+## Grinnell
+
+### Modern Japan · Spring 2023
+
+HIST 295 · Jomo Smith · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf)
+
+Students can write about Emperor or The Last Samurai elsewhere in the course, but Smith excludes both from the film review. The four questions are possible angles on one film. The syllabus gives dates for workshops without specifying the final paper deadline.
+
+**[Three response papers](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf#page=2)** · Flexible dates, first recommended by week 5 · 3 pages each
+
+The three responses count for 15% in total. Submit through OneDrive.
+
+Analyze a week’s readings and develop a considered response to them. Bring in previous weeks’ material when it helps.
+
+**[Film review](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf#page=3)** · No date specified · 3–4 pages
+
+Choose one eligible film. Use scholarly analyses supplied by the professor. Smith offers four possible lines of inquiry. The review counts for 10%.
+
+- **1 · Timing**  What drew the director to this subject at this moment in Japanese history?
+- **2 · Plot**  What social criticism does the story make? Is it aimed at the era portrayed or the moment when the film was made?
+- **3 · Course themes**  How does the film take up an issue you encountered in class or in the readings?
+- **4 · Historical accuracy**  How well does the film represent what you know of Japanese society in that period?
+
+**[Term paper](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf#page=4)** · Apr 7 topic, May 3, 10 and 12 workshops · normally 10–15 pages
+
+The research paper counts for 30%. Smith planned to provide more details.
+
+Agree on a topic with the instructor and investigate it in a research paper. Submit your thesis, an annotated bibliography and part of the paper before the final version.
+
+### Modern Latin America · Fall 2022
+
+HIST 202-01 · J. Pablo Silva · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS-202-01-FA22-Syllabus-Silva.pdf)
+
+The research paper counts for about 25%. The seven numbered stages in the syllabus build toward that one paper. The dated calendar supplies the times. The same packet describes a short essay students can submit before missing a meeting.
+
+**[Research paper · Seven stages](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS-202-01-FA22-Syllabus-Silva.pdf#page=10)** · Sep 9 to Dec 15 · Lengths vary by stage
+
+Choose a debate in modern Latin American history. Each stage is a submission. Silva planned to comment on the introduction before accepting the final paper.
+
+- **1 · Sep 9, 7 pm**  Find a dispute in the historical literature that you want to pursue. Locate at least five sources you can actually obtain.
+- **2 · Sep 23, 7 pm**  Examine some of those sources closely. Describe the issue and explain why a paper on it is worth writing.
+- **3 · Oct 7, 7 pm**  Describe your most relevant primary and secondary sources. Explain what makes each useful to your project. Supply a title page and 2–3 pages of text.
+- **4 · Oct 28, 5 pm**  Select one major argument historians have made about your subject and analyze it.
+- **5 · Nov 11, 5 pm**  Summarize your own position in two pages. What evidence can you offer for it?
+- **6 · Nov 27, noon**  Draft a 1–2 page introduction with a title page. The instructor welcomes submission on November 23.
+- **7 · Dec 15**  Complete the research paper on your chosen dispute and include a title page. You may submit as soon as you have comments on the introduction.
+
+**[Essay before an absence](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS-202-01-FA22-Syllabus-Silva.pdf)** · Before the meeting you will miss · 500 words
+
+Students may use this option to limit the effect of absences on the participation grade.
+
+Write about the material assigned for that day. Silva suggests using the analysis of a scholar’s argument in stage 4 as a model.
+
+## Kenyon
+
+### Japan Before 1800 · Spring 2004
+
+HIST 162 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Japanto1800/syllabus.htm)
+
+The two essays together count for half the grade. The syllabus gives detailed directions for the first. The May 6 questions were distributed separately.
+
+**[Essay 1 · The rise of the warriors](https://www2.kenyon.edu/Depts/history/dunnell/Japanto1800/syllabus.htm)** · Feb 27, 4 pm · 6–8 pages, 1,500–2,000 words
+
+Use only course materials. Cite both tales. A rewrite is compulsory below 180 out of 250 points and encouraged for everyone.
+
+Trace three changes in the transition from court society to warrior rule in twelfth-century Japan. What do Genji and Heike reveal about those changes? What do narrators or characters make of change itself?
+
+### Imperial China · Spring 2003
+
+HIST 161 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)
+
+The directions for Essays 2–4 give later deadlines than the four-essay overview, which lists Feb 24, Apr 2 and Apr 28. The dates below follow the individual assignments. Each counts for 15%. Dunnell expects students to act on the comments from the preceding essay.
+
+**[Essay 2 · Ming society](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)** · Feb 28 in class · 4–5 pages
+
+Choose one question. Build the argument on primary documents assigned through Feb 26. Quote those documents and paraphrase modern scholars. Cite both.
+
+- **1**  Where did Ming society depart from Hongwu’s ideal of self-sufficient villages? How did commerce and technology affect the Confucian social order, and how did people respond to new risks or opportunities?
+- **2**  What historical evidence can a play, realistic fiction and ghost stories supply about China from the fourteenth through the seventeenth centuries? Compare audiences, anxieties and resolutions in Guan Hanqing, Feng Menglong and Pu Songling against other primary sources.
+
+**[Essay 3 · Self and state](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)** · Apr 3, noon · 4–5 pages
+
+Choose one topic. Interpret primary sources and revisit the feedback on your previous paper.
+
+- **1**  How did Wang Yangming, Wang Ji, Wang Gen, Yuan Huang, Li Zhi and Lü Kun understand personal fulfillment in Ming society? Account for differences in light of their lives and intellectual settings.
+- **2**  Why did the Manchu conquest produce a unified empire so much faster than the upheavals following the Han or Tang? Use documents to show how three forces held society together.
+- **3**  How did Kangxi understand his position as a Manchu and a Chinese emperor? Who shaped him and how well did he meet his own standards of rule? Use Spence’s reconstruction and the 1697 letters in Appendix A.
+
+**[Essay 4 · Justice, insecurity or government](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)** · Apr 29, noon · 4–5 pages
+
+Choose one topic. Supply page numbers and precise references to the sources.
+
+- **1**  Who could claim justice in sixteenth- to eighteenth-century China, on what terms and with what remedies? Examine differences of class, gender, family position or region. Use three or four primary sources or more, including at least two from the specified group, with Kuhn and Hansen.
+- **2**  How did people with unequal resources try to secure a living, preserve or improve their status and fend off danger in eighteenth-century China? Compare at least four examples using three or four primary sources or more from Apr 4 onward.
+- **3**  Did officials blunt the emperor’s power as Kuhn suggests? Compare the pressures on rulers and officials, the tests of success and the ruler’s attempts to manage the conflict. Use Kuhn on the 1768 scare and at least three primary sources.
+
+### Modern East Asia · Fall 2004
+
+HIST 160 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)
+
+The three essays count for 45% together. Deadlines below follow the individual prompts. For Oct 1 the schedule and overview give 4 pm instead of 11 am. For the memoir the overview gives Dec 9 in class and the schedule gives Dec 10 at 3 pm.
+
+**[Essay 1 · Reform and foreign intervention](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)** · Oct 1 at 11 am · 4–6 pages
+
+Choose one. Argue from primary documents, paraphrase secondary sources and use only the class materials and reserve books.
+
+- **1**  Compare Chinese and Japanese responses to Western intervention. Did restoring the emperor help Japan modernize? Why did China reject imperial rule, and how do you explain the apparent difference in speed?
+- **2**  Use documents from at least two East Asian societies to analyze disputes over speech or writing. How did language reform bear on power, national identity or an individual’s place in society? Why did people support or resist it?
+- **3**  Compare at least three appeals to tradition by people seeking change or allegiance from the mid-nineteenth century to the 1920s. How did the values they invoked change over time?
+
+**[Essay 2 · The Pacific War](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)** · Nov 5, 4 pm · 4–6 pages
+
+Base the essay mainly on Lost Names and Japan at War. Discuss variations with Dunnell by Oct 29.
+
+- **1**  Compare Korean and Japanese experiences of war in one or two settings. Consider the home front, military service or family life.
+- **2**  Kim denies that Lost Names is hostile to the Japanese. Do you agree? Compare expressions of ethnic superiority in both books and judge how typical Kim’s account is.
+- **3**  What difference did class and rank make for Koreans and Japanese during the war? Compare two settings among the colonies, Japan itself and the front. Consider how one person could occupy different ranks in different groups.
+- **4**  Why was resistance to imperial rule uncommon from 1937 to 1945? Who resisted, how and why? Consider the part played by knowledge of history.
+- **5**  Argue both sides of Tominaga Shozo’s claim that he had to accept responsibility before blaming superiors, and of Kim’s claim about Koreans attributing blame to others.
+- **6**  How and why have portrayals of the war changed since 1945? Compare personal accounts with public commemoration in two of Japan, China, Korea and the United States.
+
+**[Web source evaluation](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)** · Nov 19, 4 pm · 3–4 pages
+
+Find up to ten websites on one subject. Append the list and submit on paper and electronically. This counts for 5%.
+
+Which four or five sites are best? Assess what they cover, how dependable and accurate they are, who wrote them, what sources they use and why they are maintained.
+
+**[Essay 3 · You Were There](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)** · Dec 10, 2 pm · 4–6 pages excluding endnotes
+
+Choose a secondary figure from The Sorrow of War or Chen Village. Kien, Ao and the other interviewees are excluded. Use endnotes and choose plausible details consistent with the character’s circumstances.
+
+Write that person’s memoir of the 1960s through the 1980s. Looking back, how did historical events and social expectations shape your choices?
+
+## Hamilton
+
+### Exploring Culture in the Great Cities of Asia · Fall 2008
+
+Asian Studies 180/History 180 · Lisa Trivedi and Thomas Wilson · [Syllabus](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf)
+
+All four essays and three quizzes are required to pass. The directions prohibit outside sources. The second paper has an Oct 10 deadline but its heading has no prompt in this copy. The third prompt reverses the nouns in the title of Wu Cheng’en’s book.
+
+**[Writing assignment 1 · Ritual and rule](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf#page=6)** · Sep 12, 3 pm · about 4 double-spaced pages
+
+Document a draft conference with a Writing Center tutor or the paper will be refused. The essay counts for 15%.
+
+How did ritual sustain political authority in ancient India and China? Use the five passages specified from the Vedas, Hindu Myths, Book of Documents and Book of Rites to connect religious thought with specific practices.
+
+**[Writing assignment 3 · The Monkey & the Monk](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf#page=6)** · Nov 18, 4 pm · about 4 double-spaced pages
+
+Use lecture and discussion, textbook material and primary documents. Cite sources in footnotes. The paper counts for 20%.
+
+How do Buddhist, Daoist and Confucian beliefs and practices interact in Wu Cheng’en’s story? Use the novel to make a historical argument about China when it was written.
+
+**[Writing assignment 4 · Heian Japan](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf#page=6)** · Dec 15, noon · about 4 double-spaced pages
+
+Use footnotes or endnotes. The essay counts for 20%. Politics, religious life and gender are suggested topics.
+
+What can The Tale of Genji establish about Heian Japan? Consider its characters as representatives of society and the novel as evidence of Murasaki’s own understanding. Relate religious practice to authority and social rank.
+
+### Contemporary Political Theory · Fall 2006
+
+GOVT 232 · Nicholas Tampio · [Syllabus](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf)
+
+Each essay counts for 25%. The same question about political theory returns with a new choice of writers. Page 6 offers a template. Students may rewrite the first or second essay within a week of its return for up to one letter grade of improvement, with a summary of changes.
+
+**[First assignment · Nietzsche](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf#page=2)** · Sep 12 · 5–7 pages
+
+Use On the Genealogy of Morality.
+
+What view of human nature does Nietzsche offer, and what is his account of politics? Would you endorse these views? Defend your judgment.
+
+**[Second assignment · Rawls, Arendt or Strauss](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf#page=2)** · Oct 26 · 5–7 pages
+
+Choose one of the three theorists.
+
+Explain how Rawls, Arendt or Strauss understands human nature and politics. How persuasive is the resulting account?
+
+**[Third assignment · Taylor, Deleuze and Guattari, or Connolly](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf#page=2)** · Dec 12, noon · 5–7 pages
+
+Repeat the second assignment with a different set of authors. Deliver it to the Government department mailbox.
+
+Choose Taylor, the partnership of Deleuze and Guattari, or Connolly. Reconstruct and assess the account of human nature and political life you find there.
+
+**[Presentation paper](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf#page=2)** · Last class on the group’s theorist · 3–4 pages
+
+Meet with the instructor as a group before writing. Each student presents and hands in a paper.
+
+What advice would the theorist offer in a current controversy? Would following it help or harm? Possible cases include welfare, election funding and school curricula.
+
+### American Political Thought · Fall 2007
+
+GOV 336 · Nicholas Tampio · [Syllabus](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf)
+
+The final research project has separate grades for the proposal, bibliography and essay. The proposal length appears as 2–3 without a unit. The appendix recommends further books and is separate from the assigned readings.
+
+**[Federalist essay](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf#page=2)** · Sep 11 · 5–7 pages
+
+Choose one of two topics. The essay counts for 10%.
+
+- **Argument**  Explain how Madison argues his case in Federalist No. 10.
+- **Authors**  Explain the respective roles of Madison and Hamilton in The Federalist.
+
+**[Presentation paper](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf#page=2)** · Day the group leads discussion · 10 pages
+
+Present and submit an individual paper. Consult periodicals and scholarship and include a bibliography. The paper counts for 20% and the presentation for 10%.
+
+What would the assigned philosopher say about a particular current dispute? Use the case to explain what the philosopher contributes to our understanding of global justice.
+
+**[Research proposal](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf#page=2)** · Oct 30 · 2–3, unit unspecified
+
+This draft introduction counts for 10%. A change of topic is permitted later.
+
+What question will the final paper address? Explain what makes it important and how you intend to answer it.
+
+**[Final research paper](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf#page=3)** · Nov 13 bibliography, Dec 11 at noon paper · 20–25 pages plus 2–3 pages of bibliography
+
+Compare at least two syllabus authors on American politics. The six suggestions below illustrate possible subjects. The bibliography counts for 10% and the paper for 30%.
+
+- **Religion**  What part does religion play in politics in the United States?
+- **Identity**  Compare the accounts of African American identity in Tocqueville and Du Bois.
+- **Immigration**  Examine the immigration policy of the United States.
+- **Patriotism**  Explore the relationship between globalization and patriotic attachment.
+- **Goldman and Strauss**  Compare Goldman and Strauss on what it means to be American.
+- **Distinctiveness**  What, in your authors’ views, distinguishes the United States?
+
+## Denison
+
+### Classical Chinese Literature in Translation · Fall 1997
+
+Chinese 205 · Xinda Lian · [Syllabus](https://personal.denison.edu/~lian/chi205/index.html)
+
+The requirements describe two three-page essays, but the calendar calls each a two-page essay. Together they count for 20%. Development of ideas accounts for 60% of the grading rubric for essays and papers.
+
+**[Reading journal](https://personal.denison.edu/~lian/chi205/index.html)** · At least three entries outside class each week · No length given
+
+Record the date and hour of each entry. Bring the journal to every class. The journal counts for 15%.
+
+Develop an idea of your own from the reading.
+
+**[First essay · Biography](https://personal.denison.edu/~lian/chi205/index.html)** · Oct 15 · 2 or 3 pages, conflicting directions
+
+Choose one story from the assigned biographies.
+
+Discuss a story from Ssu-ma Ch’ien’s Biographies.
+
+**[Second essay · Tang poetry](https://personal.denison.edu/~lian/chi205/index.html)** · Nov 17 · 2 or 3 pages, conflicting directions
+
+Choose a single Tang poem. The calendar lists four meetings on Tang poetry.
+
+Develop a close reading of the poem you select.
+
+**[Research paper](https://personal.denison.edu/~lian/chi205/index.html)** · Last day of class · 12 pages
+
+Worth 25%. The syllabus refers to a separate list of topics.
+
+Research a subject from the forthcoming list or propose a topic for the instructor to approve.
+
+### Political Economy of the Middle East · Spring 2002
+
+441 · Sohrab Behdad · [Syllabus](https://personal.denison.edu/~behdad/courses/441/)
+
+Each student registers a country by Jan 23, with one student per country. The syllabus groups readings by topic. The grading list describes a 15-page research paper, while the full directions specify a word count.
+
+**[Review of Midaq Alley](https://personal.denison.edu/~behdad/courses/441/)** · Jan 28, 2:30 pm · 5 pages, about 1,500 words, or uncapped fiction
+
+Write from a character’s point of view. Both routes address the political economy of change in the Cairo neighborhood. Worth 100 of 800 points.
+
+- **Academic review**  How does Mahfouz portray social change, its costs and its contradictions? Examine the effects on local institutions through a character’s eyes.
+- **Fiction**  Extend the novel to make your argument about social change. You could continue a conversation, introduce someone new or revisit the neighborhood decades later.
+
+**[Review of a country study](https://personal.denison.edu/~behdad/courses/441/)** · Feb 4 approval, Feb 13 at 2:30 pm review · 1,500 words
+
+Choose a book printed in 1996 or later chiefly about your country’s economy. Worth 100 points.
+
+How does the author analyze the country’s development? Assess the scope, method, economic problems addressed and conclusions about policy.
+
+**[Research proposal](https://personal.denison.edu/~behdad/courses/441/)** · Mar 4, 2:30 pm · 2 pages
+
+Worth 25 points.
+
+Describe your aims, argument, questions, method and sources of statistics. What obstacles do you anticipate and how will you address them?
+
+**[Country research paper](https://personal.denison.edu/~behdad/courses/441/)** · Apr 29, 2:30 pm · about 5,000–7,000 words plus references, tables and graphs
+
+Present the research in ten minutes on Apr 17, 22 or 24. The paper is worth 200 points.
+
+Define and analyze a pressing problem in your country’s economic development. Select the time span to suit the transformation you are studying.
+
+### Political Economy of Iran · Fall 2007
+
+Sohrab Behdad · [Syllabus](https://personal.denison.edu/~behdad/courses/181/)
+
+The site places this syllabus under 181 without printing a course code in its heading. The readings follow the instructor’s thematic sequence. The grading list calls the research paper 15 pages and the assignment gives a word range.
+
+**[Critical book review](https://personal.denison.edu/~behdad/courses/181/)** · Sep 11 approval, Sep 18 at 10 am review · 1,500 words
+
+Choose an authored book published in 2000 or later on any aspect of social life in Iran. Edited collections are excluded. Worth 100 of 700 points.
+
+Write for readers of a literary review magazine. Briefly identify what the book covers, then assess its methods or ideological perspective and explain its strengths or weaknesses.
+
+**[Research proposal](https://personal.denison.edu/~behdad/courses/181/)** · Oct 2, 10 am · 2 pages
+
+Worth 25 points.
+
+What do you intend to establish? Set out the issues, thesis, method and sources, including likely problems and your plan for resolving them.
+
+**[Research paper](https://personal.denison.edu/~behdad/courses/181/)** · Dec 7, 4 pm · about 5,000–7,000 words plus references, tables and graphs
+
+Present the project on Dec 4 or 6. The paper is worth 150 points.
+
+Frame and analyze a problem in contemporary Iranian society, politics or economics. Choose a historical period appropriate to your question.
+
+## Bowdoin
+
+### Utopia: Intentional Communities in America, 1630–1997 · Fall 2020
+
+History 1014 · Sarah F. McMahon · [Syllabus](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/files/1014syllabusfall2020.pdf) · [Course context](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/index.html)
+
+The first three essays together count for 35%. The calendar places the draft and submission notices after the meetings listed here. The requirements allow 5–7 pages for the research paper. The calendar calls it a five-page paper.
+
+**[First essay · Winthrop](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/essays.html)** · Sep 17 draft, Sep 24 essay · 2–3 pages
+
+Select one section and support a thesis with quotations and footnotes. The research questions preceding the instructions are aids to reading.
+
+What sort of community did Winthrop ask his fellow Puritans to build in 1630? Reconstruct how he made that appeal to this audience, point by point, and what he hoped it would accomplish.
+
+**[Second essay · The Shakers](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/essays.html)** · Oct 1 draft, Oct 8 essay · 2–3 pages
+
+Read an outsider’s report as a primary source. Nordhoff offers a possible comparison.
+
+Choose one passage from Howells on the Shakers of Shirley, Massachusetts. What did he notice, ask and judge? What do his choices reveal about his own standpoint as a journalist writing for readers of The Atlantic?
+
+**[Third essay · Two accounts of Mormon life](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/essays.html)** · Oct 27 draft, Nov 3 essay · 2–3 pages
+
+Analyze a passage from one of the two accounts. These questions guide the choice of focus.
+
+- **Smith**  Who did Joseph Smith most want to reach? How did the purpose of his history shape his account of becoming a church leader? Did he have anything different to say to other readers?
+- **Young**  What does Ann Eliza Young stress repeatedly in the story of her parents’ marriage? How do the experiences of wives in her account put church beliefs, practices and leaders in question?
+
+**[Research paper](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/researchpaper.html)** · Nov 13 prospectus, Dec 3 presentation, Dec 4 draft, Dec 21 at 5 pm final · 5–7 pages in requirements
+
+The project may concern a community outside the syllabus. The prospectus and five-minute report together count for 5% and the finished paper for 25%.
+
+Frame a historical question, usually about a single intentional community in colonial North America or the United States. What can you establish from the surviving accounts? Where might the evidence lead you to reconsider a historian’s argument?
+
+### Cities & Society · Fall 2019
+
+Sociology 2202 · Theo Greene · [Syllabus](https://courses.bowdoin.edu/sociology-2202-fall-2019/cities-society/) · [Reading schedule](https://courses.bowdoin.edu/sociology-2202-fall-2019/syllabus/) · [Course context](https://courses.bowdoin.edu/sociology-2202-fall-2019/)
+
+The calendar lists the two midterms for Oct 18 and Nov 15 and the neighborhood profile for Oct 4. The entries here follow the assignment sheets. The first midterm sheet also says late deductions begin after 12:15 pm despite its 5 pm deadline. The second midterm supplies extra readings, including Anderson on public space.
+
+**[Midterm essay 1](https://courses.bowdoin.edu/sociology-2202-fall-2019/midterm-essay-1-due-october-25/)** · Oct 25, 5 pm · 4–6 double-spaced pages
+
+Choose one question. Answer its central claim directly with evidence from the readings and use MLA or Chicago citations.
+
+- **1**  By Zorbaugh’s criteria, does Chicago’s Little Village constitute a community? Test his definition against Vargas’s account of gangs, alliances and violence.
+- **2**  Using Gans and Lung-Amam, construct a suburban counterpart to Anderson’s image of the ghetto. Who gets associated with it? How do Asian suburbs challenge it?
+- **3**  Stage a panel with Sherman and two authors or teams from the list. Where would they disagree about poverty in Golden Valley and poor urban neighborhoods? How much do ties to place explain?
+- **4**  Trace the effects of federal housing policy in the 1930s and 1940s on Skid Row or Little Village. How did policy shape both local barriers and attempts to remove them?
+- **5**  Could Sherman’s idea of moral capital explain how people justify white flight in Silicon Valley? How does the move from a rural community to the suburbs change the idea?
+
+**[Midterm essay 2](https://courses.bowdoin.edu/sociology-2202-fall-2019/midterm-essay-prompts/)** · Nov 27, 5 pm · 4–6 double-spaced pages
+
+Choose one. Use the assigned evidence and any packet specified in the question. Cite in MLA or Chicago style.
+
+- **1**  How does the campaign to preserve go-go music in Washington test Hyra’s account of the city? Can Black culture define a neighborhood after the displacement of Black residents? Use the news coverage, Hyra and at least one more course text.
+- **2**  When white artists join protests against displacement in Boyle Heights, what do local residents stand to gain or lose? Test whether the search for authenticity can itself become a form of consumption. Use the packet and the readings.
+- **3**  Choose political economy or postmodern urbanism. Use at least two empirical studies to show what the theory explains about how communities form and what would have to change in the theory.
+- **4**  Why do cities try to reproduce Brooklyn elsewhere? Use the packet and urban theory to explain the interests behind this strategy and what gets gained or lost.
+- **5**  Collect and append six student maps of valued and uncomfortable spaces. How does their Bowdoin compare with the college depicted in admissions materials? Use Anderson to advise the president about barriers to shared space and justify a postmodern reading.
+
+**[Neighborhood profile](https://courses.bowdoin.edu/sociology-2202-fall-2019/urban-portfolio-final-assignment/)** · Sep 27, 5 pm · 4–6 pages
+
+Use the Sep 18 workshop resources. Choose a current or former community or a place you identify with even though you never lived there. The profile counts for 10%.
+
+Describe the community’s population and history. What drew you to it, and how have you been connected to it?
+
+**[Portfolio prospectus](https://courses.bowdoin.edu/sociology-2202-fall-2019/urban-portfolio-final-assignment/)** · Nov 1, 5 pm · 3 pages
+
+This plan counts for 10% and gives the instructor a chance to comment.
+
+Which neighborhood issue or cultural subject will you investigate? Lay out your questions, the data you plan to use and relevant course readings.
+
+**[Urban portfolio · Final paper](https://courses.bowdoin.edu/sociology-2202-fall-2019/urban-portfolio-final-assignment/)** · Dec 21, 11:30 am · 10–12 pages
+
+Choose one and identify the option in the title. The final paper counts for 25%.
+
+- **Urban issue**  What problem has the community faced in the past five years? Explain why it is urban, who disagrees about it and how well people have handled it. Use five or more media sources and at least three class readings.
+- **Cultural analysis**  Which site or event best expresses the identity of the neighborhood? Trace its history with at least five outside sources, describe what happens there and interpret it with material from class.
+
+## Colby
+
+### Constitutional Choice and Its Consequences: American Political Development · Spring 2020
+
+Government 328 · Nicholas Jacobs · [Syllabus](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf)
+
+The syllabus outlines four themes and promises separate question lists. The first three entries cover the route where students propose their own problems for approval. The final deadline is printed as Tuesday, May 18. May 18, 2020 fell on Monday. The syllabus also describes a possible symposium alternative.
+
+**[Paper 1 · American political culture](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf#page=2)** · Mar 2, 9 am · at most 4 pages
+
+Apply a class concept or argument to a current political problem. The essay counts for 15%.
+
+- **Student topic**  How does the historical relationship between American political culture and government help explain a present political problem?
+
+**[Paper 2 · Inequality and institutions](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf#page=2)** · Mar 30, 9 am · at most 4 pages
+
+Apply a class argument to a contemporary case. The essay counts for 15%.
+
+- **Student topic**  How have institutions helped perpetuate or reduce a form of economic, racial or geographic inequality that matters now?
+
+**[Paper 3 · Policy interventions](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf#page=2)** · Apr 27, 9 am · at most 4 pages
+
+Use the readings to explain a current problem. The essay counts for 15%.
+
+- **Student topic**  Where do political or intellectual limits on policy intervention show up in a contemporary problem of your choice?
+
+**[Paper 4 · Institutional reform](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf#page=2)** · May 18, 9 am as printed for paper · at most 10 pages, no minimum
+
+The paper counts for 25%. Students whose proposals were accepted for the Goldfarb symposium could substitute full participation with a formal presentation.
+
+- **Revision**  Rework an earlier paper in light of the instructor’s comments. What can your argument now show about institutional reform? Discuss the thesis with the instructor.
+- **Symposium route**  Develop the first two papers into a symposium proposal. Use the course’s accounts of earlier attempts at reform to investigate a policy or political intervention addressing contemporary inequality.
+
+### Islands, Nukes and Memories: Conflict in East Asia · Spring 2017
+
+GO 498 · Walter Hatch · [Syllabus](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)
+
+The course requirements give the four choices for a policy brief. Further instructions are on a separate handout. The dates of the case discussions are not stated deadlines for the brief.
+
+**[Reading outlines](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)** · End of class in assigned weeks · up to 2 single-spaced pages per reading
+
+Submit a typed outline for each reading. In some weeks the instructor substitutes a memo on a question set separately.
+
+Locate the author’s main claim within scholarship on East Asia. Which theory or political commitments shape it? Report the findings and judge the strengths and weaknesses of the reasoning.
+
+**[Policy brief](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)** · No deadline given in syllabus · No length given
+
+Choose one of four cases and present a policy position in the seminar. The written brief counts for 15%.
+
+- **Taiwan**  Address the choice between autonomy for Taiwan and union under the government of the People’s Republic of China.
+- **Islands**  Address the competing Japanese and Chinese claims to the Senkaku or Diaoyu islands.
+- **Memory**  Address the disagreements between Japan, China and South Korea over how to remember the past.
+- **North Korea**  Weigh confrontation against engagement in responding to North Korea’s nuclear program.
+
+**[Research paper](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)** · Mar 1 question, Apr 12 draft, May 5 at noon final · up to 3,000 words for the standard paper
+
+The paper counts for 35%. Students using it to satisfy the government major’s significant writing project write a longer paper.
+
+Pose a question about East Asian international relations on a different issue from the one in your policy brief. Defend a proposition with evidence and reasoning.
+
+## Bates
+
+### Person and Community in Contemporary Africa · Winter 2009
+
+Anthropology 228 · Elizabeth A. Eames · [Syllabus](https://cms-content.bates.edu/prebuilt/eames228w09.pdf)
+
+The class has five opportunities to submit two longer essays. Each essay counts for 10%. The suggested topics below are grouped by book and deadline. A separate set of seven shorter responses counts for 14%.
+
+**[Longer essays · Choose two occasions](https://cms-content.bates.edu/prebuilt/eames228w09.pdf)** · Jan 30, Feb 6, Feb 13, Mar 13 or Mar 27 · No length given
+
+Choose two of the five deadlines. A writer may develop an original topic or use discussion questions. The Bowen sheet calls for formal prose, citations and a reasoned position, even if it differs from the instructor’s.
+
+- **Jan 30 · Bowen**  Read Return to Laughter alongside Menkiti. Where do the ethnographer’s experiences illuminate his account of what it is to be a person?
+- **Feb 6 · Chaka, 13**  What room was there for ambition or eccentricity in early nineteenth-century Zulu society? How could an individual gain power, and how did others regard that person? Compare your account with Menkiti’s.
+- **Feb 6 · Chaka, 14**  Compare the rules of membership at two stages of state formation. How much did gender, age and kinship determine who belonged? Test Menkiti’s account against the evidence.
+- **Feb 13 · The Money-Order, 1**  Develop your own connection between Sembene’s story and a theme of the course. Use the novella and film.
+- **Feb 13 · The Money-Order, 2**  How do the market and private ownership change what gifts, credit and alms mean in Sembene’s account? Does his picture of relationships accord with Menkiti’s?
+- **Feb 13 · The Money-Order, 3**  How does anonymity relate to individuality in Sembene’s story? Relate the answer to the place of a person within a community.
+- **Mar 13 · Kwakye**  How does The Clothes of Nakedness prompt you to rethink Western assumptions about tribalism, witchcraft and corruption? Bring earlier readings to bear.
+- **Mar 27 · Mpe**  Choose or invent a question about Welcome to Our Hillbrow. Demonstrate what you can see in the story after taking this course that you would have missed the previous year.
+
+**[Final community research report](https://cms-content.bates.edu/prebuilt/eames228w09.pdf)** · Apr 18 at noon · No length given
+
+Include examples of what you produced. The wider class project follows up on a Maine labor department report on Somali employment in Lewiston and Auburn.
+
+Document your role, collaborators, obstacles and ethnographic findings. What did class material help you see? Propose changes to the project and identify the next research questions.
+
+### Encountering Community: Ethnographic Fieldwork and Service Learning · Short Term 2008
+
+Anthropology S10 · Loring M. Danforth · [Syllabus](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)
+
+Each student undertakes an individual field project alongside tutoring a Somali immigrant at the Lewiston Adult Learning Center. The two papers serve different purposes and share a deadline.
+
+**[Fieldwork prospectus](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)** · Meet by Apr 25, submit Apr 28 · about 3 pages
+
+Supply a bibliography of ethnographic and theoretical sources.
+
+What problem will you investigate, where will you spend time and whom will you interview? Identify your questions and the theory you expect to use.
+
+**[Research paper](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)** · May 21, 1 pm · about 10 pages
+
+Hand in the field notes as well. The proposed structure allocates about four pages to analysis. Students may devise their own format. The paper counts for 50%.
+
+Interpret your observations with a theory. What does the theory let you discover about your material that you could not have inferred from the experience alone?
+
+**[Personal essay](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)** · May 21, 1 pm · about 3 pages
+
+Connect the experience to the course readings and the film. The essay counts for 25%.
+
+Describe how you and the person you tutored interacted and the relationship you developed. What did those encounters teach you about obstacles Somali immigrants face in the United States?
+
+### Gender, Power and Leadership · Short Term 2007
+
+EDU/WGS s29 · Helen B. Regan · [Syllabus](https://cms-content.bates.edu/prebuilt/eds29.pdf)
+
+Students first describe an event from their own lives, then work through three sets of readings and develop a case for future students. The grade table lists May 21–23 for submissions and the provisional schedule lists May 22–24 for teaching the cases.
+
+**[Autobiographical essay](https://cms-content.bates.edu/prebuilt/eds29.pdf)** · Apr 26, 10 pm · 4–6 pages
+
+Choose an episode you witnessed at close range or participated in. Other students will read it. The essay is worth 50 points.
+
+Describe an instance of leadership or the exercise of power. Did the participants’ gender make a difference to the outcome? Explain your assessment.
+
+**[Three literature reviews](https://cms-content.bates.edu/prebuilt/eds29.pdf)** · May 6, 13 and 20, each at 10 pm · 4–6 pages each
+
+Write all three. In each, explain how the central ideas in the assigned set fit together and give your own assessment. The set is worth 150 points.
+
+- **May 6 · Leadership**  What accounts of leadership emerge from the first set of readings? Connect the arguments and give your interpretation.
+- **May 13 · Power**  How do the authors in the second set understand power? Relate their ideas and assess them.
+- **May 20 · Gender**  How do the readings in the third set approach gender? Trace connections and offer your interpretation.
+
+**[Field placement case study](https://cms-content.bates.edu/prebuilt/eds29.pdf)** · May 21–23, 10 pm as assigned · No length specified
+
+Use the field journal, interviews with at least one woman and one man at the placement, and course readings. Bring five copies without teaching notes to teach the case.
+
+How do gender, power and leadership interact at the place where you worked? Turn your observations and interviews into a case future students could study.
