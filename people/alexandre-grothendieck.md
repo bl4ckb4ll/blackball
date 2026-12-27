@@ -25,6 +25,8 @@ The aphorism “wanting to know” versus “wanting to be known as someone who 
 
 When using this dossier, avoid treating introspection as general survey evidence, and avoid romanticizing mathematical creativity as socially or economically detached.
 
+[Spinors and the guy down the hall](../llm/questions/spinors.md) follows a story from the other end, where a stranger hears mathematicians praising people they work with.
+
 ## Primary passage and translation
 
 - [Source dossier with original wording, context, evidence ledger, and research leads](../sources/alexandre-grothendieck/recoltes-et-semailles/README.md).
