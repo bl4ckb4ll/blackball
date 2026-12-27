@@ -8,6 +8,10 @@ In *Children of the Greek Civil War*, Danforth and Riki Van Boeschoten trace wha
 
 [scarab.bates.edu](<https://scarab.bates.edu/books/9/>)
 
+**On the reading list** · Encountering Community: Ethnographic Fieldwork and Service Learning · Short Term 2008 · Anthropology S10 · Loring M. Danforth · [Unedited and edited interviews with Mary Rossos, and We Crossed A Lot of Borders, pp. 169–209](#read-bates-fieldwork-2008-danforth)
+
+**A question from Blackball** · Find one cut in the Mary Rossos interview. What could you infer from the longer version that you couldn’t infer from the shorter one? Try the same cut in your own field notes before writing the interpretation the course asks for.
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

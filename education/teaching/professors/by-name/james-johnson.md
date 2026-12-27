@@ -8,6 +8,10 @@ Johnson and Jack Knight wrote *The Priority of Democracy*, a book about what the
 
 [sas.rochester.edu](<https://www.sas.rochester.edu/psc/people/view.php?fid=6>)
 
+**On the reading list** · Politics, Philosophy &amp; Economics: How to Change the World · Spring 2026 · PPHE/PHIL/PSCI 293 · Susan Orr and James Johnson · [What’s A Political Theorist to Do? Rawls, the Fair Value of the Basic Political Liberties, and the Collapse of the Distinction Between ‘Ideal’ and ‘Non-ideal’ Theory](#read-ph-ee340d3c45e984da4c7b) · scheduled
+
+**A question from Blackball** · Two voters each get one vote. One can buy a week of airtime. What would it mean for their political liberties to have equal value?
+
 <a name="course-1"></a>
 
 ## Politics, Philosophy &amp; Economics: How to Change the World

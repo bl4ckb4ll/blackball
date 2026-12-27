@@ -6,6 +6,8 @@ Who thought up that assignment? Open a name to read about the teacher’s own wo
 
 [Megan Wallace](by-name/megan-wallace.md) asks students to invent a dialogue. [Justin Dainer-Best](by-name/justin-dainer-best.md) asks for three definitions of trauma across a semester. [Timothy J. Freeman](by-name/timothy-j-freeman.md) assigns the Grand Inquisitor in two courses. Compare what each paper asks.
 
+Read a teacher’s work alongside the class. [Loring Danforth](by-name/loring-m-danforth.md) lists two versions of an interview. [Sohrab Behdad](by-name/sohrab-behdad.md) lists chapters from his book with Farhad Nomani. [Ismar Volić](by-name/ismar-volic.md) asks how you would tell whether an election produced a better winner.
+
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y) · [Z](#z)
 
 380 names · 489 course records · 8,386 reading entries · 698 questions and tasks

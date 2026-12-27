@@ -8,6 +8,8 @@ Dainer-Best studies how mood shapes self-description. His lab has tested whether
 
 [faculty.bard.edu](<https://faculty.bard.edu/~jdainerbest/>) · [bard.edu](<https://www.bard.edu/faculty/justin-dainer-best?action=details>)
 
+[What changed in the experiment?](<https://pubmed.ncbi.nlm.nih.gov/30321746/>) · In a 2018 trial, Dainer-Best, Jason Shumake and Christopher Beevers measured how adults applied positive adjectives to themselves. The imagery group improved more on that measure. Depression symptoms fell about as much in both groups. In *Trauma*, students defend three successive definitions. Blackball suggests trying the same care with the word “improved.” Which result would a reader think you meant?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

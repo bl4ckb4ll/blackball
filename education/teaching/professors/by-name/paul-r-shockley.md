@@ -8,6 +8,10 @@ Shockley studies cruelty and suffering, particularly during the Holocaust, and h
 
 [orion.sfasu.edu](<https://orion.sfasu.edu/courseinformation/cv/1133.pdf#page=1>)
 
+**On the reading list** · Introduction to Philosophy · Spring 2020 · PHI 153-003 · Paul R. Shockley and Raul F. Prezas · [Thinking with Excellence: Navigating the College Journey &amp; Beyond](#read-ph-ca4fbd7271574dfe57ea) · required
+
+**A question from Blackball** · Take one piece of advice for college students and turn it into an argument. What does it assume about how much time a student controls?
+
 - [Introduction to Philosophy](#course-1) · Spring 2020 · PHI 153-003 · Stephen F Austin State University
 - [Introduction to Philosophy](#course-2) · Fall 2021 · PHIL 1301-640 · Stephen F Austin State University
 - [Introduction to Philosophy](#course-3) · Fall 2022 · PHIL 1301-506 · Stephen F Austin State University

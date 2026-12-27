@@ -8,6 +8,10 @@ Banchetti studies the history of chemistry. In *The Chemical Philosophy of Rober
 
 [fau.edu](<https://www.fau.edu/artsandletters/philosophy/marina-banchetti/>)
 
+**On the reading list** · Early Modern Philosophy · Fall 2017 · PHH 3420 · Marina P. Banchetti · [The Bill of Rights and the Declaration of the Rights of Man and of the Citizen: A Comparison and Contrast](#read-r-0092fcfc3925fd076ada) · scheduled
+
+**A question from Blackball** · Pick a right in both documents. Who can claim it, and against whom? Underline the words that settle each answer.
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Early Modern Philosophy](#course-1) · Fall 2017 · PHH 3420 · Florida Atlantic University

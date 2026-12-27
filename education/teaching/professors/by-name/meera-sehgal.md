@@ -8,6 +8,10 @@ Sehgal studied training camps for women in India’s Hindu nationalist movement.
 
 [journals.sagepub.com](<https://journals.sagepub.com/doi/10.1177/0891241606298823>)
 
+**On the reading list** · Culture and Politics in India · Fall 2020 · SOAN 257-00 · Meera Sehgal · [Defending the Hindu Nation: Militarism, Women’s Empowerment &amp; the Hindu Right](#read-carleton-india-2020-sehgal)
+
+**A question from Blackball** · A woman gains authority inside a political movement. What would you need to know before saying women gained power?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

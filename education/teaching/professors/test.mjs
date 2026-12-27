@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { attach_introductions, profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
 import { page, directory, link_prompts } from './pages.mjs';
 import './build.mjs';
+import { connect_reading } from './catalog.mjs';
 
 const find = name => profiles.find(p => p.name === name);
 const file = path => new URL(path, import.meta.url);
@@ -129,4 +130,25 @@ test('unmatched people, empty notes and other people’s statement IDs cannot pa
   assert.throws(() => load([{...row, source:''}]), /Missing introduction/);
   assert.throws(() => load([{...row, introduction:' '}]), /Missing introduction/);
   assert.throws(() => load([row]), /Wrong source owner/);
+});
+
+test('reviewed work belongs to this teacher and this course', () => {
+  const selected = profiles.filter(p => p.in_class);
+  assert.equal(selected.length, 30);
+  for (const p of selected) {
+    const {course, reading, question} = p.in_class;
+    const opening = page(p).split('<a name="course-')[0];
+    assert(opening.includes('](#read-' + reading.id + ')'));
+    assert(opening.includes('A question from Blackball'));
+    assert(course.readings.includes(reading));
+    assert(!course.assignments.some(a => a.tasks.some(t => t.text === question)));
+  }
+  const row = {profile:'matthew-taylor', reading:'ph-c05ec4efee771342a4ab',
+    byline:'Richard Taylor', question:'Whose work?'};
+  const person = find('Matthew Taylor');
+  assert.throws(() => connect_reading(person, row), /missing full name/);
+  assert.throws(() => connect_reading(person, {...row, byline:person.name}), /changed byline/);
+  assert.throws(() => connect_reading(person, {...row, reading:'denison-iran-2007-labor'}), /local reading/);
+  assert.equal(find('Anne Dalke').in_class.reading.id, find('Jody Cohen').in_class.reading.id);
+  assert.equal(find('Stacie Cassarino').in_class, undefined);
 });

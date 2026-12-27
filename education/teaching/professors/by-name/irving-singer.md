@@ -8,6 +8,10 @@ Singer wrote three volumes on *The Nature of Love* and a book comparing how Moza
 
 [mitpress.mit.edu](<https://mitpress.mit.edu/author/irving-singer-5421/>)
 
+**On the reading list** · Philosophy of Love in the Western World · Fall 2004 · 24.261 · Irving Singer · [Explorations in Love and Sex](#read-ph-9c5904aadbd4f0242569) · required
+
+**A question from Blackball** · Can you admire everything about a person and still feel no love for them? Which distinction in Singer helps you decide?
+
 - [Philosophy of Love in the Western World](#course-1) · Fall 2004 · 24.261 · Massachusetts Institute of Technology
 - [The Nature of Creativity](#course-2) · Fall 2005 · 24.263 · Massachusetts Institute of Technology
 

@@ -8,6 +8,10 @@ Harman asks whether bringing a person into existence can itself count as harming
 
 [uchv.princeton.edu](<https://uchv.princeton.edu/people/elizabeth-harman>)
 
+**On the reading list** · Moral Paradigm Shifts: Choosing Among Moral Perspectives · Spring 2026 · PHI 525 · Elizabeth Harman · [The Irrelevance of Moral Uncertainty](#read-ph-a310100258758ac77035) · scheduled
+
+**A question from Blackball** · You’re unsure whether an act is wrong. Your friend agrees about every consequence but feels certain it’s permissible. Should the two of you act differently?
+
 <a name="course-1"></a>
 
 ## Moral Paradigm Shifts: Choosing Among Moral Perspectives

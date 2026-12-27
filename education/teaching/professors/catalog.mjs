@@ -310,3 +310,21 @@ export const unattributed = [...records.values()].filter(c => !c.credit);
 export const task_count = entries => entries.reduce((n, c) =>
   n + c.assignments.reduce((k, a) => k + a.tasks.length, 0), 0);
 export const reading_count = entries => entries.reduce((n, c) => n + c.readings.length, 0);
+
+// Only reviewed pairs may appear. A shared surname is insufficient.
+export function connect_reading(person, row) {
+  const matches = person.entries.flatMap(course => course.readings
+    .filter(reading => reading.id === row.reading)
+    .map(reading => ({course, reading, question: row.question})));
+  assert.equal(matches.length, 1, row.profile + ' needs one local reading');
+  assert.equal(matches[0].reading.author, row.byline, row.profile + ' changed byline');
+  const authors = row.byline.replace(/ · class notes$/, '').split(' and ');
+  assert(authors.includes(person.name), row.profile + ' missing full name in byline');
+  assert(row.question.trim() && row.byline, row.profile + ' incomplete connection');
+  return matches[0];
+}
+for (const row of table('teaching/professors/in-class')) {
+  const person = get(names, row.profile);
+  assert(!person.in_class, 'Duplicate selection for ' + row.profile);
+  person.in_class = connect_reading(person, row);
+}

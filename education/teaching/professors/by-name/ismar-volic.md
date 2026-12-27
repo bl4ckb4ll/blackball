@@ -8,6 +8,10 @@ Volić works in algebraic topology and co-founded the Institute for Mathematics 
 
 [wellesley.edu](<https://www.wellesley.edu/giving/development-resources/thelamppost/mathmeetspolitics>) · [ivolic.wellesley.edu](<https://ivolic.wellesley.edu/>)
 
+**On the reading list** · Mathematics and Politics · Fall 2022 · MATH 123 · Ismar Volić · class notes · [Introduction to MATH 123 Mathematics and Politics, including quantitative literacy in politics](#read-wellesley-politics-2022-literacy)
+
+**A question from Blackball** · The course asks whether ranked choice produces better winners. Before looking at election results, choose a meaning of “better.” Could the very same ballots give you a different answer under another definition?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

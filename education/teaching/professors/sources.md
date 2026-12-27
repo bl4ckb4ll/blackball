@@ -40,3 +40,13 @@ For a new teacher, add a row to [introductions.tsv](introductions.tsv) with the 
 Edit the underlying tables. Review ambiguous identities and repeated courses in [catalog.mjs](catalog.mjs) before rebuilding. From this directory, run `node build.mjs --write` and `node --test test.mjs` with Node 22 or later. The build uses only the standard library and resolves files relative to its own location. Running `node build.mjs` without flags checks the committed pages against the tables. It flags obsolete profiles for review.
 
 The optional [offline reader](reader.cjs) uses the same profiles. With Marked available to Node, run `node reader.cjs /absolute/path/to/Blackball-Professors.html` to make a single searchable file. Opening the original course documents requires a connection.
+
+## Reading a teacher alongside the class
+
+[Thirty starting points](in-class.tsv) pair a teacher with one item from a course reading list. Follow the title on the profile to check the byline, date, status and source. The question above the course is Blackball’s. A listing alone tells us neither who chose it in a shared course nor what students learned.
+
+To extend this sample, check the course credit against an institutional biography or dated CV. Confirm the work and collaborators against the original, a publication record or the instructor’s own materials. Keep both links in the introduction where available. A name match is a lead. If the appointment or byline is ambiguous, leave the connection open.
+
+- For work in the course, copy the profile ID, reading ID and complete byline into the table. Pick one example per teacher. Keep shared authors and draft labels. The build checks the local reading and full name. Review abbreviated credits separately.
+- For a comparison you propose yourself, use [selections](selections.tsv). Link the work, identify the course exercise and say which part Blackball invented. Cassarino’s close reading exercise at Smith is documented. Trying it on her own poem is our suggestion.
+- Check the regenerated profile against the syllabus. Preserve the assignment wording, reading status and course credit. A teacher with only a statement can describe a practice without establishing a particular class.

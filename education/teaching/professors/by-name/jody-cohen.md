@@ -8,6 +8,10 @@ Cohen taught language arts at YouthBuild Philadelphia, where young people return
 
 [punctumbooks.com](<https://punctumbooks.com/catalog/10.21983/P3.0261.1.00>)
 
+**On the reading list** · Changing Our Story: Shifting Identities, Altering Environments · Fall 2016 · Emily Balch Seminars §§19–20 · Jody Cohen and Anne Dalke · [Steal This Classroom, ch. 8, Slipping (draft)](#read-brynmawr-story-2016-slipping)
+
+**A question from Blackball** · Read the draft as an account of a classroom you were in. Which sentence would you want to hear a student tell in their own words?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Changing Our Story: Shifting Identities, Altering Environments](#course-1) · Fall 2016 · Emily Balch Seminars §§19–20 · Bryn Mawr College

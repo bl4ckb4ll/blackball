@@ -8,6 +8,10 @@ Koepsell, a lawyer and philosopher, studies digital identity and wrote a book on
 
 [artsci.tamu.edu](<https://artsci.tamu.edu/philosophy/contact/profiles/david-koepsell.html>) · [artsci.tamu.edu (2)](<https://artsci.tamu.edu/philosophy/_files/_documents/_profile-documents/koepsellcv2025-26.pdf#page=1>)
 
+**On the reading list** · Introduction to Philosophy · Spring 2025 · PHIL 1301-283 · David Koepsell · [Logic for Lawyers](#read-r-d1f4032a78883699c9b8) · scheduled
+
+**A question from Blackball** · Give a jury a valid argument with one doubtful premise. Which part of the lawyer’s job is still unfinished?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

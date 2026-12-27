@@ -112,6 +112,12 @@ export function page(p) {
   const credits = p.display === p.name ? p.aliases : [p.name, ...p.aliases];
   if (credits.length) result.push('Course credits include ' + text(credits.join(', ')) + '.');
   for (const s of p.selections) result.push(source(s.title, s.url) + ' · ' + prose(s.note));
+  if (p.in_class) {
+    const {course, reading, question} = p.in_class;
+    result.push(bold('On the reading list') + ' · ' + join([text(label(course)), text(summary(course)),
+      text(reading.author), local(reading.title, '#' + reading_anchor(reading)), text(role(reading))]),
+      bold('A question from Blackball') + ' · ' + prose(question));
+  }
   if (p.entries.length) {
     if (task_count(p.entries)) result.push('Questions are paraphrased. Follow each assignment link for the original directions and choices.');
     if (p.entries.length > 1) {
@@ -140,6 +146,7 @@ export function directory() {
     'Who thought up that assignment? Open a name to read about the teacher’s own work and follow it back to a course, a reading or a question. Use Find to look for a name or school.',
     '[Stacie Cassarino](by-name/stacie-cassarino.md) reads cookbooks alongside poems. In one exercise, half the class has good news to deliver and half has bad news. Both groups describe the kitchen.',
     '[Megan Wallace](by-name/megan-wallace.md) asks students to invent a dialogue. [Justin Dainer-Best](by-name/justin-dainer-best.md) asks for three definitions of trauma across a semester. [Timothy J. Freeman](by-name/timothy-j-freeman.md) assigns the Grand Inquisitor in two courses. Compare what each paper asks.',
+    'Read a teacher’s work alongside the class. [Loring Danforth](by-name/loring-m-danforth.md) lists two versions of an interview. [Sohrab Behdad](by-name/sohrab-behdad.md) lists chapters from his book with Farhad Nomani. [Ismar Volić](by-name/ismar-volic.md) asks how you would tell whether an election produced a better winner.',
     join([...groups.keys()].map(l => local(l, '#' + l.toLowerCase()))),
     count(profiles.length) + ' names · ' + count(attributed.length) + ' course records · ' +
       count(reading_count(attributed)) + ' reading entries · ' + count(task_count(attributed)) + ' questions and tasks',

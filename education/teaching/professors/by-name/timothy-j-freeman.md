@@ -8,6 +8,10 @@ In “Living on the Edge of a Volcano,” Freeman reads Nietzsche’s philosophy
 
 [hilo.hawaii.edu](<https://hilo.hawaii.edu/chancellor/stories/2024/01/04/freeman-tenure-promotion/>)
 
+**On the reading list** · Social and Political Philosophy · Fall 2024 · PHIL 320 · Timothy J. Freeman · [From the Battle of Seattle to Maunakea: Post-Anarchism and the Politics of Friendship](#read-r-c779e066d454e79c582a) · scheduled
+
+**A question from Blackball** · What would you need to know about Maunakea before carrying a claim about protest in Seattle over to Hawaiʻi?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introduction to Asian Philosophy](#course-1) · Fall 2018 · PHIL 101 · University of Hawaii at Hilo

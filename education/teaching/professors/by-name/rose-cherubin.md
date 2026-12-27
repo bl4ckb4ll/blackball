@@ -8,6 +8,10 @@ Cherubin studied at the School of Visual Arts before earning a doctorate in phil
 
 [philosophy.gmu.edu](<https://philosophy.gmu.edu/people/rcherubi>)
 
+**On the reading list** · History of Western Philosophy: Ancient · Fall 2014 · PHIL 301 · Rose Cherubin · [Notes on Metaphysics](#read-r-7bab6ca956c64fe25250) · required
+
+**A question from Blackball** · Read a passage of Aristotle before consulting Cherubin’s notes. Which word would you now translate or explain differently?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -8,6 +8,10 @@ Arah studied for the priesthood and taught in a seminary in Nigeria before study
 
 [bowiestate.edu](<https://bowiestate.edu/directories/faculty-and-staff-directory/barah.php>)
 
+**On the reading list** · Intro to Principles of Reasoning (Logic) · Fall 2021 · Phil 103-555-1176 · Benjamin Arah · [Socrates, Thoreau, Gandhi and the Philosopher/Social Activist-Dr. King: Politics of Civil Disobedience and the Ethics of Nonviolence Direct Action](#read-ph-8a6d8cd4096c55d364ae) · required
+
+**A question from Blackball** · Take one act of civil disobedience. What argument would make it a duty? Which premise would an opponent reject?
+
 <a name="course-1"></a>
 
 ## Intro to Principles of Reasoning (Logic)

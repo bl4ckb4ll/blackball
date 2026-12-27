@@ -8,6 +8,10 @@ In *Ghosts in the Neighborhood*, Hatch asks why Germany reconciled with France a
 
 [web.colby.edu](<https://web.colby.edu/walterhatch/books/>)
 
+**On the reading list** · Islands, Nukes and Memories: Conflict in East Asia · Spring 2017 · GO 498 · Walter Hatch · [Bloody Memories: Affect and Effect of World War II Museums in China and Japan, pp. 366–394](#read-colby-conflict-2017-hatch)
+
+**A question from Blackball** · Try the course’s review question about political commitments on Hatch’s own article. What would you need to see in a museum to challenge his interpretation?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

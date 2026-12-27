@@ -8,6 +8,10 @@ In his Berkeley lectures *The Manifest*, Johnston explored what perception can t
 
 [pppr.princeton.edu](<https://pppr.princeton.edu/mark-johnston>) · [johno.scholar.princeton.edu](<https://johno.scholar.princeton.edu/>)
 
+**On the reading list** · Philosophy of Mind: Perception, The Manifest Visible World · Spring 2024 · PHI 535 · Mark Johnston · [A Plea for Expanses](#read-ph-21eb112acda5694ae4a6) · scheduled
+
+**A question from Blackball** · Look at a patch of sky through a window. When you move closer, what gets bigger?
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind: Perception, The Manifest Visible World

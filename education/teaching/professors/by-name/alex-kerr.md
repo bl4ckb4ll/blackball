@@ -8,6 +8,10 @@ Kerr asks what it is about the way we see that makes distant objects look smalle
 
 [philosophy.wisc.edu](<https://philosophy.wisc.edu/staff/kerr-alex/>) · [sites.google.com](<https://sites.google.com/view/alexkerr/about>)
 
+**On the reading list** · Philosophy of Mind: Perception, The Manifest Visible World · Spring 2024 · PHI 535 · Alex Kerr · [Against Illusionism](#read-ph-ba7e2b778c43ed74c9b2) · scheduled
+
+**A question from Blackball** · What does a philosopher have to grant about experience even to say that someone is under an illusion?
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind: Perception, The Manifest Visible World

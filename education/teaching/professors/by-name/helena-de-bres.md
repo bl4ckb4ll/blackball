@@ -8,6 +8,8 @@ In *How to Be Multiple*, philosopher de Bres uses the questions strangers ask id
 
 [wellesley.edu](<https://www.wellesley.edu/news/which-one-are-you-and-other-philosophical-questions-for-twins-explored>)
 
+[Artful Truths](<https://www.helenadebres.com/work/artfultruths>) · In this book about memoir, de Bres asks what kind of truth a writer owes the reader. Her Wellesley students write a commencement address about finding meaning in life. A suggestion from Blackball for trying the speech at home. Tell a story about the moment you knew what to do with your life. Now include everything you still doubted that day. Would you give the same advice?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -8,6 +8,10 @@ Reiheld studies how power affects vulnerable people in health care, and what eth
 
 [siue.edu](<https://www.siue.edu/artsandsciences/philosophy/faculty-staff/reiheld.shtml>)
 
+**On the reading list** · Feminist Theory · Fall 2015 · WMST/PHIL 346 · Alison Reiheld · [I Can’t Hear You When You’re Angry: Righteous Anger, Silencing and the Abuse of Civility](#read-r-ee6b4ea47ec965da31cc) · scheduled
+
+**A question from Blackball** · A listener refuses to hear a complaint until the speaker sounds calmer. What evidence might go missing when the speaker complies?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -8,6 +8,10 @@ Cruz coauthored *Contemporary Theories of Knowledge* with John Pollock. In his w
 
 [sites.williams.edu](<https://sites.williams.edu/jcruz/research/>) · [sites.williams.edu (2)](<https://sites.williams.edu/jcruz/>)
 
+**On the reading list** · Skepticism &amp; Relativism · Fall 2013 · PHIL 109T · Joe Cruz · [Is There Reason for Skepticism?](#read-williams-skepticism-2013-cruz)
+
+**A question from Blackball** · Try the course question about whether skepticism defeats itself on Cruz’s own argument. Where would the skeptic turn the argument back on its author?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

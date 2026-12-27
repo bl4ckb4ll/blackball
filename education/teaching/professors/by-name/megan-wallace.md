@@ -10,6 +10,8 @@ Wallace wrote *Parts and Wholes*. Her Oberlin course opens with a puzzle adapted
 
 Course credits include Megan Wallace, Meg Wallace.
 
+[Parts and Wholes, page 2](<https://assets.cambridge.org/97810090/87360/excerpt/9781009087360_excerpt.pdf#page=2>) · Wallace pairs the handle of your coffee mug with the right paw of her cat Zuki. On one view of composition, those two things together make an object. Try the dialogue technique from her Oberlin course on this example. Blackball’s opening line for the skeptic is “Fine, where do I put it?” What would the other speaker say?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Metaphysics: Persons and Properties](#course-1) · Fall 2009 · Philosophy 208 · Oberlin College

@@ -8,6 +8,10 @@ How much risk should you be willing to take? Buchak’s *Risk and Rationality* e
 
 [uchv.princeton.edu](<https://uchv.princeton.edu/people/lara-buchak>)
 
+**On the reading list** · Moral Paradigm Shifts: Choosing Among Moral Perspectives · Spring 2026 · PHI 525 · Lara Buchak · [A Faithful Response to Disagreement](#read-ph-53321819f8a41bbfd294) · scheduled
+
+**A question from Blackball** · Someone whose judgment you trust rejects a conviction of yours. What would you have to learn about how they reached their view before changing yours?
+
 - [Moral Paradigm Shifts: Choosing Among Moral Perspectives](#course-1) · Spring 2026 · PHI 525 · Princeton University
 - [Heterodox Decision Theory](#course-2) · Jan–May 2022 · PHI 533 · Princeton University
 

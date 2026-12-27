@@ -8,6 +8,10 @@ Bedau studies attempts to build living cells from scratch. He also investigates 
 
 [people.reed.edu](<https://people.reed.edu/~mab/research_interests.html>)
 
+**On the reading list** · Philosophy of Mind · Spring 2004 · Phil 317 · Mark Bedau · [Supple laws in biology and psychology](#read-r-d8062a05aa6d0baf8b9e) · scheduled
+
+**A question from Blackball** · A prediction about how people think fails once. When would you revise the law, and when would you look for an exception?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Philosophy of Mind](#course-1) · Spring 2004 · Phil 317 · Reed College
