@@ -4,6 +4,10 @@
 
 # Peter Rutland
 
+Who actually ran the Soviet economy? In *The Politics of Economic Stagnation in the Soviet Union*, Rutland follows the decisions of local and regional Communist Party officials from 1970 to 1990.
+
+[cambridge.org](<https://www.cambridge.org/core/books/the-politics-of-economic-stagnation-in-the-soviet-union/85C3328AD3DDFB0514872CE1B3DF6026>) · [wesleyan.edu](<https://www.wesleyan.edu/about/directory/profile.html?id=prutland>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

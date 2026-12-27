@@ -4,6 +4,10 @@
 
 # Andy Amato
 
+Amato wrote *The Tragic Imagination in Shakespeare and Emerson*. In one essay he reads Cordelia’s silence in *King Lear* as an act of defiance.
+
+[profiles.utdallas.edu](<https://profiles.utdallas.edu/andy.amato>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2016 · PHIL 1301.002 · The University of Texas at Dallas
 - [Introduction to Philosophy](#course-2) · Fall 2020 · PHIL 1301 · The University of Texas at Dallas
 - [Introduction to Philosophy](#course-3) · Spring 2019 · PHIL 1301 · The University of Texas at Dallas

@@ -4,6 +4,10 @@
 
 # Chris Heathwood
 
+Heathwood defends the idea that getting what you want is what makes your life go better.
+
+[colorado.edu](<https://www.colorado.edu/philosophy/people/faculty/chris-heathwood>)
+
 - [Ethics](#course-1) · Fall 2011 · PHIL 1100 · University of Colorado Boulder
 - [Ethics](#course-2) · Fall 2014 · PHIL 1100 005 · University of Colorado Boulder
 - [Ethics](#course-3) · Fall 2015 · PHIL 1100 003 · University of Colorado Boulder

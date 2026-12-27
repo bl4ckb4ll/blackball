@@ -4,6 +4,10 @@
 
 # Anthony W. Korsund
 
+Korsund drew on training in both philosophy and counseling as an academic adviser while teaching philosophy at San José State.
+
+[sjsu.edu](<https://www.sjsu.edu/philosophy/docs/Newsletter-Spring-2014.pdf#page=5>)
+
 <a name="course-1"></a>
 
 ## Philosophy of the Person

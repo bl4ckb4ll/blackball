@@ -4,6 +4,10 @@
 
 # Joy Laine
 
+Laine studies mind and language in Indian and Western philosophy and has accompanied students to India for study abroad.
+
+[macalester.edu](<https://www.macalester.edu/philosophy/facultystaff/joylaine/>)
+
 <a name="course-1"></a>
 
 ## Indian Philosophies

@@ -4,6 +4,20 @@
 
 # Stacie Cassarino
 
+Cassarino wrote the poetry collections *Zero at the Bone* and *Each Luminous Thing*. In *Culinary Poetics* she reads cookbooks alongside poems, pairing Julia Child with Gertrude Stein.
+
+[staciecassarino.com](<https://www.staciecassarino.com/>) · [ohiostatepress.org](<https://ohiostatepress.org/books/titles/9780814213704.html>)
+
+[Eating Our Words, week 2](<https://foodandwriting.wordpress.com/writing-exercises/>) · Describe the kitchen while you cook for someone. Half the class has good news to deliver to that person. The other half has bad news. Use sensory details alone, without pronouns.
+
+[Goldfish Are Ordinary](<https://poets.org/poem/goldfish-are-ordinary>) · A question from Blackball about Cassarino’s poem. Whose opinion did you take the title to be? How many lines go by before you know who said it?
+
+[Zev York on a comment that stayed with them](<https://keepcassarino.wordpress.com/2022/04/29/testimonials/#:~:text=Zev%20York>) · York wrote about the two neighbors in Robert Frost’s *Mending Wall* in 2019. Cassarino asked whether the poem was also about the work of making a poem. York returned to that question in a 2022 letter supporting a longer contract for Cassarino at Middlebury.
+
+[A workshop at UCLA](<https://dailybruin.com/2024/05/23/poetry-workshop-on-why-i-write-brings-poets-together-to-create-and-critique>) · In 2024 a reporter watched each writer read a poem aloud and then listen as someone else read it to the room a second time.
+
+[More syllabi](<https://sites.middlebury.edu/borders2022/syllabus/>) · In the 2022 version of *Literary Borders* at Middlebury, the class opens with Frost and Anzaldúa. Compare the first week at Smith below.
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Literary Borders](#course-1) · Fall 2023 · FYS 195-01 · Smith College

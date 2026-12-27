@@ -4,6 +4,10 @@
 
 # Gabriel Soldatenko
 
+Soldatenko’s dissertation, *La Vida Loca*, examines how people experience and resist power in everyday life in the barrios of Los Angeles.
+
+[kennesaw.academia.edu](<https://kennesaw.academia.edu/GabrielSoldatenko/CurriculumVitae>) · [radow.kennesaw.edu](<https://radow.kennesaw.edu/historyphilosophy/docs/syllabi/fall_2019_syllabi/soldatenko_phil_2200_tr_11am.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

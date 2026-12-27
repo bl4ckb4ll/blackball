@@ -4,6 +4,10 @@
 
 # Cyrus Ali Zargar
 
+In *Religion of Love*, Zargar traces how sacred symbols develop in the Persian poetry of the Sufi writer Farid al-Din Attar.
+
+[cah.ucf.edu](<https://cah.ucf.edu/person/cyrus-zargar/>)
+
 <a name="course-1"></a>
 
 ## Medieval Philosophy

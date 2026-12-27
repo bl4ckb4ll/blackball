@@ -4,6 +4,10 @@
 
 # Eliana Luxemburg-Peck
 
+In *Rethinking Complicity*, Luxemburg-Peck takes up the problem of individual responsibility for harm done by a group.
+
+[elianaluxemburgpeck.com](<https://www.elianaluxemburgpeck.com/>)
+
 - [Introduction To Philosophy](#course-1) · PHIL 101 Section 001 · Undated or conflicting term · Indiana State University
 - [Ethics And The Good Life](#course-2) · PHIL 201 Section 001 · Undated or conflicting term · Indiana State University
 

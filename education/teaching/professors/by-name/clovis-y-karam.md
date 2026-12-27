@@ -4,7 +4,11 @@
 
 # Clovis Y. Karam
 
-Also credited as Clovis Karam.
+At Sacramento State, Karam has taught world mythology and religion as well as Arabic language and culture.
+
+[csus.edu](<https://www.csus.edu/faculty/k/clovis.karam/>)
+
+Course credits include Clovis Karam.
 
 - [History of Philosophy](#course-1) · Spring 2018 · PHIL 26 · California State University-Sacramento
 - [History of Philosophy](#course-2) · Spring 2019 · PHIL 26 · California State University-Sacramento

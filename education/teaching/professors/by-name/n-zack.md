@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# N. Zack
+# Naomi Zack
+
+In *Ethics for Disaster*, Naomi Zack asks what responsibilities individuals and governments have before a hurricane or wildfire strikes, as well as afterward.
+
+[bloomsbury.com](<https://www.bloomsbury.com/us/ethics-for-disaster-9781538179659/>) · [cas.uoregon.edu](<https://cas.uoregon.edu/directory/profiles/all/nzack>)
+
+Course credits include N. Zack.
 
 <a name="course-1"></a>
 
@@ -39,4 +45,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-6aa4d70549356a756cc4"></a>Week 10 · scheduled · Agamben, **State of Exception**, ch. 1 · [PDF p. 5, layout line 30](<https://profile.uoregon.edu/sites/default/files/PHIL%20607%20hist%20of%20pol%20phil%2C%20zack%20winter%202017.pdf>)
 - <a name="read-ph-17b02ef9e00b4bc2977a"></a>Week 10 · scheduled · Amartya Sen, **The Idea of Justice**, introduction · [PDF p. 5, layout line 39](<https://profile.uoregon.edu/sites/default/files/PHIL%20607%20hist%20of%20pol%20phil%2C%20zack%20winter%202017.pdf>)
 
-[Back to N. Zack](#profile)
+[Back to Naomi Zack](#profile)

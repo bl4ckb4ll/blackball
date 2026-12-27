@@ -4,6 +4,10 @@
 
 # Bruce Janz
 
+In *Philosophy in an African Place*, Janz argues for starting with the places where people actually use the ideas philosophers debate.
+
+[cah.ucf.edu](<https://cah.ucf.edu/person/bruce-janz/>) · [mitpressbookstore.mit.edu](<https://mitpressbookstore.mit.edu/book/9780739136683>)
+
 - [African Philosophy](#course-1) · Spring 2022 · PHI 3790 0001 · University of Central Florida
 - [Knowledge, Responsibility and Society](#course-2) · Spring 2022 · PHI 5665 0001 · University of Central Florida
 

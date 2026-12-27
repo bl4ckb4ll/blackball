@@ -4,6 +4,10 @@
 
 # Rileigh K. Merritt-Dietz
 
+Merritt-Dietz asks students to examine how much control we have over who we become and whether we should use genetics to change human abilities.
+
+[bannerssb.unf.edu](<https://bannerssb.unf.edu/nfpo-ssb/wksiweb.p_download_gened_attachments?pv_crn=10837&pv_term=202310#page=1>) · [webapps.unf.edu](<https://webapps.unf.edu/faculty/bio/directory/dept/philosophy-%26-religious-studies>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

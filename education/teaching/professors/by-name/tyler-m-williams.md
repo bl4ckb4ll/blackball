@@ -4,6 +4,10 @@
 
 # Tyler M. Williams
 
+Williams helped translate two books by Marc Crépon, including *The Trial of Hatred*, an essay about refusing violence.
+
+[msutexas.edu](<https://msutexas.edu/academics/libarts/philosophy/faculty.php>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2021 · PHIL-1033 online · Midwestern State University
 - [Introduction to Philosophy](#course-2) · Fall 2023 · PHIL-1033 · Midwestern State University
 - [Ethics](#course-3) · Spring 2026 · PHIL-2033 online · Midwestern State University

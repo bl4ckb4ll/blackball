@@ -4,6 +4,10 @@
 
 # Anna Daily
 
+Political theorist Daily studies disability and power. In a chapter on Marvel films, she questions why superhero stories put so much weight on overcoming obstacles.
+
+[anna-daily.owlstown.to](<https://anna-daily.owlstown.to/pages/636>) · [anna-daily.owlstown.to (2)](<https://anna-daily.owlstown.to/pages/637>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

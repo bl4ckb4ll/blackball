@@ -4,6 +4,10 @@
 
 # Amber Ross
 
+In “Beyond Words,” Ross explores whether animals without language can have the kind of self we associate with telling a story.
+
+[phil.ufl.edu](<https://phil.ufl.edu/directory/amber-ross/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

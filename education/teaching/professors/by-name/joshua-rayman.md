@@ -4,6 +4,10 @@
 
 # Joshua Rayman
 
+Rayman specializes in Nietzsche and has also written or spoken about the science of baseball.
+
+[usf.edu](<https://www.usf.edu/arts-sciences/departments/philosophy/about-us/faculty/joshua-rayman.aspx>)
+
 <a name="course-1"></a>
 
 ## Continental Philosophy III: Struc/Deconstruc

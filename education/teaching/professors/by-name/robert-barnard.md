@@ -4,7 +4,11 @@
 
 # Robert Barnard
 
-Also credited as Dr. Barnard.
+Does an ordinary speaker mean the same thing by “true” in every situation? Barnard studies that question as part of his work on truth.
+
+[olemiss.edu](<https://olemiss.edu/profiles/rwbjr.php>)
+
+Course credits include Dr. Barnard.
 
 - [Introduction to Philosophy](#course-1) · Fall 2005 · PHILOSOPHY 101.02 (H) · University of Mississippi
 - [Introduction to Philosophy](#course-2) · May Term 2007 · PHILOSOPHY 101 · University of Mississippi

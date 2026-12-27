@@ -4,6 +4,10 @@
 
 # Anand J Vaidya
 
+Vaidya drew on more than one philosophical tradition to investigate how we know what’s possible, a branch of philosophy called the epistemology of modality.
+
+[philosophy.ucla.edu](<https://philosophy.ucla.edu/news/in-memoriam-anand-vaidya/>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind

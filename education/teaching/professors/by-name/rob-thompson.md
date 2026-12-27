@@ -4,6 +4,10 @@
 
 # Rob Thompson
 
+Alongside courses on logic and the sciences, Thompson has taught a film course about alienation, personal change and reconciliation.
+
+[pointloma.edu](<https://www.pointloma.edu/faculty/robert-j-thompson-phd>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2026 · PHL 2001-3 · Point Loma Nazarene University
 - [Introduction to Philosophy](#course-2) · Semester I, 2018–2019 · PHL 201-1 · Point Loma Nazarene University
 

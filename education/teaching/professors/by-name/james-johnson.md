@@ -4,6 +4,10 @@
 
 # James Johnson
 
+Johnson and Jack Knight wrote *The Priority of Democracy*, a book about what the philosophy of pragmatism means for political decisions.
+
+[sas.rochester.edu](<https://www.sas.rochester.edu/psc/people/view.php?fid=6>)
+
 <a name="course-1"></a>
 
 ## Politics, Philosophy &amp; Economics: How to Change the World

@@ -4,6 +4,10 @@
 
 # Shelley Park
 
+Park wrote *Mothering Queerly, Queering Motherhood* and studies how technology changes the ways people care for one another.
+
+[cah.ucf.edu](<https://cah.ucf.edu/person/shelley-park/>)
+
 <a name="course-1"></a>
 
 ## PHI 2010 0W60

@@ -4,6 +4,10 @@
 
 # Peter Olen
 
+Olen wrote *Wilfrid Sellars and the Foundations of Normativity* and co-edited a collection on the American pragmatist C. I. Lewis.
+
+[apps.cah.ucf.edu](<https://apps.cah.ucf.edu/common/files/cv/1146.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

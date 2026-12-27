@@ -4,6 +4,10 @@
 
 # Jesse Obert
 
+Obert studies violence in ancient Greek city-states and examines metal objects at archaeological sites and museums in Greece.
+
+[usf.edu](<https://www.usf.edu/arts-sciences/departments/history/people/jesse-obert.aspx>)
+
 <a name="course-1"></a>
 
 ## Classical Greece

@@ -4,6 +4,10 @@
 
 # Cassie Finley
 
+Finley directed the Iowa Lyceum, where she worked with middle and high school students on doing philosophy through conversation.
+
+[philosophylyceum.org.uiowa.edu](<https://philosophylyceum.org.uiowa.edu/personnel>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

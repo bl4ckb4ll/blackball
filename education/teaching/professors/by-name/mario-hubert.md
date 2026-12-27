@@ -4,6 +4,10 @@
 
 # Mario Hubert
 
+Hubert studies what a quantum wave function tells us about the physical world beyond helping us predict experimental results.
+
+[mario-hubert.com](<https://www.mario-hubert.com/research>) · [caltech.edu](<https://www.caltech.edu/campus-life-events/calendar/hps-seminar-hubert>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Space and Time

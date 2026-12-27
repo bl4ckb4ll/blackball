@@ -4,6 +4,10 @@
 
 # Jennifer Carr
 
+If the evidence is imprecise, must your beliefs be imprecise too? Carr made the case against that inference in a talk while at MIT.
+
+[philosophy.cass.anu.edu.au](<https://philosophy.cass.anu.edu.au/events/jennifer-carr-mit-anything-mushy-can-do-sharp-can-do-better>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Law

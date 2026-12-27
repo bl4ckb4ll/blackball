@@ -4,6 +4,10 @@
 
 # Sarah Moss
 
+In *Probabilistic Knowledge*, Moss argues that even a belief held with less than full confidence can count as knowledge.
+
+[websites.umich.edu](<https://websites.umich.edu/~ssmoss/>)
+
 - [Introduction to Philosophy—Belief, Action, Freedom, and Responsibility](#course-1) · Fall 2019 · Philosophy 101 · University of Michigan-Ann Arbor
 - [Formal Methods in Philosophy](#course-2) · Philosophy 413 · Undated or conflicting term · University of Michigan-Ann Arbor
 - [Conditionalization and Its Discontents](#course-3) · Philosophy 611 · Undated or conflicting term · University of Michigan-Ann Arbor

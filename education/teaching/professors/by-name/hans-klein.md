@@ -4,6 +4,10 @@
 
 # Hans Klein
 
+Klein led the work of Computer Professionals for Social Responsibility on who gets to govern the internet.
+
+[spp.gatech.edu](<https://spp.gatech.edu/people/person/hansklein>)
+
 <a name="course-1"></a>
 
 ## Science, Technology &amp; Human Values: The Contemporary Enlightenment

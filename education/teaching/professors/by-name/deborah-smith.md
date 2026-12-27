@@ -4,6 +4,10 @@
 
 # Deborah Smith
 
+Smith studies how parts make up a whole, including the possibility of objects whose parts can always be divided into still smaller parts.
+
+[kent.edu](<https://www.kent.edu/philosophy/deborah-smith>)
+
 <a name="course-1"></a>
 
 ## Intermediate Logic

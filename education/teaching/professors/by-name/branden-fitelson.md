@@ -4,6 +4,10 @@
 
 # Branden Fitelson
 
+Before turning to philosophy, Fitelson studied mathematics and physics and worked as a research scientist at Argonne National Laboratory.
+
+[fitelson.org](<https://www.fitelson.org/>) · [philosophy.rutgers.edu](<https://philosophy.rutgers.edu/about-us/history-of-dept>)
+
 <a name="course-1"></a>
 
 ## Philosophy 201

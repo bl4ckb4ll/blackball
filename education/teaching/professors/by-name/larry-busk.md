@@ -4,7 +4,11 @@
 
 # Larry Busk
 
-Also credited as L. Busk.
+Busk studies political philosophy, including the work of Hannah Arendt. At Oregon he taught courses on human nature, popular culture, love and global justice.
+
+[cs.uoregon.edu](<https://www.cs.uoregon.edu/web-backup/cs.uoregon.edu/profile/lbusk.html>)
+
+Course credits include L. Busk.
 
 - [Philosophical Problems](#course-1) · Spring 2017 · PHIL 101 CRN 35795 · University of Oregon
 - [Philosophy and Pop Culture: Philosophy and the Consumer Society](#course-2) · Spring 2015 · PHIL 130 CRN 35932 · University of Oregon

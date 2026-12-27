@@ -4,6 +4,10 @@
 
 # Bruce W. Hauptli
 
+Hauptli has written about why he joined an academic union and why he thinks a business model is a poor fit for a university.
+
+[faculty.fiu.edu](<https://faculty.fiu.edu/~hauptli/>)
+
 - [Classics in Philosophy](#course-1) · Spring 2015 · PHH 2063 U01 (17718) · Florida International University
 - [Epistemology](#course-2) · Fall 2013 · PHI 3300 U01 (90260) · Florida International University
 - [Ethics](#course-3) · Fall 2013 · PHI 3601 (01, 90261) · Florida International University

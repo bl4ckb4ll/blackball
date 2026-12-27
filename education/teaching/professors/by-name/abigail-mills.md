@@ -4,6 +4,10 @@
 
 # Abigail Mills
 
+Mills devoted her dissertation to the ways astronomers measured distances in the universe between 1950 and 2000.
+
+[spp.gatech.edu](<https://spp.gatech.edu/people/person/f209fd17-3e5d-5f5b-81ff-7327f68a14dc>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Science

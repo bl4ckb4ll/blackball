@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# J. Tucker
+# Jennifer Tucker
+
+Historian Tucker studies photography and science. In *Ten Photographs That Shook the World*, she asked students to work out what a documentary photograph can establish as historical evidence.
+
+[wesleyan.edu](<https://www.wesleyan.edu/masters/courses/Summer_2012/syllabi_summer_2012/syb_socs627.pdf>) · [newsletter.blogs.wesleyan.edu](<https://newsletter.blogs.wesleyan.edu/2021/07/12/tucker-writes-extensively-on-british-history-photography-and-archiving/>)
+
+Course credits include J. Tucker.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -90,4 +96,4 @@ Use one of the suggested questions or pose your own. Argue a thesis using only t
 - <a name="read-wesleyan-europe-2021-overy"></a>R. J. Overy, **The Origins of the Second World War, whole book including the documents on pp. 107–136** · [Week 7 · p. 13](<https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf>)
 - <a name="read-wesleyan-europe-2021-beveridge"></a>William Beveridge, **New Britain, pp. 503–515** · [Week 8 · p. 13](<https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf>)
 
-[Back to J. Tucker](#profile)
+[Back to Jennifer Tucker](#profile)

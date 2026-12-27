@@ -4,6 +4,10 @@
 
 # Anne Dalke
 
+Dalke taught a course on silence as a political act. She and fellow teacher Jody Cohen worked with Bryn Mawr students to start a reading and writing program in a women’s jail.
+
+[brynmawr.edu](<https://www.brynmawr.edu/stories/360deg-women-walled-communities>) · [punctumbooks.com](<https://punctumbooks.com/catalog/10.21983/P3.0261.1.00>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Changing Our Story: Shifting Identities, Altering Environments](#course-1) · Fall 2016 · Emily Balch Seminars §§19–20 · Bryn Mawr College

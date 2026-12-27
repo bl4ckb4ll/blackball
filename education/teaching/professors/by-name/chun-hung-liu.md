@@ -4,6 +4,10 @@
 
 # Chun-Hung Liu
 
+How can a teacher tell that someone is lost before the student can put a question into words? Liu describes looking for signs of confusion and trying another explanation.
+
+[Teaching statement](<https://web.math.princeton.edu/~chliu/teaching_statement.pdf#page=1>) · [Research statement](<https://web.math.princeton.edu/~chliu/research_statement.pdf>) · [CV](<https://people.tamu.edu/~chliu/Curriculum_Vitae.pdf>) · [Author profile](<https://people.tamu.edu/~chliu/>)
+
 - [MATH 689](#course-1) · spring 2026 · Class materials · Texas A&amp;M
 - [MATH 304 section 501](#course-2) · spring 2021 · Class materials · Texas A&amp;M
 
@@ -42,7 +46,3 @@ The syllabus anticipates recordings for enrolled students. Homework 1 lists exer
 [course](<https://people.tamu.edu/~chliu/teaching/spring21math304.html>) · [syllabus](<https://people.tamu.edu/~chliu/teaching/spring21math304/syllabus_501.pdf#page=3>) · [assignment](<https://people.tamu.edu/~chliu/teaching/spring21math304/hw1.pdf>)
 
 [Back to Chun-Hung Liu](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://web.math.princeton.edu/~chliu/teaching_statement.pdf#page=1>)

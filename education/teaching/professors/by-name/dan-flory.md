@@ -4,6 +4,10 @@
 
 # Dan Flory
 
+Flory has written about race and the limits of what audiences will imagine while watching *Avatar* and *12 Years a Slave*.
+
+[montana.edu](<https://www.montana.edu/history/documents/faculty/FloryCV2016.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## History of Western Philosophy: Modern

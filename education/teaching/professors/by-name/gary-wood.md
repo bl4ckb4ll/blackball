@@ -4,6 +4,10 @@
 
 # Gary Wood
 
+Wood turned his doctoral research on John Quincy Adams’s political thought into *Heir to the Fathers*, a book about Adams’s understanding of constitutional government.
+
+[andrews.edu](<https://www.andrews.edu/cas/history/faculty/gary-wood.html>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

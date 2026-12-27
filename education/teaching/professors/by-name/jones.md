@@ -4,6 +4,10 @@
 
 # Jones
 
+The Fall 2019 Oklahoma course asks how ancient Greek thinkers connected ethics, logic and psychology. The department gives only the surname for this section.
+
+[ou.edu](<https://www.ou.edu/content/dam/cas/philosophy/docs/course-descriptions/PHIL-fall-2019-course-descriptions.pdf#page=6>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

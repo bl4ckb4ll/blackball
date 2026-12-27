@@ -4,6 +4,10 @@
 
 # Alex Byrne
 
+When you hallucinate, is there something you’re seeing? Byrne studies perception and consciousness and has written with David Hilbert about color.
+
+[philosophy.mit.edu](<https://philosophy.mit.edu/byrne/>)
+
 <a name="course-1"></a>
 
 ## Philosophical Issues in Brain Science

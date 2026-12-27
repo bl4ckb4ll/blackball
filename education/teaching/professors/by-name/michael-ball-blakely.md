@@ -4,6 +4,10 @@
 
 # Michael Ball-Blakely
 
+Ball-Blakely studies immigration and poverty. His work examines barriers that make it particularly hard for people with little money to cross borders.
+
+[ethicsinsociety.stanford.edu](<https://ethicsinsociety.stanford.edu/people/michael-ball-blakely>)
+
 - [Intro to Philosophy](#course-1) · PHIL 178M · Undated or conflicting term · The University of Texas at El Paso
 - [Intro to Philosophy](#course-2) · Spring 2025 · PHIL 178M · The University of Texas at El Paso
 

@@ -4,6 +4,10 @@
 
 # David Jones
 
+Jones studied why some heart procedures became popular even when clinical studies raised doubts about how much they helped patients.
+
+[news.mit.edu](<https://news.mit.edu/2010/3q-jones-0423>) · [ethics.harvard.edu](<https://www.ethics.harvard.edu/people/david-s-jones>)
+
 <a name="course-1"></a>
 
 ## Bioethics

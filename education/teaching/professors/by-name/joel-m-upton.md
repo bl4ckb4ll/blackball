@@ -4,6 +4,10 @@
 
 # Joel M. Upton
 
+Upton wrote a book on the Flemish painter Petrus Christus. While teaching in Kyoto, he took students to Entsu-ji temple overlooking Mount Hiei and asked them to meditate.
+
+[amherst.edu](<https://www.amherst.edu/people/facstaff/jmupton/node/16661>) · [amherst.edu (2)](<https://www.amherst.edu/news/magazine/issue-archive/2008_spring/upton/node/54798>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

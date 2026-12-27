@@ -4,6 +4,10 @@
 
 # Griffin T. Nelson
 
+Nelson’s dissertation on Plato’s *Republic* examines how the education of the city’s guardians shapes their moral character.
+
+[epublications.marquette.edu](<https://epublications.marquette.edu/dissertations/AAI3244565/>) · [uttyler.edu](<https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/political-science/files/fall25-nelson-cv.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

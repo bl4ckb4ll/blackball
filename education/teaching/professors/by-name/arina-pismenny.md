@@ -4,6 +4,10 @@
 
 # Arina Pismenny
 
+Pismenny studies the emotions involved in romantic love and how sexuality and social identity figure in our moral lives.
+
+[unr.edu](<https://www.unr.edu/philosophy/people/arina-pismenny>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

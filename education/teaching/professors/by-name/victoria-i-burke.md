@@ -4,6 +4,10 @@
 
 # Victoria I. Burke
 
+Burke’s introductory course at Kenyon asks how body and soul could affect one another, and what that might mean for the possibility of surviving death.
+
+[studylib.net](<https://studylib.net/doc/8047714/introduction-to-philosophy>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

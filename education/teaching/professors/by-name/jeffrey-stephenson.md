@@ -4,6 +4,10 @@
 
 # Jeffrey Stephenson
 
+In *Reason and Revolution*, Stephenson asks how new ideas about reasoning could help fuel upheavals in politics, science and industry.
+
+[montana.edu](<https://www.montana.edu/liberalstudies/online/courses_curriculum/course_descriptions/phl383_reasonandrevolution.html>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Feminism

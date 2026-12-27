@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Thomas Donahue
+# Thomas J. Donahue-Ochoa
+
+The Haverford syllabus names him as Thomas Donahue. In *Unfreedom for All*, he argues that oppression diminishes even the freedom of those it privileges.
+
+[academic.oup.com](<https://academic.oup.com/book/35138>) · [sites.google.com](<https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics>)
+
+Course credits include Thomas Donahue.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -52,4 +58,4 @@ Submit by email. The paper counts for 30%.
 - <a name="read-haverford-earth-2019-warren"></a>Karen J. Warren, **The Power and the Promise of Ecological Feminism, pp. 125–138 only** · [Week 12](<https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics>)
 - <a name="read-haverford-earth-2019-gardiner"></a>Stephen M. Gardiner, **A Perfect Moral Storm, pp. 103–140 and 143–184** · [Week 13](<https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics>)
 
-[Back to Thomas Donahue](#profile)
+[Back to Thomas J. Donahue-Ochoa](#profile)

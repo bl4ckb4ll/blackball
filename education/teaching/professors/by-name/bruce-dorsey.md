@@ -4,6 +4,10 @@
 
 # Bruce Dorsey
 
+In *Murder in a Mill Town*, Dorsey follows the case of Sarah Maria Cornell, a factory worker whose death in 1832 set off a national argument over women’s work and religious authority.
+
+[academic.oup.com](<https://academic.oup.com/book/46620>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

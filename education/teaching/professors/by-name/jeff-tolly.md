@@ -4,6 +4,10 @@
 
 # Jeff Tolly
 
+At Rutgers, Tolly worked with psychologists to find out what research on the mind can tell philosophers about how people form religious beliefs.
+
+[ethics.nd.edu](<https://ethics.nd.edu/about/people/jeffrey-tolly/>)
+
 <a name="course-1"></a>
 
 ## Contemporary Philosophy of Religion

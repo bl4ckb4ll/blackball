@@ -16,9 +16,9 @@ async function build(destination) {
     const tasks = task_count(p.entries);
     const readings = reading_count(p.entries);
     const school = schools(p).join(' / ') || (p.entries.length ? p.entries[0].code : 'Teaching statement');
-    const terms = [...p.aliases, ...p.entries.flatMap(c => [c.title, c.code, c.term])].join(' ');
+    const terms = [p.name, ...p.aliases, p.introduction, ...p.selections.map(s => s.title), ...p.entries.flatMap(c => [c.title, c.code, c.term])].join(' ');
     list.push('<a class="result" href="#' + p.id + '" data-terms="' + escape(terms) +
-      '" data-tasks="' + tasks + '"><strong>' + escape(p.name) + '</strong><span>' +
+      '" data-tasks="' + tasks + '"><strong>' + escape(p.display) + '</strong><span>' +
       escape(school) + '</span></a>');
 
     const md = page(p);

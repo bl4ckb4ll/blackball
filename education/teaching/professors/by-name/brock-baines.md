@@ -4,6 +4,10 @@
 
 # Brock Baines
 
+Baines begins a University of Oregon course by asking what makes a problem philosophical. Religion, free will and the nature of truth are among the test cases.
+
+[profile.uoregon.edu](<https://profile.uoregon.edu/sites/default/files/Brock%20Baines%20Phil%20Problems%20101%20syllabus%20update.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Philosophical Problems

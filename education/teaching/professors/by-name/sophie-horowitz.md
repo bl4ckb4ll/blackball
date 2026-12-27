@@ -4,6 +4,10 @@
 
 # Sophie Horowitz
 
+Horowitz studies whether two people looking at the same evidence can reasonably come to different conclusions.
+
+[umass.edu](<https://www.umass.edu/philosophy/about/directory/sophie-horowitz>)
+
 - [Problems of Philosophy](#course-1) · Spring 2016 · Phil 100 · Check source note · Source host only · University of Massachusetts-Amherst
 - [Metaphysics](#course-2) · Spring 2016 · Phil 304 · Check source note · Source host only · University of Massachusetts-Amherst
 - [Introduction to Epistemology](#course-3) · Spring 2017 · Phil 342 · University of Massachusetts-Amherst

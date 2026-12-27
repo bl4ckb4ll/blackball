@@ -4,6 +4,10 @@
 
 # Whitney Schwab
 
+Schwab argues that the Stoics made knowledge itself a central concern in ancient philosophy, after Plato and Aristotle had already had their say.
+
+[umbc.edu](<https://umbc.edu/stories/whitney-schwab-wins-competitive-neh-grant-to-pursue-advanced-research-in-the-humanities/>)
+
 <a name="course-1"></a>
 
 ## Ancient Philosophy: Plato’s Republic

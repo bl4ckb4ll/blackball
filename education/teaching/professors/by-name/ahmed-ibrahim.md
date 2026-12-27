@@ -4,6 +4,10 @@
 
 # Ahmed Ibrahim
 
+Ibrahim studied the Islamic courts of Mogadishu. In Minnesota, he investigated how movements in Somalia shape local political organizing, including campaigns stretching from Minneapolis to Mogadishu.
+
+[carleton-wp-production.s3.amazonaws.com](<https://carleton-wp-production.s3.amazonaws.com/uploads/sites/45/2019/03/f17.pdf#page=6>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

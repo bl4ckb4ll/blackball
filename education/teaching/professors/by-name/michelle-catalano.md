@@ -4,6 +4,10 @@
 
 # Michelle Catalano
 
+Catalano studies how to teach philosophy. She also works on critical thinking, applied ethics and the philosophy of economics.
+
+[siue.edu](<https://www.siue.edu/artsandsciences/philosophy/faculty-staff/catalano.shtml>)
+
 <a name="course-1"></a>
 
 ## Public Philosophy

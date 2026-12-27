@@ -4,6 +4,10 @@
 
 # Clint Johnson
 
+Johnson starts with the ancient Greeks to ask why modern science emerged when it did instead of thousands of years earlier.
+
+[syllabus.gatech.edu](<https://syllabus.gatech.edu/sites/default/files/2026-04/PHIL3102%20Ancient%20Philosophy%20-%20Fall%202026.pdf#page=1>) · [syllabus.gatech.edu (2)](<https://syllabus.gatech.edu/sites/default/files/2026-11/PHIL3103%20Modern%20Philosophy%20-%20Spring%202027_0.pdf#page=1>)
+
 - [Ancient Philosophy](#course-1) · Fall 2026 · PHIL 3102 · Georgia Institute of Technology-Main Campus
 - [Modern Philosophy](#course-2) · Spring 2027 · PHIL 3103 · Georgia Institute of Technology-Main Campus
 

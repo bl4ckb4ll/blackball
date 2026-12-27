@@ -4,6 +4,10 @@
 
 # Catherine Sutton
 
+In *Objects and Their Parts* and subsequent articles, Sutton explores what it takes for several things to make up one object.
+
+[philosophy.vcu.edu](<https://philosophy.vcu.edu/media/philosophy/documents/CV22CatherineSutton_ADA.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Metaphysics

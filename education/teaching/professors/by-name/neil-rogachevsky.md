@@ -4,6 +4,10 @@
 
 # Neil Rogachevsky
 
+Rogachevsky and Dov Zigler wrote a history of Israel’s Declaration of Independence that examines the political ideas behind the document.
+
+[hamilton.center.ufl.edu](<https://hamilton.center.ufl.edu/people/neil-rogachevsky/>)
+
 <a name="course-1"></a>
 
 ## Athens and Jerusalem: A Study of Greek and Jewish Philosophy

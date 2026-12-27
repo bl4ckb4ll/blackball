@@ -4,6 +4,10 @@
 
 # Patrick Pritchett
 
+Pritchett wrote *Burn*, a book of poems about Joan of Arc. He also worked in film as a story analyst and script editor for directors including Kathryn Bigelow and James Cameron.
+
+[writing.upenn.edu](<https://writing.upenn.edu/wh/involved/series/emergencyreading/>) · [complit.sas.rutgers.edu](<https://complit.sas.rutgers.edu/people/lecturers/part-time-lecturer/686-pritchett-patrick>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

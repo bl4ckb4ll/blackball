@@ -4,6 +4,10 @@
 
 # William Krieger
 
+An archaeologist as well as a philosopher, Krieger signed a statement setting out principles for protecting underwater archaeological sites in the Mediterranean.
+
+[web.uri.edu](<https://web.uri.edu/metcalf/meet/william-h-krieger/>)
+
 <a name="course-1"></a>
 
 ## Critical Thinking

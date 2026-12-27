@@ -4,6 +4,10 @@
 
 # Christopher Hauser
 
+Hauser has supervised student work on free will and asks in his Rutgers course whether science has shown that our choices are never free.
+
+[scranton.edu](<https://www.scranton.edu/directory/profiles/philosophy/christopher-hauser.shtml>) · [philosophy.rutgers.edu](<https://www.philosophy.rutgers.edu/joomlatools-files/docman-files/tmp/103_90_Intro%20to%20Phil_C%20Hauser_Fall%202019.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

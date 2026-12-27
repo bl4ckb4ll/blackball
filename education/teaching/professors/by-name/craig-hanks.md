@@ -4,6 +4,10 @@
 
 # Craig Hanks
 
+Hanks edited *Technology and Values* and has taught engineers how to think through ethical choices in their work.
+
+[wiley.com](<https://www.wiley.com/en-us/shop/general-philosophy/technology-and-values-essential-readings-p-9781405149006>) · [nsf-nue-nanotra.engineering.txst.edu](<https://nsf-nue-nanotra.engineering.txst.edu/personnel/investigators.html>)
+
 <a name="course-1"></a>
 
 ## Dialogue

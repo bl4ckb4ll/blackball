@@ -4,6 +4,10 @@
 
 # Luciana Garbayo
 
+Garbayo argues that testing medical guidelines in simulations before putting them into practice could uncover risks to patients.
+
+[cah.ucf.edu](<https://cah.ucf.edu/news/philosophy-professor-published-in-medicine-health-care-and-philosophy-journal/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

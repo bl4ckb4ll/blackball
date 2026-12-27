@@ -4,6 +4,10 @@
 
 # Ben Dixon
 
+Dixon has written about Aldo Leopold’s *A Sand County Almanac* and the question of what deserves moral consideration.
+
+[orion.sfasu.edu](<https://orion.sfasu.edu/courseinformation/cv/547.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

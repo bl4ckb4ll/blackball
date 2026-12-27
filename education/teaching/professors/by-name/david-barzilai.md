@@ -4,6 +4,10 @@
 
 # David Barzilai
 
+Barzilai’s interests include political philosophy, Jewish philosophy and the work of Martin Buber.
+
+[philosophy.sdsu.edu](<https://philosophy.sdsu.edu/people>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

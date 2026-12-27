@@ -4,6 +4,10 @@
 
 # Amy Ramirez
 
+Ramirez has taught political philosophy by comparing what Plato, Hobbes and Marx say about the justification of government.
+
+[philosophy.pitt.edu](<https://www.philosophy.pitt.edu/undergraduate/basic-page-441>)
+
 <a name="course-1"></a>
 
 ## Concepts of Human Nature

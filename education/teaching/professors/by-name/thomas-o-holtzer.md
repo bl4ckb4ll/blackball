@@ -4,6 +4,10 @@
 
 # Thomas O. Holtzer
 
+Holtzer and colleagues combined field observations with satellite images and soil surveys to locate wheat aphids that survived the Colorado winter.
+
+[pubmed.ncbi.nlm.nih.gov](<https://pubmed.ncbi.nlm.nih.gov/19449632/>) · [registrar.colostate.edu](<https://registrar.colostate.edu/wp-content/uploads/sites/23/2020/05/1993-1995-Catalog.pdf#page=137>)
+
 <a name="course-1"></a>
 
 ## Agricultural Ethics

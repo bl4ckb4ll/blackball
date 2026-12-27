@@ -4,6 +4,10 @@
 
 # Christopher Hitchcock
 
+Hitchcock compares what scientists, lawyers and people in everyday conversation mean when they say one event caused another.
+
+[hss.caltech.edu](<https://www.hss.caltech.edu/people/christopher-hitchcock>)
+
 <a name="course-1"></a>
 
 ## Knowledge and Reality

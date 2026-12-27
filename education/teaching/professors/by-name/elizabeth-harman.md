@@ -4,6 +4,10 @@
 
 # Elizabeth Harman
 
+Harman asks whether bringing a person into existence can itself count as harming or benefiting that person.
+
+[uchv.princeton.edu](<https://uchv.princeton.edu/people/elizabeth-harman>)
+
 <a name="course-1"></a>
 
 ## Moral Paradigm Shifts: Choosing Among Moral Perspectives

@@ -4,6 +4,10 @@
 
 # Said Saillant
 
+Saillant’s MIT dissertation *Darwinian Humility* explores what the study of evolution can tell us about the limits of our knowledge.
+
+[philosophy.mit.edu](<https://philosophy.mit.edu/dissertations/>) · [ocw.mit.edu](<https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/>)
+
 <a name="course-1"></a>
 
 ## Classics of Western Philosophy

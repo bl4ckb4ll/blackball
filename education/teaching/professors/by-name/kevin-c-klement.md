@@ -4,6 +4,10 @@
 
 # Kevin C. Klement
 
+Klement traces how logical paradoxes changed Bertrand Russell’s views about the kinds of abstract objects mathematics needs.
+
+[courses.umass.edu](<https://courses.umass.edu/klement/index.html>)
+
 <a name="course-1"></a>
 
 ## 20th Century Analytic Philosophy

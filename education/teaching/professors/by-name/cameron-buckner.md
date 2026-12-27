@@ -4,6 +4,10 @@
 
 # Cameron Buckner
 
+Buckner studies minds and machines. His book *From Deep Learning to Rational Machines* asks what the history of philosophy can tell us about artificial intelligence.
+
+[phil.ufl.edu](<https://phil.ufl.edu/directory/cameron-buckner/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

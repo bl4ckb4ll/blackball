@@ -4,6 +4,10 @@
 
 # Jim Garson
 
+Garson wrote *Modal Logic for Philosophers*, a guide to reasoning about what must be true and what might be true.
+
+[uh.edu](<https://www.uh.edu/~garson/ModLog.htm>) · [assets.cambridge.org](<https://assets.cambridge.org/97811070/29552/excerpt/9781107029552_excerpt.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## History of 20th Century Philosophy

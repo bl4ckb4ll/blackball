@@ -4,6 +4,10 @@
 
 # Chavah Schwartz
 
+Schwartz opens a University of Texas at El Paso ethics syllabus by pairing M. C. Escher’s woodcut *Day and Night* with Bertrand Russell on seeing beyond opposing camps.
+
+[digitalmeasures.utep.edu](<https://digitalmeasures.utep.edu/ai/cischwartz/schteach/PHIL2306_Syllabus_Spring2022_7W-2.pdf#page=1>) · [hb2504.utep.edu](<https://hb2504.utep.edu/Home/Profile?username=cischwartz>)
+
 - [Ethics](#course-1) · Summer II 2022 · PHIL 2306 · The University of Texas at El Paso
 - [Ethics](#course-2) · Spring 2020 · PHIL 2306 · The University of Texas at El Paso
 

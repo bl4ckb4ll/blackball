@@ -4,6 +4,10 @@
 
 # Laure Barillas
 
+At New Hampshire, Barillas has taught French conversation and writing, Francophone culture, and a philosophy course on race, gender and social justice.
+
+[cola.unh.edu](<https://cola.unh.edu/person/laure-barillas>)
+
 <a name="course-1"></a>
 
 ## Social and Political Philosophy

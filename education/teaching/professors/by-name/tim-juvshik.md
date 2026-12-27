@@ -4,6 +4,10 @@
 
 # Tim Juvshik
 
+Juvshik asks whether you can turn an object into a tool without physically changing it.
+
+[middlebury.edu](<https://www.middlebury.edu/college/people/tim-juvshik>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introduction to Modern Logic](#course-1) · Fall 2023 · PHIL 0180 · Middlebury College

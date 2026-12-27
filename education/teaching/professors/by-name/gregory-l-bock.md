@@ -4,6 +4,10 @@
 
 # Gregory L. Bock
 
+Bock writes about medical ethics. One paper asks whether religious belief should qualify someone for an exemption from vaccination requirements.
+
+[jme.bmj.com](<https://jme.bmj.com/content/46/2/114>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Modern Philosophy](#course-1) · Fall 2024 · PHIL 3331-001 and 061 · The University of Texas at Tyler

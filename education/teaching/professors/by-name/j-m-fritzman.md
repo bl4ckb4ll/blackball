@@ -4,6 +4,10 @@
 
 # J. M. Fritzman
 
+Fritzman has written a book on Hegel and articles on Indian philosophy and has twice led Lewis &amp; Clark’s study program in India.
+
+[college.lclark.edu](<https://college.lclark.edu/live/profiles/74-jm-fritzman>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Philosophy of Religion](#course-1) · Spring 2025 · PHIL 201-F1 · Lewis &amp; Clark College

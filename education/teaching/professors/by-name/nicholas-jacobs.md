@@ -4,6 +4,10 @@
 
 # Nicholas Jacobs
 
+Why did so many rural Americans shift toward the Republican Party? For *The Rural Voter*, Jacobs and Daniel Shea combined historical research with surveys that Colby students helped conduct.
+
+[news.colby.edu](<https://news.colby.edu/story/understanding-the-rural-voter/>) · [web.colby.edu](<https://web.colby.edu/nfjacobs/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

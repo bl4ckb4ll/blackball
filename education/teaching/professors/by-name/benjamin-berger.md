@@ -4,6 +4,10 @@
 
 # Benjamin Berger
 
+In *Schelling, Hegel, and the Philosophy of Nature*, Berger explores how two German philosophers understood the dependence of living things on nonliving matter.
+
+[benjaminberger.co.uk](<https://www.benjaminberger.co.uk/>) · [routledge.com](<https://www.routledge.com/Schelling-Hegel-and-the-Philosophy-of-Nature-From-Matter-to-Spirit/Berger/p/book/9780367441814>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Environmental Philosophy](#course-1) · Spring 2022 · PHIL 218 · Haverford College

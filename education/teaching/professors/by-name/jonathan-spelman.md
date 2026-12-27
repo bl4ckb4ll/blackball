@@ -4,6 +4,10 @@
 
 # Jonathan Spelman
 
+Spelman has presented work on moral luck, the problem of whether to judge someone differently for consequences beyond their control.
+
+[colorado.edu](<https://www.colorado.edu/philosophy/academics/graduate/graduate-students/jonathan-spelman>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2017 · PHILOSOPHY 1000 001 · University of Colorado Boulder
 - [Introduction to Ethics](#course-2) · Term B · PHILOSOPHY 1100 201 · Undated or conflicting term · University of Colorado Boulder
 

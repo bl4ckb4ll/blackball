@@ -4,6 +4,10 @@
 
 # Jack S. Calcut
 
+Calcut recalls spending a week on the motion of a pendulum with fourteen pages of handouts. You can follow the same calculation below.
+
+[Teaching statement](<https://www2.oberlin.edu/faculty/jcalcut/jacktch.pdf>) · [Research statement](<https://www2.oberlin.edu/faculty/jcalcut/jackres.pdf>) · [CV](<https://isis2.cc.oberlin.edu/faculty/jcalcut/CalcutCV.pdf>) · [Author profile](<https://www2.oberlin.edu/faculty/jcalcut/>)
+
 <a name="course-1"></a>
 
 ## Math 427K
@@ -21,7 +25,3 @@ The three handouts total 4 + 5 + 5 pages. The first ends by asking which assumpt
 [teaching page](<https://www2.oberlin.edu/faculty/jcalcut/teaching.htm>) · [handout](<https://www2.oberlin.edu/faculty/jcalcut/pen1.pdf>) · [handout](<https://www2.oberlin.edu/faculty/jcalcut/pen2.pdf>) · [handout](<https://www2.oberlin.edu/faculty/jcalcut/pen3.pdf>)
 
 [Back to Jack S. Calcut](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://www2.oberlin.edu/faculty/jcalcut/jacktch.pdf>)

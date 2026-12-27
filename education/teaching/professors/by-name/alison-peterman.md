@@ -4,6 +4,10 @@
 
 # Alison Peterman
 
+Peterman trained in physics and philosophy and wrote *Cavendish*, a book about the seventeenth-century thinker whose account of matter she also studies.
+
+[rochester.edu](<https://www.rochester.edu/college/faculty/alisonpeterman/index.html>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2019 · PHL 101 · University of Rochester
 - [Introduction to Philosophy](#course-2) · Spring 2020 · PHL 101 · University of Rochester
 - [History of Modern Philosophy](#course-3) · Spring 2019 · PHL 202 · University of Rochester

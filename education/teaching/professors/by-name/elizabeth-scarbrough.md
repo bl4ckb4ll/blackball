@@ -4,6 +4,10 @@
 
 # Elizabeth Scarbrough
 
+Scarbrough studies why abandoned places attract us, taking the dome home at Cape Romano in Florida as one example.
+
+[case.fiu.edu](<https://case.fiu.edu/about/directory/profiles/scarbrough-elizabeth.html>) · [elizabethscarbrough.com](<https://elizabethscarbrough.com/wp-content/uploads/2023/09/cape-romano-dome-home-final-scarbrough.pdf#page=1>)
+
 - [Philosophy of Film](#course-1) · Spring 20202 \[sic\] · PHI 4884 · Florida International University
 - [Introduction to Ethics](#course-2) · Spring 2021 · PHI2600 · Florida International University
 

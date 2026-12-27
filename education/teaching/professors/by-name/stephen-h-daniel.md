@@ -4,6 +4,10 @@
 
 # Stephen H. Daniel
 
+In *George Berkeley and Early Modern Philosophy*, Daniel reads Berkeley’s theory of mind alongside those of earlier thinkers and his contemporaries.
+
+[artsci.tamu.edu](<https://artsci.tamu.edu/philosophy/_files/_documents/_profile-documents/stephen-daniel-cv-fall-2024.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introduction to Philosophy](#course-1) · Spring 2013 · PHIL 251.200 · Texas A&amp;M University-College Station

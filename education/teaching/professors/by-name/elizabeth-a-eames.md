@@ -4,6 +4,10 @@
 
 # Elizabeth A. Eames
 
+Eames drew on Nigerian fieldwork for *The Politics of Wealth in Southwestern Nigeria*, a book about the women of Ondo. In Lewiston, Maine, she investigated barriers to employment for Somali immigrants.
+
+[bates.edu](<https://www.bates.edu/anthropology/files/2019/06/Eames-cv-June-2019-pdf-version.pdf#page=6>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

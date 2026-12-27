@@ -4,6 +4,10 @@
 
 # Michael Smith
 
+In *The Moral Problem*, Smith asks how believing that an action is right can give someone the motivation to do it.
+
+[msmith.scholar.princeton.edu](<https://msmith.scholar.princeton.edu/sites/g/files/toruqf7446/files/documents/Smith.pdf#page=1>) · [faculty.princeton.edu](<https://faculty.princeton.edu/people/michael-smith>)
+
 <a name="course-1"></a>
 
 ## First Year Philosophy Graduate Seminar

@@ -4,6 +4,10 @@
 
 # Jonathan Wurtz
 
+Wurtz proposes adapting Philosophy for Children so that CHamoru students and Indigenous teachers can shape what counts as knowledge in Guam’s public schools.
+
+[philarchive.org](<https://philarchive.org/archive/WURLPA-2v1#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2023 · PI 101-01 · University of Guam
 - [Introduction to Philosophy](#course-2) · Spring 2024 · PI 101-01 · University of Guam
 - [Ethical Theories](#course-3) · Fall 2023 · PI 220-01 · University of Guam

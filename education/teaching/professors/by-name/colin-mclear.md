@@ -4,6 +4,10 @@
 
 # Colin McLear
 
+McLear studies Kant’s account of perception and what we can know about our own minds.
+
+[colinmclear.net](<https://www.colinmclear.net/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

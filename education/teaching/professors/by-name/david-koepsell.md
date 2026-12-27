@@ -4,6 +4,10 @@
 
 # David Koepsell
 
+Koepsell, a lawyer and philosopher, studies digital identity and wrote a book on scientific integrity published in Spanish in Mexico.
+
+[artsci.tamu.edu](<https://artsci.tamu.edu/philosophy/contact/profiles/david-koepsell.html>) · [artsci.tamu.edu (2)](<https://artsci.tamu.edu/philosophy/_files/_documents/_profile-documents/koepsellcv2025-26.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

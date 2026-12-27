@@ -4,6 +4,10 @@
 
 # Catherine Fullarton
 
+Fullarton draws on Aristotle and Maurice Merleau-Ponty to explore how empathy might be a skill people develop through practice.
+
+[catherinefullarton.com](<https://catherinefullarton.com/>) · [philosophy.emory.edu](<https://philosophy.emory.edu/news-events/news-archive.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

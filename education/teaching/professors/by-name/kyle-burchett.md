@@ -4,6 +4,10 @@
 
 # Kyle Burchett
 
+Burchett’s business ethics course asks students to consider the responsibilities that come with buying something as well as those that come with selling it.
+
+[philosophy.as.uky.edu](<https://philosophy.as.uky.edu/sites/default/files/PHI%20334%20002%20Syllabus%20-%20Fall%202014%20-%20Kyle%20Burchett.pdf#page=1>)
+
 - [Introduction to Philosophy: Knowledge &amp; Reality](#course-1) · Fall 2014 · PHI 100 (008) · University of Kentucky
 - [Philosophy &amp; Science Fiction](#course-2) · Fall 2012 · Philosophy 315 001 · University of Kentucky
 

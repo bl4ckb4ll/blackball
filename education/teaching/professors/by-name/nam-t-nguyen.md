@@ -4,6 +4,10 @@
 
 # Nam T. Nguyen
 
+Nguyen and Leon Niemoczynski co-edited *A Philosophy of Sacred Nature*, a collection about how nature might be understood as sacred.
+
+[cah.ucf.edu](<https://cah.ucf.edu/person/nam-nguyen/>) · [apps.cah.ucf.edu](<https://apps.cah.ucf.edu/common/files/syllabi/PHI20100005Spring2022.pdf#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2022 · PHI 2010-0005 · University of Central Florida
 - [Introduction to Philosophy](#course-2) · Spring 2022 · PHI 2010-0008 · University of Central Florida
 

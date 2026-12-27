@@ -4,6 +4,10 @@
 
 # Daniel Susser
 
+Susser studies what governments can do to protect privacy as more decisions about people are made automatically using their data.
+
+[dli.tech.cornell.edu](<https://dli.tech.cornell.edu/members/susser>) · [danielsusser.info](<https://www.danielsusser.info/docs/Susser-CV.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Science, Technology, and Human Values

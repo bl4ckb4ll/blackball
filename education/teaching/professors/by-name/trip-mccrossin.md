@@ -4,6 +4,10 @@
 
 # Trip McCrossin
 
+McCrossin traces the influence of the Enlightenment in works of philosophy and literature as well as in popular culture.
+
+[honorscollege.rutgers.edu](<https://honorscollege.rutgers.edu/about/meet-our-team/trip-mccrossin>)
+
 - [American Philosophy](#course-1) · Spring 2021 · 01:730:367:01 · Sample · Rutgers University-New Brunswick
 - [Kant’s Critical Philosophy and Its Legacy](#course-2) · Spring 2021 · 01:730:405:01 · Sample · Rutgers University-New Brunswick
 

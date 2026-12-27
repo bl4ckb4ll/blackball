@@ -4,6 +4,10 @@
 
 # Kathryn Russell
 
+Russell taught courses on science and society, feminism and Marxism and coordinated the women’s studies program at SUNY Cortland.
+
+[web.cortland.edu](<https://web.cortland.edu/russellk/bio.htm>)
+
 <a name="course-1"></a>
 
 ## Race and Racism

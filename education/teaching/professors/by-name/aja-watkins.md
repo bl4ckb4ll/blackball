@@ -4,6 +4,10 @@
 
 # Aja Watkins
 
+Watkins studies how scientists use measurements and models to learn about things they can’t observe directly, from past life on Earth to changes in climate.
+
+[philosophy.wisc.edu](<https://philosophy.wisc.edu/staff/watkins-aja/>)
+
 <a name="course-1"></a>
 
 ## Philosophy and the Sciences

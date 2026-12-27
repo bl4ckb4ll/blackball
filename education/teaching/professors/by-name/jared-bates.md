@@ -4,6 +4,10 @@
 
 # Jared Bates
 
+Bates has written about the problem of induction. What entitles us to use what we’ve seen to draw conclusions about what we haven’t seen?
+
+[vault.hanover.edu](<https://vault.hanover.edu/~bates/>)
+
 <a name="course-1"></a>
 
 ## Foundational Issues in Philosophy

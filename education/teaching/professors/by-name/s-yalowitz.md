@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# S. Yalowitz
+# Steven Yalowitz
+
+Steven Yalowitz wrote the *Stanford Encyclopedia of Philosophy* entry on Donald Davidson’s view that mental events are physical even though thoughts resist prediction by strict laws.
+
+[plato.stanford.edu](<https://plato.stanford.edu/entries/anomalous-monism/>) · [philosophy.umbc.edu](<https://philosophy.umbc.edu/facultystaff/>)
+
+Course credits include S. Yalowitz.
 
 <a name="course-1"></a>
 
@@ -40,4 +46,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-6c05528999b5249f6aa2"></a>Apr. 18–20 · scheduled · Lawlor, **Knowing what One Wants** · [PDF p. 3, layout line 43](<https://ugc.umbc.edu/wp-content/uploads/sites/232/2017/02/PHIL473-498-Syllabis.pdf>)
 - <a name="read-ph-6c3d4ff9968fbae6937f"></a>Apr. 25–27 · scheduled · Burge, **Individualism and Self-Knowledge** · [PDF p. 3, layout line 47](<https://ugc.umbc.edu/wp-content/uploads/sites/232/2017/02/PHIL473-498-Syllabis.pdf>)
 
-[Back to S. Yalowitz](#profile)
+[Back to Steven Yalowitz](#profile)

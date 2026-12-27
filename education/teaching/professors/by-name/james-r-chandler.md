@@ -4,6 +4,10 @@
 
 # James R. Chandler
 
+Chandler taught critical thinking at Sam Houston State using Bruce N. Waller’s *Critical Thinking: Consider the Verdict*.
+
+[sacs.shsu.edu](<https://sacs.shsu.edu/814sac5yr/compliancereport/credentials/fall_2007/syllabi/577496.pdf>)
+
 <a name="course-1"></a>
 
 ## Critical Thinking

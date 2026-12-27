@@ -4,6 +4,10 @@
 
 # Milo Phillips-Brown
 
+Phillips-Brown worked with engineering instructors at MIT to bring ethical questions into the technical courses their students already took.
+
+[news.mit.edu](<https://news.mit.edu/2020/integrating-ethics-technical-curriculum-0311>)
+
 <a name="course-1"></a>
 
 ## Classics of Western Philosophy

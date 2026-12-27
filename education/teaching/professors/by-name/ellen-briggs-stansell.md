@@ -4,6 +4,10 @@
 
 # Ellen Briggs Stansell
 
+Stansell has written about the *Bhagavad Gita* and its account of the qualities, called gunas, that shape how people act.
+
+[faculty.txst.edu](<https://faculty.txst.edu/profile/1922192>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Critical Thinking

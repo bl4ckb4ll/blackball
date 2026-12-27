@@ -4,6 +4,10 @@
 
 # Nevitt D. Reesor
 
+Reesor earned a bachelor’s and a master’s in electrical engineering before studying liberal arts at St. John’s College and philosophy at the University of Texas at Austin.
+
+[faculty.txst.edu](<https://faculty.txst.edu/profile/1922179>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Critical Thinking

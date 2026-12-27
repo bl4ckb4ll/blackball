@@ -4,6 +4,10 @@
 
 # Greg Ealick
 
+Ealick’s course at UMBC takes up the relation between minds and machines. One stop is David Lewis’s thought experiment about how a Martian might feel pain.
+
+[ugc.umbc.edu](<https://ugc.umbc.edu/wp-content/uploads/sites/232/2017/10/PHIL476-101917-New-Syllabus.pdf>)
+
 <a name="course-1"></a>
 
 ## Minds, Machines, and Logic

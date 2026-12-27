@@ -4,6 +4,10 @@
 
 # Don Demetriades
 
+In addition to teaching introductory philosophy at Montana State, Demetriades developed a course comparing how the pandemic affected different groups of people.
+
+[montana.edu](<https://www.montana.edu/provost/faculty/awards/convocation/2021/anna-k-fridley-distinguished-teaching-nontenure.html>)
+
 <a name="course-1"></a>
 
 ## Reason and Reality

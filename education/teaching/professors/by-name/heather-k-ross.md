@@ -4,6 +4,10 @@
 
 # Heather K. Ross
 
+Ross studies the ethics of teaching philosophy, including how a teacher can resist the temptation to think they fully understand another person.
+
+[viewpoint.pointloma.edu](<https://viewpoint.pointloma.edu/heather-ross/>) · [pointloma.edu](<https://www.pointloma.edu/faculty/heather-k-ross>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

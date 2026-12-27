@@ -4,6 +4,10 @@
 
 # Tony Nguyen
 
+Nguyen taught ethics to women at Elmwood Correctional Facility and described the experience in a talk called *Free Thought*.
+
+[sjsu.edu](<https://www.sjsu.edu/philosophy/docs/Newsletter-Spring-2017.pdf#page=4>)
+
 <a name="course-1"></a>
 
 ## Intro to Philosophy

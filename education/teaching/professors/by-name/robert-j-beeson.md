@@ -4,6 +4,10 @@
 
 # Robert J. Beeson
 
+Beeson’s history of ideas course at Florida Gulf Coast returns throughout the term to a single textbook, Brooke Noel Moore and Kenneth Bruder’s *Philosophy: The Power of Ideas*.
+
+[fgcu-web04.fgcu.edu](<https://fgcu-web04.fgcu.edu/syllabi/201708/80447/80447_201708.pdf>)
+
 <a name="course-1"></a>
 
 ## The History of Ideas

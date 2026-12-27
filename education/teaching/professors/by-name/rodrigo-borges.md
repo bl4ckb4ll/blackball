@@ -4,6 +4,10 @@
 
 # Rodrigo Borges
 
+Borges studies how what we know affects the conclusions we can draw. His *Knowledge and Reasoning* project draws on psychology as well as philosophy.
+
+[phil.ufl.edu](<https://phil.ufl.edu/directory/rodrigo-borges/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Symbolic Logic](#course-1) · Spring 2026 · PHI 3130 · University of Florida

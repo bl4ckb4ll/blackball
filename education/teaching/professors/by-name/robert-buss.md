@@ -4,6 +4,10 @@
 
 # Robert Buss
 
+Buss’s survey at Chaminade brings Eastern and Western traditions together to consider questions about religion and morality.
+
+[syllabus.chaminade.edu](<https://syllabus.chaminade.edu/get_syllabus?id=4421#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Fall Evening 2000 · PH 100-40 · Chaminade University of Honolulu
 - [Introduction to Philosophy: Survey of Problems](#course-2) · Oct–Dec 2001 · PH 100-30 · Chaminade University of Honolulu
 

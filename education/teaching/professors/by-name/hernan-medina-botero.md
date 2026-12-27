@@ -4,6 +4,10 @@
 
 # Hernán Medina-Botero
 
+Medina-Botero has written about Martha Nussbaum’s view of literature as a way of doing moral philosophy.
+
+[spp.gatech.edu](<https://spp.gatech.edu/people/person/10d703b2-3ce2-5987-b1d2-1acedc123b3f>)
+
 <a name="course-1"></a>
 
 ## Philosophical Analysis of Policy Choices

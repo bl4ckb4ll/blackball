@@ -4,6 +4,10 @@
 
 # Wendy Ewald
 
+Ewald invites children to photograph their dreams and to draw or write on photographs she takes. At Amherst, she made *Who Am I in This Picture* with students, staff and faculty.
+
+[wendyewald.com](<https://wendyewald.com/about/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

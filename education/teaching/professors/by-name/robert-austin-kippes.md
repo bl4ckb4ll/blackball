@@ -4,6 +4,10 @@
 
 # Robert Austin Kippes
 
+Kippes studied history and philosophy at Chattanooga before writing *Theory, Practice, and Utopia*, a dissertation on competing theories of justice.
+
+[binghamton.edu](<https://www.binghamton.edu/commencement/documents/2026-commencement-program-doctoral.pdf#page=11>) · [blog.utc.edu](<https://blog.utc.edu/history/2026/03/05/graduate-school-panel/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

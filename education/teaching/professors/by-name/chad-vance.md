@@ -4,6 +4,10 @@
 
 # Chad Vance
 
+Vance has written about the ethics of individual contributions to climate change, including the emissions people produce simply to meet basic needs.
+
+[rintintin.colorado.edu](<https://rintintin.colorado.edu/~vancecd/CV.pdf#page=1>)
+
 - [Introduction to Modern Philosophy (1600-1800)](#course-1) · Spring 2011 · PHIL 1020 001 &amp; 002 · University of Colorado Boulder
 - [Introduction to Philosophy](#course-2) · Fall 2014 · PHIL 201 06 &amp; 03 · Check source note · Source host only · University of Colorado Boulder
 

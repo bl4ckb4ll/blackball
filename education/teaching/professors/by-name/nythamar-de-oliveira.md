@@ -4,6 +4,10 @@
 
 # Nythamar de Oliveira
 
+De Oliveira wrote his doctoral dissertation on how Kant, Nietzsche and Foucault understood modernity.
+
+[nythamar.com](<https://www.nythamar.com/Nythamar_DeOliveira_Curriculum_Vitae_Feb_2020.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Contemporary Moral Problems](#course-1) · Fall 2023 · PHIL 2400 · University of Toledo

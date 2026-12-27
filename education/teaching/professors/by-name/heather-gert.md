@@ -4,6 +4,10 @@
 
 # Heather Gert
 
+Gert studies informed consent, including what clinicians should explain to patients before asking them to agree to treatment.
+
+[genetic-counseling.uncg.edu](<https://genetic-counseling.uncg.edu/wp-content/uploads/2023/07/Genetic-Counseling-Newsletter-2018.pdf#page=38>) · [uncg.edu](<https://www.uncg.edu/employees/heather-gert/>)
+
 <a name="course-1"></a>
 
 ## Senior Capstone

@@ -4,6 +4,10 @@
 
 # James Sias
 
+In *The Meaning of Evil*, Sias argues that what makes someone evil is a particular way of seeing other people.
+
+[dickinson.edu](<https://www.dickinson.edu/site/custom_scripts/dc_faculty_profile_index.php?fac=siasj>)
+
 <a name="course-1"></a>
 
 ## Moral Problems

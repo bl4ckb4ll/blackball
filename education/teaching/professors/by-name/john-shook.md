@@ -4,6 +4,10 @@
 
 # John Shook
 
+Shook wrote a book about how John Dewey thought we come to know the world and edited the four-volume *Dictionary of Modern American Philosophers*.
+
+[bowiestate.edu](<https://bowiestate.edu/directories/faculty-and-staff-directory/jrshook.php>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

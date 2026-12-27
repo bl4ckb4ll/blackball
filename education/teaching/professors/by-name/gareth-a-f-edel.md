@@ -4,6 +4,10 @@
 
 # Gareth A. F. Edel
 
+Edel worked in advertising and management before going to graduate school. He studies medicine, science and technology in their social and cultural settings.
+
+[people.njit.edu](<https://people.njit.edu/profile/edel>)
+
 <a name="course-1"></a>
 
 ## Engineering Ethics

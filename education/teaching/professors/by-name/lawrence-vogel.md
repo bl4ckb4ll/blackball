@@ -4,6 +4,10 @@
 
 # Lawrence Vogel
 
+Before teaching philosophy, Vogel worked as a journalist and helped research *Chance and Circumstance*, a book about people who broke military or draft laws during the Vietnam War.
+
+[conncoll.edu](<https://www.conncoll.edu/directories/emeritus-faculty/lawrence-vogel/>) · [summer.yale.edu](<https://summer.yale.edu/sites/default/files/uploaded-files/syllabi/2025/phil-s160-plsc-s384-hums-s260.pdf>)
+
 <a name="course-1"></a>
 
 ## Free Will and Moral Responsibility

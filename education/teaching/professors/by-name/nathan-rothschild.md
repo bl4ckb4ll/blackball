@@ -4,6 +4,10 @@
 
 # Nathan Rothschild
 
+Rothschild studies Plato’s account of a familiar puzzle about the mind. How can you get angry at yourself?
+
+[phil.ufl.edu](<https://phil.ufl.edu/directory/nathan-rothschild/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

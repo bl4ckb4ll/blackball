@@ -4,6 +4,10 @@
 
 # David Johnson
 
+In *Hume, Holism, and Miracles*, Johnson challenges David Hume’s case against believing reports of miracles.
+
+[cornellpress.cornell.edu](<https://cornellpress.cornell.edu/book/9780801436635/hume-holism-and-miracles/>) · [yu.edu](<https://www.yu.edu/faculty/pages/johnson-david>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Art (Aesthetics)

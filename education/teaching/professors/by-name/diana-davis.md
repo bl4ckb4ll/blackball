@@ -4,6 +4,10 @@
 
 # Diana Davis
 
+Davis studies the paths of billiard balls. She describes changing a problem between classes in response to the discussion it prompted.
+
+[Teaching statement](<https://dianadavis.github.io/teaching-statement.pdf>) · [Research statement](<https://dianadavis.github.io/research-statement.pdf>) · [CV](<https://dianadavis.github.io/cv.pdf>) · [Author profile](<https://dianadavis.github.io/>)
+
 <a name="course-1"></a>
 
 ## Math 34 · class 10
@@ -21,7 +25,3 @@ On p. 2 she works out a slope in a chosen direction, then draws contours and lea
 [course](<https://dianadavis.github.io/mv/index.html>) · [notes](<https://dianadavis.github.io/mv/34-10.pdf#page=2>)
 
 [Back to Diana Davis](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://dianadavis.github.io/teaching-statement.pdf>)

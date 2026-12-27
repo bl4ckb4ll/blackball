@@ -4,6 +4,10 @@
 
 # Daniel Greco
 
+Greco studies the gap between knowing something and knowing that you know it.
+
+[philosophy.yale.edu](<https://philosophy.yale.edu/profile/daniel-greco>)
+
 - [Introduction to Philosophy](#course-1) · Summer 2025 · PHIL S110 · Yale University
 - [Introduction to Philosophy](#course-2) · Summer 2025 · Alternate version · Yale University
 

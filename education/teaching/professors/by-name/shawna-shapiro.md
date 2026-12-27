@@ -4,6 +4,10 @@
 
 # Shawna Shapiro
 
+Shapiro studies how schools describe students who arrived as refugees. She argues that concentrating on gaps in their schooling can distract from what the schools themselves could change.
+
+[middlebury.edu](<https://www.middlebury.edu/rohatyn-center-global-affairs/shawna-shapiro>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Writing Workshop I: Language and Power](#course-1) · Spring 2017 · WRPR 0100 · Middlebury College

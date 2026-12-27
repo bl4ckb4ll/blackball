@@ -4,6 +4,10 @@
 
 # Christopher Griffin
 
+Griffin starts his ethics course by asking which facts about human nature matter for living well and treating other people fairly.
+
+[jan.ucc.nau.edu](<https://jan.ucc.nau.edu/~cgg/PHI%20105%20Summer%20Session%202008/105%20Syllabus%20SS08.pdf#page=1>) · [experts.nau.edu](<https://experts.nau.edu/en/persons/christopher-griffin/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Ethics

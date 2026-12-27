@@ -4,6 +4,10 @@
 
 # Bryan W. Van Norden
 
+Van Norden translated the *Mengzi*. In his essay on Mencius, he asks what our alarm at seeing a child about to fall into a well tells us about human nature.
+
+[plato.stanford.edu](<https://plato.stanford.edu/entries/mencius/>) · [vassar.edu](<https://www.vassar.edu/faculty/brvannorden>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Medieval Philosophy](#course-1) · Fall 2002 · PHIL 283 · Vassar College

@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Pasnau
+# Robert Pasnau
+
+Robert Pasnau studies philosophy from the late Middle Ages into the early modern period and links readers to medieval scholarship on his site.
+
+[spot.colorado.edu](<https://spot.colorado.edu/~pasnau/>) · [colorado.edu](<https://www.colorado.edu/philosophy/people/faculty/robert-pasnau>)
+
+Course credits include Pasnau.
 
 <a name="course-1"></a>
 
@@ -41,4 +47,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-ea4feb2ecb173ec48a62"></a>listed · status unclear · Luis de Molina, **On Divine Foreknowledge**, disputation 52 · [HTML line 34](<https://spot.colorado.edu/~pasnau/4020/>)
 - <a name="read-ph-65de1a004c45d78a7c9a"></a>listed · status unclear · Luther, **Bondage of the Will**, excerpts · [HTML line 35](<https://spot.colorado.edu/~pasnau/4020/>)
 
-[Back to Pasnau](#profile)
+[Back to Robert Pasnau](#profile)

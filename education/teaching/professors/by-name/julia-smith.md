@@ -4,6 +4,10 @@
 
 # Julia Smith
 
+Smith draws on psychological studies of reasoning to ask what we owe each other when we disagree, and volunteers as a judge at Michigan’s High School Ethics Bowl.
+
+[hope.edu](<https://hope.edu/directory/people/smith-julia/index.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

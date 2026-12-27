@@ -4,6 +4,10 @@
 
 # Tianqin Ren
 
+Ren asks when the evolutionary history of a trait can tell biologists what that trait is supposed to do.
+
+[cambridge.org](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/190F6B05BD8D7D36A8A186C3FA1D2E81/S0031824826102815a.pdf/div-class-title-proper-functions-as-selected-effect-functions-of-fixed-traits-div.pdf#page=1>) · [philosophy.missouri.edu](<https://philosophy.missouri.edu/people/ren>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

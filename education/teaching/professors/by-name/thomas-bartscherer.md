@@ -4,6 +4,10 @@
 
 # Thomas Bartscherer
 
+Does knowing more than your neighbors give you the right to govern them? In *When the People Rule*, a book he coedited, Bartscherer argues that Plato’s *Republic* gives reasons to doubt it.
+
+[cambridge.org](<https://www.cambridge.org/core/books/when-the-people-rule/plato-and-the-problems-of-modern-politics/5CA8D5165435015F3967262EBAFC0789>) · [bard.edu](<https://www.bard.edu/faculty/thomas-bartscherer>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

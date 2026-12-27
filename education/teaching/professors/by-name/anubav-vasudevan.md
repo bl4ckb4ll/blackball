@@ -4,6 +4,10 @@
 
 # Anubav Vasudevan
 
+Vasudevan asks whether probability can describe something real about the world if the laws of nature already determine everything that happens.
+
+[philosophy.uchicago.edu](<https://philosophy.uchicago.edu/faculty/vasudevan>)
+
 <a name="course-1"></a>
 
 ## C.S. Peirce: Pragmatism and the Logic of Science

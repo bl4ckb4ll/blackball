@@ -4,6 +4,10 @@
 
 # Sean Allen-Hermanson
 
+Allen-Hermanson has written about blindsight in monkeys and about the ending of Cormac McCarthy’s *The Road*.
+
+[case.fiu.edu](<https://case.fiu.edu/about/directory/people/_assets/cv/cv2025-sean-hermanson.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Philosophical Analysis

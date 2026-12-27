@@ -4,6 +4,10 @@
 
 # Xinda Lian
 
+How could a song about Hangzhou’s West Lake express love of country? Lian studies that question in the lyrics of the Southern Song dynasty. He has also written about literary snobbery.
+
+[denison.edu](<https://denison.edu/people/xinda-lian>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

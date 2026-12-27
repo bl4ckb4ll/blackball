@@ -4,6 +4,10 @@
 
 # Harold Gamble
 
+Gamble coordinated Colorado State’s Jann Benson Ethics Center and taught the same course on moral and social problems online and in person.
+
+[philosophy.colostate.edu](<https://philosophy.colostate.edu/people/hgamble1/>)
+
 <a name="course-1"></a>
 
 ## Agricultural Ethics

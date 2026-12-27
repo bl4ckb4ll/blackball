@@ -4,6 +4,10 @@
 
 # Nicholas Tampio
 
+Tampio has written books on Kant and Deleuze. In *Common Core*, he asks what happens to democratic control of schools when national standards dictate what children learn and when.
+
+[press.jhu.edu](<https://www.press.jhu.edu/books/title/11941/common-core>) · [fordham.edu](<https://www.fordham.edu/academics/departments/political-science/faculty/nicholas-tampio/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Contemporary Political Theory](#course-1) · Fall 2006 · GOVT 232 · Hamilton College

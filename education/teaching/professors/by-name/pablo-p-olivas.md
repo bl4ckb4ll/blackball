@@ -4,6 +4,10 @@
 
 # Pablo P. Olivas
 
+Olivas organizes his online introduction to philosophy around four short essays, each asking students to build an argument from that week’s readings.
+
+[digitalmeasures.utep.edu](<https://digitalmeasures.utep.edu/ai/ppolivas3/schteach/PHIL%201301%20Syllabus%20Final-1.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

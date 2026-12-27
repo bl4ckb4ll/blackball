@@ -4,6 +4,10 @@
 
 # Kevin Richardson
 
+Richardson investigates how the words people use to describe racial identity help shape the social categories they are talking about.
+
+[philosophy.duke.edu](<https://philosophy.duke.edu/news/department-philosophy-welcomes-kevin-richardson-new-faculty-member-july-1st>)
+
 <a name="course-1"></a>
 
 ## Classics of Western Philosophy

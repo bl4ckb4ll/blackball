@@ -4,6 +4,10 @@
 
 # Geoffrey Gorham
 
+Gorham worked with Macalester student Samuel Eklund on a project called *The Emancipation of Time in the Seventeenth Century*.
+
+[macalester.edu](<https://www.macalester.edu/philosophy/facultystaff/geoffgorham/>)
+
 <a name="course-1"></a>
 
 ## Modern Philosophy

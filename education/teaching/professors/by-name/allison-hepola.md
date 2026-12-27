@@ -4,6 +4,10 @@
 
 # Allison Hepola
 
+Hepola’s dissertation asks what kind of thing a fictional character is and how that question bears on interpreting literature.
+
+[philosophy.rutgers.edu](<https://philosophy.rutgers.edu/for-students?start=15>)
+
 <a name="course-1"></a>
 
 ## Philosophy and the Arts

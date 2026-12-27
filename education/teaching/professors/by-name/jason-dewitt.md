@@ -4,6 +4,10 @@
 
 # Jason DeWitt
 
+DeWitt studies causation. His teaching portfolio asks students to go back over the reasoning that led them to an answer.
+
+[Teaching statement](<https://jasondewitt.org/files/TeachingPortfolio_2026.pdf>) · [Research statement](<https://jasondewitt.org/files/Research_Statement_DeWitt.pdf>) · [CV](<https://jasondewitt.org/files/CV_Jason_DeWitt.pdf>) · [Author profile](<https://jasondewitt.org/>)
+
 <a name="course-1"></a>
 
 ## PHIL 2650
@@ -21,7 +25,3 @@ The syllabus asks whether theories capture truth or just work. Initial and final
 [syllabus](<https://jasondewitt.org/files/syllabus-philsci-sp25.pdf>)
 
 [Back to Jason DeWitt](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://jasondewitt.org/files/TeachingPortfolio_2026.pdf>)

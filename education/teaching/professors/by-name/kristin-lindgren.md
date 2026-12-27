@@ -4,6 +4,10 @@
 
 # Kristin Lindgren
 
+Lindgren brought students in her disability studies course into a long-running collaboration with neurodivergent artists at the Center for Creative Works.
+
+[exhibits.haverford.edu](<https://exhibits.haverford.edu/lookhere/artists-project-team/kristin-lindgren/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Christopher L. Holland
 
+Holland studies what it means to live well. In one classroom exercise he recalls asking students to find faults in an AI model’s reasoning about a logic puzzle.
+
+[Teaching statement](<https://www.chrislholland.com/teaching-statement.html>) · [Research statement](<https://www.chrislholland.com/research-statement.html>) · [CV](<https://www.chrislholland.com/cv.html>) · [Author profile](<https://www.chrislholland.com/>)
+
 <a name="course-1"></a>
 
 ## PHIL 1700 section 25
@@ -27,7 +31,3 @@ The January 30 sheet asks whether a group used AI and, if it did, how useful and
 [syllabus](<https://chrislholland.com/phil1700/2025--sp-syllabus.html>) · [assignment](<https://chrislholland.com/phil1700/in-class-activities/A02.html>)
 
 [Back to Christopher L. Holland](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://www.chrislholland.com/teaching-statement.html>)

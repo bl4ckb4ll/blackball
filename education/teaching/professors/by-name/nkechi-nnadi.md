@@ -4,6 +4,10 @@
 
 # Nkechi Nnadi
 
+Nnadi describes asking students to change the starting population in a model and interpret what happens. The exercise below lets you try it.
+
+[Teaching statement](<https://drive.google.com/file/d/1VXk97i8yB4I1H_xQi3eqeSlGH-AKZ9Sa/view?usp=sharing>) · [Author profile](<https://nkechic.org/>) · [CV](<https://drive.google.com/file/d/14y79po-R9uoBzbpgy0Y0YqqA8IN9vyZx/view?usp=sharing>)
+
 <a name="course-1"></a>
 
 ## CMSE 801
@@ -29,7 +33,3 @@ Questions 3.5 and 3.6 ask for curves starting with 70, 85 and 100 fish, then ask
 [schedule](<https://msu-cmse-courses.github.io/CMSE801-F26/Course_Documents/Schedule/schedule.html>) · [assignment](<https://msu-cmse-courses.github.io/CMSE801-F26/Homework/HW2/HW-02_NumPyMatplotlibAndODE-STUDENT.html>)
 
 [Back to Nkechi Nnadi](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://drive.google.com/file/d/1VXk97i8yB4I1H_xQi3eqeSlGH-AKZ9Sa/view?usp=sharing>)

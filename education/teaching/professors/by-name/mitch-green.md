@@ -4,6 +4,10 @@
 
 # Mitch Green
 
+In *Know Thyself*, Green drew on psychology, neuroscience and philosophy to ask what a person who lacks self-knowledge misses.
+
+[ccc.clas.uconn.edu](<https://ccc.clas.uconn.edu/wp-content/uploads/sites/178/2013/09/knowthyselfsyllabus13.pdf#page=1>) · [philosophy.uconn.edu](<https://philosophy.uconn.edu/person/mitch-green/>)
+
 <a name="course-1"></a>
 
 ## Problems of Philosophy

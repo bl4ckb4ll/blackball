@@ -4,6 +4,10 @@
 
 # Owen Brown
 
+Brown helped create *Manufacturing Race*, an exhibition tracing the colonial history of a Berlin research institute. The first people to see it could stand in the building where that research took place.
+
+[owenbrown.ca](<https://www.owenbrown.ca/research>) · [manufacturingrace.org](<https://manufacturingrace.org/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introduction to Global Politics](#course-1) · Fall 2023 · POLI100 SC · Scripps College

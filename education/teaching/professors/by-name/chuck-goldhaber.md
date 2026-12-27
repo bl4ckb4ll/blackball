@@ -4,6 +4,10 @@
 
 # Chuck Goldhaber
 
+Goldhaber studies how David Hume and Immanuel Kant dealt with doubts about what we can know.
+
+[cgoldhaber.com](<https://cgoldhaber.com/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Modern Philosophy](#course-1) · Spring 2026 · PHH 3400 · University of Florida

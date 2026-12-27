@@ -4,6 +4,10 @@
 
 # Julia Markovits
 
+Markovits wrote *Moral Reason* and studies what makes a person worthy of praise or blame for an action.
+
+[philosophy.cornell.edu](<https://philosophy.cornell.edu/julia-markovits>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Law

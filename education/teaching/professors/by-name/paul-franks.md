@@ -4,6 +4,10 @@
 
 # Paul Franks
 
+Franks explores how German philosophers responded to doubts about the possibility of knowledge in his book *All or Nothing*.
+
+[jewishstudies.yale.edu](<https://jewishstudies.yale.edu/profile/paul-franks>)
+
 <a name="course-1"></a>
 
 ## Introduction to Political Philosophy

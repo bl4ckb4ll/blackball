@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# K. Rogers
+# Katherin Rogers
+
+Katherin Rogers has written three books about the medieval philosopher Anselm of Canterbury and studies the problem of free will.
+
+[udel.edu](<https://www.udel.edu/faculty-staff/experts/katherin-rogers/>) · [www1.udel.edu](<https://www1.udel.edu/rogers/CV.htm>)
+
+Course credits include K. Rogers.
 
 <a name="course-1"></a>
 
@@ -27,4 +33,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-b427307d466864380fbd"></a>May 11 · scheduled · Mill, **Utilitarianism**, excerpt, 8th ed. pp. 281–291, 9th ed. pp. 309–319 shared with On Liberty, Stumpf and Fieser · [HTML line 56](<https://www1.udel.edu/rogers/101syl.htm>)
 - <a name="read-ph-3dda22b69d8236ee55e2"></a>May 16 · scheduled · Marx, **The Communist Manifesto**, excerpt, 8th ed. pp. 291–298, 9th ed. pp. 319–326, Stumpf and Fieser · [HTML line 57](<https://www1.udel.edu/rogers/101syl.htm>)
 
-[Back to K. Rogers](#profile)
+[Back to Katherin Rogers](#profile)

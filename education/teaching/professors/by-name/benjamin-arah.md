@@ -4,6 +4,10 @@
 
 # Benjamin Arah
 
+Arah studied for the priesthood and taught in a seminary in Nigeria before studying philosophy, political science and public administration in the United States.
+
+[bowiestate.edu](<https://bowiestate.edu/directories/faculty-and-staff-directory/barah.php>)
+
 <a name="course-1"></a>
 
 ## Intro to Principles of Reasoning (Logic)

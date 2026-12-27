@@ -4,6 +4,10 @@
 
 # Daniel Kelly
 
+In *Yuck!*, Kelly investigates where disgust comes from and what role it should play in deciding right and wrong.
+
+[cla.purdue.edu](<https://www.cla.purdue.edu/faculty-staff/profiles/promoted/promotions-20/kelly-daniel.html>)
+
 - [The Big Questions: Introduction to Philosophy](#course-1) · Fall 2025 · PHIL 110 (CRN 15942) · Purdue University-Main Campus
 - [Introduction to Philosophy](#course-2) · Fall 2009 · Philosophy 110-018 (CRN 25219) · Purdue University-Main Campus
 - [Introduction to Philosophy](#course-3) · Fall 2010 · Philosophy 110 · Purdue University-Main Campus

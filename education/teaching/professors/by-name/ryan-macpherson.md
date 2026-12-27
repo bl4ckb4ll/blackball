@@ -4,6 +4,10 @@
 
 # Ryan MacPherson
 
+Trained in the history and philosophy of science, MacPherson assembled two volumes of primary sources in *Rediscovering the American Republic*.
+
+[ccle.org](<https://www.ccle.org/instructors/dr.-ryan-macpherson>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2020 · Philosophy 202 A · Bethany Lutheran College
 - [Introduction to Philosophy](#course-2) · Spring 2022 · Philosophy 202 A · Bethany Lutheran College
 - [Introduction to Philosophy](#course-3) · Summer 2020 · Philosophy 202 Online · Bethany Lutheran College

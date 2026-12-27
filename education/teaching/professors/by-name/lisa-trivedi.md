@@ -4,6 +4,10 @@
 
 # Lisa Trivedi
 
+In *Clothing Gandhi’s Nation*, Trivedi traces how wearing a shirt made of khadi, cloth spun and woven at home, could signal support for Indian independence.
+
+[iupress.org](<https://iupress.org/9780253116789/clothing-gandhis-nation/>) · [people.hamilton.edu](<https://people.hamilton.edu/ltrivedi>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

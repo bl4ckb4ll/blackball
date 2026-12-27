@@ -4,6 +4,10 @@
 
 # Rod Bertolet
 
+Bertolet works on language and the mind. At Purdue he also taught the history of the analytic tradition in philosophy.
+
+[cla.purdue.edu](<https://www.cla.purdue.edu/directory/profiles/rod-bertolet.html>)
+
 <a name="course-1"></a>
 
 ## Twentieth-Century Analytical Philosophy I

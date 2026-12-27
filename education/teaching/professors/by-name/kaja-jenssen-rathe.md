@@ -4,6 +4,10 @@
 
 # Kaja Jenssen Rathe
 
+Rathe studies migration and the experience of love, drawing on the work of French philosophers Maurice Merleau-Ponty and Simone de Beauvoir.
+
+[en.uit.no](<https://en.uit.no/ansatte/person?p_dimension_id=156422&p_document_id=728533>) · [cs.uoregon.edu](<https://www.cs.uoregon.edu/web-backup/cs.uoregon.edu/profile/krathe.html>)
+
 <a name="course-1"></a>
 
 ## Philosophical Problems

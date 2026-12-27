@@ -4,6 +4,10 @@
 
 # Lane DesAutels
 
+At Missouri Western, DesAutels has combined teaching philosophy with directing degree programs in general studies and in science and technology.
+
+[missouriwestern.edu](<https://www.missouriwestern.edu/news/2026/04/16/desautels-receives-governors-award-for-excellence-in-teaching/>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2020 · PHL 210-01 · Missouri Western State University
 - [Ethics](#course-2) · Spring 2020 · PHL 230-01 · Missouri Western State University
 

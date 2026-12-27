@@ -4,6 +4,10 @@
 
 # Caroline T. Arruda
 
+Arruda studies ethics and the philosophy of action. With Alex Guerrero she worked on *Beyond Borders*, a project to bring more Latinx undergraduates into philosophy.
+
+[murphy.tulane.edu](<https://murphy.tulane.edu/people/caroline-arruda>)
+
 - [Ethics](#course-1) · Spring 2016 · PHIL 2306-03 · The University of Texas at El Paso
 - [Philosophy of Law](#course-2) · Fall 2016 · PHIL 3305 · The University of Texas at El Paso
 

@@ -4,6 +4,10 @@
 
 # Tony Roark
 
+In *Aristotle on Time*, Roark explains Aristotle’s theory of time by considering what comes from motion and what comes from perception.
+
+[cambridge.org](<https://www.cambridge.org/core/books/abs/aristotle-on-time/introduction/D74B6B79E96C34744C20158AE54E9180>) · [boisestate.edu](<https://www.boisestate.edu/philosophy/troark/>)
+
 <a name="course-1"></a>
 
 ## Ancient Greek Philosophy

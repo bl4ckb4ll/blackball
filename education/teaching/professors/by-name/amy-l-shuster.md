@@ -4,6 +4,10 @@
 
 # Amy L. Shuster
 
+Shuster studies the connections between ancient political philosophy and contemporary political theory and held a fellowship in Princeton’s Writing Program.
+
+[philosophy.osu.edu](<https://philosophy.osu.edu/news/welcome-tristram-mcpherson-and-amy-shuster>) · [philosophy.osu.edu (2)](<https://philosophy.osu.edu/people/shuster.67>)
+
 <a name="course-1"></a>
 
 ## Political and Social Philosophy

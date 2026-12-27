@@ -4,6 +4,10 @@
 
 # Christian Culak
 
+Should a machine learning how to act morally be shown examples of people behaving badly? Culak describes his work on this question in an interview with the American Philosophical Association.
+
+[blog.apaonline.org](<https://blog.apaonline.org/2026/03/27/apa-member-interview-christian-culak/?amp=1>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2026 · PHIL 1301-001 · Texas A&amp;M University-San Antonio
 - [Introduction to Philosophy](#course-2) · Spring 2026 · PHIL 1301-003 · Texas A&amp;M University-San Antonio
 

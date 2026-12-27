@@ -4,7 +4,11 @@
 
 # Michael Green
 
-Also credited as M. Green.
+Green writes about justice in the work of Thomas Hobbes. In an essay on global justice, he asks whether health care is a basic right.
+
+[pomona.edu](<https://www.pomona.edu/directory/people/michael-j-green>) · [carneades.sites.pomona.edu](<https://carneades.sites.pomona.edu/2013-PPE/index.shtml>)
+
+Course credits include M. Green.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 

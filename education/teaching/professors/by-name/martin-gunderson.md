@@ -4,6 +4,10 @@
 
 # Martin Gunderson
 
+Gunderson coauthored *AIDS: Testing and Privacy* and has written about how much say patients should have in decisions at the end of life.
+
+[macalester.edu](<https://www.macalester.edu/philosophy/facultystaff/martingunderson/>)
+
 <a name="course-1"></a>
 
 ## Ethics

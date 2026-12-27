@@ -4,6 +4,10 @@
 
 # Chapman Waters
 
+Waters opens a course on twentieth-century philosophy with Frege, Russell and Wittgenstein, asking why philosophers turned to the study of language.
+
+[class-tools.app.utah.edu](<https://class-tools.app.utah.edu/syllabus/1244/13246/Syllabus3040Sp2024.pdf#page=1>) · [profiles.faculty.utah.edu](<https://profiles.faculty.utah.edu/u6019066>)
+
 - [Kant’s Critique of Pure Reason](#course-1) · Spring 2025 · PHIL 3013 class 7663 · University of Utah
 - [20th Century Analytic Philosophy](#course-2) · Spring 2020 · PHIL 3013 class 10714 · University of Utah
 - [20th Century Analytic Philosophy](#course-3) · Spring 2025 · PHIL 3040 class 11597 · University of Utah

@@ -4,7 +4,11 @@
 
 # Peter A. Warnek
 
-Also credited as Peter Warnek.
+Warnek studies Aristotle’s ethics, asking how our capacity to reason depends on our ability to feel and respond to the world around us.
+
+[cas.uoregon.edu](<https://cas.uoregon.edu/directory/profiles/all/warnek>)
+
+Course credits include Peter Warnek.
 
 - [History of Philosophy: Ancient](#course-1) · Fall 2013 · PHIL 310 CRN 15761 · University of Oregon
 - [Plato: The Republic](#course-2) · Winter 2016 · PHIL 421/521 · University of Oregon

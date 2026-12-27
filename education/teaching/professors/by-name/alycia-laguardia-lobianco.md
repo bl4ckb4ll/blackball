@@ -4,6 +4,10 @@
 
 # Alycia LaGuardia-LoBianco
 
+LaGuardia-LoBianco wrote her Connecticut dissertation on suffering and self-sabotage and has examined how stories about psychiatric treatment can be used against patients.
+
+[gvsu.edu](<https://www.gvsu.edu/philosophy/alycia-laguardia-lobianco-profile-150.htm>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

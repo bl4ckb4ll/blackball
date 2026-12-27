@@ -4,6 +4,10 @@
 
 # Neil Tennant
 
+In *Changes of Mind*, the logician Neil Tennant examines how to revise a set of beliefs when there’s reason to give one of them up.
+
+[philosophy.osu.edu](<https://philosophy.osu.edu/people/tennant.9>)
+
 <a name="course-1"></a>
 
 ## Honors Introduction to Philosophy

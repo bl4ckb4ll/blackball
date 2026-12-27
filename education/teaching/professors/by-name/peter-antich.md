@@ -4,6 +4,10 @@
 
 # Peter Antich
 
+Antich studies how habits can affect what we see, including how racism can shape perception. He wrote a book on the French philosopher Maurice Merleau-Ponty.
+
+[duny.edu](<https://www.duny.edu/employee/peter-a-antich/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

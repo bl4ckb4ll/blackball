@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Ariadna Garcia-Bryce
+# Ariadna García-Bryce
+
+In *Transcending Textuality*, García-Bryce reads the Spanish writer Francisco de Quevedo to see how a royal ceremony and a printed page could compete to establish a ruler’s authority.
+
+[psupress.org](<https://www.psupress.org/books/titles/978-0-271-03775-2.html>) · [reed.edu](<https://www.reed.edu/spanish/faculty-staff/garcia-bryce.html>)
+
+Course credits include Ariadna Garcia-Bryce.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -32,4 +38,4 @@ One passage for the class.
 - <a name="read-reed-hum-2025-riggs"></a>Christina Riggs, **Forty Centuries, pp. 33–57 and 191–192** · [Sep 10 · week 2](<https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html>)
 - <a name="read-reed-hum-2025-egypt"></a>Christina Riggs, **Four Little Words, pp. 3–18** · [Sep 10 · week 2](<https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html>)
 
-[Back to Ariadna Garcia-Bryce](#profile)
+[Back to Ariadna García-Bryce](#profile)

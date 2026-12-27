@@ -4,6 +4,10 @@
 
 # Leonard Kahn
 
+Kahn edited John Stuart Mill’s *On Liberty* and has written about the ethics of using deadly force in war.
+
+[loyno.edu](<https://www.loyno.edu/academics/faculty-and-staff-directory/leonard-kahn>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Feminism

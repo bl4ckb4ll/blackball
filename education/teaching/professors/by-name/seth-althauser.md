@@ -4,6 +4,10 @@
 
 # Seth Althauser
 
+In one calculus course, Althauser replaced a final exam with an essay about a mathematical idea from the course.
+
+[Teaching statement](<https://web.math.ucsb.edu/~althauser/Teaching_Philosophy.pdf>) · [Author profile](<https://web.math.ucsb.edu/~althauser/>)
+
 <a name="course-1"></a>
 
 ## Math 3A
@@ -21,7 +25,3 @@ The dated instructions ask students to explain a course concept to a peer, give 
 [assignment](<https://web.math.ucsb.edu/~althauser/3A-Final-Paper.pdf>)
 
 [Back to Seth Althauser](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://web.math.ucsb.edu/~althauser/Teaching_Philosophy.pdf>)

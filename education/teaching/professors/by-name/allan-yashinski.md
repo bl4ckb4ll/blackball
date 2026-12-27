@@ -4,6 +4,10 @@
 
 # Allan Yashinski
 
+Yashinski wrote a guide to writing proofs for Math 321. His research is in noncommutative geometry, where the order of multiplication can matter.
+
+[Teaching statement](<https://math.hawaii.edu/~allan/TeachingStatement.pdf>) · [Research statement](<https://math.hawaii.edu/~allan/ResearchStatement.pdf>) · [CV](<https://math.hawaii.edu/~allan/cv.pdf>) · [Author profile](<https://math.hawaii.edu/~allan/>)
+
 <a name="course-1"></a>
 
 ## Math 321
@@ -21,7 +25,3 @@ Pages 5–6 contrast finding a larger number for each number you give me with fi
 [handout](<https://math.hawaii.edu/~allan/HowToCreateAProof.pdf#page=5>)
 
 [Back to Allan Yashinski](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://math.hawaii.edu/~allan/TeachingStatement.pdf>)

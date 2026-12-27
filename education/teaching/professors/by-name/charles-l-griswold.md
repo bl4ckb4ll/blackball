@@ -4,7 +4,11 @@
 
 # Charles L. Griswold
 
-Also credited as Charles Griswold.
+In *Forgiveness*, Griswold considers cases ranging from Homer’s Achilles to women asked to forgive the man who killed their husbands.
+
+[bu.edu](<https://www.bu.edu/articles/2007/dissecting-forgiveness/>)
+
+Course credits include Charles Griswold.
 
 - [Topics in Philosophy](#course-1) · Fall 2008 · PH 881 · Boston University
 - [Wealth, Ethics, and Liberty](#course-2) · Spring 2012 · Philosophy 234a1 · Alternate version · Boston University

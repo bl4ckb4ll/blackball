@@ -4,6 +4,10 @@
 
 # Selim Berker
 
+What should you believe? What should you do? What should you feel? Berker studies how we judge the reasons for each of those things.
+
+[philosophy.fas.harvard.edu](<https://philosophy.fas.harvard.edu/people/selim-berker>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

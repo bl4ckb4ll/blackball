@@ -4,6 +4,10 @@
 
 # R. Tawanda Chabikwa
 
+Chabikwa works in dance and Africana studies. His research on personhood draws on African philosophy, performance and what we can learn through the body.
+
+[uteppersonhooddancefestival.weebly.com](<https://uteppersonhooddancefestival.weebly.com/meet-the-productiondesign-team.html>)
+
 <a name="course-1"></a>
 
 ## African Philosophy

@@ -4,6 +4,10 @@
 
 # Joe Cruz
 
+Cruz coauthored *Contemporary Theories of Knowledge* with John Pollock. In his work on intelligence, he asks what a physical body lets a mind do that a virtual body might not.
+
+[sites.williams.edu](<https://sites.williams.edu/jcruz/research/>) · [sites.williams.edu (2)](<https://sites.williams.edu/jcruz/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

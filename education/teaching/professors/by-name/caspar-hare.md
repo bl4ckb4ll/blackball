@@ -4,6 +4,10 @@
 
 # Caspar Hare
 
+In *On Myself, and Other, Less Important Subjects*, Hare examines what makes you the same person over time.
+
+[web.mit.edu](<https://web.mit.edu/casparh/www/>)
+
 <a name="course-1"></a>
 
 ## Bioethics
