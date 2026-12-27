@@ -6,15 +6,34 @@ That’s one way into [Stacie Cassarino’s fiction workshop at Mount Holyoke](h
 
 At [Smith](https://sites.smith.edu/eng125-03-f23/?page_id=461) and [Mount Holyoke](https://commons.mtholyoke.edu/creativewriting2024/writing/final-project/), Cassarino asks students to bring out the letter they wrote her after reading Joan Didion’s *Why I Write*. By then they’ve tried writing essays, stories and poems. At Mount Holyoke, a writer can put the January letter beside an April story and ask what happened in between. Did writing poems change their prose?
 
-[Read the questions by college](prompts.md) · [Syllabi](courses.tsv) · [Reading schedules](readings.tsv) · [Assignment details](assignments.tsv) · [All 373 questions and tasks](questions.tsv)
+[Try a writing exercise](#can-you-tell-this-story-in-six-words) · [Pick another subject](#pick-a-question) · [Find a college](#syllabi-and-handouts)
 
-[Amherst](prompts.md#amherst) · [Bard](prompts.md#bard) · [Bates](prompts.md#bates) · [Bowdoin](prompts.md#bowdoin) · [Bryn Mawr](prompts.md#bryn-mawr) · [Carleton](prompts.md#carleton)
+## Can you tell this story in six words?
 
-[Colby](prompts.md#colby) · [Denison](prompts.md#denison) · [Grinnell](prompts.md#grinnell) · [Hamilton](prompts.md#hamilton) · [Haverford](prompts.md#haverford) · [Kenyon](prompts.md#kenyon)
+> My brother moved out in June. Every Friday since, I’ve bought a box of the cereal he likes. It’s September. I had to move the plates to make room.
 
-[Macalester](prompts.md#macalester) · [Middlebury](prompts.md#middlebury) · [Mount Holyoke](prompts.md#mount-holyoke) · [Oberlin](prompts.md#oberlin) · [Pomona](prompts.md#pomona) · [Reed](prompts.md#reed)
+Try it in your head. Which detail would you fight to put back?
 
-[Scripps](prompts.md#scripps) · [Smith](prompts.md#smith) · [Swarthmore](prompts.md#swarthmore) · [Vassar](prompts.md#vassar) · [Wellesley](prompts.md#wellesley) · [Wesleyan](prompts.md#wesleyan) · [Williams](prompts.md#williams)
+<details>
+<summary>Compare your six words with ours</summary>
+
+> He left. I buy his cereal.
+
+You might think I eat it. What did moving the plates tell you?
+
+</details>
+
+We made up the cereal story. For the [October 26 workshop](https://sites.smith.edu/eng125-03-f23/?page_id=16) in [Cassarino’s writing class at Smith](prompts.md#colloquium-introduction-to-creative-writing--fall-2023), students had to tell **their own** story in six words. Then they had to explain what the longer version could do that those six words couldn’t.
+
+Borrow the idea from Mount Holyoke and let the brother tell it. He comes home and opens the cupboard. What’s his first line?
+
+## Pick a question
+
+- **[Why steal pears you don’t want?](prompts.md#medieval-philosophy--fall-2002)** Augustine tried to explain why he did it. At Vassar, Bryan Van Norden asked students to judge his explanation. This was one of two topics for a paper of at least 1,200 words. [He offered to read a draft.](https://facultysites.vassar.edu/brvannor/Phil283/paperone.html)
+- **[Who can swing a vote?](prompts.md#mathematics-and-politics--fall-2022)** In Ismar Volić’s math class at Wellesley, one option for the final paper was to calculate how much voting power each member of an institution like the European Parliament has.
+- **[What would you leave out of a campus tour?](#who-gets-to-tell-the-story)** Theo Greene asked Bowdoin students to map the college they knew and compare it with the one in the brochure.
+- **[Can you write a play about a real murder trial?](prompts.md#swarthmore)** In Bruce Dorsey’s history class at Swarthmore, you could write a play or a story. You also had to explain how you handled the evidence.
+- **[What does a character’s accent tell you about who gets taken seriously?](prompts.md#writing-in-academic-contexts-ii-language-and-power--fall-2019)** In Shawna Shapiro’s writing class at Middlebury, you could build a paper around a film or TV show.
 
 ## Who gets to tell the story?
 
@@ -38,6 +57,19 @@ Reed assigned the same hundred pages of Andrew George’s *Gilgamesh* twice. Chr
 The [2025](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) and [2026](https://www.reed.edu/humanities/hum110/syllabus/2026-27/fall.html) reading lists agree on the translation, the tablets and the pages. An answer grounded entirely in the passage assigned in 2025 would miss both passages specified in 2026.
 
 ## Syllabi and handouts
+
+[Amherst](prompts.md#amherst) · [Bard](prompts.md#bard) · [Bates](prompts.md#bates) · [Bowdoin](prompts.md#bowdoin) · [Bryn Mawr](prompts.md#bryn-mawr) · [Carleton](prompts.md#carleton)
+
+[Colby](prompts.md#colby) · [Denison](prompts.md#denison) · [Grinnell](prompts.md#grinnell) · [Hamilton](prompts.md#hamilton) · [Haverford](prompts.md#haverford) · [Kenyon](prompts.md#kenyon)
+
+[Macalester](prompts.md#macalester) · [Middlebury](prompts.md#middlebury) · [Mount Holyoke](prompts.md#mount-holyoke) · [Oberlin](prompts.md#oberlin) · [Pomona](prompts.md#pomona) · [Reed](prompts.md#reed)
+
+[Scripps](prompts.md#scripps) · [Smith](prompts.md#smith) · [Swarthmore](prompts.md#swarthmore) · [Vassar](prompts.md#vassar) · [Wellesley](prompts.md#wellesley) · [Wesleyan](prompts.md#wesleyan) · [Williams](prompts.md#williams)
+
+These examples come from 65 classes taught between 1997 and 2026. A college may offer different classes now.
+
+<details>
+<summary>See one reading and one assignment from each of the 65 classes</summary>
 
 Choose a **college** for the full set of examples collected here, a **course** for the syllabus or an **assignment** for the original directions. Each row puts a scheduled reading beside a writing task from the same offering. Only some questions require that particular text. The questions below are paraphrases. The table includes one example per offering. [Compare the ways students can approach a question.](#what-can-i-try-next)
 
@@ -109,6 +141,8 @@ Choose a **college** for the full set of examples collected here, a **course** f
 | [Middlebury](prompts.md#middlebury) · Fall 2019 | [Writing in Academic Contexts II: Language and Power](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf) | Sep 26, Fattal on accent bias | What can a film or story show about the power attached to an accent? [Paper 2](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf#page=4) |
 | [Middlebury](prompts.md#middlebury) · Fall 2024 | [Realism, Impressionism, and Post-Impressionism (1850–1905)](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf) | Oct 14, Benjamin and Pollock on modernity | Find the museum’s two Vuillards. What makes one of them modern? [Visual analysis](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf#page=2) |
 
+</details>
+
 ## What can I try next?
 
 **Which sentence would I take back?** Try this as a reader. Before you open the assigned text, write a paragraph giving the best answer you can. Keep it. After you’ve read the text, find the passage that makes the most trouble for your answer. Read the paragraph again. Which sentence would you change? If you’d keep it, what can you say in its defense now that you couldn’t say before?
@@ -126,6 +160,8 @@ Choose a **college** for the full set of examples collected here, a **course** f
 **Whose evidence counts?** [Reed’s fourth paper, topic 6](https://www.reed.edu/humanities/hum110/paper-topics/2026-27/fall4.html) puts a letter about exchanging goods beside objects recovered from a shipwreck. Which claims could be made from the cargo alone? [Swarthmore’s third paper, p. 3](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=3) asks students to write fiction or drama about the case of a textile worker’s death and then account for what they did differently with the historical material.
 
 ## How to check an entry
+
+[Read the questions by college](prompts.md) · [Syllabi](courses.tsv) · [Reading schedules](readings.tsv) · [Assignment details](assignments.tsv) · [All 373 questions and tasks](questions.tsv)
 
 Reviewed December 27, 2026. This selection covers 65 course offerings at 25 colleges from 1997 through 2026. It documents work offered or assigned in particular classes. It cannot tell us what a typical student wrote, whether anyone received the promised comments or what they learned.
 
