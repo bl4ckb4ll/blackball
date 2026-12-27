@@ -6,7 +6,7 @@ That’s one way into [Stacie Cassarino’s fiction workshop at Mount Holyoke](h
 
 At [Smith](https://sites.smith.edu/eng125-03-f23/?page_id=461) and [Mount Holyoke](https://commons.mtholyoke.edu/creativewriting2024/writing/final-project/), Cassarino asks students to bring out the letter they wrote her after reading Joan Didion’s *Why I Write*. By then they’ve tried writing essays, stories and poems. At Mount Holyoke, a writer can put the January letter beside an April story and ask what happened in between. Did writing poems change their prose?
 
-[Read the questions by college](prompts.md) · [Syllabi](courses.tsv) · [Reading schedules](readings.tsv) · [Assignment details](assignments.tsv) · [All 373 questions and tasks](questions.tsv)
+[Find a professor](../professors/README.md) · [Read the questions by college](prompts.md) · [Syllabi](courses.tsv) · [Reading schedules](readings.tsv) · [Assignment details](assignments.tsv) · [All 373 questions and tasks](questions.tsv)
 
 [Amherst](prompts.md#amherst) · [Bard](prompts.md#bard) · [Bates](prompts.md#bates) · [Bowdoin](prompts.md#bowdoin) · [Bryn Mawr](prompts.md#bryn-mawr) · [Carleton](prompts.md#carleton)
 

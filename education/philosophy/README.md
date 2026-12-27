@@ -12,6 +12,8 @@ The other 340 documents came from supplemental university searches. [Download ch
 
 ## Reading evidence
 
+[Find a professor](../teaching/professors/README.md) to compare assignments and readings across courses and terms.
+
 [Reviewed assignments and catalog evidence](readings/README.md) distinguish dated assignments from other material and retain the original discovery ledger above.
 
 ## Philosophy majors

@@ -1,6 +1,6 @@
 # What would I write?
 
-[Compare the courses](README.md) · [Try a different point of view](README.md#who-gets-to-tell-the-story) · [Selected readings](readings.tsv) · [Questions with reading links](questions.tsv)
+[Find a professor](../professors/README.md) · [Compare the courses](README.md) · [Try a different point of view](README.md#who-gets-to-tell-the-story) · [Selected readings](readings.tsv) · [Questions with reading links](questions.tsv)
 
 [Mount Holyoke](#mount-holyoke) · [Carleton](#carleton) · [Macalester](#macalester) · [Grinnell](#grinnell)
 
@@ -18,7 +18,7 @@ The questions below are paraphrases. Each assignment heading opens the instructo
 
 ### Popular Sovereignty in Theory and Practice · Spring 2018
 
-Thomas Bartscherer · [Syllabus](https://www.ssrc.org/wp-content/uploads/2021/05/Paper-2.pdf)
+[Thomas Bartscherer](../professors/by-name/thomas-bartscherer.md) · [Syllabus](https://www.ssrc.org/wp-content/uploads/2021/05/Paper-2.pdf)
 
 The provisional schedule on p. 3 and the attached handouts disagree. The schedule gives February 20 and 27 for the first paper and March 15 for the miniature. The dates below come from the handouts. Page 2 gives 7–10 pages for the final essay. The assignment itself gives 7–9. The packet also contains separate discussion questions starting on p. 8.
 
@@ -50,7 +50,7 @@ Pursue a question from class discussion that matters to you. Work with at least 
 
 ### Trauma · Spring 2021
 
-PSY 217 · Justin Dainer-Best · [Syllabus](https://faculty.bard.edu/jdainerbest/trauma/s21/index.html)
+PSY 217 · [Justin Dainer-Best](../professors/by-name/justin-dainer-best.md) · [Syllabus](https://faculty.bard.edu/jdainerbest/trauma/s21/index.html)
 
 Each definition needs an argument, an example, a potential objection and APA citations. Students discuss it with a classmate and submit an edited version by midnight. The syllabus permits sources from outside class. No particular author is compulsory for these papers.
 
@@ -76,7 +76,7 @@ How does the definition you can defend now stand up against both of your earlier
 
 ### Literary Borders · Fall 2023
 
-FYS 195-01 · Stacie Cassarino · [Syllabus](https://sites.smith.edu/fys195-01-f23/?page_id=10) · [Course context](https://sites.smith.edu/fys195-01-f23/?page_id=18)
+FYS 195-01 · [Stacie Cassarino](../professors/by-name/stacie-cassarino.md) · [Syllabus](https://sites.smith.edu/fys195-01-f23/?page_id=10) · [Course context](https://sites.smith.edu/fys195-01-f23/?page_id=18)
 
 The dates below follow the course calendar. On the third handout the instructor struck out the 7–10 page essay and replaced it with a five-page reflection. The bibliography exercise remains on the sheet. The section code follows the course site address.
 
@@ -120,7 +120,7 @@ Follow your own question through specific passages of Citizen in the first perso
 
 ### Colloquium: Introduction to Creative Writing · Fall 2023
 
-ENG 125-03 · Stacie Cassarino · [Syllabus](https://sites.smith.edu/eng125-03-f23/?page_id=16) · [Course context](https://sites.smith.edu/eng125-03-f23/?page_id=24)
+ENG 125-03 · [Stacie Cassarino](../professors/by-name/stacie-cassarino.md) · [Syllabus](https://sites.smith.edu/eng125-03-f23/?page_id=16) · [Course context](https://sites.smith.edu/eng125-03-f23/?page_id=24)
 
 The syllabus dates the exercises. The final reflection sends students back to a letter from the first unit. Its questions offer several directions for reflection. The section code follows the course site address.
 
@@ -158,7 +158,7 @@ Which writers or exercises changed how you compose and revise? Test that account
 
 ### Problems of Philosophy · Fall 2013
 
-Philosophy 1 · Michael Green · [Syllabus](https://carneades.sites.pomona.edu/2013-PoP/syllabus.pdf) · [Course context](https://carneades.sites.pomona.edu/2013-PoP/index.shtml)
+Philosophy 1 · [Michael Green](../professors/by-name/michael-green.md) · [Syllabus](https://carneades.sites.pomona.edu/2013-PoP/syllabus.pdf) · [Course context](https://carneades.sites.pomona.edu/2013-PoP/index.shtml)
 
 The second handout explicitly extends the November 12 deadline on the syllabus to November 15. It supplies the passage from Hobbes. The schedule assigns Descartes.
 
@@ -182,7 +182,7 @@ Choose one set of questions.
 
 ### Freedom, Markets, and Well-Being · Fall 2013
 
-PPE 160 · E. Brown and M. Green · [Syllabus](https://carneades.sites.pomona.edu/2013-PPE/syllabus.pdf) · [Course context](https://carneades.sites.pomona.edu/2013-PPE/index.shtml)
+PPE 160 · [E. Brown](../professors/by-name/eleanor-brown.md) and [M. Green](../professors/by-name/michael-green.md) · [Syllabus](https://carneades.sites.pomona.edu/2013-PPE/syllabus.pdf) · [Course context](https://carneades.sites.pomona.edu/2013-PPE/index.shtml)
 
 Two readings have the title The Right to Privacy. The second paper specifies Richard Posner’s article. The syllabus gives Judith Jarvis Thomson’s article a separate date.
 
@@ -203,7 +203,7 @@ Choose one topic and identify it in the paper.
 
 ### Introduction to Global Politics · Fall 2023
 
-POLI100 SC · Owen Brown · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/654697322bae4e3a0c09a7cc/1699125042795/Introduction%2Bto%2BGlobal%2BPolitics%2B%2528Fall%2B2023%2529%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
+POLI100 SC · [Owen Brown](../professors/by-name/owen-brown.md) · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/654697322bae4e3a0c09a7cc/1699125042795/Introduction%2Bto%2BGlobal%2BPolitics%2B%2528Fall%2B2023%2529%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
 
 The syllabus gives the editorial exercise. Canvas holds further instructions. The calendar includes an opinion piece by Getachew, but the assignment does not identify that as the editorial to analyze.
 
@@ -221,7 +221,7 @@ What does a news editorial argue about a current international issue? Identify t
 
 ### Decolonizations · Fall 2024
 
-POLI103 SC · Owen Brown · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a174cd5fd2d7dfab1bf29/1748637516731/Decolonizations%2B%28Fall%2B2024%29%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
+POLI103 SC · [Owen Brown](../professors/by-name/owen-brown.md) · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a174cd5fd2d7dfab1bf29/1748637516731/Decolonizations%2B%28Fall%2B2024%29%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
 
 For the October essay the student selects the institution and the sources. The syllabus names universities and the legal system as examples. The final project can take a different form.
 
@@ -245,7 +245,7 @@ Explore an issue in decolonization through a form you choose. Explain how your p
 
 ### Critical Perspectives & Marginalized Voices in Global Politics · Spring 2025
 
-POLI106 SC · Owen Brown · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a1738e2b91a39783c3f01/1748637496666/Critical%2BPerspectives%2B%26%2BMarginalized%2BVoices%2Bin%2BGlobal%2BPolitics%2B-%2BSpring%2B2025%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
+POLI106 SC · [Owen Brown](../professors/by-name/owen-brown.md) · [Syllabus](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a1738e2b91a39783c3f01/1748637496666/Critical%2BPerspectives%2B%26%2BMarginalized%2BVoices%2Bin%2BGlobal%2BPolitics%2B-%2BSpring%2B2025%2BSyllabus.pdf) · [Course context](https://www.owenbrown.ca/teaching)
 
 The April 14 schedule pairs Frank B. Wilderson III with Carolin Kaltofen. The final paper leaves the perspective open. The syllabus mentions a separate midterm handout on Canvas. Its questions remain unknown.
 
@@ -259,7 +259,7 @@ Choose an issue and use one or more perspectives from the course to analyze it. 
 
 ### Women’s Lives, Women’s Activism in American History · Fall 2000
 
-History 147 · Carol Lasser · [Syllabus](https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html)
+History 147 · [Carol Lasser](../professors/by-name/carol-lasser.md) · [Syllabus](https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html)
 
 All written work was necessary to pass. The first paper received comments without a grade. The course calendar places the readings below before the first and third assignments without naming compulsory citations. The second paper has conflicting dates. The calendar says October 13 and the assignments section says October 9.
 
@@ -289,7 +289,7 @@ Write the life of a twentieth-century woman activist using primary sources for a
 
 ### Women and Power in Nineteenth-Century America · Fall 2002
 
-History 322 · Carol Lasser · [Syllabus](https://www2.oberlin.edu/faculty/classer/History322/default.html)
+History 322 · [Carol Lasser](../professors/by-name/carol-lasser.md) · [Syllabus](https://www2.oberlin.edu/faculty/classer/History322/default.html)
 
 The first handout offers three weeks of reading. The entries below identify the Sklar book and examples from the two other weeks. For the last project, students could produce an annotated set of documents in place of a research paper.
 
@@ -314,7 +314,7 @@ Choose one format. Both investigate women and power in the late nineteenth and e
 
 ### Metaphysics: Persons and Properties · Fall 2009
 
-Philosophy 208 · Megan Wallace · [Syllabus](https://www2.oberlin.edu/faculty/mwallace/Phil208F09Syllabus.html) · [Reading schedule](https://www2.oberlin.edu/faculty/mwallace/Phil208F09ReadingSchedule.html)
+Philosophy 208 · [Megan Wallace](../professors/by-name/megan-wallace.md) · [Syllabus](https://www2.oberlin.edu/faculty/mwallace/Phil208F09Syllabus.html) · [Reading schedule](https://www2.oberlin.edu/faculty/mwallace/Phil208F09ReadingSchedule.html)
 
 The same Lewis dialogue supports two different tasks. Topic 2 asks you to settle a problem the authors consider. Topic 3 asks you to use their way of arguing on something the class will never discuss.
 
@@ -330,7 +330,7 @@ Students could take the unit exam instead. For the paper, choose one topic.
 
 ### Knowledge and Reality · Spring 2010
 
-Philosophy 120, sections 01 and 02 · Megan Wallace · [Syllabus](https://www2.oberlin.edu/faculty/mwallace/Phil120S10Syllabus.html) · [Reading schedule](https://www2.oberlin.edu/faculty/mwallace/Phil120S10ReadingSchedule.html)
+Philosophy 120, sections 01 and 02 · [Megan Wallace](../professors/by-name/megan-wallace.md) · [Syllabus](https://www2.oberlin.edu/faculty/mwallace/Phil120S10Syllabus.html) · [Reading schedule](https://www2.oberlin.edu/faculty/mwallace/Phil120S10ReadingSchedule.html)
 
 The reading calendar names the authors beside each topic. For example, it places Hume under the argument from design. The paper sheet asks for the argument without specifying Hume as the required source.
 
@@ -348,7 +348,7 @@ Choose the unit exam or one of these five topics. Topics 1–3 require both a fo
 
 ### Introduction to the Humanities · Fall 2025
 
-HUM 110 · Ariadna Garcia-Bryce (chair), multiple lecturers · [Syllabus](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html)
+HUM 110 · [Ariadna Garcia-Bryce](../professors/by-name/ariadna-garcia-bryce.md) (chair), multiple lecturers · [Syllabus](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html)
 
 The course asks students to finish the epic before the first meeting. Christian Kroll gives the opening lecture in both years. The first paper stays with Gilgamesh even after the schedule turns to Egypt.
 **[Paper 1](https://www.reed.edu/humanities/hum110/paper-topics/2025-26/fall1.html)** · Sep 20 at 2 pm · 1,250–1,500 words, 4–5 double-spaced pages
@@ -359,7 +359,7 @@ Gilgamesh has failed to stay awake. Read his conversation with Uta-napishti in X
 
 ### Introduction to the Humanities · Fall 2026
 
-HUM 110 · Sonia Sabnis (chair), multiple lecturers · [Syllabus](https://www.reed.edu/humanities/hum110/syllabus/2026-27/fall.html)
+HUM 110 · [Sonia Sabnis](../professors/by-name/sonia-sabnis.md) (chair), multiple lecturers · [Syllabus](https://www.reed.edu/humanities/hum110/syllabus/2026-27/fall.html)
 
 The four handouts offer 21 topics across four papers. The sequence moves from two short passages to concepts, narrative and material evidence. The dates in the schedule mark class meetings. The first reading was due before classes began.
 
@@ -406,7 +406,7 @@ Choose one topic. The handout links the objects and supplies the translated lett
 
 ### American Gothic · Fall 2005
 
-English 205 · Laura Leibman · [Syllabus](https://people.reed.edu/~leibman/ENGLISH205F05.pdf)
+English 205 · [Laura Leibman](../professors/by-name/laura-leibman.md) · [Syllabus](https://people.reed.edu/~leibman/ENGLISH205F05.pdf)
 
 The syllabus calls for five one-page papers and a longer genre paper. These examples come from different groups. Students circulated their work to the class at least 36 hours before the relevant meeting. Some late dates disagree with the 2005 weekdays, so the genre entry uses the week numbers.
 
@@ -438,7 +438,7 @@ How did American Gothic change over the century? Compare the techniques of your 
 
 ### Skepticism & Relativism · Fall 2013
 
-PHIL 109T · Joe Cruz · [Syllabus](https://sites.williams.edu/jcruz/files/2017/08/skeprelsyllabus2015.pdf)
+PHIL 109T · [Joe Cruz](../professors/by-name/joe-cruz.md) · [Syllabus](https://sites.williams.edu/jcruz/files/2017/08/skeprelsyllabus2015.pdf)
 
 The heading on p. 1 gives Fall 2013. The filename contains 2015. Week 1 has no paper. The syllabus lists a topic for each of the next twelve weeks without establishing how often each student wrote.
 
@@ -461,7 +461,7 @@ The heading on p. 1 gives Fall 2013. The filename contains 2015. Week 1 has no p
 
 ### Murder in a Mill Town: A Window on Social Change in the Early Republic · Spring 2008
 
-History 48 · Bruce Dorsey · [Syllabus](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf)
+History 48 · [Bruce Dorsey](../professors/by-name/bruce-dorsey.md) · [Syllabus](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf)
 
 The class follows the death of textile worker Sarah Maria Cornell and the trial of Ephraim Avery. The syllabus places Tocqueville alongside trial coverage and cartoons. It does not require students to cite him in the second essay. Swarthmore sometimes presents a browser verification page before serving the PDF.
 
@@ -499,7 +499,7 @@ Rewrite the first or second paper using what you encountered in the latter part 
 
 ### The Monastic Challenge · Fall 2011
 
-ARHA 250 · Joel M. Upton · [Syllabus](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf)
+ARHA 250 · [Joel M. Upton](../professors/by-name/joel-m-upton.md) · [Syllabus](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf)
 
 The final essay has two parts. The calendar places the second essay on Dec 7 in two places, although the reading note for Tristan and Iseult gives Dec 8.
 
@@ -524,7 +524,7 @@ Address both parts. Review Herbst’s account and the letters before writing.
 
 ### Poetry and Theory: High Modernism, Postmodernism, Late Modernism · Spring 2012
 
-ENGL 393 · Patrick Pritchett · [Syllabus](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf)
+ENGL 393 · [Patrick Pritchett](../professors/by-name/patrick-pritchett.md) · [Syllabus](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf)
 
 The calendar places Papers 1–3 at the ends of weeks 4, 7 and 11 without specifying exact deadlines. The third prompt gives a range of 4–5 with the unit implied by the surrounding papers.
 
@@ -554,7 +554,7 @@ Did postmodernism continue modernism or break with it? You might compare Black A
 
 ### Collaborative Art: Theory and Practice of Working with a Community · Fall 2009
 
-Art & Art History 91.02 · Wendy Ewald (artist in residence) and Rick Lowe (visiting artist) · [Syllabus](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf)
+Art & Art History 91.02 · [Wendy Ewald](../professors/by-name/wendy-ewald.md) (artist in residence) and [Rick Lowe](../professors/by-name/rick-lowe.md) (visiting artist) · [Syllabus](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf)
 
 The dates identify class entries. The syllabus gives a general length of 1–2 pages for reflections. The December assignment specifies 2–3 pages. Students work with Amherst residents for at least two hours a week.
 
@@ -580,7 +580,7 @@ What did the Amherst project teach you? Explain how working together changed you
 
 ### Medieval Philosophy · Fall 2002
 
-PHIL 283 · Bryan W. Van Norden · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil283/)
+PHIL 283 · [Bryan W. Van Norden](../professors/by-name/bryan-w-van-norden.md) · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil283/)
 
 The grading section puts the first paper at lecture 7. The reading calendar marks it due at lecture 8 and links the two questions there. Students read each selection before class and reread it afterward. The later papers are listed in the syllabus. Only the first topic sheet was available for this selection.
 
@@ -593,7 +593,7 @@ Choose one topic. Double-space the paper. It counts for 25%.
 
 ### Neo-Confucianism and Chinese Buddhism · Spring 1998
 
-PHIL 210-01 · Bryan W. Van Norden · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil210/oldsyllabus.html)
+PHIL 210-01 · [Bryan W. Van Norden](../professors/by-name/bryan-w-van-norden.md) · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil210/oldsyllabus.html)
 
 The instructor assigned six short papers, each worth 15%. The first asks students for their own position after a lecture comparing Christianity, Mencian Confucianism, Theravada Buddhism and Neo-Confucianism. The brief specifies which rules from the two style guides count toward the grade.
 
@@ -605,7 +605,7 @@ What do you think the self is? What exists, and how are existing things related?
 
 ### Research Methods · Spring 2015
 
-SOCI 254 · Leonard Nevarez · [Syllabus](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm) · [Reading schedule](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/schedule.htm) · [Course context](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/index.htm)
+SOCI 254 · [Leonard Nevarez](../professors/by-name/leonard-nevarez.md) · [Syllabus](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm) · [Reading schedule](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/schedule.htm) · [Course context](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/index.htm)
 
 The first three assignments here each count for 10%. The proposal counts for 20%. Its fourth section requires all three short essays listed below. The calendar also sets aside a meeting with the instructor during the week of Apr 30 to discuss progress.
 
@@ -639,7 +639,7 @@ Design a study through the point where data collection could begin. Justify the 
 
 ### State and Society in the Modern Age · Fall 2017
 
-CSS 230 · Peter Rutland · [Syllabus](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf)
+CSS 230 · [Peter Rutland](../professors/by-name/peter-rutland.md) · [Syllabus](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf)
 
 Page 1 sets a Friday email deadline. The dates in the weekly sections are meeting dates, including two Sundays. Week 5 introduces suffrage and party competition without listing essay questions. The selected readings below come from the principal lists.
 
@@ -697,7 +697,7 @@ Email one essay on a question from this section or a question you develop from t
 
 ### The Emergence of Modern Europe · Fall 2021–Spring 2022
 
-CSS 240 · J. Tucker · [Syllabus](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf)
+CSS 240 · [J. Tucker](../professors/by-name/j-tucker.md) · [Syllabus](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf)
 
 Eight weekly essays receive comments without grades. The tutor prefers original questions and explicitly permits the weekly suggestions as prompts (p. 15). The examples here select two or three per week. The Course Requirements section gives two Friday deadlines, before class and 5 pm. The detailed instructions on pp. 15–16 specify a PDF on Moodle before the 2 pm tutorial. The schedule identifies weeks by number.
 
@@ -760,7 +760,7 @@ Use one of the suggested questions or pose your own. Argue a thesis using only t
 
 ### Uprisings and Revolutions in the Middle East: The Arab Spring in Context · Spring 2025
 
-CSS 330 · Emy Matesan · [Syllabus](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf)
+CSS 330 · [Emy Matesan](../professors/by-name/emy-matesan.md) · [Syllabus](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf)
 
 This junior government tutorial meets Fridays at 2 pm. The second paper reconstructs a published study. Students then design their own project. The schedule on pp. 6–7 gives week numbers.
 
@@ -792,7 +792,7 @@ What problem does your project address in the existing scholarship? Lay out the 
 
 ### Mathematics and Politics · Fall 2022
 
-MATH 123 · Ismar Volić · [Syllabus](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/course-description) · [Reading schedule](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/reading-materials) · [Course context](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/instru)
+MATH 123 · [Ismar Volić](../professors/by-name/ismar-volic.md) · [Syllabus](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/course-description) · [Reading schedule](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/reading-materials) · [Course context](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/instru)
 
 The description and course group identify Fall 2022. Some weekday and date pairs on the site conflict with that calendar. The entries below follow the topic headings in Notes and Materials. They identify class notes, with no required citation for the final paper. The project page gives possible topics and leaves the deadline for later.
 
@@ -820,7 +820,7 @@ Consult the instructor before settling on one topic connecting mathematics and p
 
 ### The Meaning of Life · Fall 2024
 
-PHIL 340 · Helena de Bres · [Syllabus](https://sites.google.com/wellesley.edu/themeaningoflife/home) · [Reading schedule](https://sites.google.com/wellesley.edu/themeaningoflife/home/schedule)
+PHIL 340 · [Helena de Bres](../professors/by-name/helena-de-bres.md) · [Syllabus](https://sites.google.com/wellesley.edu/themeaningoflife/home) · [Reading schedule](https://sites.google.com/wellesley.edu/themeaningoflife/home/schedule)
 
 The course group identifies Fall 2024. The 1,500-word paper due October 16 had a separate topic sheet distributed in class. The public assessment page supplies the tasks below, each worth 20%. The October 8 schedule calls for watching one of three commencement addresses in preparation for the speech assignment.
 
@@ -846,7 +846,7 @@ What would you tell a graduating class about meaning or purpose in life? Write y
 
 ### Changing Our Story: Shifting Identities, Altering Environments · Fall 2016
 
-Emily Balch Seminars §§19–20 · Jody Cohen and Anne Dalke · [Syllabus](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)
+Emily Balch Seminars §§19–20 · [Jody Cohen](../professors/by-name/jody-cohen.md) and [Anne Dalke](../professors/by-name/anne-dalke.md) · [Syllabus](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)
 
 Students submit thirteen online essays. They revisit the same encounter, interpret a classmate’s memory and revise work on two novels. The schedule shortens the title of the Oreskes and Conway book in November.
 
@@ -889,7 +889,7 @@ Compare the climate stories told by Oreskes and Conway and by Jensen and McMilla
 
 ### Unsettling Literacy · Spring 2017
 
-English 244 and Education 244 · Anne Dalke and Jody Cohen · [Syllabus](https://serendipstudio.org/oneworld/unsettling-literacy/updated-syllabi-unsettling-literacy)
+English 244 and Education 244 · [Anne Dalke](../professors/by-name/anne-dalke.md) and [Jody Cohen](../professors/by-name/jody-cohen.md) · [Syllabus](https://serendipstudio.org/oneworld/unsettling-literacy/updated-syllabi-unsettling-literacy)
 
 The two courses share a schedule and writing assignments. Students keep notes on readings and field placements. The first two papers require a class source of the writer’s choice. The schedule refers readers elsewhere for the third paper.
 
@@ -907,7 +907,7 @@ How do you understand activism at this point in the course? Identify questions y
 
 ### Critical Feminist Studies: Re-engendering Ourselves, Our Institutions, Our World · Fall 2014
 
-English/Gender & Sexuality Studies 293 · Anne Dalke · [Syllabus](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)
+English/Gender & Sexuality Studies 293 · [Anne Dalke](../professors/by-name/anne-dalke.md) · [Syllabus](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)
 
 The seminar belongs to a three-course program called Identity Matters. Posting 8 calls for a report by Nov 9. The later instructions date the five-page report Nov 16. All three courses share the final assignment.
 
@@ -947,7 +947,7 @@ Submit one piece to all three courses. The instructors suggest several approache
 
 ### Environmental Philosophy · Spring 2022
 
-PHIL 218 · Benjamin Berger · [Syllabus](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf)
+PHIL 218 · [Benjamin Berger](../professors/by-name/benjamin-berger.md) · [Syllabus](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf)
 
 Each half of the course pairs a two-page reflection with a longer paper. The ethics presentation follows the midterm deadline. The aesthetics workshop precedes the final deadline. The syllabus sets the topics broadly and leaves the choice of authors open.
 
@@ -977,7 +977,7 @@ Choose and develop your own paper topic in environmental aesthetics.
 
 ### Critical Disability Studies: Theory and Practice · Spring 2025
 
-Health Studies 304 · Kristin Lindgren · [Syllabus](https://serendipstudio.org/oneworld/node/9327)
+Health Studies 304 · [Kristin Lindgren](../professors/by-name/kristin-lindgren.md) · [Syllabus](https://serendipstudio.org/oneworld/node/9327)
 
 The class worked with artists at the Center for Creative Works in Wynnewood. The portfolio combines two projects with at least eight online posts and a separate reflection. Both projects allow alternatives to essays.
 
@@ -1013,7 +1013,7 @@ What threads keep recurring in your projects? Consider changes in your understan
 
 ### The Earth: Ethics, Politics & Economics · Spring 2019
 
-POLSH 278/ENVSH 278 · Thomas Donahue · [Syllabus](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)
+POLSH 278/ENVSH 278 · [Thomas Donahue](../professors/by-name/thomas-donahue.md) · [Syllabus](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)
 
 The instructor’s page uses the name Thomas J. Donahue-Ochoa. The syllabus is signed Thomas Donahue. It dates readings and response deadlines by teaching week. Students may submit a response at any meeting using the reading for that meeting.
 
@@ -1040,7 +1040,7 @@ Answer a question you have framed about an issue on the syllabus. Explain the st
 
 ### Writing Workshop I: Language and Power · Spring 2017
 
-WRPR 0100 · Shawna Shapiro · [Syllabus](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf)
+WRPR 0100 · [Shawna Shapiro](../professors/by-name/shawna-shapiro.md) · [Syllabus](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf)
 
 Term inferred from the file name and calendar. The schedule is provisional and shortens some titles. It lists the revision of Paper 4 for Sunday, May 11. May 11 fell on a Thursday. The two portfolios each include a cover letter.
 
@@ -1070,7 +1070,7 @@ Make a claim about your relationship to academic reading and writing. Where does
 
 ### Writing in Academic Contexts II: Language and Power · Fall 2019
 
-WRPR 0101 · Shawna Shapiro · [Syllabus](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf)
+WRPR 0101 · [Shawna Shapiro](../professors/by-name/shawna-shapiro.md) · [Syllabus](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf)
 
 Term inferred from the file name and calendar. The schedule is provisional. Some articles appear there by author, year and theme only. Compare Papers 1 and 2 with Shapiro’s 2017 workshop, WRPR 0100.
 
@@ -1100,7 +1100,7 @@ Defend a claim about yourself as an academic reader and writer. For example, wha
 
 ### Realism, Impressionism, and Post-Impressionism (1850–1905) · Fall 2024
 
-HARC 0247 · Sarah Rogers · [Syllabus](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf)
+HARC 0247 · [Sarah Rogers](../professors/by-name/sarah-rogers.md) · [Syllabus](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf)
 
 Term inferred from the file name and fall schedule. The syllabus requires every assignment for a passing grade. It does not reproduce the list of paintings or identify the two works by Vuillard by title.
 
@@ -1120,7 +1120,7 @@ How does this work by Édouard Vuillard express modernity in late nineteenth-cen
 
 ### Introduction to Creative Writing · Spring 2024
 
-English 201 · Stacie Cassarino · [Syllabus](https://commons.mtholyoke.edu/creativewriting2024/syllabus/) · [Course context](https://commons.mtholyoke.edu/creativewriting2024/contact/)
+English 201 · [Stacie Cassarino](../professors/by-name/stacie-cassarino.md) · [Syllabus](https://commons.mtholyoke.edu/creativewriting2024/syllabus/) · [Course context](https://commons.mtholyoke.edu/creativewriting2024/contact/)
 
 The Tuesday and Wednesday sections share a syllabus. The portfolio pages distinguish pieces students submit from experiments they can try privately. Compare the letters in Cassarino’s Fall 2023 course at Smith.
 
@@ -1201,7 +1201,7 @@ Present and post the creative work. Return to the opening letter and notebook go
 
 ### Introduction to Feminist Theory · Fall 2020 · Module 1
 
-POLIT-233 · Anna Daily · [Syllabus](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)
+POLIT-233 · [Anna Daily](../professors/by-name/anna-daily.md) · [Syllabus](https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily)
 
 The course document appears under a different title on Academia.edu. The syllabus gives two 3–4 page essays but places the questions on Moodle. The entries here cover public writing instructions. The field guide deadline pairs Thursday with October 14, a Wednesday in 2020.
 
@@ -1225,7 +1225,7 @@ Which changes did you make in response to the comments? Explain how they improve
 
 ### First-Year Seminar: Socrates Meets Confucius · Spring 2009
 
-Philosophy 102 · James Harold · [Syllabus](https://www.academia.edu/10246095/First_Year_Seminar_Socrates_Meets_Confucius)
+Philosophy 102 · [James Harold](../professors/by-name/james-harold.md) · [Syllabus](https://www.academia.edu/10246095/First_Year_Seminar_Socrates_Meets_Confucius)
 
 Harold’s copy on Academia.edu gives the reading sequence and a portfolio exercise. It lists three graded essays without their questions. It calls for a first reading before the lecture and another afterward. The dates below group the paired meetings printed in the schedule.
 
@@ -1239,7 +1239,7 @@ Looking back through the folder, how would you judge the quality of your work th
 
 ### Culture and Politics in India · Fall 2020
 
-SOAN 257-00 · Meera Sehgal · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf)
+SOAN 257-00 · [Meera Sehgal](../professors/by-name/meera-sehgal.md) · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-257-Culture-Politics-in-India-F20.pdf)
 
 The overview gives each reflection 5–6 pages and the individual instructions allow about 5–7. The calendar lists a midterm paper for October 20 without identifying it as either reflection. Some suggested topics name authors absent from the dated reading list. The links identify only works located on that list.
 
@@ -1267,7 +1267,7 @@ Choose one of two routes. This essay counts for 30%. The syllabus refers to sepa
 
 ### Animals & Society · Fall 2019
 
-SOAN 140 · Emily Bowman · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2019/10/SOAN140-F19-Animals-and-Society-Emily-Bowman.pdf)
+SOAN 140 · [Emily Bowman](../professors/by-name/emily-bowman.md) · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2019/10/SOAN140-F19-Animals-and-Society-Emily-Bowman.pdf)
 
 The public schedule shows the first two weeks of readings and selected later deadlines. The instructor planned to give out more detailed directions for both projects in class.
 
@@ -1285,7 +1285,7 @@ Analyze the site you observed in an ethnographic paper. Include both the origina
 
 ### Global Minnesota: An Anthropology of Our State · Fall 2020
 
-SOAN 151 · Ahmed Ibrahim · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf)
+SOAN 151 · [Ahmed Ibrahim](../professors/by-name/ahmed-ibrahim.md) · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf)
 
 The online course uses a common set of questions for written responses to readings and films. Its midterm and final topics were to be distributed separately.
 
@@ -1305,7 +1305,7 @@ Develop an argument about what a screening taught you. What in the film confirme
 
 ### The Study of History · Fall 2011
 
-HIST 379 · ADR Cremer · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)
+HIST 379 · [ADR Cremer](../professors/by-name/adr-cremer.md) · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)
 
 The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. Each set of lessons or formal paper counts for 20%. The instructor will comment on emailed drafts but requires paper copies of submissions.
 
@@ -1335,7 +1335,7 @@ Where did you first encounter history and why did you keep studying it? Reconsid
 
 ### Imperial Nature: The United States and the Global Environment · Fall 2015
 
-ENVI/HIST 343 · Chris Wells · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf)
+ENVI/HIST 343 · [Chris Wells](../professors/by-name/chris-wells.md) · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/hist343.pdf)
 
 The schedule in the PDF is a draft. Wells directed students to Moodle for the official list. The grading table gives the book review 1,000 words, while the assignment description gives it 1–2 pages.
 
@@ -1366,7 +1366,7 @@ Investigate a historical question of your choice about the relationship between 
 
 ### Introduction to Latin America and the Caribbean · Fall 2015
 
-HIST/LATI 181-01 · Ernesto Capello · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/Hist181.pdf)
+HIST/LATI 181-01 · [Ernesto Capello](../professors/by-name/ernesto-capello.md) · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2015/12/Hist181.pdf)
 
 The calendar marks primary sources with PS. Students use two from the common readings, then find a third for their own project. The second midterm involved two essays, but the class was to help shape the prompts at a later forum.
 
@@ -1386,7 +1386,7 @@ Investigate a topic you select. Analyze one primary document in the November 24 
 
 ### Modern Japan · Spring 2023
 
-HIST 295 · Jomo Smith · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf)
+HIST 295 · [Jomo Smith](../professors/by-name/jomo-smith.md) · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_03_SP23_Smith.pdf)
 
 Students can write about Emperor or The Last Samurai elsewhere in the course, but Smith excludes both from the film review. The four questions are possible angles on one film. The syllabus gives dates for workshops without specifying the final paper deadline.
 
@@ -1413,7 +1413,7 @@ Agree on a topic with the instructor and investigate it in a research paper. Sub
 
 ### Modern Latin America · Fall 2022
 
-HIST 202-01 · J. Pablo Silva · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS-202-01-FA22-Syllabus-Silva.pdf)
+HIST 202-01 · [J. Pablo Silva](../professors/by-name/j-pablo-silva.md) · [Syllabus](https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS-202-01-FA22-Syllabus-Silva.pdf)
 
 The research paper counts for about 25%. The seven numbered stages in the syllabus build toward that one paper. The dated calendar supplies the times. The same packet describes a short essay students can submit before missing a meeting.
 
@@ -1439,7 +1439,7 @@ Write about the material assigned for that day. Silva suggests using the analysi
 
 ### Japan Before 1800 · Spring 2004
 
-HIST 162 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Japanto1800/syllabus.htm)
+HIST 162 · [Ruth Dunnell](../professors/by-name/ruth-dunnell.md) · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Japanto1800/syllabus.htm)
 
 The two essays together count for half the grade. The syllabus gives detailed directions for the first. The May 6 questions were distributed separately.
 
@@ -1451,7 +1451,7 @@ Trace three changes in the transition from court society to warrior rule in twel
 
 ### Imperial China · Spring 2003
 
-HIST 161 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)
+HIST 161 · [Ruth Dunnell](../professors/by-name/ruth-dunnell.md) · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/Imperial%20China.htm)
 
 The directions for Essays 2–4 give later deadlines than the four-essay overview, which lists Feb 24, Apr 2 and Apr 28. The dates below follow the individual assignments. Each counts for 15%. Dunnell expects students to act on the comments from the preceding essay.
 
@@ -1480,7 +1480,7 @@ Choose one topic. Supply page numbers and precise references to the sources.
 
 ### Modern East Asia · Fall 2004
 
-HIST 160 · Ruth Dunnell · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)
+HIST 160 · [Ruth Dunnell](../professors/by-name/ruth-dunnell.md) · [Syllabus](https://www2.kenyon.edu/Depts/history/dunnell/ModernEastAsia2004/syllabus2004.htm)
 
 The three essays count for 45% together. Deadlines below follow the individual prompts. For Oct 1 the schedule and overview give 4 pm instead of 11 am. For the memoir the overview gives Dec 9 in class and the schedule gives Dec 10 at 3 pm.
 
@@ -1519,7 +1519,7 @@ Write that person’s memoir of the 1960s through the 1980s. Looking back, how d
 
 ### Exploring Culture in the Great Cities of Asia · Fall 2008
 
-Asian Studies 180/History 180 · Lisa Trivedi and Thomas Wilson · [Syllabus](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf)
+Asian Studies 180/History 180 · [Lisa Trivedi](../professors/by-name/lisa-trivedi.md) and [Thomas Wilson](../professors/by-name/thomas-wilson.md) · [Syllabus](https://academics.hamilton.edu/history/twilson/files/hist180f_2008.pdf)
 
 All four essays and three quizzes are required to pass. The directions prohibit outside sources. The second paper has an Oct 10 deadline but its heading has no prompt in this copy. The third prompt reverses the nouns in the title of Wu Cheng’en’s book.
 
@@ -1543,7 +1543,7 @@ What can The Tale of Genji establish about Heian Japan? Consider its characters 
 
 ### Contemporary Political Theory · Fall 2006
 
-GOVT 232 · Nicholas Tampio · [Syllabus](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf)
+GOVT 232 · [Nicholas Tampio](../professors/by-name/nicholas-tampio.md) · [Syllabus](https://academics.hamilton.edu/government/ntampio/syllabus-contemporarypoliticaltheory.pdf)
 
 Each essay counts for 25%. The same question about political theory returns with a new choice of writers. Page 6 offers a template. Students may rewrite the first or second essay within a week of its return for up to one letter grade of improvement, with a summary of changes.
 
@@ -1573,7 +1573,7 @@ What advice would the theorist offer in a current controversy? Would following i
 
 ### American Political Thought · Fall 2007
 
-GOV 336 · Nicholas Tampio · [Syllabus](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf)
+GOV 336 · [Nicholas Tampio](../professors/by-name/nicholas-tampio.md) · [Syllabus](https://academics.hamilton.edu/government/ntampio/Syllabus-AmericanPoliticalThought.pdf)
 
 The final research project has separate grades for the proposal, bibliography and essay. The proposal length appears as 2–3 without a unit. The appendix recommends further books and is separate from the assigned readings.
 
@@ -1611,7 +1611,7 @@ Compare at least two syllabus authors on American politics. The six suggestions 
 
 ### Classical Chinese Literature in Translation · Fall 1997
 
-Chinese 205 · Xinda Lian · [Syllabus](https://personal.denison.edu/~lian/chi205/index.html)
+Chinese 205 · [Xinda Lian](../professors/by-name/xinda-lian.md) · [Syllabus](https://personal.denison.edu/~lian/chi205/index.html)
 
 The requirements describe two three-page essays, but the calendar calls each a two-page essay. Together they count for 20%. Development of ideas accounts for 60% of the grading rubric for essays and papers.
 
@@ -1641,7 +1641,7 @@ Research a subject from the forthcoming list or propose a topic for the instruct
 
 ### Political Economy of the Middle East · Spring 2002
 
-441 · Sohrab Behdad · [Syllabus](https://personal.denison.edu/~behdad/courses/441/)
+441 · [Sohrab Behdad](../professors/by-name/sohrab-behdad.md) · [Syllabus](https://personal.denison.edu/~behdad/courses/441/)
 
 Each student registers a country by Jan 23, with one student per country. The syllabus groups readings by topic. The grading list describes a 15-page research paper, while the full directions specify a word count.
 
@@ -1672,7 +1672,7 @@ Define and analyze a pressing problem in your country’s economic development. 
 
 ### Political Economy of Iran · Fall 2007
 
-Sohrab Behdad · [Syllabus](https://personal.denison.edu/~behdad/courses/181/)
+[Sohrab Behdad](../professors/by-name/sohrab-behdad.md) · [Syllabus](https://personal.denison.edu/~behdad/courses/181/)
 
 The site places this syllabus under 181 without printing a course code in its heading. The readings follow the instructor’s thematic sequence. The grading list calls the research paper 15 pages and the assignment gives a word range.
 
@@ -1698,7 +1698,7 @@ Frame and analyze a problem in contemporary Iranian society, politics or economi
 
 ### Utopia: Intentional Communities in America, 1630–1997 · Fall 2020
 
-History 1014 · Sarah F. McMahon · [Syllabus](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/files/1014syllabusfall2020.pdf) · [Course context](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/index.html)
+History 1014 · [Sarah F. McMahon](../professors/by-name/sarah-f-mcmahon.md) · [Syllabus](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/files/1014syllabusfall2020.pdf) · [Course context](https://tildesites.bowdoin.edu/~smcmahon/courses/hist012/index.html)
 
 The first three essays together count for 35%. The calendar places the draft and submission notices after the meetings listed here. The requirements allow 5–7 pages for the research paper. The calendar calls it a five-page paper.
 
@@ -1729,7 +1729,7 @@ Frame a historical question, usually about a single intentional community in col
 
 ### Cities & Society · Fall 2019
 
-Sociology 2202 · Theo Greene · [Syllabus](https://courses.bowdoin.edu/sociology-2202-fall-2019/cities-society/) · [Reading schedule](https://courses.bowdoin.edu/sociology-2202-fall-2019/syllabus/) · [Course context](https://courses.bowdoin.edu/sociology-2202-fall-2019/)
+Sociology 2202 · [Theo Greene](../professors/by-name/theo-greene.md) · [Syllabus](https://courses.bowdoin.edu/sociology-2202-fall-2019/cities-society/) · [Reading schedule](https://courses.bowdoin.edu/sociology-2202-fall-2019/syllabus/) · [Course context](https://courses.bowdoin.edu/sociology-2202-fall-2019/)
 
 The calendar lists the two midterms for Oct 18 and Nov 15 and the neighborhood profile for Oct 4. The entries here follow the assignment sheets. The first midterm sheet also says late deductions begin after 12:15 pm despite its 5 pm deadline. The second midterm supplies extra readings, including Anderson on public space.
 
@@ -1776,7 +1776,7 @@ Choose one and identify the option in the title. The final paper counts for 25%.
 
 ### Constitutional Choice and Its Consequences: American Political Development · Spring 2020
 
-Government 328 · Nicholas Jacobs · [Syllabus](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf)
+Government 328 · [Nicholas Jacobs](../professors/by-name/nicholas-jacobs.md) · [Syllabus](https://web.colby.edu/nfjacobs/files/2021/05/GO328-APD-Spring20.pdf)
 
 The syllabus outlines four themes and promises separate question lists. The first three entries cover the route where students propose their own problems for approval. The final deadline is printed as Tuesday, May 18. May 18, 2020 fell on Monday. The syllabus also describes a possible symposium alternative.
 
@@ -1807,7 +1807,7 @@ The paper counts for 25%. Students whose proposals were accepted for the Goldfar
 
 ### Islands, Nukes and Memories: Conflict in East Asia · Spring 2017
 
-GO 498 · Walter Hatch · [Syllabus](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)
+GO 498 · [Walter Hatch](../professors/by-name/walter-hatch.md) · [Syllabus](https://web.colby.edu/walterhatch/files/2022/05/go498_sp17syll.pdf)
 
 The course requirements give the four choices for a policy brief. Further instructions are on a separate handout. The dates of the case discussions are not stated deadlines for the brief.
 
@@ -1836,7 +1836,7 @@ Pose a question about East Asian international relations on a different issue fr
 
 ### Person and Community in Contemporary Africa · Winter 2009
 
-Anthropology 228 · Elizabeth A. Eames · [Syllabus](https://cms-content.bates.edu/prebuilt/eames228w09.pdf)
+Anthropology 228 · [Elizabeth A. Eames](../professors/by-name/elizabeth-a-eames.md) · [Syllabus](https://cms-content.bates.edu/prebuilt/eames228w09.pdf)
 
 The class has five opportunities to submit two longer essays. Each essay counts for 10%. The suggested topics below are grouped by book and deadline. A separate set of seven shorter responses counts for 14%.
 
@@ -1861,7 +1861,7 @@ Document your role, collaborators, obstacles and ethnographic findings. What did
 
 ### Encountering Community: Ethnographic Fieldwork and Service Learning · Short Term 2008
 
-Anthropology S10 · Loring M. Danforth · [Syllabus](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)
+Anthropology S10 · [Loring M. Danforth](../professors/by-name/loring-m-danforth.md) · [Syllabus](https://cms-content.bates.edu/prebuilt/anths10spring08.pdf)
 
 Each student undertakes an individual field project alongside tutoring a Somali immigrant at the Lewiston Adult Learning Center. The two papers serve different purposes and share a deadline.
 
@@ -1885,7 +1885,7 @@ Describe how you and the person you tutored interacted and the relationship you 
 
 ### Gender, Power and Leadership · Short Term 2007
 
-EDU/WGS s29 · Helen B. Regan · [Syllabus](https://cms-content.bates.edu/prebuilt/eds29.pdf)
+EDU/WGS s29 · [Helen B. Regan](../professors/by-name/helen-b-regan.md) · [Syllabus](https://cms-content.bates.edu/prebuilt/eds29.pdf)
 
 Students first describe an event from their own lives, then work through three sets of readings and develop a case for future students. The grade table lists May 21–23 for submissions and the provisional schedule lists May 22–24 for teaching the cases.
 
