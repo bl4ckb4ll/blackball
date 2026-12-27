@@ -14,6 +14,17 @@ We checked names against the course, institution and source links. For example, 
 
 Reviewed December 27, 2026. These short notes cover the 380 names indexed here, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory is a selection of teaching evidence, not a roster of everyone employed by the colleges.
 
+## A writer’s work and what the class read
+
+In her UCLA dissertation [Stacie Cassarino](by-name/stacie-cassarino.md#work-pair) reads Julia Child alongside Gertrude Stein. Did her students have to do the same? [Literary Feasts](by-name/stacie-cassarino.md#work-feasts-child) lists the writers three weeks apart. In [Eating Our Words](by-name/stacie-cassarino.md#work-snapshots) the exercise that names Stein asks students to imitate her and Opal Palmer Adisa. The comparison with Child comes from the critic. The calendars and directions tell us how far we can carry it into the classroom.
+
+The [work evidence table](work-evidence.tsv) keeps a source and locator with each claim. Start with `profile` and `id` together. In the generated page an ID such as `orange` becomes [work-orange](by-name/stacie-cassarino.md#work-orange).
+
+- `subject`, `relation` and `object` describe the connection. A work scheduled for a particular date differs from a model named in an exercise. A comment records its writer’s reaction. Neither a syllabus nor a comment establishes a learning outcome.
+- `kind`, `credit`, `organization`, `locator`, `url` and `reviewed` identify the evidence. The organization is a publisher, host or source body where documented. A blank leaves it unspecified. It supplies no job or enrollment history. For Cassarino the dissertation links use the PDF without the eScholarship cover sheet. Its printed page 70 is PDF page 82. The 2018 book has separate chapter titles and pagination. The press, chapter previews and Brantley’s review support the book entries.
+- `verbatim` holds a short continuous excerpt, displayed as a block quotation. A blank means no quotation. Follow the source for typography, lineation, full text and context. `note` contains Blackball’s prose, including summaries and reading suggestions. The [broadside](by-name/stacie-cassarino.md#work-broadside) shows why dropping italics can change a reader’s answer.
+- `see_also` lists space-separated IDs on this profile. A `read-` prefix points directly into the existing course readings. These links aid comparison. They do not add assignments, readings or courses to the counts. The offline reader also searches titles, subjects, objects, credits, organizations and quotations.
+
 ## Where to check a course
 
 - [Liberal arts](../liberal-arts/README.md) provides courses, scheduled readings, assignment instructions and individual questions. The grouping matters. Stacie Cassarino gives nine possible approaches to a single paper. A link marked “On the schedule” supplies context. The question leaves open whether you need to cite that reading.
