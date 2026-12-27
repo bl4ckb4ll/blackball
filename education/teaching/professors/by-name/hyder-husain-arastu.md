@@ -4,6 +4,10 @@
 
 # Hyder Husain Arastu
 
+Arastu reads Plato, Aristotle and Giambattista Vico together to ask what part imagination plays in our ability to make moral judgments.
+
+[hyderhusainarastu.com](<https://hyderhusainarastu.com/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

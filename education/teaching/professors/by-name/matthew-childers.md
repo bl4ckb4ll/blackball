@@ -4,6 +4,10 @@
 
 # Matthew Childers
 
+Childers asks students at Western Kentucky to consider whether there is such a thing as truth and, if so, how we could know it.
+
+[app.wku.edu](<https://app.wku.edu/syllabus/get/?file=202410_prod_PHIL101701_202410_47372.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Truth and Relativism

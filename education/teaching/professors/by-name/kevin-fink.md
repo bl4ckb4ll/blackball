@@ -4,6 +4,10 @@
 
 # Kevin Fink
 
+In his Kent State ethics course, Fink asks students how much weight to give the interests of nonhuman beings when deciding what to do.
+
+[philosophy.kent.edu](<https://philosophy.kent.edu/iframe/pdf/2024-2025/FALL24/Fink21001.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Formal Logic

@@ -4,6 +4,10 @@
 
 # Mark Johnston
 
+In his Berkeley lectures *The Manifest*, Johnston explored what perception can tell us about the relationship between mind and body.
+
+[pppr.princeton.edu](<https://pppr.princeton.edu/mark-johnston>) · [johno.scholar.princeton.edu](<https://johno.scholar.princeton.edu/>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind: Perception, The Manifest Visible World

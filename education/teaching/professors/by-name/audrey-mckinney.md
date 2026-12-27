@@ -4,6 +4,10 @@
 
 # Audrey McKinney
 
+McKinney has written about logic and feminist theory as well as the experience of being in love.
+
+[gato-docs.its.txst.edu](<https://gato-docs.its.txst.edu/jcr%3A828f96b5-d7e0-4037-aa29-a0da14959952/PHIL%201305%20syllabus.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Critical Thinking

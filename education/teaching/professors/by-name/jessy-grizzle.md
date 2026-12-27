@@ -4,6 +4,10 @@
 
 # Jessy Grizzle
 
+Grizzle and his graduate students developed a way to use feedback to control the movements of robots walking on two legs.
+
+[grizzle.robotics.umich.edu](<https://grizzle.robotics.umich.edu/research/>)
+
 <a name="course-1"></a>
 
 ## Computational Linear Algebra

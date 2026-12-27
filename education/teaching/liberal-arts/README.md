@@ -2,7 +2,7 @@
 
 Think of a story you’ve told so often that you know just where people will laugh. Who gets only a line or two in your version? Give that person the first page. Is the same part still funny?
 
-That’s one way into [Stacie Cassarino’s fiction workshop at Mount Holyoke](https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/). Her exercise leaves you with an editorial decision. Once you’ve heard the story in the other voice, do you want to keep it? Why?
+That’s one way into [Stacie Cassarino](../professors/by-name/stacie-cassarino.md)’s [fiction workshop at Mount Holyoke](https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/). Her exercise leaves you with an editorial decision. Once you’ve heard the story in the other voice, do you want to keep it? Why?
 
 At [Smith](https://sites.smith.edu/eng125-03-f23/?page_id=461) and [Mount Holyoke](https://commons.mtholyoke.edu/creativewriting2024/writing/final-project/), Cassarino asks students to bring out the letter they wrote her after reading Joan Didion’s *Why I Write*. By then they’ve tried writing essays, stories and poems. At Mount Holyoke, a writer can put the January letter beside an April story and ask what happened in between. Did writing poems change their prose?
 

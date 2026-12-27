@@ -4,6 +4,10 @@
 
 # Alan Reynolds
 
+Reynolds questions the assumption that people who disagree about the good life will eventually agree on what justice requires.
+
+[pages.uoregon.edu](<https://pages.uoregon.edu/koopman/siap/siap_2014_sched_abstracts.pdf#page=13>)
+
 <a name="course-1"></a>
 
 ## Existentialism

@@ -4,6 +4,10 @@
 
 # Daniel Harris
 
+Harris studies how people recognize what a speaker is trying to do with a sentence, a skill he sees as central to human communication.
+
+[danielwharris.com](<https://danielwharris.com/book/>) · [gc.cuny.edu](<https://www.gc.cuny.edu/sites/default/files/2023-02/Dan-Harris-Dissertation-Fellowship-Application.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

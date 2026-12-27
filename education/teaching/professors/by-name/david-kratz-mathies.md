@@ -4,6 +4,10 @@
 
 # David Kratz Mathies
 
+In *Common Grounds without Foundations*, Mathies draws on Chinese philosophy and the philosophy of mathematics to explore how people reason across moral disagreements.
+
+[gorgiaspress.com](<https://www.gorgiaspress.com/common-grounds-without-foundations>)
+
 <a name="course-1"></a>
 
 ## Ethics: Contemporary Moral and Political Problems

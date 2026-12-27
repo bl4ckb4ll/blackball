@@ -4,6 +4,10 @@
 
 # Jon Rick
 
+Rick turns to Adam Smith to explore how someone can hold firm political convictions and still be open to changing them.
+
+[phil.ufl.edu](<https://phil.ufl.edu/directory/jon-rick/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

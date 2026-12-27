@@ -4,6 +4,10 @@
 
 # Jomo Smith
 
+Alongside modern Japan, Smith taught *China from the Margins* at Grinnell. One project invites students to look for contemporary Uyghur songs and poems that tell a story about identity and history.
+
+[grinnell.edu](<https://www.grinnell.edu/sites/default/files/docs/2023-03/HIS_295_02_SP23_Smith.pdf>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

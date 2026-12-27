@@ -4,6 +4,10 @@
 
 # David Chalmers
 
+Chalmers studied mathematics before turning to philosophy and cognitive science. His books include *The Conscious Mind* and *Reality+*.
+
+[consc.net](<https://consc.net/bio/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

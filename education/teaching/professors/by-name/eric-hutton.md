@@ -4,6 +4,10 @@
 
 # Eric Hutton
 
+Hutton translated the complete *Xunzi* and compared how this Chinese philosopher and Plato defended their undemocratic ideals.
+
+[hutton.philosophy.utah.edu](<https://hutton.philosophy.utah.edu/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy: Philosophy and Human Nature

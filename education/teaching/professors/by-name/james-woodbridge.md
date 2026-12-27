@@ -4,6 +4,10 @@
 
 # James Woodbridge
 
+In *Pretense and Pathology*, Woodbridge and Bradley Armour-Garb explore what we’re doing when we say something is true or that something exists.
+
+[unlv.edu](<https://www.unlv.edu/people/james-woodbridge>) · [jwood.faculty.unlv.edu](<https://www.jwood.faculty.unlv.edu/jwcv.pdf#page=1>)
+
 - [Philosophy of Mind](#course-1) · Spring 2006 · PHIL 272b · Check source note · Source host only · University of Nevada-Las Vegas
 - [Great Philosophers: Wittgenstein](#course-2) · Fall 2021 · PHIL 310 Sec. 1001 · University of Nevada-Las Vegas
 - [Undergraduate Seminar in Philosophy: Theories of Truth](#course-3) · Winter 2005 · PHIL 402 Sec. 003 · Check source note · Source host only · University of Nevada-Las Vegas

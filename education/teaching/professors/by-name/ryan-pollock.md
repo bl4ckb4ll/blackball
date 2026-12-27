@@ -4,6 +4,10 @@
 
 # Ryan Pollock
 
+Pollock’s dissertation, *The Party of Humankind*, examines how living with others can change our moral judgments in David Hume’s philosophy.
+
+[philosophy.la.psu.edu](<https://philosophy.la.psu.edu/people/rcp170/>) · [apps.tamusa.edu](<https://apps.tamusa.edu/course-information/my-profile/faculty-Profile.php?ID=459>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2023 · PHIL 1301-604 · Texas A&amp;M University-San Antonio
 - [Introduction to Philosophy](#course-2) · Spring 2026 · PHIL 1301 · Texas A&amp;M University-San Antonio
 

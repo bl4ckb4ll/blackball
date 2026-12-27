@@ -4,6 +4,10 @@
 
 # Theo Greene
 
+Can you belong to a neighborhood you’ve never lived in? In *Not in MY Gayborhood*, Greene studies how people who live elsewhere help sustain Washington, DC’s gay neighborhoods.
+
+[bowdoin.edu](<https://www.bowdoin.edu/profiles/faculty/tgreene/index.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

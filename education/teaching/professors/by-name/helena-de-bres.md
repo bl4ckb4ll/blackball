@@ -4,6 +4,10 @@
 
 # Helena de Bres
 
+In *How to Be Multiple*, philosopher de Bres uses the questions strangers ask identical twins to explore what makes someone an individual. Her twin, Julia de Bres, illustrated the book.
+
+[wellesley.edu](<https://www.wellesley.edu/news/which-one-are-you-and-other-philosophical-questions-for-twins-explored>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

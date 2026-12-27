@@ -4,6 +4,10 @@
 
 # Dennis Plaisted
 
+Plaisted earned degrees in law and philosophy and wrote about professional ethics in the courtroom drama *The Verdict*.
+
+[utc.edu](<https://www.utc.edu/sites/default/files/2025-09/humanities-liberal-arts-self-study-final.pdf#page=44>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

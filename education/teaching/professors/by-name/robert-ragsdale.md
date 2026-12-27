@@ -4,6 +4,10 @@
 
 # Robert Ragsdale
 
+In *Philosophy of the Universe*, Ragsdale asks how the familiar world we see emerges from the microscopic world scientists describe.
+
+[exst.umd.edu](<https://exst.umd.edu/sites/default/files/2026-06/TYS_PHIL210_Course_Syllabus.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Philosophy of the Universe

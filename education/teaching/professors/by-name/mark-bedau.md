@@ -4,6 +4,10 @@
 
 # Mark Bedau
 
+Bedau studies attempts to build living cells from scratch. He also investigates whether we can measure the evolution of technologies and cultures.
+
+[people.reed.edu](<https://people.reed.edu/~mab/research_interests.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Philosophy of Mind](#course-1) · Spring 2004 · Phil 317 · Reed College

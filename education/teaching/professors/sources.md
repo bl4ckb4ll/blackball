@@ -4,6 +4,16 @@
 
 A page collects what Blackball has on file under that name. A missing prompt can mean that the instructor distributed it in class or that we have yet to collect it. The readings include selected meetings. Returning to the same work on two dates creates two entries.
 
+## Who set the question?
+
+Each introduction points to a piece of the teacher’s own work, a public account of it or a particular course. For example, [Helena de Bres](by-name/helena-de-bres.md) wrote about being an identical twin. Her twin illustrated the book. [Diana Davis](by-name/diana-davis.md) studies billiards and describes changing a problem between classes after hearing students discuss it. A teaching statement tells us what its author reports.
+
+The [introductions](introductions.tsv) use the existing profile identifiers. A source is a direct link or a key in the [teaching source log](../sources.tsv). Profiles with a teaching statement also link to the available research statement, CV and identity source. The [selections](selections.tsv) add further reading, workshop accounts and questions. The question about the title of Cassarino’s poem is Blackball’s. York’s recollection comes from a campaign for a longer contract. Neither is an assignment from Smith.
+
+We checked names against the course, institution and source links. For example, the [Wesleyan credit](by-name/j-tucker.md) stays J. Tucker on the course even though the teaching materials identify Jennifer Tucker. [Susan Feldman](by-name/feldman.md) at Dickinson and [Fred Feldman](by-name/fred-feldman.md) at Massachusetts have separate pages. The Oklahoma record for [Jones](by-name/jones.md) gives no first name. [T. J. Berry](by-name/t-j-berry.md) keeps the initials from the sample syllabus. The entries for both describe the teaching material. A document’s host alone does not establish where a person taught.
+
+Reviewed December 27, 2026. These short notes cover the 380 names indexed here, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory is a selection of teaching evidence, not a roster of everyone employed by the colleges.
+
 ## Where to check a course
 
 - [Liberal arts](../liberal-arts/README.md) provides courses, scheduled readings, assignment instructions and individual questions. The grouping matters. Stacie Cassarino gives nine possible approaches to a single paper. A link marked “On the schedule” supplies context. The question leaves open whether you need to cite that reading.
@@ -19,11 +29,13 @@ The totals count records with an instructor credit. The source tables retain 43 
 - [Benjamin Berger](https://www.benjaminberger.co.uk/) identifies both his Haverford and Trinity appointments.
 - [Meg Wallace’s CV](https://philosophy.as.uky.edu/sites/default/files/cv/CV%20-%20June%20-%202024.pdf) and the shared faculty directory connect the UNC material and the two Oberlin classes. The [Spring 2010 calendar](https://www2.oberlin.edu/faculty/mwallace/Phil120S10ReadingSchedule.html) appears in both collections. We keep its 28 entries, the fuller citations for six of them, the exam policy and the five options on the [same handout](https://www2.oberlin.edu/faculty/mwallace/Phil120S10PaperTopicsII.html).
 - [Larry Busk’s teaching list](https://www.cs.uoregon.edu/web-backup/cs.uoregon.edu/profile/lbusk.html) and the syllabi connect PHIL 101, 130 and 170. The syllabi on [Peter A. Warnek’s](by-name/peter-a-warnek.md) and [Charles L. Griswold’s](by-name/charles-l-griswold.md) pages match on institutional contact details. [Clovis Y. Karam](by-name/clovis-y-karam.md), [Gary D. Krenz](by-name/gary-d-krenz.md) and [Robert Barnard](by-name/robert-barnard.md) each have abbreviated credits in their own faculty directories.
-- Different sections and document versions stay visible. [Daniel Greco’s](by-name/daniel-greco.md) two versions, for example, describe the same schedule. A shared last name alone leaves [Feldman](by-name/feldman.md) and [Fred Feldman](by-name/fred-feldman.md) separate.
+- Different sections and document versions stay visible. [Daniel Greco’s](by-name/daniel-greco.md) two versions, for example, describe the same schedule. We retain the original page addresses when a fuller name becomes available.
 
 ## Updating the directory
 
 The pages on GitHub work without a build. To reproduce them, use a checkout containing the [December 27 philosophy tables](https://github.com/bl4ckb4ll/blackball/tree/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27). When that directory is absent, the builder reads the same five pinned blobs from the local Git object store. A shallow checkout may need `git fetch origin dc5eb74ee39028f418386759ec3c323bb7262309` first. A partial directory fails the build.
+
+For a new teacher, add a row to [introductions.tsv](introductions.tsv) with the stable profile ID, an optional documented public name, a short introduction and at least one source. Use paired asterisks for titles. A second source can establish identity or support another part of the note. The build rejects duplicate, missing or unknown profile IDs and a source-log entry belonging to another person. When adding a statement to the [comparison](../compare.md), link the name to the corresponding profile and keep its original source beside it.
 
 Edit the underlying tables. Review ambiguous identities and repeated courses in [catalog.mjs](catalog.mjs) before rebuilding. From this directory, run `node build.mjs --write` and `node --test test.mjs` with Node 22 or later. The build uses only the standard library and resolves files relative to its own location. Running `node build.mjs` without flags checks the committed pages against the tables. It flags obsolete profiles for review.
 

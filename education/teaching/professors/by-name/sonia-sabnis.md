@@ -4,6 +4,10 @@
 
 # Sonia Sabnis
 
+Sabnis studies the North African Roman writer Apuleius, whose novel *The Golden Ass* turns a man into a donkey. Her work follows ancient literature into modern Algerian fiction and midcentury horror.
+
+[reed.edu](<https://www.reed.edu/faculty-profiles/profiles/sabnis-sonia.html>) · [classics.washington.edu](<https://classics.washington.edu/events/2020-02-08/annual-teachers-conference>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Cody Britson
 
+Britson’s Maryland ethics course takes up three disputes over how we should live, concerning abortion, animal rights and the environment.
+
+[exst.umd.edu](<https://exst.umd.edu/sites/default/files/2023-06/tys_2023_PHIL140_syllabus.pdf#page=1>)
+
 - [Contemporary Moral Issues](#course-1) · Summer 2023 · Philosophy 140 · Sample · University of Maryland-College Park
 - [Contemporary Moral Issues](#course-2) · Summer 2023 · Philosophy 140 · University of Maryland-College Park
 

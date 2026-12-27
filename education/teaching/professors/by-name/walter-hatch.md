@@ -4,6 +4,10 @@
 
 # Walter Hatch
 
+In *Ghosts in the Neighborhood*, Hatch asks why Germany reconciled with France and Poland after World War II while Japan’s wartime past continued to strain relations with South Korea and China.
+
+[web.colby.edu](<https://web.colby.edu/walterhatch/books/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

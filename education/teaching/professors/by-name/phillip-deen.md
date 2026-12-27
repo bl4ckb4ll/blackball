@@ -4,6 +4,10 @@
 
 # Phillip Deen
 
+Deen contributed an essay called “Neither a Man nor a Beast” to *Dexter and Philosophy*. He has also written about justice and international cooperation in inquiry.
+
+[unh.edu](<https://www.unh.edu/person/phillip-deen>)
+
 <a name="course-1"></a>
 
 ## Social and Political Philosophy

@@ -4,6 +4,10 @@
 
 # Diane Michelfelder
 
+Michelfelder studies the ethical choices built into internet-connected technologies, from voice assistants in the home to the design of entire cities.
+
+[macalester.edu](<https://www.macalester.edu/philosophy/facultystaff/dianemichelfelder/>)
+
 <a name="course-1"></a>
 
 ## Ethics and the Internet

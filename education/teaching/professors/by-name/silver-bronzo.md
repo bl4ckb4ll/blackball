@@ -4,6 +4,10 @@
 
 # Silver Bronzo
 
+Bronzo wrote *Wittgenstein on Sense and Grammar*. His research asks what the history of analytic philosophy can tell us about language, thought and logic.
+
+[silverbronzo.wordpress.com](<https://silverbronzo.wordpress.com/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

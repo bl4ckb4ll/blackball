@@ -4,6 +4,10 @@
 
 # José Atiles-Osoria
 
+Atiles-Osoria studies how the United States has used law in governing Puerto Rico. He taught at the University of Puerto Rico’s Mayagüez campus.
+
+[law.illinois.edu](<https://law.illinois.edu/faculty-research/faculty-profiles/jose-atiles-osoria/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introducción a la Filosofía: Enfoque Temático](#course-1) · Spring 2018 · FILO 3001 · University of Puerto Rico-Mayaguez

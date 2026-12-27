@@ -4,6 +4,10 @@
 
 # Fern Alberts
 
+Alberts’s aesthetics reading list puts Plato’s objections to imitation alongside his own story of prisoners watching shadows in a cave.
+
+[sjsu.edu](<https://www.sjsu.edu/philosophy/docs/PHIL66_03_Alberts_Fern_Spring2018.pdf>)
+
 <a name="course-1"></a>
 
 ## Introduction to Aesthetics

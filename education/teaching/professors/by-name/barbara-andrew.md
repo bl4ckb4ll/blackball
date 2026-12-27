@@ -4,6 +4,10 @@
 
 # Barbara Andrew
 
+Andrew works on feminist philosophy, politics and ethics. At William Paterson she chaired the philosophy department and became the first dean of the Honors College.
+
+[wpconnect.wpunj.edu](<https://wpconnect.wpunj.edu/directories/faculty/default.cfm?user=andrewb>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Feminism

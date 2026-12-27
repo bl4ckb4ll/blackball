@@ -4,6 +4,10 @@
 
 # Kenneth Noe
 
+In “Vanity of Vanities,” Noe reads Hegel’s account of the unhappy consciousness alongside the biblical book of Ecclesiastes.
+
+[srinfo.sulross.edu](<https://srinfo.sulross.edu/hb2504/uploads/cv/noe_kenneth_kxn23md.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Jessica Pfeifer
 
+In “Why Selection and Drift Might Be Distinct,” Pfeifer asks when biologists can tell the effects of natural selection apart from chance changes in a population.
+
+[cambridge.org](<https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/why-selection-and-drift-might-be-distinct/C87EAD011FB7496907BC0BAA2FE44FDC>) · [umbc.edu](<https://umbc.edu/academics/faculty/jessica-pfeifer/>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Evolution

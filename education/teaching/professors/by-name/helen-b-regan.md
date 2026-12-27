@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Helen B. Regan
+# Helen Brooks Regan
+
+Regan helped run Connecticut College as dean of the faculty. After studying women and leadership at Brandeis, she taught *Gender, Power and Leadership* at both Connecticut College and Bates.
+
+[conncoll.edu](<https://www.conncoll.edu/directories/emeritus-faculty/helen-brooks-regan/>) · [cms-content.bates.edu](<https://cms-content.bates.edu/prebuilt/eds29.pdf#page=1>)
+
+Course credits include Helen B. Regan.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -53,4 +59,4 @@ Use the field journal, interviews with at least one woman and one man at the pla
 - <a name="read-bates-leadership-2007-mosse"></a>George Mosse, **Images of Man, introduction and ch. 7** · [May 15](<https://cms-content.bates.edu/prebuilt/eds29.pdf>)
 - <a name="read-bates-leadership-2007-fletcher"></a>Joyce Fletcher, **The Paradox of Post-Heroic Leadership: An Essay on Gender, Power and Transformational Change** · [May 18](<https://cms-content.bates.edu/prebuilt/eds29.pdf>)
 
-[Back to Helen B. Regan](#profile)
+[Back to Helen Brooks Regan](#profile)

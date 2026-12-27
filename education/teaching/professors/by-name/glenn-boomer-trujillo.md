@@ -4,6 +4,10 @@
 
 # Glenn “boomer” Trujillo
 
+Trujillo has written about the ancient arguments Dio Chrysostom made against slavery and a different question about the good life in *The Virtue of Playfulness*.
+
+[hb2504.utep.edu](<https://hb2504.utep.edu/Home/Profile?username=gmtrujillo>) · [digitalmeasures.utep.edu](<https://digitalmeasures.utep.edu/ai/gmtrujillo/schteach/Trujillo%20Glenn%20boomer%20-%20UTEP%20-%20Ethics%20-%20Syllabus-1.pdf#page=5>)
+
 - [Ethics](#course-1) · Fall 2022 · PHIL 2306-005 · The University of Texas at El Paso
 - [Ancient Philosophy](#course-2) · Fall 2022 · PHIL 3314-001 · The University of Texas at El Paso
 

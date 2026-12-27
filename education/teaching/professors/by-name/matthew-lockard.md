@@ -4,6 +4,10 @@
 
 # Matthew Lockard
 
+Lockard studies what makes one perception distinct from another and when drawing an inference gives someone good reason to believe the conclusion.
+
+[smu.edu](<https://www.smu.edu/dedman/academics/departments/philosophy/people/faculty/lockardmatt>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

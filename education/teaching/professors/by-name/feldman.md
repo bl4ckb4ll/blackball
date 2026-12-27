@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Feldman
+# Susan Feldman
+
+Susan Feldman studies skepticism and has applied ethical questions to medicine, environmental policy and the status of women.
+
+[dickinson.edu](<https://www.dickinson.edu/news/article/3967/dickinson_college_to_host_perspectives_on_impeachment_panel_discussion>) · [blogs.dickinson.edu](<https://blogs.dickinson.edu/policystudies/files/2017/12/PolicyStudies17.18.pdf#page=11>)
+
+Course credits include Feldman.
 
 <a name="course-1"></a>
 
@@ -54,4 +60,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-7fac1fdc82dceb8df4d9"></a>May 3 · scheduled · Kant, **Critique of Pure Reason**, The Second Analogy, pp. 772-779, Modern Philosophy: An Anthology of Primary Sources, 2nd ed., Hackett, 2009. ISBN 9780872209787 · [PDF p. 3, layout line 9](<https://www.dickinson.edu/download/downloads/id/5601/phil_202.pdf>)
 - <a name="read-ph-4e0947ef6652d4ec8429"></a>May 3 · scheduled · Kant, **Critique of Pure Reason**, Refutation of Idealism, pp. 781-783, Modern Philosophy: An Anthology of Primary Sources, 2nd ed., Hackett, 2009. ISBN 9780872209787 · [PDF p. 3, layout line 9–10](<https://www.dickinson.edu/download/downloads/id/5601/phil_202.pdf>)
 
-[Back to Feldman](#profile)
+[Back to Susan Feldman](#profile)

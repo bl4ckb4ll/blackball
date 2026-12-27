@@ -4,6 +4,10 @@
 
 # T. J. Berry
 
+Berry’s sample syllabus for introductory logic uses unpublished lessons and sends students to Virginia Klenk’s *Understanding Symbolic Logic* for practice problems. The syllabus gives initials only.
+
+[philosophy.pitt.edu](<https://www.philosophy.pitt.edu/sites/default/files/phil_0500_berry_2261.pdf>)
+
 <a name="course-1"></a>
 
 ## Introduction to Logic

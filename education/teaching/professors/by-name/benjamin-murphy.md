@@ -4,6 +4,10 @@
 
 # Benjamin Murphy
 
+Murphy studies how people reason about religion and how scientists explain religious belief, and has taught at Florida State’s campus in Panama.
+
+[panama.fsu.edu](<https://panama.fsu.edu/person/benjamin-murphy-phd>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

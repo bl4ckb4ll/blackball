@@ -4,6 +4,10 @@
 
 # Linda Farmer
 
+Farmer and Carol Mejia-LaPerle brought philosophy and literary criticism together in a class that asked students to debate four Shakespeare plays, including *Othello* and *The Tempest*.
+
+[liberal-arts.wright.edu](<https://liberal-arts.wright.edu/sites/liberal-arts.wright.edu/files/page/attachments/Spr2018-Courses_11.pdf#page=4>) · [wright.edu](<https://www.wright.edu/sites/www.wright.edu/files/uploads/2015/Aug/meeting/2003oct.pdf#page=6>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

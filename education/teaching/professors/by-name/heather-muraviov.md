@@ -4,6 +4,10 @@
 
 # Heather Muraviov
 
+Muraviov studies how the social and political conditions we live under shape the habits we bring to learning about the world.
+
+[philpeople.org](<https://philpeople.org/profiles/heather-muraviov?app=philpapers>) · [philosophy.uconn.edu](<https://philosophy.uconn.edu/the-ruth-garrett-millikan-graduate-research-fellowship/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Donovan Miyasaki
 
+In *Politics After Morality*, Miyasaki asks what a politics of the left might draw from Nietzsche.
+
+[people.wright.edu](<https://people.wright.edu/donovan.miyasaki>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

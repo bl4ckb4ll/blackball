@@ -4,6 +4,10 @@
 
 # Lara Buchak
 
+How much risk should you be willing to take? Buchak’s *Risk and Rationality* examines the place of risk in making a decision.
+
+[uchv.princeton.edu](<https://uchv.princeton.edu/people/lara-buchak>)
+
 - [Moral Paradigm Shifts: Choosing Among Moral Perspectives](#course-1) · Spring 2026 · PHI 525 · Princeton University
 - [Heterodox Decision Theory](#course-2) · Jan–May 2022 · PHI 533 · Princeton University
 

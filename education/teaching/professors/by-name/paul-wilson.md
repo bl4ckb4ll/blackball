@@ -4,6 +4,10 @@
 
 # Paul Wilson
 
+In “Do We Know They Know?” Wilson asks how we can tell whether other animals are aware of themselves.
+
+[faculty.txst.edu](<https://faculty.txst.edu/profile/1922182>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Critical Thinking

@@ -4,6 +4,10 @@
 
 # Anne Siebels Peterson
 
+Peterson studies what Aristotle thought happens to matter as animals develop, bringing ancient philosophy into conversation with the philosophy of biology.
+
+[annesiebels.wixsite.com](<https://annesiebels.wixsite.com/peterson/research>) · [annesiebels.wixsite.com (2)](<https://annesiebels.wixsite.com/peterson>)
+
 - [Love and the Good Life](#course-1) · Spring 2026 · PHIL 2333 · University of Utah
 - [Ancient Greek Philosophy](#course-2) · Spring 2018 · PHIL 4110 · University of Utah
 

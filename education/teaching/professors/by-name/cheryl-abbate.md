@@ -4,6 +4,10 @@
 
 # Cheryl Abbate
 
+Could you be justified in hurting one animal to protect another? Abbate studies cases where concern for animals pulls us in both directions.
+
+[colorado.edu](<https://www.colorado.edu/asmagazine/2022/11/29/ethicist-zeros-hard-problems-animal-rights>)
+
 <a name="course-1"></a>
 
 ## Introduction to Ethics

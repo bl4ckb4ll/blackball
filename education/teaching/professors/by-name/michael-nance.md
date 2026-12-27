@@ -4,6 +4,10 @@
 
 # Michael Nance
 
+Nance studies how German thinkers including Kant, Fichte and Hegel understood society and political life.
+
+[philosophy.umbc.edu](<https://philosophy.umbc.edu/facultystaff/>)
+
 <a name="course-1"></a>
 
 ## Kant’s Moral and Political Philosophy

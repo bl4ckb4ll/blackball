@@ -4,6 +4,10 @@
 
 # Sarah F. McMahon
 
+McMahon studies what people ate in New England and the Midwest. Her research on Harpswell, Maine, follows a community of farmers, fishers and seafarers from 1840 to 1900.
+
+[bowdoin.edu](<https://www.bowdoin.edu/profiles/faculty/smcmahon/index.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Terry Engle
 
+An animal scientist, Engle studies how small amounts of minerals in feed affect the ability of animals such as cattle to fight disease.
+
+[agnext.colostate.edu](<https://agnext.colostate.edu/our-team-terry-engle-ph-d/>)
+
 <a name="course-1"></a>
 
 ## Values, Culture, and Food Animal Agriculture

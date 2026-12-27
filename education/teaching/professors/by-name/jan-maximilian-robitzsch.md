@@ -4,6 +4,10 @@
 
 # Jan Maximilian Robitzsch
 
+In *Epicurean Justice*, Robitzsch draws on ancient papyri to reconstruct how Epicurus and his followers understood justice.
+
+[assets.cambridge.org](<https://assets.cambridge.org/97810094/29467/frontmatter/9781009429467_frontmatter.pdf#page=1>) · [phil.ufl.edu](<https://phil.ufl.edu/directory/jan-maximilian-max-robitzsch/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

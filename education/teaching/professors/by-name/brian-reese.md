@@ -4,6 +4,10 @@
 
 # Brian Reese
 
+Reese argues that even a skeptic needs Aristotle’s principle of noncontradiction to set two arguments against one another.
+
+[rbphilosophy.com](<https://rbphilosophy.com/assets/papers/book-of-abstracts-international-aristotelian-conference-2025.pdf#page=177>) · [cah.ucf.edu](<https://cah.ucf.edu/person/brian-reese/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

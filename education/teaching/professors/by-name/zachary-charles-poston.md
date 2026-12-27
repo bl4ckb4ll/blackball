@@ -4,6 +4,10 @@
 
 # Zachary Charles Poston
 
+Poston coached Texas State’s Ethics Bowl team and co-wrote a paper about teaching college students to draw maps of arguments.
+
+[api.hb2504.txst.edu](<https://api.hb2504.txst.edu/py/getvita.py?plid=x15cee9cb19ae#page=1>)
+
 <a name="course-1"></a>
 
 ## Philosophy and Critical Thinking

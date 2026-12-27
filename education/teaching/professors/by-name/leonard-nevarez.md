@@ -4,6 +4,10 @@
 
 # Leonard Nevarez
 
+Can a group of bands become famous as a local scene that never really existed? Urban sociologist Nevarez makes that case about the Paisley Underground in 1980s Los Angeles.
+
+[pages.vassar.edu](<https://pages.vassar.edu/musicalurbanism/2025/01/01/the-paisley-underground-the-mythic-scene-and-los-angeles-legacy-of-the-neo-psychedelic-80s/>) · [vassar.edu](<https://www.vassar.edu/faculty/lenevarez>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

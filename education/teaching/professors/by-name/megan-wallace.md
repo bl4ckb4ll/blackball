@@ -2,9 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Megan Wallace
+# Meg Wallace
 
-Also credited as Meg Wallace.
+Wallace wrote *Parts and Wholes*. Her Oberlin course opens with a puzzle adapted from Michael Rea. Do wedding vows still bind you if every particle in your body has changed?
+
+[www2.oberlin.edu](<https://www2.oberlin.edu/faculty/mwallace/Phil208F09Syllabus.html>) · [philosophy.as.uky.edu](<https://philosophy.as.uky.edu/sites/default/files/cv/CV%20-%20June%20-%202024.pdf>)
+
+Course credits include Megan Wallace, Meg Wallace.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -45,7 +49,7 @@ Students could take the unit exam instead. For the paper, choose one topic.
 - <a name="read-oberlin-metaphysics-2009-chisholm"></a>Roderick Chisholm, **Human Freedom and the Self** · [Oct 28](<https://www2.oberlin.edu/faculty/mwallace/Phil208F09ReadingSchedule.html>)
 - <a name="read-oberlin-metaphysics-2009-inwagen"></a>Peter van Inwagen, **The Incompatibility of Free Will and Determinism** · [Nov 2](<https://www2.oberlin.edu/faculty/mwallace/Phil208F09ReadingSchedule.html>)
 
-[Back to Megan Wallace](#profile)
+[Back to Meg Wallace](#profile)
 
 <a name="course-2"></a>
 
@@ -106,7 +110,7 @@ Choose the unit exam or one of these five topics. Topics 1–3 require both a fo
 - <a name="read-r-b2d1f1a5e2ef3a522b3f"></a>5/13 · scheduled · Wiggins, **On Being at the Same Place at the Same Time** · [Week 14, 5/13](<https://www2.oberlin.edu/faculty/mwallace/Phil120S10ReadingSchedule.html>)
 - <a name="read-r-8239c34a8af4820eaaf4"></a>5/13 · scheduled · **The Doctrine of Arbitrary Undetached Parts** · [Week 14, 5/13](<https://www2.oberlin.edu/faculty/mwallace/Phil120S10ReadingSchedule.html>)
 
-[Back to Megan Wallace](#profile)
+[Back to Meg Wallace](#profile)
 
 <a name="course-3"></a>
 
@@ -124,4 +128,4 @@ _No writing prompt recorded here._
 
 _No reading list recorded here._
 
-[Back to Megan Wallace](#profile)
+[Back to Meg Wallace](#profile)

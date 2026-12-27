@@ -4,6 +4,10 @@
 
 # D.E. Wittkower
 
+Wittkower studies how people conduct relationships online and how engineers can recognize and prevent discrimination in the things they design.
+
+[odu.edu](<https://www.odu.edu/directory/de-wittkower>)
+
 - [Life, Death, and Meaning](#course-1) · PHIL/REL 150P · Undated or conflicting term · Old Dominion University
 - [Life, Death, and Meaning](#course-2) · Spring 2021 · PHIL/REL 150P · Old Dominion University
 

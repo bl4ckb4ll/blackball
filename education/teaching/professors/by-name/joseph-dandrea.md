@@ -4,6 +4,10 @@
 
 # Joseph D'Andrea
 
+Framingham State lists courses in the philosophy of science and nineteenth-century thought among D’Andrea’s classes. The ancient philosophy syllabus is hosted at Maryland.
+
+[framingham.edu](<https://www.framingham.edu/our-people/joseph-dandrea-phd>)
+
 <a name="course-1"></a>
 
 ## History of Ancient Philosophy

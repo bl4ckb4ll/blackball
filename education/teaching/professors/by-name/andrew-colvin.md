@@ -4,6 +4,10 @@
 
 # Andrew Colvin
 
+Colvin’s introduction to philosophy at Chaminade puts realism and idealism on the syllabus alongside political philosophy, aesthetics and ethics.
+
+[syllabus.chaminade.edu](<https://syllabus.chaminade.edu/get_syllabus?id=4395#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

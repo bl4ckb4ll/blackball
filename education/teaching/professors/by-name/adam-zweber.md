@@ -4,6 +4,10 @@
 
 # Adam Zweber
 
+Zweber studies the foundations of morality and asks what good teaching looks like as artificial intelligence enters the classroom.
+
+[adamzweber.weebly.com](<https://adamzweber.weebly.com/>) · [adamzweber.weebly.com (2)](<https://adamzweber.weebly.com/uploads/1/2/0/2/120214308/zweber_cv_july2025.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophical Problems

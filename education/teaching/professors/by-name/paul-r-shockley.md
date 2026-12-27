@@ -4,6 +4,10 @@
 
 # Paul R. Shockley
 
+Shockley studies cruelty and suffering, particularly during the Holocaust, and has also explored how a church might benefit from thinking about art and beauty.
+
+[orion.sfasu.edu](<https://orion.sfasu.edu/courseinformation/cv/1133.pdf#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Spring 2020 · PHI 153-003 · Stephen F Austin State University
 - [Introduction to Philosophy](#course-2) · Fall 2021 · PHIL 1301-640 · Stephen F Austin State University
 - [Introduction to Philosophy](#course-3) · Fall 2022 · PHIL 1301-506 · Stephen F Austin State University

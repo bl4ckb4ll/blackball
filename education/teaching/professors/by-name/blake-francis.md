@@ -4,6 +4,10 @@
 
 # Blake Francis
 
+Francis asks whether it is fair to hold countries responsible for climate change when citizens who did little to cause it will bear the cost.
+
+[blakefrancis.com](<https://www.blakefrancis.com/>)
+
 <a name="course-1"></a>
 
 ## Contemporary Moral Issues

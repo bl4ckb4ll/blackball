@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
+import { attach_introductions, profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
 import { page, directory, link_prompts } from './pages.mjs';
 import './build.mjs';
 
@@ -81,4 +81,52 @@ test('preserve optional material, exercise choices and open-ended assignments', 
   assert.equal(evidence.length, 2);
   assert.equal(task_count(evidence), 0);
   assert.doesNotMatch(page(find('Richard Wong')), /Did Canvas have/);
+});
+
+test('every teacher has a sourced introduction before the course material', () => {
+  const comparison = read('../compare.md');
+  const introductions = new Set();
+  for (const p of profiles) {
+    const body = page(p);
+    const opening = body.split('<a name="course-')[0];
+    assert(opening.includes('# ' + p.display + '\n'), p.id);
+    assert(opening.includes(p.introduction.slice(0, 12)), p.id);
+    assert(!introductions.has(p.introduction), p.id);
+    introductions.add(p.introduction);
+    assert(p.references.length);
+    for (const [, url] of p.references) assert(opening.includes('](<' + url + '>)'), p.id);
+    for (const s of p.selections) assert(opening.includes('](<' + s.url + '>)'), p.id);
+    if (!p.statement) continue;
+    assert(comparison.includes('[' + p.name + '](professors/by-name/' + p.id + '.md)'), p.id);
+    for (const item of p.materials) {
+      assert.equal(item.person, p.name);
+      assert(opening.includes('](<' + item.url + '>)'), p.id);
+    }
+  }
+  assert.equal(introductions.size, 380);
+  assert.match(page(find('Luke Wolcott')), /Research statement.*CV/);
+  assert.match(page(find('Stacie Cassarino')), /Goldfish Are Ordinary.*Blackball/);
+});
+
+test('verified public names retain addresses, original course credits and co-teachers', () => {
+  const tucker = find('J. Tucker');
+  assert.equal(tucker.display, 'Jennifer Tucker');
+  assert.equal(tucker.id, 'j-tucker');
+  assert.equal(tucker.entries[0].credit, 'J. Tucker');
+  assert.match(directory(), /Jennifer Tucker\]\(by-name\/j-tucker.md\) \/ J\. Tucker/);
+  assert.equal(find('Feldman').display, 'Susan Feldman');
+  assert.equal(find('Jones').display, 'Jones');
+  assert.equal(find('T. J. Berry').display, 'T. J. Berry');
+  assert.match(page(find('Eleanor Brown')), /\[Michael Green\]\(michael-green.md\)/);
+});
+
+test('unmatched people, empty notes and other people’s statement IDs cannot pass', () => {
+  const row = {profile:'a', source:'L001', introduction:'One account.'};
+  const load = rows => attach_introductions(new Map([['a', {name:'Test', id:'a'}]]), rows);
+  assert.throws(() => load([]), /Unresolved reference/);
+  assert.throws(() => load([row, row]), /duplicate profile/);
+  assert.throws(() => load([{...row, profile:'b'}]), /Unknown profile/);
+  assert.throws(() => load([{...row, source:''}]), /Missing introduction/);
+  assert.throws(() => load([{...row, introduction:' '}]), /Missing introduction/);
+  assert.throws(() => load([row]), /Wrong source owner/);
 });

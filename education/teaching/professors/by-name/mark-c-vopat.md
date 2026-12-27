@@ -4,6 +4,10 @@
 
 # Mark C. Vopat
 
+Vopat specializes in children’s rights and has also studied the moral choices involved in organizing or joining a boycott.
+
+[philrel.ysu.edu](<https://philrel.ysu.edu/facultylinks/dr-mark-vopat/>)
+
 <a name="course-1"></a>
 
 ## Digital Property and the Destruction of the Commons

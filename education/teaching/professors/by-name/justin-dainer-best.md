@@ -4,6 +4,10 @@
 
 # Justin Dainer-Best
 
+Dainer-Best studies how mood shapes self-description. His lab has tested whether imagining a social encounter going well changes how adults with low moods describe themselves.
+
+[faculty.bard.edu](<https://faculty.bard.edu/~jdainerbest/>) · [bard.edu](<https://www.bard.edu/faculty/justin-dainer-best?action=details>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

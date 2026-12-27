@@ -4,6 +4,10 @@
 
 # Fred Feldman
 
+In *Confrontations with the Reaper*, Feldman argues that an early death can harm someone by taking away a good future.
+
+[umass.edu](<https://www.umass.edu/philosophy/about/directory/fred-feldman>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

@@ -4,6 +4,10 @@
 
 # Jeff Engelhardt
 
+Engelhardt studies how language affects relationships. One paper asks whether different expectations about how people of different genders speak can make gaslighting easier.
+
+[dickinson.edu](<https://www.dickinson.edu/site/custom_scripts/dc_faculty_profile_index.php?fac=engelhaj>)
+
 - [Introduction to Philosophy](#course-1) · PHIL 101 · Undated or conflicting term · Dickinson College
 - [Philosophy of Mind](#course-2) · PHIL 256 · Undated or conflicting term · Dickinson College
 

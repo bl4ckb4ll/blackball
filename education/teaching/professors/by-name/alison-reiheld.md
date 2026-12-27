@@ -4,6 +4,10 @@
 
 # Alison Reiheld
 
+Reiheld studies how power affects vulnerable people in health care, and what ethical obligations we have when it comes to remembering.
+
+[siue.edu](<https://www.siue.edu/artsandsciences/philosophy/faculty-staff/reiheld.shtml>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # Felicia M. George
 
+For her dissertation, George studied how two Black college seniors developed a sense of identity at a predominantly white university.
+
+[digitalcommons.du.edu](<https://digitalcommons.du.edu/etd/2283/>) · [pointloma-public.courseleaf.com](<https://pointloma-public.courseleaf.com/prior-catalogs/2024-2025/aug-catalog/personnel/faculty/faculty.pdf#page=5>)
+
 <a name="course-1"></a>
 
 ## Moral Philosophy &amp; Theological Ethics

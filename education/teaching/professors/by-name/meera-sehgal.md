@@ -4,6 +4,10 @@
 
 # Meera Sehgal
 
+Sehgal studied training camps for women in India’s Hindu nationalist movement. Her article *Manufacturing a Feminized Siege Mentality* examines how organizers teach participants whom to fear.
+
+[journals.sagepub.com](<https://journals.sagepub.com/doi/10.1177/0891241606298823>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -4,6 +4,10 @@
 
 # George W. Rainbolt
 
+In *The Concept of Rights*, Rainbolt asks what claims about fair grades for students and protection from suffering for animals have in common.
+
+[link.springer.com](<https://link.springer.com/book/10.1007/1-4020-3977-8>) · [unf.edu](<https://www.unf.edu/catalog/about/University-Faculty.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

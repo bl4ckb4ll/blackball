@@ -4,6 +4,10 @@
 
 # Meir Soloveichik
 
+In *Providence and Power*, Soloveichik compares forms of leadership across Jewish history, from the biblical Esther to British prime minister Benjamin Disraeli.
+
+[yu.edu](<https://www.yu.edu/news/in-search-of-jewish-statesmanship>)
+
 - [Philosophy of Art (Aesthetics)](#course-1) · Spring 2024 · PHI 1800H · Yeshiva University
 - [Athens and Jerusalem: A Study of Greek and Jewish Philosophy](#course-2) · Undated or conflicting term · Yeshiva University
 

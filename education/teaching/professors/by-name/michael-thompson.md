@@ -4,6 +4,10 @@
 
 # Michael Thompson
 
+Thompson writes about the philosophy of action and justice, including a puzzle about what it means to wrong someone in particular.
+
+[philosophy.pitt.edu](<https://philosophy.pitt.edu/people/mthompson>)
+
 <a name="course-1"></a>
 
 ## Introduction to Ethics

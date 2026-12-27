@@ -4,6 +4,10 @@
 
 # Fritz Allhoff
 
+Allhoff trained in philosophy and law. His work includes applied ethics and the philosophy of law.
+
+[wmich.edu](<https://wmich.edu/philosophy/directory/allhoff>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Biomedical Ethics](#course-1) · Spring 2006 · PHIL 3340 · Western Michigan University

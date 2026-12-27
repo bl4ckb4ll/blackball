@@ -4,6 +4,10 @@
 
 # Daniel Estrada
 
+Estrada has taught both *Minds and Machines* and *Engineering Ethics* at the New Jersey Institute of Technology.
+
+[people.njit.edu](<https://people.njit.edu/profile/estrada>)
+
 <a name="course-1"></a>
 
 ## Engineering Ethics

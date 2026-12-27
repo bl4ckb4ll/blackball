@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# T. Toma
+# Terry Toma
+
+Terry Toma wrote a dissertation on the French Marxist philosopher Louis Althusser and has published short stories in journals including *The Massachusetts Review*.
+
+[bss-prod.tamucc.edu](<https://bss-prod.tamucc.edu/hb2504/cv/Toma_Ter.pdf#page=1>) · [bss-prod.tamucc.edu (2)](<https://bss-prod.tamucc.edu/hb2504/syllabi/202201/PHIL-2306_301_202201.pdf>)
+
+Course credits include T. Toma.
 
 <a name="course-1"></a>
 
@@ -20,4 +26,4 @@ _No writing prompt recorded here._
 
 _No reading list recorded here._
 
-[Back to T. Toma](#profile)
+[Back to Terry Toma](#profile)

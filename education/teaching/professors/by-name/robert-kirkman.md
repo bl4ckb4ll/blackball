@@ -4,6 +4,10 @@
 
 # Robert Kirkman
 
+Kirkman studies practical ethics and wrote *The Ethics of Metropolitan Growth* about the choices people make as cities expand.
+
+[iac.gatech.edu](<https://iac.gatech.edu/people/person/fb3a722d-b49b-55d2-b9a1-4d980a34dd92>)
+
 <a name="course-1"></a>
 
 ## Philosophical Analysis for Policy Choices

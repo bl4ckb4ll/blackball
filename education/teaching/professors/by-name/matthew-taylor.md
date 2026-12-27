@@ -4,6 +4,10 @@
 
 # Matthew Taylor
 
+Taylor and his coauthors tested how much people’s judgments of blame depend on whether someone initially took a drug by choice or by force.
+
+[pubmed.ncbi.nlm.nih.gov](<https://pubmed.ncbi.nlm.nih.gov/34320424/>) · [philpeople.org](<https://philpeople.org/profiles/matthew-c-taylor/publications>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2022 · PHI 2010 · Florida Agricultural and Mechanical University
 - [Introduction to Philosophy](#course-2) · Spring 2024 · PHI 2010 · Florida Agricultural and Mechanical University
 - [Introduction to Philosophy](#course-3) · Spring 2025 · PHI 2010 · Florida Agricultural and Mechanical University

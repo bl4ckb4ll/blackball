@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Laura Leibman
+# Laura Arnold Leibman
+
+A plea for help and a set of silver cups are two of the five objects Leibman uses to reconstruct the lives of New York women in *The Art of the Jewish Family*.
+
+[press.uchicago.edu](<https://press.uchicago.edu/ucp/books/book/distributed/A/bo50382443.html>) · [people.reed.edu](<https://people.reed.edu/~leibman/cv2014.pdf#page=1>)
+
+Course credits include Laura Leibman.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -57,4 +63,4 @@ Group 1 takes Gilman, group 2 Chopin, groups 3 and 4 Chesnutt.
 - <a name="read-reed-gothic-2005-chopin"></a>Kate Chopin, **Désirée’s Baby** · [Week 13 · p. 3](<https://people.reed.edu/~leibman/ENGLISH205F05.pdf>)
 - <a name="read-reed-gothic-2005-chesnutt"></a>Charles W. Chesnutt, **The Sheriff’s Children** · [Week 14 · p. 3](<https://people.reed.edu/~leibman/ENGLISH205F05.pdf>)
 
-[Back to Laura Leibman](#profile)
+[Back to Laura Arnold Leibman](#profile)

@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Emy Matesan
+# Ioana Emy Matesan
+
+When a group puts down its weapons, how can you tell whether it will pick them up again? In *The Violence Pendulum*, Matesan traces four Islamist organizations in Egypt and Indonesia.
+
+[academic.oup.com](<https://academic.oup.com/book/31908>) · [imatesan.faculty.wesleyan.edu](<https://imatesan.faculty.wesleyan.edu/>)
+
+Course credits include Emy Matesan.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -54,4 +60,4 @@ Present the project in week 6 or 7. Submit the written proposal through Turnitin
 - <a name="read-wesleyan-uprisings-2025-sika"></a>Nadine Sika, **The Arab State and Social Contestation, in Beyond the Arab Spring, ch. 3** · [Week 3 · p. 6](<https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf>)
 - <a name="read-wesleyan-uprisings-2025-massoud"></a>Tansa Massoud, Doces and Magee, **Protests and the Arab Spring: An Empirical Investigation, Polity 51(3), pp. 429–465** · [Week 3 · p. 6](<https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf>)
 
-[Back to Emy Matesan](#profile)
+[Back to Ioana Emy Matesan](#profile)

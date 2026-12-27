@@ -4,6 +4,10 @@
 
 # Lee-Sun Choi
 
+Choi’s Rutgers dissertation, *Primitive Individuation and Haecceitism*, concerns what makes a particular thing the very thing it is.
+
+[philosophy.rutgers.edu](<https://philosophy.rutgers.edu/placement>)
+
 <a name="course-1"></a>
 
 ## Intro to Philosophy

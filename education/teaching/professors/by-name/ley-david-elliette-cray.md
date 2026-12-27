@@ -4,6 +4,10 @@
 
 # Ley David Elliette Cray
 
+Cray and Sam Cowling wrote *Philosophy of Comics*. Cray also studies music and performance.
+
+[utep.edu](<https://www.utep.edu/liberalarts/philosophy/people/ley-cray.html>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Religion

@@ -4,6 +4,10 @@
 
 # Leon Niemoczynski
 
+In *Speculative Realism*, Niemoczynski introduces the ideas behind a group of contemporary philosophers, and the publisher offers the whole book free online.
+
+[kismet.press](<https://kismet.press/portfolio/speculative-realism/>) · [moravian.edu](<https://www.moravian.edu/philosophy/alumni/giving>)
+
 <a name="course-1"></a>
 
 ## Ancient Philosophy

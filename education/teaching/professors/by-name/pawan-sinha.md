@@ -4,6 +4,10 @@
 
 # Pawan Sinha
 
+Sinha’s lab combines experiments and computer models to study how we learn to recognize objects by sight and remember them later.
+
+[bcs.mit.edu](<https://bcs.mit.edu/directory/pawan-sinha>)
+
 <a name="course-1"></a>
 
 ## Philosophical Issues in Brain Science

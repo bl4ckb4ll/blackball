@@ -4,6 +4,10 @@
 
 # Thomas Wilson
 
+What did it mean to worship Confucius? Wilson edited *On Sacred Grounds*, a collection that follows the philosopher into temples and examines the power his descendants held.
+
+[hamilton.edu](<https://www.hamilton.edu/academics/our-faculty/directory/faculty-detail/thomas-wilson>) · [hamilton.edu (2)](<https://www.hamilton.edu/news/story/on-sacred-grounds-culture-society-politics-and-the-formation-of-the-cult-of-confucius>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

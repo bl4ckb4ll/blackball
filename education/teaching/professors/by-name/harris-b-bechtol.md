@@ -4,6 +4,10 @@
 
 # Harris B. Bechtol
 
+Bechtol wrote his dissertation on how we experience the death of another person as an event.
+
+[apps.tamusa.edu](<https://apps.tamusa.edu/course-information/cv/hbechtol/Bechtol--CV.pdf#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2024 · PHIL 1301-008 · Texas A&amp;M University-San Antonio
 - [Introduction to Ethics](#course-2) · Fall 2023 · PHIL 2306-001, 002, 003 · Texas A&amp;M University-San Antonio
 - [Introduction to Ethics](#course-3) · Spring 2026 · PHIL 2306-001, 002, 003 · Texas A&amp;M University-San Antonio

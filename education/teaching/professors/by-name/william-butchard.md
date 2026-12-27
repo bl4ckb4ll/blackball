@@ -4,6 +4,10 @@
 
 # William Butchard
 
+Butchard introduces philosophy by comparing two questions. What causes cancer? What does it mean for one thing to cause another?
+
+[apps.cah.ucf.edu](<https://apps.cah.ucf.edu/common/files/syllabi/PHI20100W64Spring2022.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## PHI 2010

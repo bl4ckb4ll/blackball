@@ -4,6 +4,10 @@
 
 # Richard Holton
 
+Holton draws on psychology in *Willing, Wanting, Waiting* to investigate how we make resolutions and why we sometimes give in to temptation.
+
+[academic.oup.com](<https://academic.oup.com/book/8583>) · [news.mit.edu](<https://news.mit.edu/2009/8-by-8-0219>)
+
 <a name="course-1"></a>
 
 ## Moral Psychology

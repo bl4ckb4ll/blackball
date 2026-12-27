@@ -4,6 +4,10 @@
 
 # Eric Wilkinson
 
+Wilkinson studies how philosophers use people’s reactions to imaginary scenarios as evidence, and which reactions give us better reasons to believe something.
+
+[philosophy.ubc.ca](<https://philosophy.ubc.ca/profile/ericwilkinson/>) · [ericwilkinson.ca](<https://www.ericwilkinson.ca/teaching.html>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

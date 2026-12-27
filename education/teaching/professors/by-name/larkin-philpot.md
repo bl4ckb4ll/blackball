@@ -4,6 +4,10 @@
 
 # Larkin Philpot
 
+Philpot brings ancient accounts of human nature into debates about what makes a good life and how people should organize a society.
+
+[philosophy.pitt.edu](<https://philosophy.pitt.edu/undergraduate/basic-page-441>) · [philosophy.pitt.edu (2)](<https://www.philosophy.pitt.edu/people/ant-60>)
+
 <a name="course-1"></a>
 
 ## Introduction to Ethics

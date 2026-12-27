@@ -4,6 +4,10 @@
 
 # Daniel Skibra
 
+Skibra has taught philosophy in Chicago and worked with linguists in Konstanz, Germany, on whether people everywhere tend to form the same kinds of concepts.
+
+[danielskibra.weebly.com](<https://danielskibra.weebly.com/about.html>)
+
 <a name="course-1"></a>
 
 ## Introduction to the Philosophy of Language

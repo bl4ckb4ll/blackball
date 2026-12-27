@@ -4,6 +4,10 @@
 
 # Ephraim Glick
 
+Glick asks how someone can know exactly which movements a swimmer should make and still not know how to swim.
+
+[onlinelibrary.wiley.com](<https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.12052>) · [philosophy.mit.edu](<https://philosophy.mit.edu/dissertations/>)
+
 <a name="course-1"></a>
 
 ## Logic I

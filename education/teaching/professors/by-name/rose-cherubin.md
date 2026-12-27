@@ -4,6 +4,10 @@
 
 # Rose Cherubin
 
+Cherubin studied at the School of Visual Arts before earning a doctorate in philosophy. Her research includes the ancient Greek philosopher Parmenides.
+
+[philosophy.gmu.edu](<https://philosophy.gmu.edu/people/rcherubi>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

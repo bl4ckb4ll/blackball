@@ -4,6 +4,10 @@
 
 # Joe O’Shea
 
+O’Shea wrote *Gap Year*, a book about what happens to students who delay starting college.
+
+[president.fsu.edu](<https://president.fsu.edu/inauguration/joe-oshea/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

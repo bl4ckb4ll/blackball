@@ -4,6 +4,10 @@
 
 # Bob Sandmeyer
 
+Sandmeyer asks how much we can understand about a living thing if we leave out its relationship with its environment, a question he puts to philosopher Hans Jonas.
+
+[uky.edu](<https://www.uky.edu/~rsand1/dossier/research/PDFs/01%20Research%20Statement%20%28Sandmeyer%29.pdf#page=1>) · [scholars.uky.edu](<https://scholars.uky.edu/en/persons/robert-sandmeyer/>)
+
 - [History and Philosophy of Ecology](#course-1) · Spring 2017 · PHI 300.001 · University of Kentucky
 - [Environmental Ethics](#course-2) · Fall 2017 · PHI 336.001 · University of Kentucky
 - [American Conservation Philosophy and its Critique](#course-3) · May–June 2017 · University of Kentucky

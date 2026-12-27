@@ -4,6 +4,10 @@
 
 # Nicole Smith
 
+Smith studies moral psychology and has taught courses at Texas on human nature, contemporary moral problems, and the philosophy of race and gender.
+
+[liberalarts.utexas.edu](<https://www.liberalarts.utexas.edu/philosophy/faculty/ns26365>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Race and Gender

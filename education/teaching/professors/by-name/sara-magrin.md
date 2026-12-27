@@ -4,6 +4,10 @@
 
 # Sara Magrin
 
+Magrin studies the ancient philosopher Plotinus and Greek debates about how we know things and what moves us to act.
+
+[philosophy.pitt.edu](<https://philosophy.pitt.edu/people/smagrin>)
+
 <a name="course-1"></a>
 
 ## History of Ancient Philosophy

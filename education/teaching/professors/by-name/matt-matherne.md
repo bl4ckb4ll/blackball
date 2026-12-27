@@ -4,6 +4,10 @@
 
 # Matt Matherne
 
+Matherne wrote his Texas dissertation on the value of Socratic questioning and examined how Socrates defends the practice in Plato’s *Apology*.
+
+[cla.utexas.edu](<https://cla.utexas.edu/philosophy/graduate-program/ph-d-career-outcomes/>) · [cla.utexas.edu (2)](<https://cla.utexas.edu/philosophy/graduate-program/graduate-students-publications-presentations.html>)
+
 - [Intro to Philosophy](#course-1) · Fall 2021 · PHL 301 (42030) · The University of Texas at Austin
 - [Intro to Philosophy](#course-2) · Spring 2023 · PHL 301 (41295) · The University of Texas at Austin
 

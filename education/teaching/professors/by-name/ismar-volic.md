@@ -4,6 +4,10 @@
 
 # Ismar Volić
 
+Volić works in algebraic topology and co-founded the Institute for Mathematics and Democracy. His book *Making Democracy Count* explores how voting rules and electoral maps shape representation.
+
+[wellesley.edu](<https://www.wellesley.edu/giving/development-resources/thelamppost/mathmeetspolitics>) · [ivolic.wellesley.edu](<https://ivolic.wellesley.edu/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

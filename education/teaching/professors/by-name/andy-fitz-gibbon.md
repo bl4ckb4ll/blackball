@@ -4,6 +4,10 @@
 
 # Andy Fitz-Gibbon
 
+Fitz-Gibbon wrote *Positive Peace* and studies the role of love and nonviolence in the life of a community.
+
+[www2.cortland.edu](<https://www2.cortland.edu/departments/philosophy/faculty-staff-detail.dot?fsid=263023>)
+
 <a name="course-1"></a>
 
 ## Introduction to Ethics

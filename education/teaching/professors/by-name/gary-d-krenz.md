@@ -4,7 +4,11 @@
 
 # Gary D. Krenz
 
-Also credited as Gary Krenz.
+Krenz led the University of Michigan’s bicentennial office and moved to the Bentley Historical Library to continue work on the university’s past.
+
+[bentley.umich.edu](<https://bentley.umich.edu/about/collections-magazine/fall-2018/beyond-the-bicentennial/>)
+
+Course credits include Gary Krenz.
 
 - [The University of Michigan: A Moral Institution?](#course-1) · Fall 2011 · PHIL 162 · University of Michigan-Ann Arbor
 - [Love and Justice](#course-2) · Winter 2011 · PHIL 196 001 · University of Michigan-Ann Arbor

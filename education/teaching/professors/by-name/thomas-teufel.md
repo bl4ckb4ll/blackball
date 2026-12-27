@@ -4,6 +4,10 @@
 
 # Thomas Teufel
 
+Teufel explores why Kant thought that explaining even a blade of grass would pose a special challenge for a scientist following Newton’s example.
+
+[academic.oup.com](<https://academic.oup.com/book/7470/chapter-abstract/152379989>) · [baruch.cuny.edu](<https://www.baruch.cuny.edu/profiles/faculty/Thomas-Teufel>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

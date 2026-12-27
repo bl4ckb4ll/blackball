@@ -4,6 +4,10 @@
 
 # Alex Kerr
 
+Kerr asks what it is about the way we see that makes distant objects look smaller.
+
+[philosophy.wisc.edu](<https://philosophy.wisc.edu/staff/kerr-alex/>) · [sites.google.com](<https://sites.google.com/view/alexkerr/about>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind: Perception, The Manifest Visible World

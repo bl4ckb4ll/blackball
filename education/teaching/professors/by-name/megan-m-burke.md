@@ -4,6 +4,10 @@
 
 # Megan M. Burke
 
+Burke helped coordinate a feminist philosophy group at Oregon and wrote about the difficulty of finding places to share that work within the discipline.
+
+[csws.uoregon.edu](<https://csws.uoregon.edu/articles/creating-visibility-feminist-philosophy>)
+
 <a name="course-1"></a>
 
 ## Philosophical Problems

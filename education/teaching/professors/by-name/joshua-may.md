@@ -4,6 +4,10 @@
 
 # Joshua May
 
+In *Neuroethics*, May asks whether a doctor who stimulates a patient’s brain might interfere with the patient’s ability to choose freely.
+
+[joshdmay.com](<https://www.joshdmay.com/books/neuroethics/>) · [joshdmay.com (2)](<https://www.joshdmay.com/wp-content/media/cv-josh-may.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

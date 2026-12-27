@@ -4,6 +4,10 @@
 
 # Jonathan Tsou
 
+Tsou studies how psychiatrists classify mental disorders and asks which distinctions they discover in nature and which ones people create.
+
+[news.utdallas.edu](<https://news.utdallas.edu/faculty-staff/jonathan-tsou-2022/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

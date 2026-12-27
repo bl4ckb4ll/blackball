@@ -4,6 +4,10 @@
 
 # Jason Bridges
 
+Bridges studies what counts as a good reason for a belief or an action. He also examines how context can affect meaning.
+
+[philosophy.uchicago.edu](<https://philosophy.uchicago.edu/faculty/bridges>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Mind: The Mind-Body Problem

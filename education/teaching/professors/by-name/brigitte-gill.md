@@ -4,6 +4,10 @@
 
 # Brigitte Gill
 
+In her dissertation, Gill challenges the idea that evidence supplies the only good reasons for believing something.
+
+[philpeople.org](<https://philpeople.org/public_cache/file?content_type=application%2Fpdf&key=kbq1nr0uz2j3rn73idvo0ld8s6a4#page=1>) · [utdirect.utexas.edu](<https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/13534032/#page=1>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy of Religion

@@ -4,6 +4,10 @@
 
 # William Irwin
 
+Irwin edited *Seinfeld and Philosophy* and went on to edit more than a hundred books connecting philosophy with popular culture.
+
+[kings.edu](<https://www.kings.edu/directory/profiles/william-irwin.html>)
+
 <a name="course-1"></a>
 
 ## Ancient and Medieval Philosophy

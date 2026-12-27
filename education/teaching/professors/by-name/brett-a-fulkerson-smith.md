@@ -4,6 +4,10 @@
 
 # Brett A. Fulkerson-Smith
 
+Fulkerson-Smith studies the role imagination plays in the way the German philosophers Immanuel Kant and Johann Gottlieb Fichte reason.
+
+[uog.edu](<https://www.uog.edu/directory/fulkerson_smith-brett>)
+
 - [Philosophy Internship](#course-1) · FAÑOMNÅKAN 2025 · PI 398 01 · University of Guam
 - [Capstone Seminar in Philosophy](#course-2) · FAÑOMNÅKAN 2025 · PI 481 01 · University of Guam
 

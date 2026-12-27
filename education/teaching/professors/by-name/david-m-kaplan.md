@@ -4,6 +4,10 @@
 
 # David M. Kaplan
 
+Kaplan edited *The Philosophy of Food*, whose contributors ask how we know food is safe and who should decide how to divide it.
+
+[ucpress.edu](<https://www.ucpress.edu/books/the-philosophy-of-food/hardcover>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Food

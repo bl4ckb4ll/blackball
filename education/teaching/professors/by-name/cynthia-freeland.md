@@ -4,6 +4,10 @@
 
 # Cynthia Freeland
 
+In her essay on Frida Kahlo, the author of *Portraits and Persons* considers what a series of self-portraits can reveal about identity and mortality.
+
+[blog.oup.com](<https://blog.oup.com/2010/06/kahlo_portrait/>)
+
 <a name="course-1"></a>
 
 ## Feminist Philosophy

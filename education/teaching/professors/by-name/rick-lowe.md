@@ -4,6 +4,10 @@
 
 # Rick Lowe
 
+For *The Line*, Lowe used paint and paper collage to explore why residents of Houston’s Third Ward came to see Scott Street as the boundary separating their neighborhood from the university.
+
+[law.uh.edu](<https://law.uh.edu/news/spring2023/0414art.asp>) · [publicartuhs.org](<https://publicartuhs.org/event/rick-lowe-the-line/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

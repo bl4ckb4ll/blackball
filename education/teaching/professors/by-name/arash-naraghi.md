@@ -4,6 +4,10 @@
 
 # Arash Naraghi
 
+Naraghi earned doctorates in pharmacology and philosophy and studies questions about divine foreknowledge and the logic of moral dilemmas.
+
+[moravian.edu](<https://www.moravian.edu/philosophy/faculty/naraghi>)
+
 - [Philosophy of Religion](#course-1) · Fall 2015 · Phil. 253 / Rel. 253 · Moravian University
 - [Islamic Philosophy and Theology](#course-2) · Spring 2016 · Rel. 261 / Phil. 261 · Moravian University
 

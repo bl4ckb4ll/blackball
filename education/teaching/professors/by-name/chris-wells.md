@@ -4,6 +4,10 @@
 
 # Chris Wells
 
+How did it get so hard to go anywhere without a car? In *Car Country*, environmental historian Chris Wells traces how Americans built places that made driving a necessity, even before 1956.
+
+[macalester.edu](<https://www.macalester.edu/environmental-studies/facultystaff/chriswells/>) · [uwapress.uw.edu](<https://uwapress.uw.edu/book/9780295994291/car-country/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

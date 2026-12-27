@@ -4,6 +4,10 @@
 
 # Matt Bower
 
+Bower writes about Edmund Husserl’s account of perception, including what we miss when we look at an object.
+
+[faculty.txst.edu](<https://faculty.txst.edu/profile/1922196>)
+
 <a name="course-1"></a>
 
 ## Professional Ethics

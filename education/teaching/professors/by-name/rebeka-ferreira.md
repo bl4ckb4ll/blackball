@@ -4,6 +4,10 @@
 
 # Rebeka Ferreira
 
+At Green River College, Ferreira’s *Women and World Religions* asks how people have used sacred stories to define women’s roles.
+
+[jsis.washington.edu](<https://jsis.washington.edu/uwasdg/past-grantees/rebeka-ferreira/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Eastern Philosophy

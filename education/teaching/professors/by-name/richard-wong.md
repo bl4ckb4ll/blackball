@@ -4,6 +4,10 @@
 
 # Richard Wong
 
+Wong describes sharing slides before class and annotations and recordings afterward. One writing exercise asks students to explain the mathematics of a Möbius strip.
+
+[Teaching statement](<https://richardwong.rice.edu/assets/Richard_Wong_Teaching_Statement.pdf>) · [Research statement](<https://richardwong.rice.edu/assets/Richard_Wong_Research_Statement.pdf>) · [CV](<https://richardwong.rice.edu/assets/Richard_Wong_CV.pdf>) · [Author profile](<https://richardwong.rice.edu/materials/>)
+
 - [Math 32B](#course-1) · spring 2023 · Class materials · UCLA
 - [Math 32AH](#course-2) · fall 2022 · Class materials · UCLA
 
@@ -42,7 +46,3 @@ The first grid, matrix and prose double the horizontal coordinate. The formula b
 [assignment](<https://richardwong.rice.edu/assets/materials/22F_32AH_Challenge_Report1.pdf>)
 
 [Back to Richard Wong](#profile)
-
-## More about the teaching
-
-[Teaching statement](<https://richardwong.rice.edu/assets/Richard_Wong_Teaching_Statement.pdf>)

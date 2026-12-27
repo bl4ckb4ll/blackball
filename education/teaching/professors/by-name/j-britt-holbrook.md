@@ -4,6 +4,10 @@
 
 # J. Britt Holbrook
 
+Holbrook has explored whether games can help science and engineering students learn how to handle ethical problems in research.
+
+[people.njit.edu](<https://people.njit.edu/profile/holbrook>)
+
 <a name="course-1"></a>
 
 ## Engineering Ethics

@@ -4,6 +4,10 @@
 
 # James Harold
 
+In *Dangerous Art*, philosopher Harold asks whether a moral flaw in a work of art makes it worse as art. One of his examples comes from Confucius judging music.
+
+[mtholyoke.edu](<https://www.mtholyoke.edu/news/news-stories/separating-art-artist>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

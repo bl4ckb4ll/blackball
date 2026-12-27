@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Schueler
+# G. F. Schueler
+
+G. F. Schueler wrote *Desire* and *Reasons and Purposes*, two books about what it takes to explain why someone acted as they did.
+
+[unm.edu](<https://www.unm.edu/~schueler/CVweb.htm>) · [unm.edu (2)](<https://www.unm.edu/~schueler/101info06.html>)
+
+Course credits include Schueler.
 
 <a name="course-1"></a>
 
@@ -27,4 +33,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-f214d89db8b621c9a305"></a>Nov 7–16 · scheduled · Perry and Bratman (eds.), **Introduction to Philosophy**, 417–426, 426–436, 437–449, 450–458, 3rd ed., Oxford University Press · [HTML line 42](<https://www.unm.edu/~schueler/101info06.html>)
 - <a name="read-ph-a7703b8917df3bbbf674"></a>Nov 21–Dec 7 · scheduled · Perry and Bratman (eds.), **Introduction to Philosophy**, 598–611, 679–715, 792, 739–747, 3rd ed., Oxford University Press · [HTML line 45](<https://www.unm.edu/~schueler/101info06.html>)
 
-[Back to Schueler](#profile)
+[Back to G. F. Schueler](#profile)

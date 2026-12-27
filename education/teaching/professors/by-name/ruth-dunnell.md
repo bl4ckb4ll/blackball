@@ -4,6 +4,10 @@
 
 # Ruth Dunnell
 
+Dunnell wrote a biography of Chinggis Khan. She also studies the people the Mongols recruited to govern China, including Tanguts, Uyghurs and Muslims from Central Asia.
+
+[kenyon.edu](<https://www.kenyon.edu/directory/ruth-dunnell/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Japan Before 1800](#course-1) · Spring 2004 · HIST 162 · Kenyon College

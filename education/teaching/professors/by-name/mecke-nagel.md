@@ -4,6 +4,10 @@
 
 # Mecke Nagel
 
+Nagel founded Sophia’s Garden, where future teachers practice choosing books that can get a classroom talking about differences among people.
+
+[www2.cortland.edu](<https://www2.cortland.edu/news/sg-training-feb-edition>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Human Nature

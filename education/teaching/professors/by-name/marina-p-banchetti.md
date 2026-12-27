@@ -4,6 +4,10 @@
 
 # Marina P. Banchetti
 
+Banchetti studies the history of chemistry. In *The Chemical Philosophy of Robert Boyle*, she examines how Boyle understood atoms and the properties of the things they make up.
+
+[fau.edu](<https://www.fau.edu/artsandletters/philosophy/marina-banchetti/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Early Modern Philosophy](#course-1) · Fall 2017 · PHH 3420 · Florida Atlantic University

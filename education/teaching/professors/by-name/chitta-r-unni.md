@@ -4,6 +4,10 @@
 
 # Chitta R. Unni
 
+In a 2002 introduction to philosophy, Unni followed up an explanation of each idea with video lessons from other philosophers and a discussion of students’ interpretations.
+
+[syllabus.chaminade.edu](<https://syllabus.chaminade.edu/get_syllabus?id=4411#page=1>) · [syllabus.chaminade.edu (2)](<https://syllabus.chaminade.edu/get_syllabus?id=4405>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

@@ -4,6 +4,10 @@
 
 # Austin Rooney
 
+At Rutgers–Camden, Rooney presented a paper on weakness of will, the puzzle of doing something even when you judge another choice to be better.
+
+[philosophyandreligion.camden.rutgers.edu](<https://philosophyandreligion.camden.rutgers.edu/2022/01/20/austin-rooney-presented-his-paper-on-weakness-of-will/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

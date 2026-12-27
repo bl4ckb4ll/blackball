@@ -4,6 +4,10 @@
 
 # Michael Rosenthal
 
+Rosenthal studies the seventeenth-century philosopher Benedict Spinoza and has taught ethics, political philosophy and the history of Jewish philosophy.
+
+[jewishstudies.washington.edu](<https://jewishstudies.washington.edu/portfolio/michael-rosenthal/>)
+
 - [Introduction to Philosophy](#course-1) · Winter Quarter 2014 · PHIL 100 · University of Washington-Seattle Campus
 - [Introduction to Philosophy](#course-2) · Spring Quarter 2006 · PHIL 100 · University of Washington-Seattle Campus
 - [Introduction to Philosophy](#course-3) · Spring Quarter 2007 · PHIL 100 · University of Washington-Seattle Campus

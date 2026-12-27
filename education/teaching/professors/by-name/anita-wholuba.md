@@ -4,6 +4,10 @@
 
 # Anita Wholuba
 
+Wholuba’s 2007 dissertation *A Generation of Witnesses* examines how novels including *Beloved* and *Kindred* bear witness to the past.
+
+[tonimorrisonsociety.org](<https://www.tonimorrisonsociety.org/forms/TMS-Bibliography_2008.pdf#page=25>) · [usfonline.admin.usf.edu](<https://usfonline.admin.usf.edu/pls/prod/bwckctlg.p_disp_listcrse?crse_in=1102&schd_in=%25&subj_in=ENC&term_in=202201>)
+
 <a name="course-1"></a>
 
 ## Composition I

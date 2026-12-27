@@ -4,7 +4,11 @@
 
 # Eleanor Brown
 
-Also credited as E. Brown.
+Brown studies the economics of giving time and money. She and two colleagues investigated who makes the decision when a married couple donates to education.
+
+[pomona.edu](<https://www.pomona.edu/directory/people/eleanor-p-brown>) · [carneades.sites.pomona.edu](<https://carneades.sites.pomona.edu/2013-PPE/index.shtml>)
+
+Course credits include E. Brown.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 

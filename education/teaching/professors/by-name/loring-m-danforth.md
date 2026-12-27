@@ -4,6 +4,10 @@
 
 # Loring M. Danforth
 
+In *Children of the Greek Civil War*, Danforth and Riki Van Boeschoten trace what happened to children evacuated by the two sides in 1948. Seven former refugees tell their own stories.
+
+[scarab.bates.edu](<https://scarab.bates.edu/books/9/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

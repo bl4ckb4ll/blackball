@@ -4,6 +4,10 @@
 
 # Rocío Zambrana
 
+In *Colonial Debts*, Zambrana argues that Puerto Rico’s debt crisis intensified inequalities of race, gender and class and reinforced US colonial power.
+
+[dukeupress.edu](<https://dukeupress.edu/colonial-debts>) · [profile.uoregon.edu](<https://profile.uoregon.edu/sites/default/files/cv/cv-603.pdf#page=1>)
+
 <a name="course-1"></a>
 
 ## Recognition, Self, and Society

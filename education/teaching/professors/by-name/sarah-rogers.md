@@ -4,6 +4,10 @@
 
 # Sarah Rogers
 
+Art historian Rogers co-curated *The Light of the Levant*, an exhibition of early photographs from the late Ottoman Empire. Some of the museum labels came from her students’ drafts.
+
+[middlebury.edu](<https://www.middlebury.edu/museum/exhibitions/2023/light-levant-early-photography-and-late-ottoman-empire>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

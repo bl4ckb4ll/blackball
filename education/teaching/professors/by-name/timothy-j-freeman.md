@@ -4,6 +4,10 @@
 
 # Timothy J. Freeman
 
+In “Living on the Edge of a Volcano,” Freeman reads Nietzsche’s philosophy alongside Albert Saijo’s *Zensational Rhapsody*.
+
+[hilo.hawaii.edu](<https://hilo.hawaii.edu/chancellor/stories/2024/01/04/freeman-tenure-promotion/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Introduction to Asian Philosophy](#course-1) · Fall 2018 · PHIL 101 · University of Hawaii at Hilo

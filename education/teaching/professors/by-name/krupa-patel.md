@@ -4,6 +4,10 @@
 
 # Krupa Patel
 
+Patel specializes in what we can know through perception, a branch of philosophy concerned with the evidence our senses give us.
+
+[sjsu.edu](<https://sjsu.edu/philosophy/about-us/faculty-and-staff/index.php>)
+
 <a name="course-1"></a>
 
 ## Logic and Critical Reasoning

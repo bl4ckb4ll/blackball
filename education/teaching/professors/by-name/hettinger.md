@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# Hettinger
+# Ned Hettinger
+
+Ned Hettinger examines the objections to favoring native species in conservation and makes a case for doing so.
+
+[link.springer.com](<https://link.springer.com/chapter/10.1007/978-3-030-63523-7_22>) · [hettingern.people.charleston.edu](<https://hettingern.people.charleston.edu/Nature_Technology_and_Society_Spring_2013/Syllabus_for_NTS_Spring_2013.htm>)
+
+Course credits include Hettinger.
 
 - [Nature, Technology, and Society](#course-1) · Spring 2013 · Philosophy 150 · College of Charleston
 - [Nature, Technology, and Society](#course-2) · Spring 2015 · Philosophy 150 · College of Charleston
@@ -31,7 +37,7 @@ _No writing prompt recorded here._
 - <a name="read-ph-f58e7cf941376b28a3f3"></a>Jan 31 · scheduled · Dan Lyons, **Are Luddites Confused?**, pp. 381–403, Inquiry 22, 1979 · [HTML line 30](<https://hettingern.people.charleston.edu/Nature_Technology_and_Society_Spring_2013/Schedule_NTS_Spring_2013.htm>)
 - <a name="read-ph-e442bf6bf09b9cc4459d"></a>optional · Matthew Crawford, **The Case for Working With Your Hands** · [HTML line 25](<https://hettingern.people.charleston.edu/Nature_Technology_and_Society_Spring_2013/Schedule_NTS_Spring_2013.htm>)
 
-[Back to Hettinger](#profile)
+[Back to Ned Hettinger](#profile)
 
 <a name="course-2"></a>
 
@@ -57,4 +63,4 @@ _No writing prompt recorded here._
 - <a name="read-ph-e2a640d8c93ab502a975"></a>Feb 5 · scheduled · Dan Lyons, **Are Luddites Confused?**, pp. 381–403, Inquiry 22, 1979 · [HTML line 37](<https://hettingern.people.charleston.edu/150_Spring_2015/Schedule_NTS_Spring_2015.htm>)
 - <a name="read-ph-fcc55de807e24f1800fb"></a>optional · Matthew Crawford, **The Case for Working With Your Hands** · [HTML line 33–34](<https://hettingern.people.charleston.edu/150_Spring_2015/Schedule_NTS_Spring_2015.htm>)
 
-[Back to Hettinger](#profile)
+[Back to Ned Hettinger](#profile)

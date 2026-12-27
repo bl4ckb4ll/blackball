@@ -4,6 +4,10 @@
 
 # Ken Daley
 
+Daley’s business ethics course moves from competing moral theories to decisions about automating jobs, using animals and advertising products.
+
+[smu.edu](<https://www.smu.edu/-/media/site/intersessions/formattedsyllabi/1201/phil_1317_daley.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

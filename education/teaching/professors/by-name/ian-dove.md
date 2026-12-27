@@ -4,6 +4,10 @@
 
 # Ian Dove
 
+Can a picture make an argument? Dove has examined how logicians evaluate arguments made with images.
+
+[unlv.edu](<https://www.unlv.edu/sites/default/files/media/document/2022-10/Philosophy-Colloquium-Archives-2006-2018.pdf#page=19>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Mathematics

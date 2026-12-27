@@ -4,6 +4,10 @@
 
 # Ina Roy-Faderman
 
+Roy-Faderman trained in medicine and philosophy and has taught courses on biomedical ethics and using technology to enhance human abilities at Oregon State.
+
+[liberalarts.oregonstate.edu](<https://liberalarts.oregonstate.edu/directory/ina-roy-faderman>) · [healthhumanitiessyllabi.rice.edu](<https://healthhumanitiessyllabi.rice.edu/s/health-humanities-syllabus-repository/item/467>)
+
 <a name="course-1"></a>
 
 ## Biomedical Ethics

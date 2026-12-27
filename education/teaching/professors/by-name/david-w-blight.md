@@ -4,6 +4,10 @@
 
 # David W. Blight
 
+In *Race and Reunion*, Blight investigates how Americans remembered the Civil War. His Yale course covers the war and Reconstruction.
+
+[history.yale.edu](<https://history.yale.edu/people/david-blight>)
+
 <a name="course-1"></a>
 
 ## The Civil War and Reconstruction Era, 1845–1877

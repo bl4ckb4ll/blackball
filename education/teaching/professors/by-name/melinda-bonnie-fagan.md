@@ -4,6 +4,10 @@
 
 # Melinda Bonnie Fagan
 
+Fagan wrote *Philosophy of Stem Cell Biology* and has challenged the familiar picture of immunity as simply strong or weak.
+
+[attheu.utah.edu](<https://attheu.utah.edu/facultystaff/rethinking-immunity-beyond-strong-and-weak-qa-with-melinda-fagan/>) · [centerphilsci.pitt.edu](<https://www.centerphilsci.pitt.edu/people/melinda-fagan>)
+
 <a name="course-1"></a>
 
 ## Philosophy of Biology

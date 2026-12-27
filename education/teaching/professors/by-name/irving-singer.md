@@ -4,6 +4,10 @@
 
 # Irving Singer
 
+Singer wrote three volumes on *The Nature of Love* and a book comparing how Mozart and Beethoven portray love in their operas.
+
+[mitpress.mit.edu](<https://mitpress.mit.edu/author/irving-singer-5421/>)
+
 - [Philosophy of Love in the Western World](#course-1) · Fall 2004 · 24.261 · Massachusetts Institute of Technology
 - [The Nature of Creativity](#course-2) · Fall 2005 · 24.263 · Massachusetts Institute of Technology
 

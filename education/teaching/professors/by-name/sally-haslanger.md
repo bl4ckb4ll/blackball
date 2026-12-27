@@ -4,6 +4,10 @@
 
 # Sally Haslanger
 
+In *Resisting Reality*, Haslanger brings together twenty years of essays on how social practices shape categories such as race and gender.
+
+[philosophy.mit.edu](<https://philosophy.mit.edu/haslanger>)
+
 - [Classics of Western Philosophy](#course-1) · Fall 2025 · 24.01 · Massachusetts Institute of Technology
 - [Classics of Western Philosophy](#course-2) · Spring 2016 · 24.01 · Massachusetts Institute of Technology
 

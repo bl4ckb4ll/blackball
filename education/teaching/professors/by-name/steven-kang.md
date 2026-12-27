@@ -4,6 +4,10 @@
 
 # Steven Kang
 
+In his Rutgers philosophy of religion course, Kang asks whether the qualities traditionally attributed to God can all coexist.
+
+[sasn.rutgers.edu](<https://sasn.rutgers.edu/sites/default/files/2023-11/Philosophy%20of%20Religion%20-%20Kang.pdf#page=1>) · [sasn.rutgers.edu (2)](<https://sasn.rutgers.edu/sites/default/files/2023-11/Intro.%20to%20Ethics%20-%20Kang.pdf#page=1>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

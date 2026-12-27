@@ -4,6 +4,10 @@
 
 # Jody Cohen
 
+Cohen taught language arts at YouthBuild Philadelphia, where young people returning to school wrote about the criminal justice system and their own neighborhoods. She and Anne Dalke wrote *Steal This Classroom*.
+
+[punctumbooks.com](<https://punctumbooks.com/catalog/10.21983/P3.0261.1.00>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Changing Our Story: Shifting Identities, Altering Environments](#course-1) · Fall 2016 · Emily Balch Seminars §§19–20 · Bryn Mawr College

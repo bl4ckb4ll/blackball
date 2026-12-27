@@ -4,11 +4,11 @@
 
 # Nina Juliana White
 
+White compared drafts of students’ mathematics. She looked separately at how students chose examples after talking with peers and how they justified those examples after her comments.
+
+[Teaching statement](<https://public.websites.umich.edu/whitenj/Teaching-Nina-White-2012-11.pdf>) · [Research statement](<https://public.websites.umich.edu/whitenj/Research-Nina-White-2014-10.pdf>) · [CV](<https://sites.lsa.umich.edu/whitenj/wp-content/uploads/sites/1077/2026/12/CV-2026-12.pdf>) · [Author profile](<https://sites.lsa.umich.edu/whitenj/>)
+
 Blackball has a teaching statement here. A specific course has yet to be indexed.
-
-## More about the teaching
-
-[Teaching statement](<https://public.websites.umich.edu/whitenj/Teaching-Nina-White-2012-11.pdf>)
 
 ### Other teaching evidence
 

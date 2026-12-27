@@ -4,6 +4,10 @@
 
 # Emily Bowman
 
+Why do states and localities pay most of the cost of American public schools? Bowman studied moments when proposals for federal funding seemed likely to pass and then failed.
+
+[carleton-wp-production.s3.amazonaws.com](<https://carleton-wp-production.s3.amazonaws.com/uploads/sites/45/2019/03/f17.pdf#page=6>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

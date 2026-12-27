@@ -4,6 +4,10 @@
 
 # Mark Brasher
 
+In his Chaminade introduction to philosophy, Brasher gives particular attention to the ways myths and religious traditions address philosophical questions.
+
+[syllabus.chaminade.edu](<https://syllabus.chaminade.edu/get_syllabus?id=4394#page=1>)
+
 - [Introduction to Philosophy](#course-1) · PH100-20 · Undated or conflicting term · Chaminade University of Honolulu
 - [Introduction to Philosophy](#course-2) · Fall 2001 · PH100 · Chaminade University of Honolulu
 

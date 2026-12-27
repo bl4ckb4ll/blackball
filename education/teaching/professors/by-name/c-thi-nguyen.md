@@ -4,6 +4,10 @@
 
 # C. Thi Nguyen
 
+In *Games: Agency as Art*, Nguyen argues that game designers create ways of acting by giving players particular goals and abilities.
+
+[objectionable.net](<https://objectionable.net/2020/07/02/games-agency-as-art-a-readers-guide/>) · [sci.utah.edu](<https://sci.utah.edu/people/c-thi-nguyen/>)
+
 - [Introduction to Philosophy: Ethical Dilemmas in the Contemporary World](#course-1) · Phil 1001 · Undated or conflicting term · University of Utah
 - [Theory of Knowledge](#course-2) · PHIL 3300 · Undated or conflicting term · University of Utah
 

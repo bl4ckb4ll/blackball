@@ -4,6 +4,10 @@
 
 # Ernesto Capello
 
+In *City at the Center of the World*, Capello follows rival accounts of Quito’s past into its streets, museums and monuments. Whose story would shape Ecuador’s capital?
+
+[macalester.edu](<https://www.macalester.edu/history/facultystaff/ernestocapello/>) · [upittpress.org](<https://upittpress.org/books/9780822961666/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

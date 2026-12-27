@@ -4,6 +4,10 @@
 
 # Italo Alves
 
+Alves examines what an argument about politics can accomplish when people disagree even about how to conduct it. He compares Lyotard’s and Rancière’s criticisms of Habermas.
+
+[scholars.luc.edu](<https://scholars.luc.edu/en/persons/italo-alves/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

@@ -35,6 +35,22 @@ const summary = c => join([c.term, c.title && c.code, kind(c)]);
 const role = r => r.role === 'listed' ? 'listed · status unclear' : r.role;
 const reading_anchor = r => 'read-' + r.id;
 
+// Asterisks mark titles. Treat other punctuation in editorial text as ordinary text.
+function prose(value) {
+  const parts = value.split('*');
+  assert(parts.length % 2 === 1 && parts.every((s, i) => i % 2 === 0 || s.trim()), value);
+  return parts.map((s, i) => i % 2 ? '*' + text(s) + '*' : text(s)).join('');
+}
+
+function profile_links(p) {
+  const seen = new Map();
+  return join(p.references.map(([label, url]) => {
+    const n = (seen.get(label) ?? 0) + 1;
+    seen.set(label, n);
+    return source(n === 1 ? label : label + ' (' + n + ')', url);
+  }));
+}
+
 function question(task) {
   const links = task.links.map(link => {
     const r = link.reading;
@@ -86,14 +102,16 @@ function course(c, person, i) {
   if (c.readings.length) {
     blocks.push('### Readings · ' + c.readings.length, c.readings.map(reading).join('\n'));
   } else if (!c.examples.length) blocks.push('_No reading list recorded here._');
-  blocks.push('[Back to ' + text(person.name) + '](#profile)');
+  blocks.push('[Back to ' + text(person.display) + '](#profile)');
   return blocks.filter(Boolean).join('\n\n');
 }
 
 export function page(p) {
   const result = [anchor('profile'), '[All professors](../README.md) · [Sources and coverage](../sources.md)',
-    '# ' + text(p.name)];
-  if (p.aliases.length) result.push('Also credited as ' + text(p.aliases.join(', ')) + '.');
+    '# ' + text(p.display), prose(p.introduction), profile_links(p)];
+  const credits = p.display === p.name ? p.aliases : [p.name, ...p.aliases];
+  if (credits.length) result.push('Course credits include ' + text(credits.join(', ')) + '.');
+  for (const s of p.selections) result.push(source(s.title, s.url) + ' · ' + prose(s.note));
   if (p.entries.length) {
     if (task_count(p.entries)) result.push('Questions are paraphrased. Follow each assignment link for the original directions and choices.');
     if (p.entries.length > 1) {
@@ -102,7 +120,6 @@ export function page(p) {
     }
     result.push(...p.entries.map((c, i) => course(c, p, i)));
   } else result.push('Blackball has a teaching statement here. A specific course has yet to be indexed.');
-  if (p.statement) result.push('## More about the teaching', source('Teaching statement', p.statement));
   if (p.extra.length) result.push('### Other teaching evidence', ...p.extra.map(example));
   return result.join('\n\n') + '\n';
 }
@@ -114,12 +131,14 @@ export function directory() {
     if (!groups.has(letter)) groups.set(letter, []);
     const n = p.entries.length;
     const details = schools(p).join(' / ') || (n ? p.entries[0].code : 'Teaching statement');
-    const name = [name_link(p.name, 'by-name/'), ...p.aliases.map(text)].join(' / ');
+    const name = [local(p.display, 'by-name/' + p.id + '.md'), p.display !== p.name && text(p.name),
+      ...p.aliases.map(text)].filter(Boolean).join(' / ');
     const row = [name, text(details), n, reading_count(p.entries), task_count(p.entries)];
     groups.get(letter).push('| ' + row.join(' | ') + ' |');
   }
   const intro = ['# Find a professor',
-    'Choose a name to see the courses, readings and writing assignments Blackball has collected. Use Find on this page to look for a name or school.',
+    'Who thought up that assignment? Open a name to read about the teacher’s own work and follow it back to a course, a reading or a question. Use Find to look for a name or school.',
+    '[Stacie Cassarino](by-name/stacie-cassarino.md) reads cookbooks alongside poems. In one exercise, half the class has good news to deliver and half has bad news. Both groups describe the kitchen.',
     '[Megan Wallace](by-name/megan-wallace.md) asks students to invent a dialogue. [Justin Dainer-Best](by-name/justin-dainer-best.md) asks for three definitions of trauma across a semester. [Timothy J. Freeman](by-name/timothy-j-freeman.md) assigns the Grand Inquisitor in two courses. Compare what each paper asks.',
     join([...groups.keys()].map(l => local(l, '#' + l.toLowerCase()))),
     count(profiles.length) + ' names · ' + count(attributed.length) + ' course records · ' +

@@ -4,6 +4,10 @@
 
 # J. Pablo Silva
 
+Silva wrote his dissertation on Chilean middle-class unions. His research asks how the middle class helped build some of Chile’s most powerful parties on the left.
+
+[grinnell.edu](<https://www.grinnell.edu/user/silvajp>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

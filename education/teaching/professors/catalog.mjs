@@ -249,10 +249,57 @@ for (const entry of records.values()) {
     person.entries.push(entry);
   }
 }
+// Narrative belongs to a reviewed person ID, never to a guessed name match.
+const checked_source = (person, id) => {
+  const row = get(sources, id);
+  assert.equal(row.person, person.name, 'Wrong source owner for ' + person.id);
+  return row;
+};
 for (const teacher of people.values()) {
   const person = profile(teacher.person);
-  person.statement = get(sources, teacher.teaching_statement).url;
+  person.statement = checked_source(person, teacher.teaching_statement).url;
+  person.materials = [teacher.teaching_statement, teacher.research_statement, teacher.cv, teacher.identity_source]
+    .filter(id => id !== '-').map(id => checked_source(person, id));
   person.extra = extra.get(teacher.person) ?? [];
+}
+
+const source_labels = {
+  profile: 'Author profile', teaching_page: 'Teaching page', teaching_statement: 'Teaching statement',
+  research_statement: 'Research statement', cv: 'CV'
+};
+function introduction_link(person, ref) {
+  if (/^https?:\/\//.test(ref)) {
+    const domain = new URL(ref).hostname.replace(/^www\./, '');
+    return [domain, ref];
+  }
+  const row = checked_source(person, ref);
+  assert(Object.hasOwn(source_labels, row.kind), ref);
+  return [source_labels[row.kind], row.url];
+}
+
+// Source log IDs let the teaching collection supply the actual statement and CV links.
+// Keep the public name separate from the source credit and the stable page address.
+export function attach_introductions(persons, rows) {
+  const notes = index(rows, 'profile');
+  for (const id of notes.keys()) assert(persons.has(id), 'Unknown profile ' + id);
+  for (const p of persons.values()) {
+    const note = get(notes, p.id);
+    assert(note.introduction.trim() && note.source.trim(), 'Missing introduction or source for ' + p.id);
+    p.introduction = note.introduction;
+    p.display = note.public_name || p.name;
+    p.references = [];
+    const refs = [note.source, note.additional_source, ...(p.materials ?? []).map(r => r.source_id)];
+    for (const ref of refs.filter(Boolean)) {
+      const link = introduction_link(p, ref);
+      if (!p.references.some(([, url]) => url === link[1])) p.references.push(link);
+    }
+    p.selections = [];
+  }
+}
+attach_introductions(names, table('teaching/professors/introductions'));
+for (const row of table('teaching/professors/selections')) {
+  assert(row.title && row.note && row.url, 'Incomplete selection for ' + row.profile);
+  get(names, row.profile).selections.push(row);
 }
 
 export const surname = name => name.match(/(?:Van Norden|de Bres|de Oliveira|De Loera|\S+)$/)[0];

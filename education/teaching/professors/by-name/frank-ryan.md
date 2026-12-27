@@ -4,6 +4,10 @@
 
 # Frank Ryan
 
+Ryan worked in broadcast journalism and ran a record store before turning to philosophy, where he studies American pragmatism and the philosophy of economics.
+
+[kent.edu](<https://www.kent.edu/philosophy/frank-ryan>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

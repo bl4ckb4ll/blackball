@@ -2,7 +2,13 @@
 
 [All professors](../README.md) · [Sources and coverage](../sources.md)
 
-# ADR Cremer
+# Andrea Cremer
+
+Cremer wrote the young adult novel *Nightshade* while teaching history at Macalester. In another course, *History on the Dark Side*, she explored why Americans believed in witches, spirits and monsters.
+
+[macalester.edu](<https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/November2010.pdf#page=1>) · [macalester.edu (2)](<https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist19405.pdf#page=1>)
+
+Course credits include ADR Cremer.
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -57,4 +63,4 @@ Start with an account of your own education. Revise it at the end of term as pra
 - <a name="read-macalester-historians-2011-obrien"></a>Tim O’Brien, **In the Lake of the Woods** · [Nov 30](<https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf>)
 - <a name="read-macalester-historians-2011-wars"></a>Linenthal and Engelhardt, **History Wars** · [Dec 7](<https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf>)
 
-[Back to ADR Cremer](#profile)
+[Back to Andrea Cremer](#profile)

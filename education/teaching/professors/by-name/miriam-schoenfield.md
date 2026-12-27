@@ -4,6 +4,10 @@
 
 # Miriam Schoenfield
 
+Schoenfield studies how learning why you came to hold a belief might change how confident you should be that it’s true.
+
+[miriamschoenfield.com](<https://www.miriamschoenfield.com/>) · [philosophy.mit.edu](<https://philosophy.mit.edu/schoenfield>)
+
 <a name="course-1"></a>
 
 ## Problems of Philosophy

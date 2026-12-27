@@ -4,6 +4,10 @@
 
 # Carol Lasser
 
+In *Elusive Utopia*, Lasser and Gary Kornblith investigate their own college town. How did Oberlin go from a stronghold of abolitionism to a place that practiced segregation after the Civil War?
+
+[oberlin.edu](<https://www.oberlin.edu/news/elusive-equality-conversation-carol-lasser-and-gary-kornblith>) · [oberlin.edu (2)](<https://www.oberlin.edu/carol-lasser>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Women’s Lives, Women’s Activism in American History](#course-1) · Fall 2000 · History 147 · Oberlin College

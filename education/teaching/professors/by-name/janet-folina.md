@@ -4,6 +4,10 @@
 
 # Janet Folina
 
+Folina studies what counts as proof in mathematics and has written about why Henri Poincaré thought mathematicians needed intuition.
+
+[macalester.edu](<https://www.macalester.edu/philosophy/facultystaff/janetfolina/>)
+
 <a name="course-1"></a>
 
 ## Modern Philosophy

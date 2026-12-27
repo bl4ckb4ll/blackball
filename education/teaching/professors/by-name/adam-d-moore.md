@@ -4,6 +4,10 @@
 
 # Adam D. Moore
 
+Moore argues for a right to control personal medical information and examines when protecting public health could justify overriding it.
+
+[pubmed.ncbi.nlm.nih.gov](<https://pubmed.ncbi.nlm.nih.gov/20799052/>) · [faculty.washington.edu](<https://faculty.washington.edu/moore2/moore.htm>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

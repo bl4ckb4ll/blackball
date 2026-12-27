@@ -4,6 +4,10 @@
 
 # Sohrab Behdad
 
+In *Class and Labor in Iran*, Behdad and Farhad Nomani compare the country’s workforce before and after the revolution. How much did the revolution change who belonged to which class?
+
+[press.syr.edu](<https://press.syr.edu/supressbooks/1019/class-and-labor-in-iran/>) · [personal.denison.edu](<https://personal.denison.edu/~behdad/publications/>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Political Economy of the Middle East](#course-1) · Spring 2002 · 441 · Denison University

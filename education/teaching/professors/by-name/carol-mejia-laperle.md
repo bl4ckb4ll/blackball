@@ -4,6 +4,10 @@
 
 # Carol Mejia-LaPerle
 
+Mejia-LaPerle edited *Race and Affect in Early Modern English Literature*, a collection about how writers convey the emotions bound up with race.
+
+[lib.asu.edu](<https://lib.asu.edu/shelf-life/race-and-affect-early-modern-english-literature>) · [people.wright.edu](<https://people.wright.edu/carol.mejia-laperle>)
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

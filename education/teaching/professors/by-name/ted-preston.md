@@ -4,6 +4,10 @@
 
 # Ted Preston
 
+At Río Hondo College, Preston teaches philosophy as an ancient practice of changing how one lives.
+
+[jsis.washington.edu](<https://jsis.washington.edu/wordpress/wp-content/uploads/2023/11/F23-PHIL-101-online-16-week.pdf#page=1>) · [riohondo.edu](<https://www.riohondo.edu/academics/divisions/behavioral-social-sciences/departments-degrees-certificates/philosophy/>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

@@ -4,6 +4,10 @@
 
 # Miles Hentrup
 
+Hentrup examines what Hegel meant when he claimed that his *Logic* could begin without taking anything for granted.
+
+[scholarscommons.fgcu.edu](<https://scholarscommons.fgcu.edu/esploro/outputs/journalArticle/Hegels-Logic-as-Presuppositionless-Science/99383409325206570>) · [fgcu.edu](<https://www.fgcu.edu/directory/mhentrup>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

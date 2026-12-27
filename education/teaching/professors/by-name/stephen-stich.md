@@ -4,6 +4,10 @@
 
 # Stephen Stich
 
+Stich works in experimental philosophy and moral psychology and designed a Rutgers course called *Human Nature and Human Diversity*.
+
+[philosophy.rutgers.edu](<https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/635-stich-stephen>)
+
 <a name="course-1"></a>
 
 ## Introduction to Philosophy

@@ -4,6 +4,10 @@
 
 # Ron Bombardi
 
+Bombardi’s teaching ranges from advanced formal logic to the philosophy of music. At Middle Tennessee State he has also taught the history of philosophy.
+
+[capone.mtsu.edu](<https://capone.mtsu.edu/rbombard/RB/Vita12.pdf#page=1>)
+
 - [Introduction to Philosophy](#course-1) · Fall 2023 · PHIL 1030-002, 003 &amp; 005 · Middle Tennessee State University
 - [Introduction to Philosophy](#course-2) · Fall 2024 · PHIL 1030-013 · Middle Tennessee State University
 - [Introduction to Philosophy](#course-3) · Spring 2023 · PHIL 1030-004 &amp; 005 · Middle Tennessee State University
