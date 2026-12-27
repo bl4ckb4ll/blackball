@@ -1,0 +1,65 @@
+# What would I have to write?
+
+[Read the questions by college](prompts.md) · [Syllabi](courses.tsv) · [Reading schedules](readings.tsv) · [Deadlines, choices and length](assignments.tsv) · [All 105 questions and tasks](questions.tsv)
+
+Reed assigned the same hundred pages of Andrew George’s *Gilgamesh* twice. Christian Kroll gave the opening lecture under the same title. Both years the first paper ran 1,250–1,500 words. Try answering the two questions with the same set of notes.
+
+- [Fall 2025](https://www.reed.edu/humanities/hum110/paper-topics/2025-26/fall1.html) takes you to tablet XI. Gilgamesh has failed to stay awake. What does his exchange with Uta-napishti tell you about the limits of a human body?
+- [Fall 2026](https://www.reed.edu/humanities/hum110/paper-topics/2026-27/fall1.html) takes you back to the prologue. Why are you told to inspect Uruk? Connect that command to the description of Gilgamesh a few lines later.
+
+The [2025](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) and [2026](https://www.reed.edu/humanities/hum110/syllabus/2026-27/fall.html) reading lists agree on the translation, the tablets and the pages. An answer grounded entirely in the passage assigned in 2025 would miss both passages specified in 2026.
+
+## Syllabi and handouts
+
+Choose a **college** for the full set of examples collected here, a **course** for the syllabus or an **assignment** for the original directions. Each row puts a scheduled reading beside a writing task from the same offering. Only some questions require that particular text. The questions below are paraphrases.
+
+| College and term | Course | On the schedule | What the instructor asks |
+| --- | --- | --- | --- |
+| [Bard](prompts.md#bard) · Spring 2018 | [Popular Sovereignty in Theory and Practice](https://www.ssrc.org/wp-content/uploads/2021/05/Paper-2.pdf) | Feb 5–12, Plato, *Republic* | Does Socrates need the noble lie to found a just city? [First essay, 3](https://www.ssrc.org/wp-content/uploads/2021/05/Paper-2.pdf#page=5) |
+| [Bard](prompts.md#bard) · Spring 2021 | [Trauma](https://faculty.bard.edu/jdainerbest/trauma/s21/index.html) | Mar 5, Cisneros, Keret and So | Define trauma three times. Compare the last definition with both earlier attempts. [Definition papers](https://faculty.bard.edu/jdainerbest/trauma/s21/index.html) |
+| [Smith](prompts.md#smith) · Fall 2023 | [Literary Borders](https://sites.smith.edu/fys195-01-f23/?page_id=10) | Oct 17–Nov 16, Bechdel, Torres and Baldwin | How does breaking chronology change a story’s social criticism? [Essay 2, Time & Form](https://sites.smith.edu/fys195-01-f23/?page_id=252) |
+| [Smith](prompts.md#smith) · Fall 2023 | [Colloquium: Introduction to Creative Writing](https://sites.smith.edu/eng125-03-f23/?page_id=16) | Sep 12, Joan Didion, *Why I Write* | Use your September letter to judge how your own writing changed. [Final reflection](https://sites.smith.edu/eng125-03-f23/?page_id=461) |
+| [Pomona](prompts.md#pomona) · Fall 2013 | [Problems of Philosophy](https://carneades.sites.pomona.edu/2013-PoP/syllabus.pdf) | Oct 3, Descartes, *Meditations* I–II | Does Hobbes’s ability to recognize a dream when awake answer Descartes? [Paper 2, 1](https://carneades.sites.pomona.edu/2013-PoP/asm-2-hdo.pdf) |
+| [Pomona](prompts.md#pomona) · Fall 2013 | [Freedom, Markets, and Well-Being](https://carneades.sites.pomona.edu/2013-PPE/syllabus.pdf) | Nov 7, Richard Posner on privacy | What evidence could test a challenge to Posner’s assumptions about rationality? [Essay 2, B](https://carneades.sites.pomona.edu/2013-PPE/assignment-2.pdf) |
+| [Scripps](prompts.md#scripps) · Fall 2023 | [Introduction to Global Politics](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/654697322bae4e3a0c09a7cc/1699125042795/Introduction%2Bto%2BGlobal%2BPolitics%2B%2528Fall%2B2023%2529%2BSyllabus.pdf) | Sep 5, James C. Scott and Charles Tilly on the state | Whose assumptions does a current editorial rely on? Defend a position of your own. [Editorial analysis](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/654697322bae4e3a0c09a7cc/1699125042795/Introduction%2Bto%2BGlobal%2BPolitics%2B%2528Fall%2B2023%2529%2BSyllabus.pdf#page=3) |
+| [Scripps](prompts.md#scripps) · Fall 2024 | [Decolonizations](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a174cd5fd2d7dfab1bf29/1748637516731/Decolonizations%2B%28Fall%2B2024%29%2BSyllabus.pdf) | Sep 30, Tuck and Yang on decolonization | Choose an institution. How did colonialism shape it and what would you change? [October essay](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a174cd5fd2d7dfab1bf29/1748637516731/Decolonizations%2B%28Fall%2B2024%29%2BSyllabus.pdf#page=3) |
+| [Scripps](prompts.md#scripps) · Spring 2025 | [Critical Perspectives & Marginalized Voices in Global Politics](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a1738e2b91a39783c3f01/1748637496666/Critical%2BPerspectives%2B%26%2BMarginalized%2BVoices%2Bin%2BGlobal%2BPolitics%2B-%2BSpring%2B2025%2BSyllabus.pdf) | Apr 14, Kaltofen and [Wilderson](../../../people/frank-b-wilderson-iii.md) | Use a perspective of your choice on an issue of your choice. Wilderson is on the schedule. The paper leaves the author open. [Final paper](https://static1.squarespace.com/static/60ecb9f1309b407209654281/t/683a1738e2b91a39783c3f01/1748637496666/Critical%2BPerspectives%2B%26%2BMarginalized%2BVoices%2Bin%2BGlobal%2BPolitics%2B-%2BSpring%2B2025%2BSyllabus.pdf#page=4) |
+| [Oberlin](prompts.md#oberlin) · Fall 2000 | [Women’s Lives, Women’s Activism in American History](https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html) | Oct 25–30, Ida B. Wells, *Crusade for Justice* | Could Black and white women have formed an alliance against lynching? [Assignment 3](https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html) |
+| [Oberlin](prompts.md#oberlin) · Fall 2002 | [Women and Power in Nineteenth-Century America](https://www2.oberlin.edu/faculty/classer/History322/default.html) | Sep 30, Tera Hunter on wage labor in Atlanta | How well do the historians from one chosen week explain women’s power? [First paper](https://www2.oberlin.edu/faculty/classer/History322/FirstWritingAssignment.htm) |
+| [Oberlin](prompts.md#oberlin) · Fall 2009 | [Metaphysics: Persons and Properties](https://www2.oberlin.edu/faculty/mwallace/Phil208F09Syllabus.html) | Oct 14, David and Stephanie Lewis, *Holes* | Write a dialogue that transfers the arguments to something the course never considers. [Paper II, 3](https://www2.oberlin.edu/faculty/mwallace/Phil208F09PaperTopicsII.html) |
+| [Oberlin](prompts.md#oberlin) · Spring 2010 | [Knowledge and Reality](https://www2.oberlin.edu/faculty/mwallace/Phil120S10Syllabus.html) | Apr 8, Pascal, *Pensées* §233 | What does the wager assume about how we come to believe something? [Paper II, 4](https://www2.oberlin.edu/faculty/mwallace/Phil120S10PaperTopicsII.html) |
+| [Reed](prompts.md#reed) · Fall 2025 | [Introduction to the Humanities](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) | Sep 3, *Gilgamesh*, tablets I–XI | What does the failed effort to stay awake tell us about the body? [First paper](https://www.reed.edu/humanities/hum110/paper-topics/2025-26/fall1.html) |
+| [Reed](prompts.md#reed) · Fall 2026 | [Introduction to the Humanities](https://www.reed.edu/humanities/hum110/syllabus/2026-27/fall.html) | Aug 31, *Gilgamesh*, tablets I–XI | Why direct our attention to the city before describing the king? [First paper](https://www.reed.edu/humanities/hum110/paper-topics/2026-27/fall1.html) |
+| [Reed](prompts.md#reed) · Fall 2005 | [American Gothic](https://people.reed.edu/~leibman/ENGLISH205F05.pdf) | Nov 1 and 3, Melville, *Benito Cereno* | What fear does a contemporary document reveal? How does it change your reading? [Cultural context](https://people.reed.edu/~leibman/ENGLISH205F05.pdf#page=4) |
+| [Williams](prompts.md#williams) · Fall 2013 | [Skepticism & Relativism](https://sites.williams.edu/jcruz/files/2017/08/skeprelsyllabus2015.pdf) | Week 5, Descartes, *Meditations* I–II | Can you know you exist? Is it reasonable to believe in an external world? [Week 5](https://sites.williams.edu/jcruz/files/2017/08/skeprelsyllabus2015.pdf#page=2) |
+| [Swarthmore](prompts.md#swarthmore) · Spring 2008 | [Murder in a Mill Town: A Window on Social Change in the Early Republic](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf) | Apr 10, cartoons, press accounts and Tocqueville | Why did people on both sides of a murder trial suspect a conspiracy? [Paper 2](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=3) |
+
+## What kind of answer earns credit?
+
+**Can I leave the question open?** In the [Bard miniature, p. 6](https://www.ssrc.org/wp-content/uploads/2021/05/Paper-2.pdf#page=6), the student starts with a question, works through passages and ends with further questions. In [Pomona’s first paper, topic 1](https://carneades.sites.pomona.edu/2013-PoP/asm-1-hdo.pdf), a student who reconstructs Singer’s reasoning, raises a serious objection and gives Singer a convincing reply still owes a judgment about whether the reply succeeds.
+
+**Who gets to try again?** In [Oberlin History 147](https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html), every student has to write the first paper. It receives comments and carries no grade. At [Swarthmore, p. 8](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=8), students return to one of their first two papers after working on the case all semester. [Smith’s third essay sheet](https://sites.smith.edu/fys195-01-f23/?page_id=280) even shows a revision by the instructor. Scroll to section III and compare the struck-out directions with the five-page reflection that replaces them.
+
+**Whose evidence counts?** [Reed’s fourth paper, topic 6](https://www.reed.edu/humanities/hum110/paper-topics/2026-27/fall4.html) puts a letter about exchanging goods beside objects recovered from a shipwreck. Which claims could be made from the cargo alone? [Swarthmore’s third paper, p. 3](https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=3) asks students to write fiction or drama about the case of a textile worker’s death and then account for what they did differently with the historical material.
+
+## How to check an entry
+
+Reviewed December 27, 2026. This selection includes 16 offerings from Bard, Smith, Pomona, Scripps, Oberlin and Reed. Williams adds another reading of Descartes. Swarthmore places Tocqueville in a different setting from Bard. The sample spans 2000–2026. It documents work offered or assigned in particular classes. It cannot tell us what a typical student wrote, whether anyone received the promised comments or what they learned.
+
+1. Find the offering in [courses.tsv](courses.tsv). Follow the syllabus and any separate schedule. A blank code means the packet gives none. Each term has a separate course key.
+2. Use that key in [readings.tsv](readings.tsv) to find the meeting and the assigned passage. The 139 entries are selected schedule records. Several cover one work in parts or a cluster printed together.
+3. Check [assignments.tsv](assignments.tsv) for the deadline, length, conditions and source location. The 62 entries include exercises, options to write in place of an exam, and revisions. A posted deadline tells us when work was expected. It leaves the student’s available study time unknown.
+4. Group [questions.tsv](questions.tsv) by assignment. One row describes a task or an option. The nine headings on Smith’s second paper are choices for **one** essay. Only `short_excerpt` quotes the directions. The original links retain the complete wording. Dates, instructor names and the classifications below describe the public documents. These are manual source readings without an archive of the original response bytes.
+
+The `reading_links` column joins to reading IDs separated by `|`. The `reading_basis` field tells you why.
+
+| Basis | What the connection means |
+| --- | --- |
+| prompt | The instructions identify the text, author, argument or passage. Follow the handout for alternatives. |
+| book choice | The writer selects one book from the linked set. |
+| week choice | The writer selects one week. Linked readings illustrate the eligible weeks. |
+| group | The syllabus gives different groups different texts. |
+| schedule | The reading accompanies the topic. The task does not establish a mandatory citation. |
+| open | No individual scheduled work linked here. The assignment may still require course material. |
+
+[Teaching evidence](../README.md) · [How to evaluate the purchase](../../README.md) · [First-person account of having to produce an interpretation on demand](../../receipts/2026-09-21-critical-thinking-performed-analysis/receipt.txt)
