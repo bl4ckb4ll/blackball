@@ -7,6 +7,7 @@ It does not ask only whether education is culturally admirable or whether some g
 ## Core notes
 
 - [What would I write?](teaching/liberal-arts/README.md) Read *Genji* at Kenyon and Hamilton, try writing about one event three ways, or find a question of your own in 65 course offerings at 25 colleges.
+- [Find a professor](teaching/professors/README.md) to see their courses, readings and writing assignments together.
 - [What will I get to work with in class?](teaching/README.md) — check instructors’ accounts against dated syllabi, handouts, worked examples and assignments.
 
 - [Engineering’s implied social-benefit promise](engineering-social-benefit-promises.md) — whole recruiting presentations, responsibility before enrollment, the worker-pay criterion, and how technical work can concentrate income and control; [research issue #235](https://github.com/bl4ckb4ll/blackball/issues/235).

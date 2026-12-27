@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a professor · Blackball</title>
+<style>
+:root{--paper:#fdfbf6;--green:#125448;--ink:#1d2f2d;--dim:#556660;--rule:#d8dcd1;--rust:#934124}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #bc6039;outline-offset:2px}
+header{background:#133c35;color:white;padding:14px max(4vw,(100vw - 1330px)/2);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header b{font: bold 25px Georgia,serif;letter-spacing:-1px}
+header b:before{content:'';display:inline-block;height:16px;width:16px;border-radius:100%;background:#e5b68d;margin:0 9px 0 0}
+header span{font-size:13px;color:#e7efe5}
+main{display:grid;grid-template-columns:clamp(280px,30%,365px) minmax(0,1fr);max-width:1380px;margin:auto}
+aside{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:26px 22px 16px;border-right:1px solid var(--rule);background:#f3f4ee}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;color:var(--green);border:none;padding:0;font-weight:600}
+label[for=q]{font:25px Georgia,serif;margin-bottom:12px}
+#q{width:100%;padding:12px;border:1px solid #86988f;border-radius:5px;background:white}
+#q::placeholder{font-size:14px}
+.tools,.tools label,.choice{display:flex;align-items:center;gap:6px}
+.tools,.choice{justify-content:space-between;font-size:13px;flex-wrap:wrap}
+.tools{margin:10px 0 17px}
+input[type=checkbox]{accent-color:var(--green);width:16px;height:16px;margin-left:0}
+.choice{color:var(--dim);margin-bottom:8px}
+#results{overflow-y:auto;border-top:1px solid var(--rule);overscroll-behavior:contain}
+.result{display:block;border-bottom:1px solid var(--rule);padding:11px 12px;text-decoration:none;border-left:3px solid transparent}
+.result strong{font-size:16px;font-weight:600}
+.result span{display:block;color:var(--dim);font-size:13px;line-height:1.35;margin-top:2px}
+.result:hover{background:#e9eee6}
+.result[aria-current]{background:#dce9df;border-left-color:var(--green)}
+.result:focus-visible{outline-offset:-3px}
+[hidden]{display:none!important}
+#empty{padding:18px 4px;color:var(--dim)}
+#reader{padding:30px clamp(22px,5vw,80px) 90px;min-width:0;max-width:970px;overflow-wrap:anywhere}
+.eyebrow,h3{color:var(--rust);letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:720}
+.eyebrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.eyebrow button{font-size:13px;letter-spacing:0}
+article{font:18px/1.58 Georgia,serif}
+h1,h2{font-weight:normal;line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(36px,4.6vw,58px);margin:10px 0 12px}
+h2{font-size:clamp(28px,3.2vw,38px);border-top:1px solid #91a69a;padding-top:24px;margin:25px 0 14px}
+h3{margin:24px 0 12px}
+.numbers,p,h3,blockquote,.toplist,.bibliography,li em,li a,summary,footer{font-family:system-ui,sans-serif}
+p,.numbers,.toplist,footer{font-size:15px;line-height:1.55}
+p{margin:9px 0}
+.anchor{margin:0}
+.numbers{color:var(--green);font-weight:600;margin-bottom:14px}
+.numbers+p,footer{color:var(--dim)}
+.toplist{padding:0;list-style:none;color:var(--dim);margin-top:22px}
+.toplist li{margin:0;padding:9px 0;border-top:1px solid var(--rule)}
+.toplist a{font-weight:600}
+ul{padding-left:1.25em}
+li{margin:12px 0}
+li::marker{color:var(--rust)}
+li em,li a{font-size:14px}
+li em{color:var(--dim);display:inline-block;font-style:normal}
+li em:first-of-type{display:block;margin:4px 0 -2px}
+blockquote{border-left:3px solid #dab38e;color:#475852;margin:18px 0;padding:3px 17px;background:#f6f2e9}
+details{border-top:1px solid var(--rule);margin-top:18px}
+summary{cursor:pointer;font-weight:650;color:var(--green);padding:11px 0;font-size:16px}
+.bibliography{list-style:none;padding:0;margin-top:0;font-size:15px}
+.bibliography li{margin:0;padding:11px 0;border-top:1px solid var(--rule)}
+li.highlight{background:#fbebbc;box-shadow:0 0 0 6px #fbebbc}
+[id]{scroll-margin-top:18px}
+footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:12px;font-size:13px}
+#toggle{display:none}
+@media(max-width:760px){
+  main{display:block} header{padding:10px 18px}header span{display:none}
+  aside{height:auto;position:relative;padding:14px 18px 8px;border-right:0;border-bottom:1px solid var(--rule)}
+  label[for=q]{font-size:19px;margin-bottom:8px} #results{max-height:42vh}
+  #reader{padding:19px 18px 55px} .tools{margin:6px 0} #toggle{display:block}
+  aside.compact #results,aside.compact #empty{display:none}
+  article{font-size:17px}p,.numbers{font-size:14px}
+}
+@media print{header,aside,.eyebrow,footer{display:none}main{display:block}#reader{padding:0}li{break-inside:avoid}}
+</style>
+<header><b>Blackball</b><span><!--STATS--></span></header>
+<main>
+<aside class="compact">
+<label for="q">Find a professor</label>
+<input type="search" id="q" placeholder="Name, college or course" autocomplete="off">
+<div class="tools"><label><input type="checkbox" id="tasks">With questions or tasks</label><button id="clear">Reset</button></div>
+<div class="choice"><span id="matches" role="status"></span><button id="toggle" aria-controls="results">Browse names</button></div>
+<nav id="results" aria-label="Professor results"><!--LIST--></nav>
+<div id="empty" hidden>No match. Try a surname or clear the filter.</div>
+</aside>
+<section id="reader">
+<div class="eyebrow">Teaching archive <button id="expand">Show all readings</button></div>
+<article id="profile" tabindex="-1"></article>
+<footer>Blackball collects selected course materials. Records can include samples, versions, and shared classes. A blank means no entry here. A task can be one of several options. The original documents open online.<p><button id="find">Find another professor ↑</button></p></footer>
+</section>
+</main>
+<!--PAGES-->
+<script>
+const byId = id => document.getElementById(id);
+const search = byId('q'), tasks = byId('tasks'), profile = byId('profile');
+const results = byId('results'), aside = document.querySelector('aside');
+const normalize = s => s.normalize('NFKD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const items = [...results.children].map(a => ({a, text: normalize(a.querySelector('strong').textContent + ' ' + a.querySelector('span').textContent + ' ' + a.dataset.terms)}));
+const small = matchMedia('(max-width:760px)');
+let current, selected;
+function browse(open) {
+  aside.classList.toggle('compact', !open);
+  byId('toggle').textContent = open ? 'Hide names' : 'Browse names';
+  byId('toggle').setAttribute('aria-expanded',open);
+}
+function filter() {
+  const words = search.value.trim().split(/\s+/).map(normalize).filter(Boolean);
+  let count = 0;
+  for (const {a,text} of items) {
+    a.hidden = (tasks.checked && !Number(a.dataset.tasks)) || !words.every(w=>text.includes(w));
+    if (!a.hidden) count++;
+  }
+  byId('matches').textContent = count + (count===1 ? ' match' : ' matches');
+  byId('empty').hidden = !!count;
+  results.scrollTop=0;
+}
+search.oninput = tasks.onchange = () => {filter(); browse(true)};
+search.onfocus = () => browse(true);
+search.onkeydown = event => {
+  if (event.key==='Enter') results.querySelector('a:not([hidden])')?.click();
+  if (event.key==='ArrowDown') {event.preventDefault();results.querySelector('a:not([hidden])')?.focus()}
+};
+byId('clear').onclick = () => {search.value='';tasks.checked=false;filter();search.focus();browse(true)};
+byId('find').onclick = () => {window.scrollTo(0,0);search.focus();search.select();browse(true)};
+byId('toggle').onclick = () => browse(aside.classList.contains('compact'));
+function expansion() {
+  const all = [...profile.querySelectorAll('details')];
+  byId('expand').hidden = !all.length;
+  byId('expand').textContent = all.every(el=>el.open) ? 'Hide readings' : 'Show all readings';
+}
+function show() {
+  let [id, dest] = location.hash.slice(1).split('/');
+  if (!byId('page-'+id)) id='megan-wallace';
+  if (current!==id) {
+    current=id;
+    selected?.removeAttribute('aria-current');
+    selected=items.find(item=>item.a.hash==='#'+id).a;
+    selected.setAttribute('aria-current','page');
+    if (!selected.hidden) results.scrollTop=selected.offsetTop-results.offsetTop-50;
+    profile.innerHTML=byId('page-'+id).textContent;
+    document.title=profile.querySelector('h1').textContent+' · Blackball';
+    profile.querySelector('a[href*="/course-"]')?.closest('ul')?.classList.add('toplist');
+    for (const a of profile.querySelectorAll('p > a[id]')) a.parentElement.classList.add('anchor');
+    for (const h of profile.querySelectorAll('h3')) {
+      if (!h.textContent.startsWith('Readings ·')) continue;
+      const list=h.nextElementSibling, details=document.createElement('details');
+      const summary=document.createElement('summary');
+      summary.textContent=h.textContent;
+      list.className='bibliography';
+      h.replaceWith(details);
+      details.append(summary,list);
+      details.open = !Number(selected.dataset.tasks) && profile.querySelectorAll('h2').length===1;
+      details.ontoggle=expansion;
+    }
+    expansion();
+  }
+  browse(false);
+  profile.querySelector('.highlight')?.classList.remove('highlight');
+  const target=dest && byId(dest);
+  if (target && profile.contains(target)) {
+    const parent=target.closest('details');
+    if (parent) parent.open=true;
+    const line=target.closest('li');
+    if (line) line.classList.add('highlight');
+    (line || target).scrollIntoView({block:'start'});
+  } else if (small.matches && location.hash) byId('reader').scrollIntoView();
+  else window.scrollTo(0,0);
+}
+byId('expand').onclick = () => {
+  const open=!!profile.querySelector('details:not([open])');
+  for(const el of profile.querySelectorAll('details')) el.open=open;
+  expansion();
+};
+window.onhashchange=show;
+document.addEventListener('click', e=>{
+  const link=e.target.closest('a[href^="#"]');
+  if (link && link.hash===location.hash) {e.preventDefault();show()}
+});
+filter();show();
+</script>
+</html>

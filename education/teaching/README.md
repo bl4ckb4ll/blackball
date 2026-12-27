@@ -1,6 +1,6 @@
 # What will I get to work with in class?
 
-[Compare 49 instructors](compare.md) · [Inspect course examples](compare.md#check-a-particular-class) · [Check source versions](versions.md)
+[Find a professor](professors/README.md) · [Compare 49 instructors](compare.md) · [Inspect course examples](compare.md#check-a-particular-class) · [Check source versions](versions.md)
 
 Before you pay for a course, try one explanation. Pick a subject you want to learn. Read up to the first place where the instructor expects you to supply a step. Can you tell what to do next? If you get stuck, can you find another explanation, a worked solution or a way to get feedback?
 
