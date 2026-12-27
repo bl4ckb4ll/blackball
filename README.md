@@ -80,7 +80,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Education and occupational pathways
 
-- [What would I have to write?](education/teaching/liberal-arts/README.md) pairs syllabi with essay questions at Bard, Smith, Pomona, Scripps, Oberlin, Reed, Williams and Swarthmore. Compare two first papers on the same translation of *Gilgamesh*.
+- [What would I have to write?](education/teaching/liberal-arts/README.md) pairs syllabi with writing assignments at 15 liberal arts colleges. Compare two first papers on the same translation of *Gilgamesh*, or try reconstructing a research proposal from a published study.
 - [Engineering’s implied social-benefit promise](education/engineering-social-benefit-promises.md) — what recruitment invites students to believe before debt; ordinary work, responsibility, worker pay and active concentration of income and control.
 - [Education accountability index](education/README.md) — front-loaded payment, back-loaded uncertainty, sunk-cost lock-in, lies versus incomplete information, actual job conversion, academic self-reproduction, and long-run regret.
 - [Erin Brockovich](Erin%20Brockovich/README.md) — the transition from a youth-facing image of law as justice to law-school competition, debt, recruiting, actual clients, calibrated threats, workplace injury defense, and class access to counsel.

@@ -4,6 +4,8 @@
 
 [Bard](#bard) · [Smith](#smith) · [Pomona](#pomona) · [Scripps](#scripps) · [Oberlin](#oberlin) · [Reed](#reed) · [Williams](#williams) · [Swarthmore](#swarthmore)
 
+[Amherst](#amherst) · [Vassar](#vassar) · [Wesleyan](#wesleyan) · [Wellesley](#wellesley) · [Bryn Mawr](#bryn-mawr) · [Haverford](#haverford) · [Middlebury](#middlebury)
+
 These are paraphrases. Each assignment heading opens the instructor’s directions, where you can check the original wording, illustrations and choices. Dates fall within the term shown. The [questions table](questions.tsv) also preserves short excerpts in a separate column.
 
 ## Bard
@@ -486,3 +488,624 @@ Write a story or play about the case. Explain how the change of genre affected y
 In place of a final exam.
 
 Rewrite the first or second paper using what you encountered in the latter part of the course.
+
+## Amherst
+
+### The Monastic Challenge · Fall 2011
+
+ARHA 250 · Joel M. Upton · [Syllabus](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf)
+
+The final essay has two parts. The calendar places the second essay on Dec 7 in two places, although the reading note for Tristan and Iseult gives Dec 8.
+
+**[Essay 1](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf#page=6)** · Oct 17 · 3–5 pages
+
+Use the Romanesque buildings studied in class.
+
+How does the arrangement of events in The Song of Roland create a sense of space? Show how a Romanesque building in turn tells a story. Locate the point in each where the spiritual ambition of the work comes through most strongly.
+
+**[Essay 2](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf#page=8)** · Dec 7 · No length given
+
+Use spiritual aspiration as your standard of beauty and defend a preference.
+
+How do the form and themes of Tristan and Iseult resemble the experience of space in Gothic buildings? Compare the spirituality of the story and the buildings, then ask where Gothic and Romanesque ideals meet or diverge. Which do you find more beautiful, and why?
+
+**[Final essay](https://www.amherst.edu/system/files/media/0885/ARHA250syl-11.pdf#page=11)** · Dec 19, 5 pm · No length given
+
+Address both parts. Review Herbst’s account and the letters before writing.
+
+- **Part I**  Use the French churches studied in class to compare Connie Umberger’s and Martin Heidegger’s visions of a human cathedral. Which powers of spiritual change matter most to each? What separates their visions, and what might bridge the distance?
+- **Part II**  Can Heloise and Abélard’s lives clarify the relation between making art and failing to resolve human contradictions? Test the claim that secular reason displaced medieval spirituality. What challenge would monastic life pose then and now, and what cathedral can you imagine?
+
+### Poetry and Theory: High Modernism, Postmodernism, Late Modernism · Spring 2012
+
+ENGL 393 · Patrick Pritchett · [Syllabus](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf)
+
+The calendar places Papers 1–3 at the ends of weeks 4, 7 and 11 without specifying exact deadlines. The third prompt gives a range of 4–5 with the unit implied by the surrounding papers.
+
+**[Modernist aesthetics](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf#page=2)** · Week 4 · listed after Feb 17 · 3–4 pages
+
+Read the three poets closely. The prompt names the authors and allows a choice of poems.
+
+How does each of Pound, Eliot and Williams define modernism through his handling of images, myths and objects?
+
+**[Ideas of newness](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf#page=2)** · Week 7 · listed after Mar 9 · 4–5 pages
+
+Choose at least two of the three groups.
+
+Compare what the poets of the New Woman, the New Negro or the New Symbolists meant by innovation. What cultural changes could each vision of novelty bring about?
+
+**[Postwar poetics](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf#page=2)** · Week 11 · listed after Apr 13 · 4–5 pages (implied)
+
+Cite particular examples from the poems.
+
+Choose two movements among the Projectivists, the New York School and the Beats. Which points of reference did the poets share, and where did their practices diverge?
+
+**[Final paper](https://www.amherst.edu/system/files/media/1871/ENG%2520393-Syllabus%25202012.pdf#page=2)** · End of reading period · 6–8 pages
+
+Trace connections and breaks across the two periods. The examples illustrate possible approaches.
+
+Did postmodernism continue modernism or break with it? You might compare Black Arts poets with the Harlem Renaissance, second-wave feminists with the New Woman, or Language poets with Stein and the Objectivists.
+
+### Collaborative Art: Theory and Practice of Working with a Community · Fall 2009
+
+Art & Art History 91.02 · Wendy Ewald (artist in residence) and Rick Lowe (visiting artist) · [Syllabus](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf)
+
+The dates identify class entries. The syllabus gives a general length of 1–2 pages for reflections. The December assignment specifies 2–3 pages. Students work with Amherst residents for at least two hours a week.
+
+**[Reflection on social sculpture](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf#page=3)** · Oct 7 meeting · 1–2 pages
+
+Connect the reading to both Lowe’s work and the proposed Amherst project.
+
+How does Joseph Beuys’s idea of social sculpture help explain what Rick Lowe does? How would it shape your own project in Amherst?
+
+**[Reflection on portraiture](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf#page=4)** · Nov 11 meeting · 1–2 pages
+
+Read the introduction to Fires in the Mirror alongside the project.
+
+What does Anna Deavere Smith’s account of character suggest about your project and about making a portrait together with another person?
+
+**[Amherst project paper](https://www.amherst.edu/system/files/media/1674/ARHA9101-09F-SYL.pdf#page=4)** · Dec 2 meeting · 2–3 pages
+
+Reflect on the experience of working on the project over the term.
+
+What did the Amherst project teach you? Explain how working together changed your understanding of the people involved.
+
+## Vassar
+
+### Medieval Philosophy · Fall 2002
+
+PHIL 283 · Bryan W. Van Norden · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil283/)
+
+The grading section puts the first paper at lecture 7. The reading calendar marks it due at lecture 8 and links the two questions there. Students read each selection before class and reread it afterward. The later papers are listed in the syllabus. Only the first topic sheet was available for this selection.
+
+**[First paper on Augustine](https://facultysites.vassar.edu/brvannor/Phil283/paperone.html)** · Lecture 7 or 8 (syllabus discrepancy) · at least 1,200 words
+
+Choose one topic. Double-space the paper. It counts for 25%.
+
+- **1**  Use specific passages in book 2 of the Confessions to explain why the theft puzzles Augustine more than other wrongdoing. Who bears the blame? In what sense was he imitating God? Judge how convincing or complete his explanation is.
+- **2**  Reconstruct the logical dependencies among the twelve claims from book 7 concerning God, truth, corruption and evil. Distinguish assumptions from conclusions even when Augustine introduces a conclusion first. Give your objection or defend the argument against a strong challenge.
+
+### Neo-Confucianism and Chinese Buddhism · Spring 1998
+
+PHIL 210-01 · Bryan W. Van Norden · [Syllabus](https://facultysites.vassar.edu/brvannor/Phil210/oldsyllabus.html)
+
+The instructor assigned six short papers, each worth 15%. The first asks students for their own position after a lecture comparing Christianity, Mencian Confucianism, Theravada Buddhism and Neo-Confucianism. The brief specifies which rules from the two style guides count toward the grade.
+
+**[First brief essay](https://facultysites.vassar.edu/brvannor/Phil210/brief1.html)** · Jan 27 · 200–400 words
+
+Choose one to four subjects. Double-space the essay. Grading emphasizes clarity and the specified rules from the two style guides.
+
+What do you think the self is? What exists, and how are existing things related? What is the central difficulty of human life, and how could people overcome it? State your position on any of these questions.
+
+### Research Methods · Spring 2015
+
+SOCI 254 · Leonard Nevarez · [Syllabus](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm) · [Reading schedule](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/schedule.htm) · [Course context](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/index.htm)
+
+The first three assignments here each count for 10%. The proposal counts for 20%. Its fourth section requires all three short essays listed below. The calendar also sets aside a meeting with the instructor during the week of Apr 30 to discuss progress.
+
+**[Essay on Living the Drama](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm)** · Mar 3 · at least 300 words
+
+Submit through Moodle. The page promises further instructions.
+
+How well does the empirical evidence in Harding’s Living the Drama stand up to scrutiny?
+
+**[Fieldwork exercise](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm)** · Apr 7 · No length given
+
+Observe activity in a public place and submit a report. Further directions were to follow in class.
+
+Record what happened in detailed field notes. What hypotheses do your observations suggest, and what makes the findings sociologically significant?
+
+**[Poughkeepsie survey essay](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/requirements.htm)** · Apr 21 · 4–5 pages
+
+Work a Hudson River Housing survey weekend. The calendar lists training and door-to-door interviews on Apr 11.
+
+From your experience asking Poughkeepsie residents a fixed set of questions, how effective was this survey method? What ethical problems arose when you administered the survey?
+
+**[Research proposal](https://facultysites.vassar.edu/lenevare/archive/2015/soci254/proposal.htm)** · May 7 · about 10–15 pages total
+
+Design a study through the point where data collection could begin. Justify the topic, review two articles, specify three testable hypotheses and how to measure the variables, complete all three essays below and supply a usable instrument. One Carter chapter with original analysis may replace an article. Use ASA style.
+
+- **Objectivity**  Which prior commitments or expectations could distort your interpretation? Describe safeguards in your research design against those biases.
+- **Ethics**  How could the work harm participants during the study or after publication? Consider the interests of audiences who might act on the findings and recommendations.
+- **Sampling**  Give instructions another researcher could use to draw the sample. Identify the target population, unit of analysis, method, stages and any sampling frame. Explain why you chose this design over the alternatives.
+
+## Wesleyan
+
+### State and Society in the Modern Age · Fall 2017
+
+CSS 230 · Peter Rutland · [Syllabus](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf)
+
+Page 1 sets a Friday email deadline. The dates in the weekly sections are meeting dates, including two Sundays. Week 5 introduces suffrage and party competition without listing essay questions. The selected readings below come from the principal lists.
+
+**[Week 1 · Democracy](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=3)** · Friday by 2 pm · Sep 8 meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Power**  Is democracy designed to put power in people’s hands or to limit their power?
+- **Aristotle**  What forms of political organization does Aristotle distinguish?
+- **Contemporary democracy**  How much can Aristotle explain about democracy today?
+
+**[Week 2 · The modern state](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=3)** · Friday by 2 pm · Sep 15 meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **War**  How did warfare help shape the modern European state?
+- **Law**  Define the rule of law and account for its origins.
+
+**[Week 3 · American exceptionalism](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=3)** · Friday by 2 pm · Sep 24 at 6 pm meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Conditions**  What circumstances favored the development of democracy in America?
+- **Tocqueville**  Which parts of Tocqueville’s account of America hold up and where was he mistaken?
+- **Example**  Could other countries take American democracy as a model?
+- **Relevance**  How relevant is Tocqueville today, given the debate over the decline of civic associations?
+
+**[Week 4 · Pluralism](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=4)** · Friday by 2 pm · Sep 29 meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Divisions**  Do ethnic divisions or social inequality make pluralist democracy unworkable in much of the world?
+- **Secularism**  Can pluralism work without secularism?
+
+**[Week 6 · Collective action](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=4)** · Friday by 2 pm · Oct 13 meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Free riders**  Explain the collective action dilemma. How can a group deal with members who benefit without contributing?
+- **Movements**  Why do social movements arise, how do they change and what determines their success?
+
+**[Week 7 · Elite theory](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=5)** · Friday by 2 pm · Oct 22 at 6 pm meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Framework**  Which provides a better account of political life, liberalism or elite theory?
+- **Stability**  Should stability take precedence over liberty or democracy?
+
+**[Week 8 · The communist alternative](https://www.wesleyan.edu/css/courses/2017-2018/Gov_CSS230_Syllabus_Rutland_2017-2018.pdf#page=5)** · Friday by 2 pm · Oct 27 meeting · 5 double-spaced pages
+
+Email one essay on a question from this section or a question you develop from the week’s readings.
+
+- **Planning**  Where did the Soviet system of central planning succeed and where did it fail?
+- **Bureaucracy**  Which forms of bureaucratic dysfunction does Soviet history illuminate?
+
+### The Emergence of Modern Europe · Fall 2021–Spring 2022
+
+CSS 240 · J. Tucker · [Syllabus](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf)
+
+Eight weekly essays receive comments without grades. The tutor prefers original questions and explicitly permits the weekly suggestions as prompts (p. 15). The examples here select two or three per week. The Course Requirements section gives two Friday deadlines, before class and 5 pm. The detailed instructions on pp. 15–16 specify a PDF on Moodle before the 2 pm tutorial. The schedule identifies weeks by number.
+
+**[Week 1 · The French Revolution](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=5)** · Week 1 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Timing**  Why did revolution break out in France in 1789 rather than sooner?
+- **Inevitability**  Did the institutions of the Old Regime determine the course the French Revolution would take? Defend your answer.
+
+**[Week 2 · Industrialization](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=7)** · Week 2 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Mobility**  How could industrialization widen inequality while making it easier to move between social classes?
+- **Slavery**  Explain the link between industrialization and plantation slavery. What has hidden that connection, and what evidence brings it to light?
+- **Class**  How did industry reorganize British society along class lines?
+
+**[Week 3 · The revolutions of 1848](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=8)** · Week 3 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Timing**  Why did national revolutions break out across so much of Europe in the same year?
+- **Outcomes**  Where did the revolutions of 1848 succeed, where did they fail and what explains the differences?
+
+**[Week 4 · European empire and imperialism](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=9)** · Week 4 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Support**  Which social groups found empire especially attractive, and why?
+- **Self-determination**  Find evidence in the readings of movements for national self-determination in Asia, Africa and the Americas.
+
+**[Week 5 · The Great War and its consequences](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=11)** · Week 5 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Versailles**  Could the Treaty of Versailles work? Identify its main difficulties and explain why they mattered.
+- **Peace**  What economic effects followed the peace settlement?
+
+**[Week 6 · The Russian Revolution and Stalinism](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=12)** · Week 6 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Bolshevik victory**  Why did the Bolsheviks win both the revolution and the civil war?
+- **Bolshevik aims**  What society did the Bolsheviks hope to build? How much of that vision did they realize?
+
+**[Week 7 · Nazi Germany and the Second World War](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=13)** · Week 7 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Appeasement**  What was appeasement supposed to accomplish, and why did it fail to avert war?
+- **Global causes**  What forces around the world contributed to the outbreak of the Second World War?
+
+**[Week 8 · Postwar reconstruction](https://www.wesleyan.edu/css/courses/2021-2022%20Syllabi/CSS%20240_HistorySyllabus_Tucker_Summer2021.pdf#page=14)** · Week 8 · Friday before 2 pm per pp. 15–16 · Up to 5 double-spaced pages
+
+Use one of the suggested questions or pose your own. Argue a thesis using only the assigned texts. Paraphrase and cite them in Chicago footnotes.
+
+- **Social policy**  Why did Western European governments take on so many new social duties after the war?
+- **Domestic politics**  How did experiences of fascism, communism and war reshape postwar domestic politics in Europe?
+
+### Uprisings and Revolutions in the Middle East: The Arab Spring in Context · Spring 2025
+
+CSS 330 · Emy Matesan · [Syllabus](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf)
+
+This junior government tutorial meets Fridays at 2 pm. The second paper reconstructs a published study. Students then design their own project. The schedule on pp. 6–7 gives week numbers.
+
+**[Response paper](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf#page=3)** · Start of week 2 class · 5 double-spaced pages
+
+Submit through Turnitin. Choose one or more texts from the first two weeks. The instructor leaves the question to the writer.
+
+Pose a theoretical question about your reading. You might test an assumption against the evidence, consider the argument’s consequences for policy or compare authors across the two weeks.
+
+**[Reverse research design](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf#page=3)** · Start of week 3 class · 5 pages plus references
+
+Submit through Turnitin. Use other course readings to explain the stakes. Write in your own words except for marked quotations about data collection and methods.
+
+Imagine Massoud, Doces and Magee were about to start their Arab Spring study today. Write their proposal. Reconstruct the question, the puzzle in the literature, the hypotheses, the argument and the plan for gathering and analyzing evidence.
+
+**[Research question and initial sources](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf#page=3)** · Start of week 4 class · One paragraph suffices, plus five sources
+
+Email the initial plan for feedback. This stage carries no grade.
+
+Pose a question tied to the course, explain briefly why it is worth asking and identify five scholarly sources to start with.
+
+**[Final research proposal](https://www.wesleyan.edu/css/courses/2024-2025%20Syllabi/CSS%20330_JuniorGovsyllabus_Matesan_Sp2025.pdf#page=4)** · One week after the last class · 10–12 double-spaced pages plus references
+
+Present the project in week 6 or 7. Submit the written proposal through Turnitin.
+
+What problem does your project address in the existing scholarship? Lay out the debate, explain what evidence you need and how you will obtain and analyze it, and conclude with the implications.
+
+## Wellesley
+
+### Mathematics and Politics · Fall 2022
+
+MATH 123 · Ismar Volić · [Syllabus](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/course-description) · [Reading schedule](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/reading-materials) · [Course context](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/instru)
+
+The description and course group identify Fall 2022. Some weekday and date pairs on the site conflict with that calendar. The entries below follow the topic headings in Notes and Materials. They identify class notes, with no required citation for the final paper. The project page gives possible topics and leaves the deadline for later.
+
+**[Final paper](https://sites.google.com/wellesley.edu/mathematicsandpoliticsfall22/exam-and-project)** · Deadline to be announced · 7–8 pages
+
+Consult the instructor before settling on one topic connecting mathematics and politics. The suggestions include topics outside the lectures.
+
+- **State elections**  Investigate how your state conducts elections. How do local rules differ? How are ties settled, who draws districts and what reforms are under discussion?
+- **Ranked choice**  Where jurisdictions have adopted ranked choice, what evidence suggests the winners are any better? Consider Maine or U.S. cities.
+- **Primaries**  How might party primaries select candidates who poorly represent the party’s voters? Examine the rules and assess alternatives.
+- **Strategy**  Find real elections in which voters had ways to vote strategically beyond the examples used in class. How serious is the problem?
+- **Representation**  Explain proportional representation as practiced abroad. Could the U.S. adopt it?
+- **Polling**  Explain how polls work mathematically and ask whether their methods introduce bias.
+- **Models**  How do models and algorithms produce biased results? Investigate Cathy O’Neil’s Weapons of Math Destruction.
+- **Winner’s bonus**  What is a winner’s bonus? Use examples to explain why it occurs.
+- **Social media**  Investigate the mathematics of algorithms used to influence voters on social media. What would it mean to gerrymander digitally?
+- **Civil liberties**  Examine the competing claims about personal liberty and national security in the United States debate over encryption policy in the 1990s.
+- **Districts**  Examine how researchers detect gerrymandering using probability and how courts have used these methods.
+- **Prisons**  How do states exploit the way incarcerated people are counted to manipulate electoral districts?
+- **Voting power**  Use extensions of the Banzhaf and Shapley-Shubik indices to calculate the distribution of power in institutions such as the European Parliament or the IMF.
+- **Statistics**  Show how political actors use or misuse statistics. Illustrate the methods and recurring mistakes.
+- **Nash equilibrium**  Explain where Nash equilibrium fits in game theory, trace its history and discuss a proof and political examples.
+- **Numeracy**  Does a person’s ability to reason with numbers predict how rationally they think about politics?
+- **Schools**  Where in U.S. schools do pupils learn about voting systems or apportionment? Trace how mathematics entered civics, history or politics instruction.
+
+### The Meaning of Life · Fall 2024
+
+PHIL 340 · Helena de Bres · [Syllabus](https://sites.google.com/wellesley.edu/themeaningoflife/home) · [Reading schedule](https://sites.google.com/wellesley.edu/themeaningoflife/home/schedule)
+
+The course group identifies Fall 2024. The 1,500-word paper due October 16 had a separate topic sheet distributed in class. The public assessment page supplies the tasks below, each worth 20%. The October 8 schedule calls for watching one of three commencement addresses in preparation for the speech assignment.
+
+**[Reading responses](https://sites.google.com/wellesley.edu/themeaningoflife/home/assessment)** · 5 pm the day before each class after the first · 1–2 short paragraphs
+
+Post a response to one reading in the class thread. Compile the responses in a Word document for submission at the end.
+
+Choose the passage that most caught your attention. Explain briefly what it says, why it interested you and what questions or misgivings it leaves you with.
+
+**[Written presentation](https://sites.google.com/wellesley.edu/themeaningoflife/home/assessment)** · Class of your choice, text due immediately afterward · 10 minutes
+
+Email a transcript or developed bullet points after presenting. Focus on a single argument from the week’s reading.
+
+Reconstruct the argument step by step and explain why it matters. Give the strongest objection and reply you can devise. Judge the reply and pose at least one question for discussion.
+
+**[Commencement speech](https://sites.google.com/wellesley.edu/themeaningoflife/home/assessment)** · Consult by Nov 22, present Dec 11–13, email text the same day · Short speech, no word count given
+
+Deliver the speech in a small group. The schedule gives three models for the October 8 discussion.
+
+What would you tell a graduating class about meaning or purpose in life? Write your own address drawing on readings you value, themes connecting several meetings or philosophical research of your own.
+
+## Bryn Mawr
+
+### Changing Our Story: Shifting Identities, Altering Environments · Fall 2016
+
+Emily Balch Seminars §§19–20 · Jody Cohen and Anne Dalke · [Syllabus](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)
+
+Students submit thirteen online essays. They revisit the same encounter, interpret a classmate’s memory and revise work on two novels. The schedule shortens the title of the Oreskes and Conway book in November.
+
+**[Essay 1 · An encounter](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Sep 4, 5 pm · 3 pages
+
+Post the essay and send it to the instructor. Quote a passage from Jordan that challenges or illuminates your account.
+
+Tell the story of an encounter that changed how you understood yourself. Where did you recognize likeness or difference, and how does Jordan help you interpret it?
+
+**[Essay 2 · Rereading the encounter](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Sep 9, 5 pm · 3 pages
+
+Choose one direction and one of the three readings for the week.
+
+- **Story**  How would Le Guin, Butler or Pratt interpret what happened in your first essay? You might look at who held power.
+- **Text**  How might the encounter you described change someone’s reading of Le Guin, Butler or Pratt?
+
+**[Essay 3 · Slippage](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Sep 16, 5 pm · 3 pages
+
+Choose one of the four earlier works or the campus tour. Bring notes or a paragraph on Sep 15.
+
+Define slippage in your own terms. What does it bring to light in Jordan, Pratt, Le Guin, Butler or Pusey and Mercado’s account of Bryn Mawr?
+
+**[Essays 7 and 8 · A question for Parks](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Oct 21 draft, Oct 28 revision, both 5 pm · 3 pages each
+
+Bring a question and three marked passages to class Oct 20. Use quotations to develop an argument, then revise the draft.
+
+Ask a question about Getting Mother’s Body that you genuinely cannot answer yet. How far can passages from the novel take you toward an answer?
+
+**[Essays 9 and 10 · Identity and environment](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Nov 4 draft, Nov 11 final, both midnight · 3 pages each
+
+The Oct 31 preparatory post calls for three passages on the relationship between identity and environment.
+
+How does All Over Creation relate identity to the environment? Develop your reading over two drafts.
+
+**[Essay 11 · Climate narratives](https://serendipstudio.org/oneworld/changing-our-story-2016/sylla-ship-changing-our-story-fall-2016)** · Nov 18, midnight · 3 pages
+
+Collect evidence for a comparative argument. The Dec 4 paper offers the option of developing this comparison further.
+
+Compare the climate stories told by Oreskes and Conway and by Jensen and McMillan. Where do their ideas, their effects on readers or their ways of telling a story differ?
+
+### Unsettling Literacy · Spring 2017
+
+English 244 and Education 244 · Anne Dalke and Jody Cohen · [Syllabus](https://serendipstudio.org/oneworld/unsettling-literacy/updated-syllabi-unsettling-literacy)
+
+The two courses share a schedule and writing assignments. Students keep notes on readings and field placements. The first two papers require a class source of the writer’s choice. The schedule refers readers elsewhere for the third paper.
+
+**[Web event 1 · The politics of literacy](https://serendipstudio.org/oneworld/unsettling-literacy/updated-syllabi-unsettling-literacy)** · Feb 20, midnight · 5 pages
+
+Use at least one common reading or film. Bring a question and a plan to a conference with both instructors.
+
+What problem about the politics of literacy emerges from your reading or site visits? Develop your own inquiry from it, using the class materials and any evidence you find at your placement.
+
+**[Web event 2 · Activism](https://serendipstudio.org/oneworld/unsettling-literacy/updated-syllabi-unsettling-literacy)** · Apr 9, midnight · No length given
+
+Use at least one text the class studied. Fieldwork and other materials can supplement it. The project can itself be an act of organizing.
+
+How do you understand activism at this point in the course? Identify questions you now have about it and explain how you might investigate them.
+
+### Critical Feminist Studies: Re-engendering Ourselves, Our Institutions, Our World · Fall 2014
+
+English/Gender & Sexuality Studies 293 · Anne Dalke · [Syllabus](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)
+
+The seminar belongs to a three-course program called Identity Matters. Posting 8 calls for a report by Nov 9. The later instructions date the five-page report Nov 16. All three courses share the final assignment.
+
+**[Web event 1 · Intersectionality](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)** · Sep 28, midnight · 5 pages
+
+Meet with Dalke in week 4 to discuss the paper. Choose your own example.
+
+How does intersectionality operate in a text, at Bryn Mawr or in another setting you know?
+
+**[Posting 5 · A manifesto for collaboration](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)** · Oct 6, 5 pm · No length given
+
+Set out your principles for working together across conflicting views.
+
+How would you build an inclusive community at Bryn Mawr? Where would its boundaries fall? Should you try to cross them, and how could you do it?
+
+**[Posting 7 · Reading Americanah](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)** · Oct 20, 5 pm · No length given
+
+Post a first reaction to Adichie before the class begins discussing the novel.
+
+What in Americanah intrigues, puzzles or disturbs you? Which question should the class pursue?
+
+**[Posting 8 and web event 2 · Listening at Bryn Mawr](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)** · Oct 27 proposal, Nov 16 report, both 5 pm · 5 pages for the report
+
+Plan and host a storytelling event on campus, then report on it. Collaborative work is welcome.
+
+Who on campus needs to listen to whom, and how could you use Monsoon Bissell and Benaifer Bhadha’s method to bring them together? Describe what actually happened, what you learned and what you would do next.
+
+**[Shared final · Intersectionality](https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship)** · Dec 19, 12:30 pm · 5 pages
+
+Submit one piece to all three courses. The instructors suggest several approaches and invite concepts from any of the three courses.
+
+- **Close reading**  What do intersecting identities reveal in a work of literature or a portrait? Develop a close reading.
+- **Field observation**  Give an ethnographic account of an intersection you observed on a class trip to Camphill or a museum.
+- **Theory**  Investigate one or more theories of how identities intersect.
+
+## Haverford
+
+### Environmental Philosophy · Spring 2022
+
+PHIL 218 · Benjamin Berger · [Syllabus](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf)
+
+Each half of the course pairs a two-page reflection with a longer paper. The ethics presentation follows the midterm deadline. The aesthetics workshop precedes the final deadline. The syllabus sets the topics broadly and leaves the choice of authors open.
+
+**[Environmental ethics reflection](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf#page=3)** · Feb 11, 4 pm · 2 pages
+
+Submit by email and on paper. The essay counts for 10%.
+
+How does a particular experience of yours bear on the environmental ethics you have been studying?
+
+**[Midterm paper](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf#page=3)** · Feb 25, 4 pm · 4–5 double-spaced pages
+
+Engage closely with one or two course texts. The paper counts for 25%. Present related work in week 7.
+
+Defend a claim in environmental ethics by working through the argument of one or two of the authors studied so far.
+
+**[Environmental aesthetics reflection](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf#page=3)** · Apr 8, 4 pm · 2 pages
+
+Submit by email and on paper. The essay counts for 10%.
+
+Connect a specific experience from your life to the class’s work on the aesthetic appreciation of nature.
+
+**[Final paper](https://static1.squarespace.com/static/5d6ec136fa28060001ae63b8/t/6249854785f8b3349be9ddd4/1648985416421/PHIL%2B218%2B-%2BEnvironmental%2BPhilosophy%2B-%2BSyllabus.pdf#page=3)** · May 7, 5 pm for seniors, May 13, noon for others · 8–10 double-spaced pages
+
+Discuss the topic with Berger before writing. Bring a developed outline to the Apr 25–27 workshop and respond to other students’ drafts. The paper counts for 25%.
+
+Choose and develop your own paper topic in environmental aesthetics.
+
+### Critical Disability Studies: Theory and Practice · Spring 2025
+
+Health Studies 304 · Kristin Lindgren · [Syllabus](https://serendipstudio.org/oneworld/node/9327)
+
+The class worked with artists at the Center for Creative Works in Wynnewood. The portfolio combines two projects with at least eight online posts and a separate reflection. Both projects allow alternatives to essays.
+
+**[Event review](https://serendipstudio.org/oneworld/node/9327)** · During the term, if possible · No length given
+
+This is a suggested way to complete one of the online posts. An online event qualifies.
+
+Describe a disability-related event for someone who missed it. Would you recommend it? What access did the organizers provide, and where did access break down?
+
+**[Midterm project](https://serendipstudio.org/oneworld/node/9327)** · Mar 7–21 · 5–7 pages or equivalent
+
+Discuss the topic and method with Lindgren. Add analysis to narrative, artistic or activist work. Read at least three classmates’ projects and comment on one that has no comments yet.
+
+Pursue a puzzle from class, your posts or elsewhere. How can disability studies help you investigate it, and where might the field’s concepts need revision? Make the result accessible and useful to others.
+
+**[Disability culture response](https://serendipstudio.org/oneworld/node/9327)** · Apr 1 meeting · No length given
+
+Write an online response to the questions Lindgren attributes to Petra Kuppers.
+
+What counts as disability culture? Is there a single culture or a plurality of cultures, and who creates them?
+
+**[Final project](https://serendipstudio.org/oneworld/node/9327)** · May 10, 5 pm for seniors, May 16, noon for others · 8–10 pages or equivalent
+
+Agree on sources, methods and scope with Lindgren. Include an analytical introduction or afterword with a narrative or artistic submission.
+
+Develop your own question through disability studies. Show how that perspective shapes your inquiry or where you would challenge it. Produce something others can use beyond the class.
+
+**[Portfolio reflection](https://serendipstudio.org/oneworld/node/9327)** · May 10, 5 pm for seniors, May 16, noon for others · about 2–3 pages
+
+Review the portfolio and your participation beyond it. These are optional starting questions for a single informal essay.
+
+What threads keep recurring in your projects? Consider changes in your understanding of disability justice, your work with the artists on the exhibition, what you helped others learn or what you will carry forward.
+
+### The Earth: Ethics, Politics & Economics · Spring 2019
+
+POLSH 278/ENVSH 278 · Thomas Donahue · [Syllabus](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)
+
+The instructor’s page uses the name Thomas J. Donahue-Ochoa. The syllabus is signed Thomas Donahue. It dates readings and response deadlines by teaching week. Students may submit a response at any meeting using the reading for that meeting.
+
+**[Six response papers](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)** · Weeks 4, 5, 6, 10, 11 and 13 · at most 350 words each
+
+Select one claim from a reading for the meeting at which you submit each paper. The six papers together count for 35%.
+
+- **Defend**  What reasons of your own support a claim considered in the reading? State the claim and make an independent defense.
+- **Challenge**  Why is a claim in the reading wrong? Argue against it and explain what you think is true instead.
+
+**[Paper proposal](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)** · Week 8 · at most 800 words
+
+The proposal counts for 15%. The instructor points to chapter 4 of The Craft of Research for advice on explaining stakes.
+
+Pose a question about a course topic. Why does the answer matter? Outline your thesis and reasons, two serious objections and your planned replies.
+
+**[Argumentative paper](https://sites.google.com/site/tjdonahu/home/the-earth-ethics-politics-economics)** · Last day of exams, noon · at most 4,000 words
+
+Submit by email. The paper counts for 30%.
+
+Answer a question you have framed about an issue on the syllabus. Explain the stakes, argue for your answer, and give two substantial criticisms of it a hearing and a reply.
+
+## Middlebury
+
+### Writing Workshop I: Language and Power · Spring 2017
+
+WRPR 0100 · Shawna Shapiro · [Syllabus](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf)
+
+Term inferred from the file name and calendar. The schedule is provisional and shortens some titles. It lists the revision of Paper 4 for Sunday, May 11. May 11 fell on a Thursday. The two portfolios each include a cover letter.
+
+**[Paper 1 · Summary and response](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf#page=3)** · Feb 23 draft, Feb 26 revision, Mar 24 portfolio · 2–3 pages
+
+The response requires an academic argument. The final draft counts for 10%.
+
+Choose one of the four early essays. Give its argument and examples, test the claim against evidence and explain what is at stake for our understanding of language and power.
+
+**[Paper 2 · Rhetorical analysis](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf#page=3)** · Mar 7 draft, Mar 24 portfolio · 3–4 pages
+
+Use course readings to frame the analysis. The final draft counts for 15%.
+
+Choose a speech, editorial or other text on a current controversy. Which rhetorical devices does the author rely on? Argue how well they work.
+
+**[Paper 3 · Research project](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf#page=4)** · Mar 22 proposal, Apr 16 draft, Apr 23 revision, May 14 portfolio · 6–8 pages
+
+Submit an annotated bibliography of 3–5 main sources in APA style with the proposal. The final draft counts for 20%.
+
+Pose a narrow question about language and power. What answer emerges when you read the studies together? Explain why the findings matter.
+
+**[Paper 4 · Critical reflection](https://courses.middlebury.edu/system/files/100wrpr_syllabus_s17.pdf#page=4)** · May 2 peer review, May 11 listed revision, May 14 portfolio · 4–5 pages
+
+Compare personal experience with something the class read or discussed. The other starting questions are optional. The final draft counts for 15%.
+
+Make a claim about your relationship to academic reading and writing. Where does your experience agree with or depart from the accounts discussed in class? You might consider a clash of identities or a criticism of American academic culture.
+
+### Writing in Academic Contexts II: Language and Power · Fall 2019
+
+WRPR 0101 · Shawna Shapiro · [Syllabus](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf)
+
+Term inferred from the file name and calendar. The schedule is provisional. Some articles appear there by author, year and theme only. Compare Papers 1 and 2 with Shapiro’s 2017 workshop, WRPR 0100.
+
+**[Paper 1 · Summary and response](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf#page=4)** · Sep 19 draft, Sep 22 revision, Nov 1 portfolio · 2–3 pages
+
+The response requires an academic argument. The final draft counts for 10%.
+
+Choose one of the four early essays. Give its argument and examples, test the claim against evidence and explain what is at stake for our understanding of language and power.
+
+**[Paper 2 · Media analysis](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf#page=4)** · Oct 10 in class, Oct 13 online draft, Nov 1 portfolio · about 4 pages
+
+Use at least one course reading and at least one outside source on the work’s background. The final draft counts for 20%.
+
+Choose a novel, short story, film or television show. What does it reveal or complicate about one feature of language and power, such as accent stereotypes or unequal participation in conversation?
+
+**[Paper 3 · Research project](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf#page=4)** · Oct 18 proposal, Nov 12 log, Nov 17 draft or conference sign-up, Nov 24 revision, Dec 8 final · 5–7 pages
+
+Include three scholarly sources in APA style in the proposal. Keep a research log and update the bibliography. The final draft counts for 25%.
+
+Pose a narrow question about language and power. What answer emerges when you read the studies together? Explain why the findings matter.
+
+**[Extended cover letter](https://courses.middlebury.edu/system/files/wrpr_101_syllabus_f19_0.pdf#page=5)** · Dec 3 peer review, Dec 8 final · 3–5 pages
+
+Use Paper 3 and at least one course reading as evidence. The instructor suggests five starting points. The letter counts for 15%.
+
+Defend a claim about yourself as an academic reader and writer. For example, what habits help other people but fail you? What have you struggled with, and what would you still like to learn?
+
+### Realism, Impressionism, and Post-Impressionism (1850–1905) · Fall 2024
+
+HARC 0247 · Sarah Rogers · [Syllabus](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf)
+
+Term inferred from the file name and fall schedule. The syllabus requires every assignment for a passing grade. It does not reproduce the list of paintings or identify the two works by Vuillard by title.
+
+**[First-person narrative](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf#page=2)** · Oct 16, printed copy outside office · 500–750 words
+
+Choose a painting from the list handed out in class. The grading summary gives 500 words and 10%. The detailed instructions allow up to 750.
+
+Imagine being the painter, a subject of the painting or someone else on the scene. Tell the story from that position. How can sensory details draw a reader into the moment?
+
+**[Final visual analysis](https://courses.middlebury.edu/system/files/2024-08/IMpressionismSyllabus2024.docx-2.pdf#page=2)** · Dec 9 at noon, printed copy outside MAC 119 · 1,000 words
+
+Find the two Vuillards on the first floor of the college museum. Pick one. The paper counts for 20%.
+
+How does this work by Édouard Vuillard express modernity in late nineteenth-century France? Build an argument from the subject, composition, formal choices and medium.
