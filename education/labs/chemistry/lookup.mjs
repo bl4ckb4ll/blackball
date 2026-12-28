@@ -2,6 +2,7 @@
 import {read,table} from '../crawl.mjs'
 import assert from 'node:assert/strict'
 import {join} from 'node:path'
+import {header} from './expansion/lookup.mjs'
 const source=name=>read(new URL('./'+name+'.tsv',import.meta.url))
 const pages=new Map(source('pages'))
 const schools=new Map(source('comparisons').map(([k,school])=>[k,school]))
@@ -38,4 +39,7 @@ record('mtu-fang-members','Fang Group','mentor roster','Shiyue Fang')
 record('mtu-tiwari-awards','Tiwari group','student award','Ashutosh Tiwari')
 record('cam-luisi','Luisi Group','group roster','Ben Luisi')
 const rows=[...groups.values()].map(g=>[g.school,g.name,g.kind,[...g.keys].join(' | '),[...g.people].sort().join(' | ')||'-',g.url,g.intake,g.terms])
-table(join(process.argv[2],'groups.tsv'),'institution group_or_faculty_lookup evidence pages people_in_record target_url graduate_intake_2026_27 opportunity_page',rows.sort())
+const more=source('expansion/groups')
+const combined=[...rows,...more]
+assert.equal(new Set(combined.map(r=>r[0]+'\t'+r[1].toLowerCase())).size,combined.length,'Review overlapping entries')
+table(join(process.argv[2],'groups.tsv'),header,combined.sort())

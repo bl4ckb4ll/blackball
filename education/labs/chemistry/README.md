@@ -1,13 +1,19 @@
 # Chemistry and biochemistry labs
 
-[**103 group and faculty entries**](groups.tsv) · [People and affiliations](directory.tsv) · [Mentors](fang-mentors.tsv) · [Wisconsin lab sites](biochemistry.tsv) · [Sources and method](method.md)
+[**317 group and faculty entries**](groups.tsv) · [Student affiliations and degrees](expansion/observations.tsv) · [Mentors](fang-mentors.tsv) · [Wisconsin lab sites](biochemistry.tsv) · [Sources and method](method.md)
 
-The [index](groups.tsv) covers **14 institutions**. Search for a person, university or group. Where a department labels a link “Lab Website” without naming the group, the entry uses the faculty member’s name. A listed link tells you where to look. A roster gives stronger evidence about participation. Dates matter even when the page still works.
+The [index](groups.tsv) covers **28 institutions**. Search for a person, university or group. Where a department labels a link “Lab Website” without naming the group, the entry uses the faculty member’s name. Some search labels can refer to the same lab. Dates matter even when the page still works.
+
+**[Follow students into the lab](expansion/README.md)**. Compare Rice’s two rosters, the seven lab names missing from Georgia’s directory, and the hours that three departments expect for the same research credit. Follow [Stanford seminar speakers to their papers](expansion/seminars.md) and [Illinois graduate students to the work they supervised](expansion/work.md).
+
+Page keys in the index lead to the [first 88 captures](captures.tsv) or the [next 147](expansion/captures.tsv). Read the [original directory](directory.tsv) and [additional observations](expansion/observations.tsv) for the wording on the source pages.
 
 ## Who can join?
 
 | Program | What the student can learn before applying | What remains open |
 | --- | --- | --- |
+| [Oakland undergraduate summer research](expansion/regional.md) | The 2027 offer is $4,800 for 300 hours. The program requires seminars and a presentation. | Number of applicants, places and actual hours paid. |
+| [Purdue Chemistry](expansion/work.md) | In 2026–27 undergraduates must receive pay or academic credit. Volunteering is barred. | Which students receive paid positions. |
 | [MIT Chemistry](directory.tsv) | Of 15 indexed faculty profiles, 13 say they are accepting graduate students for 2026–27. [Daniel Suess](https://chemistry.mit.edu/profile/daniel-l-m-suess/) says he is not. [Alexander Klibanov](https://chemistry.mit.edu/profile/alexander-m-klibanov/) has no matching notice. All 15 results held on December 28. | Remaining places, funding and the odds of joining a particular lab. The sample omits other faculty. |
 | [Bowling Green photochemical sciences](#when-a-directory-changes) | The program advertises about $29,000 a year and a full tuition waiver. Students rotate through two or three groups in the first fall and rank their choices. | Funding is limited. We lack the distribution of actual offers, fees and first-choice assignments. |
 | [Michigan Tech chemistry and biochemistry](mich.md) | The department encourages a month of volunteering before registration. Its six-credit example entails at least 252 hours of research, plus a notebook and report. | Paid work depends on experience and funding. The roster leaves the pay of individual students unknown. |

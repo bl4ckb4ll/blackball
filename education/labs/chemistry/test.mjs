@@ -12,7 +12,8 @@ import {roster} from './fang.mjs'
 const dir=fileURLToPath(new URL('.',import.meta.url))
 const rows=name=>read(join(dir,name+'.tsv'))
 const pages=new Map(rows('pages'))
-const directory=rows('directory'),groups=rows('groups')
+const directory=rows('directory'),combined=rows('groups')
+const groups=combined.filter(r=>r[3].split(' | ').every(key=>pages.has(key)))
 const hex=/^[a-f0-9]{64}$/
 const distinct=(rows,col)=>new Set(rows.map(r=>r[col])).size
 
@@ -106,6 +107,8 @@ test('Keep joint affiliations, department-only cards, repeat students and sectio
 test('Lookup rebuild is deterministic, with no unsupported departments or tracking identifiers',()=>{
   assert.equal(groups.length,103)
   assert.equal(distinct(groups,0),14)
+  assert.equal(combined.length,groups.length+rows('expansion/groups').length)
+  assert.equal(distinct(combined,0),28)
   assert(groups.some(r=>r[1]==='Spencer Freeman' && r[5]==='https://lab.research.sickkids.ca/freeman/'))
   assert(!groups.some(r=>r[1]==='Grant Brown'))
   for(const [school,name,,keys,,target] of groups){

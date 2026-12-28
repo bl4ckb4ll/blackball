@@ -8,18 +8,22 @@ import {clean} from '../directories.mjs'
 import {plain} from '../psych.mjs'
 import {fields,comparison} from './fields.mjs'
 import {compare as mentors} from './fang.mjs'
+import {extract} from './expansion/extract.mjs'
 
-const [dir,out]=process.argv.slice(2)
+const [dir,out,edition]=process.argv.slice(2)
+assert(edition===undefined||edition==='expansion')
+const parse=edition?extract:fields
 const collection=basename(dir)
 assert.equal(collection,'CC-MAIN-2026-51')
-const inputs=name=>read(new URL('./'+name+'.tsv',import.meta.url))
+const inputs=name=>read(new URL((edition?'./expansion/':'./')+name+'.tsv',import.meta.url))
 const load=name=>read(join(dir,name+'.tsv'))
 const counts=new Map(inputs('scope').map(([domain])=>[domain,[0,0]]))
 const selected=inputs('pages')
+const schools=new Map(selected.map(([key,,school])=>[key,school]))
 const receipts=load('captures')
 const live=load('live')
 const checks=new Map(live.map(([key,...r])=>[key,r]))
-assert.deepEqual(receipts.map(r=>r.slice(0,2)).sort(),selected.slice().sort())
+assert.deepEqual(receipts.map(r=>r.slice(0,2)).sort(),selected.map(r=>r.slice(0,2)).sort())
 assert.deepEqual(live.map(r=>r[0]).sort(),selected.map(r=>r[0]).sort())
 assert.equal(checks.size,selected.length)
 const latest=new Map()
@@ -77,10 +81,10 @@ for(const [key,url,utc,c,warc,offset,size,gzipHash,digest,bodyHash] of receipts)
     assert.equal(bytes,old.equals(now)?'identical':'different')
   }else assert.equal(bytes,'uncompared')
   const status=!now?'uncompared':gaps.has(key)?'insufficient':text(old)===text(now)?'same':'changed'
-  const institution=institutions[key.split('-')[0]]
+  const institution=edition?schools.get(key):institutions[key.split('-')[0]]
   assert(institution)
-  const before=fields(key,url,old.toString())
-  const after=now?fields(key,url,now.toString()):null
+  const before=parse(key,url,old.toString())
+  const after=now?parse(key,url,now.toString()):null
   const links=before===null?[]:comparison(before,after)
   for(const row of links)rows.push([key,institution,...row])
   pairs.push([key,institution,at,liveHash,bytes,status,before?.length??'-',after?.length??'-',gaps.get(key)??'-'])
@@ -89,10 +93,14 @@ for(const [key,url,utc,c,warc,offset,size,gzipHash,digest,bodyHash] of receipts)
     fang=mentors(old.toString(),now.toString())
   }
 }
-assert(fang)
+if(!edition)assert(fang)
 mkdirSync(out,{recursive:true})
 for(const file of ['ranges.tsv','captures.tsv'])copyFileSync(join(dir,file),join(out,file))
 table(join(out,'coverage.tsv'),'domain eligible_captures selected',[...counts].map(([d,n])=>[d,...n]))
 table(join(out,'comparisons.tsv'),'page institution fetched_utc html_sha256 html_bytes normalized_text directory_archive directory_live limitation',pairs.sort())
-table(join(out,'directory.tsv'),'page institution observed evidence person role_or_section label target_url graduate_intake_2026_27',rows.sort())
-table(join(out,'fang-mentors.tsv'),'page observed section name role dates_and_notes mentors_as_listed',fang)
+if(edition){
+  table(join(out,'observations.tsv'),'page institution observed evidence person unit_or_label detail target_url',rows.sort())
+}else{
+  table(join(out,'directory.tsv'),'page institution observed evidence person role_or_section label target_url graduate_intake_2026_27',rows.sort())
+  table(join(out,'fang-mentors.tsv'),'page observed section name role dates_and_notes mentors_as_listed',fang)
+}
