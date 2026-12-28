@@ -42,7 +42,7 @@ Look beyond the directory. [Michigan Tech](facilities.tsv) lists rooms and conta
 
 ## Extending coverage
 
-[Common Crawl leads](leads.tsv) contain 146 more hostnames for review. Three already occur as link targets above. The rest may include service units or clubs. A name ending in *lab* is a way to find evidence. It cannot establish a research group.
+The original [146 Common Crawl leads](leads.tsv) are preserved here. The [subsequent review](chemistry/discovery/review.tsv) gives a decision and a source for each host, including services and other fields. A name ending in *lab* is a way to find evidence. It cannot establish a research group.
 
 For each group, look for the people who proposed, funded, performed, maintained and checked the work. Seek a dated task, a work product and the attribution attached to each. Record how people got in, the terms offered and the difference between a team’s output and a student’s own demonstrated skill. Check a thesis, repository history, acknowledgments or a project caption against the group’s account. Preserve conflicting dates and descriptions.
 

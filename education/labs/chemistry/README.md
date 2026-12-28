@@ -1,12 +1,14 @@
 # Chemistry and biochemistry labs
 
-[**317 group and faculty entries**](groups.tsv) · [Student affiliations and degrees](expansion/observations.tsv) · [Mentors](fang-mentors.tsv) · [Wisconsin lab sites](biochemistry.tsv) · [Sources and method](method.md)
+[**750 group and faculty entries**](groups.tsv) · [Student affiliations and degrees](expansion/observations.tsv) · [Mentors](fang-mentors.tsv) · [Wisconsin lab sites](biochemistry.tsv) · [Sources and method](method.md)
 
-The [index](groups.tsv) covers **28 institutions**. Search for a person, university or group. Where a department labels a link “Lab Website” without naming the group, the entry uses the faculty member’s name. Some search labels can refer to the same lab. Dates matter even when the page still works.
+The [index](groups.tsv) covers **79 institutions**. Search for a person, university or group. Where a department labels a link “Lab Website” without naming the group, the entry uses the faculty member’s name. Some search labels can refer to the same lab. Dates matter even when the page still works.
+
+**[Follow the original 146 leads](discovery/README.md)**. The third collection adds 433 entries. Compare the credit a student received in a Haverford interview with the contribution statement on the paper, or check what a funded place at Southern Illinois University Edwardsville actually covers.
 
 **[Follow students into the lab](expansion/README.md)**. Compare Rice’s two rosters, the seven lab names missing from Georgia’s directory, and the hours that three departments expect for the same research credit. Follow [Stanford seminar speakers to their papers](expansion/seminars.md) and [Illinois graduate students to the work they supervised](expansion/work.md).
 
-Page keys in the index lead to the [first 88 captures](captures.tsv) or the [next 147](expansion/captures.tsv). Read the [original directory](directory.tsv) and [additional observations](expansion/observations.tsv) for the wording on the source pages.
+Page keys in the index lead to the [first 88 captures](captures.tsv), the [next 147](expansion/captures.tsv) or [227 additional captures](discovery/captures.tsv). Look up the remaining keys in the [live directories](discovery/supplement.tsv) and [work records](discovery/work.tsv). Read the [original directory](directory.tsv) and [additional observations](expansion/observations.tsv) for the wording on the source pages.
 
 ## Who can join?
 

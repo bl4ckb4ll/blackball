@@ -1,6 +1,8 @@
 # How to check a lab entry
 
-The combined [index](groups.tsv) contains 103 entries from the first collection below and 214 from [the expansion](expansion/method.md). For an expansion key use its [observations](expansion/observations.tsv), [captures](expansion/captures.tsv) and [comparison](expansion/comparisons.tsv). Each collection has its own scope. Search domains can overlap.
+The combined [index](groups.tsv) contains 103 entries from the first collection below, 214 from [the expansion](expansion/method.md) and 433 from [lead and campus research](discovery/README.md). For an expansion key use its [observations](expansion/observations.tsv), [captures](expansion/captures.tsv) and [comparison](expansion/comparisons.tsv). Each collection has its own scope. Search domains can overlap.
+
+For the third collection, find `lead-` and `cc-` in [captures](discovery/captures.tsv), `web-` in [live directories](discovery/supplement.tsv) and `work-` followed by 12 hexadecimal digits in [work records](discovery/work.tsv). The instructions below describe the first collection.
 
 1. Pick a row in the [group index](groups.tsv). Its page keys point to the [capture ledger](captures.tsv) for the source URL and time. Several keys in one field are separated by a vertical bar. A target URL can point to a member page, faculty profile or departmental roster. We did not check every target.
 2. Read the [observations](directory.tsv) or [mentor entries](fang-mentors.tsv) for that key. In the former, the target for a Nebraska card is the person’s profile. Georgia Tech identifies affiliations of research faculty, who may have no supervisory role. In the latter, dates and mentor titles follow the source, including typos. Each entry has its own section.

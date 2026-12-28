@@ -118,6 +118,6 @@ test('Dated offers, seminar identities and combined group index',()=>{
     assert(url.startsWith('https://') || url.startsWith('http://'))
   }
   const combined=rows('../groups')
-  assert.equal(combined.length,317)
+  assert.equal(combined.length,750)
   assert.deepEqual(combined.filter(r=>keys.has(r[3].split(' | ')[0])),groups)
 })

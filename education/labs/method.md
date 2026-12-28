@@ -40,4 +40,6 @@ node --test test.mjs
 
 Omit `--live` to retrieve only the WARC records first. The catalog needs the comparison receipts from the live step. The test reads checked-in results and uses small synthetic corruption cases offline. Compare regenerated tables with this dated edition before adopting changes.
 
+The [chemistry review](chemistry/discovery/README.md) follows all 146 original leads and adds a separate search across 187 domains.
+
 For expansion, add a campus domain to a copy of the scope and inspect its filtered index. The [leads](leads.tsv) use the first collection, taking one short path per unselected host whose first label ends in lab, labs or group. The rule misses names such as Xena and off-campus sites such as lornagibson.org. Follow faculty links, project credits and funding notices back into the index. Select new URLs explicitly and inspect each layout before adding a parser. An unrecognized page remains unclassified.

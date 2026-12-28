@@ -2,6 +2,7 @@
 import {read,table} from '../crawl.mjs'
 import assert from 'node:assert/strict'
 import {join} from 'node:path'
+import {additions} from './discovery/expand.mjs'
 import {header} from './expansion/lookup.mjs'
 const source=name=>read(new URL('./'+name+'.tsv',import.meta.url))
 const pages=new Map(source('pages'))
@@ -40,6 +41,7 @@ record('mtu-tiwari-awards','Tiwari group','student award','Ashutosh Tiwari')
 record('cam-luisi','Luisi Group','group roster','Ben Luisi')
 const rows=[...groups.values()].map(g=>[g.school,g.name,g.kind,[...g.keys].join(' | '),[...g.people].sort().join(' | ')||'-',g.url,g.intake,g.terms])
 const more=source('expansion/groups')
-const combined=[...rows,...more]
+const previous=[...rows,...more]
+const combined=[...previous,...additions(previous)]
 assert.equal(new Set(combined.map(r=>r[0]+'\t'+r[1].toLowerCase())).size,combined.length,'Review overlapping entries')
 table(join(process.argv[2],'groups.tsv'),header,combined.sort())
