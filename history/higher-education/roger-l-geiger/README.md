@@ -1,5 +1,9 @@
 # Roger L. Geiger — American higher-education history
 
+**[Follow the sources book by book](citation-graph/README.md)** · [Catalog and gaps](citation-graph/works.tsv) · [1,781 national-history notes](citation-graph/notes.tsv) · [Earlier CV](citation-graph/cv-index.tsv)
+
+For example, [chapter 8, note 15](citation-graph/references/H08.tsv) gives three routes into the Johns Hopkins question. [Chapter 7, note 64 in the postwar volume](citation-graph/references/W07.tsv) leads to Simon Marginson and two other sources. The index preserves repeated references, uncertain matches and differences between editions.
+
 ## Blackball status
 
 **Role:** selected page notes, provisional bibliography, lawful-access map, and inspection queue for

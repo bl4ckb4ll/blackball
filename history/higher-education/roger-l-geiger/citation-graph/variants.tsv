@@ -1,0 +1,25 @@
+id	witness_reading	comparison	reason	witness_url	comparison_url
+D020	Research and Relevant Knowledge (1994)	1993	compare imprints	https://link.springer.com/article/10.1007/s11024-026-09644-z	https://books.google.com/books/about/Research_and_Relevant_Knowledge.html?id=b67PDPCcPIEC
+D024	American Higher Education Since World War II (2018)	2019	compare imprints	https://link.springer.com/article/10.1007/s11024-026-09644-z	https://press.princeton.edu/books/hardcover/9780691179728/american-higher-education-since-world-war-ii
+D025	The Brain of Society, 9–32	Author listing, 7–28	check printed issue	https://link.springer.com/article/10.1007/s11024-026-09644-z	https://sites.psu.edu/rogerlgeiger/publications/
+H02.027	Geiger and Sorber, Tarnished Icon, 1–31	1–32 in volume inventory, cf. series-parts.tsv	check page span and title	https://doi.org/10.2307/j.ctt7ztpf4.6	https://api.pageplace.de/preview/DT0400.9781351513944_A30394295/preview-9781351513944_A30394295.pdf#page=18
+H11.095	Mark K. Bernstein	Mark F. Bernstein	name or spelling to check	https://doi.org/10.2307/j.ctt7ztpf4.15	
+W03.057	Carrter	Cartter	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=139	
+W04.029	Warren Bemis	Warren Bennis	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=164	
+W04.057	Marybeth Gassman	Marybeth Gasman	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=175	
+W06.020	Ibid.	Sandler, see n. 19	provisional antecedent	https://hof.uni-halle.de/documents/t2550.pdf#page=246	
+W06.066	Thomas Lenieux	Thomas Lemieux	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=266	
+W06.112	Carrter	Cartter	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=286	
+W07.024	Pamela Ebert Flatau	Pamela Ebert Flattau	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=300	
+W07.065	John Aubrey Douglas	John Aubrey Douglass	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=317	
+W07.069	Christopher Cornwall	Christopher Cornwell	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=318	
+W07.101	Douglas, Conditions of Admission	Douglass, The Conditions for Admission	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=331	
+W07.101	Judson	C. Judson King	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=331	
+W08.031	edition reference back to n. 28	Barron’s Profiles, 1985, 1999, 2018	expanded in key	https://hof.uni-halle.de/documents/t2550.pdf#page=347	
+W08.041	Science 334	Science 344	journal volume	https://hof.uni-halle.de/documents/t2550.pdf#page=351	https://pubmed.ncbi.nlm.nih.gov/24855259/
+W08.064	NBER 7895	NBER 19829	match by title and authors	https://hof.uni-halle.de/documents/t2550.pdf#page=358	https://www.nber.org/papers/w19829
+W08.076	Ibid., 196–201	Clotfelter, see n. 75	provisional antecedent	https://hof.uni-halle.de/documents/t2550.pdf#page=363	
+W08.078	Academically Adrift, 2009	2011	publication year	https://hof.uni-halle.de/documents/t2550.pdf#page=364	https://press.uchicago.edu/ucp/books/book/chicago/A/bo10327226.html
+W08.078	Aspiring Adults Adrift, Richard Arum	Richard Arum and Josipa Roksa	author list	https://hof.uni-halle.de/documents/t2550.pdf#page=364	https://press.uchicago.edu/ucp/books/book/chicago/A/bo19088566.html
+W08.087	Ernest T. Pasqarella	Ernest T. Pascarella	name or spelling to check	https://hof.uni-halle.de/documents/t2550.pdf#page=367	
+tapping-riches-science-2009	2008	2009 in older Blackball ID	compare imprints, keep the same work ID	https://books.google.com/books?id=dKlJEAAAQBAJ	https://wellcomecollection.org/works/ragn33ws
