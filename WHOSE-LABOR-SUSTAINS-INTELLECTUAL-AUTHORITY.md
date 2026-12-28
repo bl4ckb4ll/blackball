@@ -1,6 +1,6 @@
 # Whose labor sustains intellectual authority?
 
-*Blackball's editorial purpose and approach to evidence, recorded 2026-12-06 from the project author's corrections.*
+*Blackball's editorial purpose and approach to evidence, first recorded 2026-12-06 from the project author's corrections. “See the whole person” added 2026-12-27.*
 
 ## An information product with a declared standpoint
 
@@ -13,6 +13,29 @@ Blackball makes its choices explicit and its factual claims inspectable. The aut
 The author's direction comes from a life lived among the relationships under examination. An assistant has no equivalent lived experience to substitute for it. Its responsibility is to follow the concrete leads, recover records, check assertions, and make the account available for inspection. Replacing that direction with whatever a prestigious literature happens to discuss would reproduce the exclusion the project addresses.
 
 Reproducibility means readers can retrace an assertion to its basis: who observed what, which document or record supports it, what period and population it covers, and how a calculation or inference was made. It also means preserving facts that change the account. A correction belongs to the claim it changes; an unresolved detail does not suspend everything else already established. The purpose is to make an account of reality publicly answerable, with its standpoint visible throughout.
+
+## See the whole person
+
+Blackball's standpoint guides the questions we ask. We owe readers the facts that make our own argument harder to sustain. If the evidence overturns a criticism, withdraw it and explain what changed our minds.
+
+See the whole person, including the administrator. A dean may be willing to risk a job on principle. The harder question is whether to risk other people's jobs or students' scholarships for that principle. Part of the responsibility of adulthood is having to answer to those people even when no wholly noble course is open.
+
+### Dean Kora and Murray
+
+In [“Hand & Wheel,” *Critical Role*, Campaign 4, episode 19](https://www.kryogenix.org/crsearch/html/cr4-19.html), [Brennan Lee Mulligan](people/brennan-lee-mulligan.md) speaks both as Dean Kora and as the narrator.
+
+- [2:17:19](https://youtube.com/watch?v=2a2bxnSgoY8&t=2h17m19s) — Kora argues that opposing the Sundered Houses could cost the school its funding, hurt its students and leave the Houses free to found a competing college.
+- [2:19:37](https://youtube.com/watch?v=2a2bxnSgoY8&t=2h19m37s) — She asks Murray, the bursar, to imagine what the school could do if Murray could spend less of her working life finding enough money to cover the next semester.
+- [2:21:02](https://youtube.com/watch?v=2a2bxnSgoY8&t=2h21m2s) — Mulligan, narrating, explains why Murray values academic candor and finds the delays of political intrigue maddening. Her devotion to truth also helps her see the situation from Kora's point of view. Kora promised the Tachonis she could bring the school into line. Murray now understands why her own offer of cooperation delights Kora. The dean already has a success to report to the people who put her in office.
+- [2:23:57](https://youtube.com/watch?v=2a2bxnSgoY8&t=2h23m57s) — Kora hopes to triple enrollment in five years. She envisions admitting noble children at the rates their families can pay alongside exceptional children of workers, farmers and laborers. She points to the Cormoray scholarship for students who need help paying tuition.
+
+### Who sets the terms of the decision?
+
+Where *U.S. News & World Report* dominates college rankings, a university president may have little say over the terms on which the school competes. A president can sincerely oppose the rankings and still act on them. The president cannot decide how much weight prospective students and their families will give them.
+
+In [his November 17, 2022 letter](https://www.law.berkeley.edu/article/deans-message-berkeley-law-will-not-participate-in-the-us-news-rankings/), Berkeley Law dean Erwin Chemerinsky said the school had kept need-based aid. He thought diverting that money to recruit applicants with higher grades and test scores would be wrong. He also understood why other schools might fear a rankings penalty for keeping it. Berkeley could decline that year's survey. As he put it, “rankings will exist with or without our participation.” The letter records his judgment. Establishing why another school acted requires evidence from that school.
+
+When comparing [professed values with conduct](PROFESSED-VALUES-VERSUS-CONDUCT.md), establish what the person could decide at the time, who controlled the alternatives and who would bear the cost of each. Seek out the accounts of the people who bore those costs.
 
 ## Begin with the person who has to work
 
