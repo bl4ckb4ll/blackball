@@ -1,49 +1,22 @@
 # Research labs
 
-[Find a group or researcher](directory.tsv) · [What people do](work.tsv) · [Faculty websites](faculty-links.tsv) · [Facilities and contacts](facilities.tsv) · [Check a source](method.md)
+[**Browse chemistry and biochemistry**](chemistry/README.md) · [Find a group](chemistry/groups.tsv) · [Look up a person](chemistry/directory.tsv) · [Who mentored whom](chemistry/fang-mentors.tsv)
 
-A student looking at [MIT’s Blueprint Labs careers page](https://blueprintlabs.mit.edu/careers/) on December 28, 2026 could still read about interviewing for a predoc job. The job itself had disappeared from the listings. Common Crawl caught it on December 2.
+A professor’s name tells you whose lab it is. At Michigan Tech, [the Fang group’s records](chemistry/mich.md) also tell you that a master’s student was Ben Johnson’s primary mentor and two doctoral students shared secondary responsibility. One of those doctoral students mentored the master’s student.
 
-| Position at Blueprint Labs | Dec 2 capture | Dec 28 page |
-| --- | --- | --- |
-| Predoctoral researcher | Listed | Absent |
-| Education policy and research manager | Listed | Absent |
-| Postdoc in AI in education | Listed | Listed |
-| Postdoc in charter schools | Listed | Listed |
+Start with [chemistry and biochemistry](chemistry/README.md). The December 2026 index covers 103 group and faculty entries at 14 institutions. Compare a group’s roster, the department’s offer and the evidence for what a student did. Each archived observation has a date and a [Common Crawl record](chemistry/captures.tsv).
 
-[Exact job titles and links](job-listings.tsv) · [Archive record](captures.tsv) under `mit-blueprint`. The two pages establish a change in advertising. They leave open whether anyone got hired.
+- **Who can join?** Compare [graduate recruiting and undergraduate credit](chemistry/README.md#who-can-join) with [a group that has stopped accepting students](gibson.md).
+- **Who did the work?** A [16-author paper](chemistry/mit.md) identifies the work the graduate student did and the work his collaborators did.
+- **Where did they go?** A [Wisconsin roster](chemistry/wisconsin.md) still shows a graduate student who had become a professor elsewhere.
 
-## Inside a lab
+## Mathematics and materials
 
-- **[Kevin Buzzard’s Langlands Lab](langlands.md)**. Imperial plans a team of doctoral students and postdocs. If a proof is a joint product of the team and AI, what must each student be able to explain alone?
-- **[Lorna Gibson’s group at MIT](gibson.md)**. Follow Patrick Dixon from a class project on artificial honeycombs to his thesis on bamboo. Inspect the data from one stem, the [list of former researchers](gibson-people.tsv) and the notice that Gibson has stopped taking students.
-- **[Carnegie Mellon robotics](cmu.md)**. The directory moved. Of its 57 entries on December 1, 49 have matches on the new topic pages. Two of the eight without matching cards have their own live sites. [Check each match](cmu-comparison.tsv).
-- **[Michigan’s Scan-Lab](https://taubmancollege.umich.edu/research/clusters-and-labs/empathy-in-point-clouds-scan-lab/)**. The project gallery names the people who scanned a sculpture and a temple facade at Teotihuacan. Search `umich-scan` in the [work records](work.tsv) for their names, the faculty and the sponsor.
-- **[Michigan State sociolinguistics](https://sociolab.msu.edu/lab-meetings/spring-2025-lab-meetings/)**. A semester’s meeting agenda names students practicing for exams and discussing thesis design. The [student page](https://sociolab.msu.edu/students/) gives their research interests. Exam results remain unknown.
+- [Kevin Buzzard’s Langlands Lab](langlands.md). Imperial plans a team of doctoral students and postdocs. What must a student be able to explain alone when a team uses AI to produce a proof?
+- [Lorna Gibson’s group at MIT](gibson.md). Follow Patrick Dixon from a class project on artificial honeycombs to his thesis on bamboo. Check the data and the [former researchers](gibson-people.tsv).
 
-## Where to look
+## Collection scope
 
-The December 2026 directory sample has **198 listings**. The table also preserves the same six Caltech entries from 2021, for 204 dated observations in all. These are listings from particular sections, including affiliated centers and collaborations. One institution can list the same people under several groups. One link can point to several different groups.
+Prioritize chemistry and biochemistry. Mathematics remains in scope. Electronics can follow where the work is specific to the field. Exclude robotics from new collection and generally leave computer science out. Classify a chemistry group by its research, even if its members use software.
 
-| Source | December listings | What the source lists |
-| --- | ---: | --- |
-| Carnegie Mellon Robotics Institute | 57 | Labs and groups, including six tagged collaborators |
-| Brown Engineering | 38 | Laboratory directory cards |
-| MIT Physics | 37 | Affiliated labs, centers and groups |
-| Northwestern Psychology | 19 | Linked laboratories |
-| Michigan Psychology | 14 | People and groups in cognition and cognitive neuroscience |
-| Wayne State Psychiatry | 11 | Groups and directors, including one group with no link |
-| Caltech Astronomy | 6 | Research centers |
-| MIT Economics | 6 | Directors or affiliated faculty, as labeled |
-| MIT Comparative Media Studies/Writing | 5 | Research groups and key people |
-| Michigan Taubman College | 5 | Named labs in the college section, excluding other initiatives |
-
-Look beyond the directory. [Michigan Tech](facilities.tsv) lists rooms and contacts. Its machine shop and test chambers are facilities. A room contact may have no part in supervising students. The [MIT faculty records](faculty-links.tsv) include personal websites. Conversely, [Peter Houk’s profile](https://dmse.mit.edu/people/faculty/peter-b-houk/) names both the artistic director and faculty director of the Glass Lab in prose, despite an empty website field.
-
-## Extending coverage
-
-[Common Crawl leads](leads.tsv) contain 146 more hostnames for review. Three already occur as link targets above. The rest may include service units or clubs. A name ending in *lab* is a way to find evidence. It cannot establish a research group.
-
-For each group, look for the people who proposed, funded, performed, maintained and checked the work. Seek a dated task, a work product and the attribution attached to each. Record how people got in, the terms offered and the difference between a team’s output and a student’s own demonstrated skill. Check a thesis, repository history, acknowledgments or a project caption against the group’s account. Preserve conflicting dates and descriptions.
-
-[Collection method and replay](method.md) · [Teaching evidence](../teaching/README.md) · [Graduate work investigation](../graduate-work-investigation-method.md)
+[First cross-disciplinary sample](first-sample.md) · [Collection method](method.md) · [Teaching evidence](../teaching/README.md) · [Graduate work investigation](../graduate-work-investigation-method.md)
