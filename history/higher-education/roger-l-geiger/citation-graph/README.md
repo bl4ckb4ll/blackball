@@ -58,16 +58,18 @@ The Halle copy yielded 812 numbered notes and 1,215 items. For Arabic numerals, 
 
 ## Which books still need pages?
 
+[Page coverage, edition conflicts and CV comparisons](recovery.md) document 184 additional items. The table shows the new coverage. Earlier selections and reissue introductions remain in [research.tsv](references/research.tsv).
+
 The [catalog](works.tsv) gives each work’s edition, Geiger’s role, inspection limits, access routes and item count. A zero means the record has no item rows yet. [Section starts](research-sections.tsv) and [tables, interviews and precursors](research-context.tsv) help narrow requests for the four research-university books.
 
 | Book | Material indexed | First pages to obtain or check |
 | --- | --- | --- |
-| [To Advance Knowledge](https://wellcomecollection.org/works/uwqvv5mm) | [43 items](references/research.tsv), including the later Transaction introduction’s 17 notes and selections from the original edition | Original notes, 279–320 |
-| [Research and Relevant Knowledge](https://books.google.com/books?id=b67PDPCcPIEC) | [22 items](references/research.tsv), including the added introduction and original preface and chapter material | Original notes, 339–404 |
-| [Knowledge and Money](https://books.google.com/books?id=pnAp3uxrK9wC) | Table descriptions and a [separate working paper](references/costs.tsv) with 73 items at 49 note locations | [Notes, 275–316](https://doi.org/10.1515/9780804767330-011) |
-| [Tapping the Riches of Science](https://books.google.com/books?id=dKlJEAAAQBAJ), with Creso M. Sá | Section map and study context | Notes, 211–245 |
-| [Private Sectors in Higher Education](https://press.umich.edu/Books/P/Private-Sectors-in-Higher-Education) | Publication record and references to this book in other works | Bibliography, 283–288, and any chapter notes |
-| [The American College in the Nineteenth Century](https://www.vanderbiltuniversitypress.com/9780826513649/the-american-college-in-the-nineteenth-century/) | [Earlier essays and their reuse](reuse.tsv) | Notes, 277–352, and select bibliography, 353–358. Assign each note to the chapter author. |
+| [To Advance Knowledge](https://wellcomecollection.org/works/uwqvv5mm) | [41 additional items](references/endnotes-A.tsv) on 279–280 | 281–320 |
+| [Research and Relevant Knowledge](https://books.google.com/books?id=b67PDPCcPIEC) | [39 additional items](references/endnotes-R.tsv) on 339–340 and continuation | Remainder of 341–404 |
+| [Knowledge and Money](https://books.google.com/books?id=pnAp3uxrK9wC) | [29 items](references/endnotes-K.tsv) through ch. 1 n. 23 | [Remainder of 277–316](https://doi.org/10.1515/9780804767330-011) |
+| [Tapping the Riches of Science](https://books.google.com/books?id=dKlJEAAAQBAJ), with Creso M. Sá | [28 items](references/endnotes-S.tsv) on 211 and 214 with continuation | 212–213 and remainder of 215–245 |
+| [Private Sectors in Higher Education](https://press.umich.edu/Books/P/Private-Sectors-in-Higher-Education) | [Three fragment items](references/endnotes-P.tsv) on 258 and 271 | Full chapter notes and bibliography 283–288 |
+| [The American College in the Nineteenth Century](https://www.vanderbiltuniversitypress.com/9780826513649/the-american-college-in-the-nineteenth-century/) | [44 items](references/endnotes-V.tsv) on 277–278 and 353 | 279–352 and 354–358 by contributor |
 
 The [2000 paper](https://escholarship.org/content/qt3xj0b748/qt3xj0b748.pdf) names a projected book in n. 9. Geiger’s [career account, pp. 8–9](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf#page=8) helps identify it with the project that became *Knowledge and Money*. Keep the paper’s sources under its own ID until the published notes can be compared.
 
@@ -87,7 +89,7 @@ The [2000 paper](https://escholarship.org/content/qt3xj0b748/qt3xj0b748.pdf) nam
 
 ## How far does the bibliography reach?
 
-There are **61 catalog records** with **4,050 items from 30 records**. The catalog mixes books, edited volumes, chapters, articles, reports, working papers, reviews, and bibliographic leads. Item totals include repeat appearances and noncitation material. They cannot measure the number of distinct sources or independent observations.
+There are **61 catalog records** with **4,234 items from 34 records**. The catalog mixes books, edited volumes, chapters, articles, reports, working papers, reviews, and bibliographic leads. Item totals include repeat appearances and noncitation material. They cannot measure the number of distinct sources or independent observations.
 
 - The [CV index](cv-index.tsv) contains 172 records from 163 listings in an [older CV transcription](https://kipdf.com/roger-l-geiger-employment_5ac7bd381723dd62eb729061.html). Compound listings were split, including editions, translations and projected revisions. The preceding page marker can be displaced by the transcription. [42 links](cv-links.tsv) connect selected records to this catalog. These lists overlap.
 - That CV groups the 1988 conference report and an edited volume under Books. The 1989 NSF report appears under sponsored work. The count of eight solo books in the [earlier ledger](../BIBLIOGRAPHY.md) remains unresolved. Compare with Penn State’s archival CV, publication lists and the signed title pages. The public [career account](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf) gives useful research histories but no exhaustive title list.
