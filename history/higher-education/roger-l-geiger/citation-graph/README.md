@@ -11,6 +11,7 @@ Start with a book, choose a chapter below, then look up the note number on the p
 - **Counting junior colleges.** [Chapter 10](references/H10.tsv), p. 432, n. 14 leads to Eells, p. 27, and a federal survey. The [survey scan, table 27 and preceding paragraph](https://files.eric.ed.gov/fulltext/ED621969.pdf#page=47) gives a directory count of 575 and a reporting count of 456 for 1939–40. This is an alternate location in the survey. The Eells page still needs checking.
 - **One more generation.** [Postwar history, pp. 294–95, n. 64](https://hof.uni-halle.de/documents/t2550.pdf#page=316) has [three items](references/W07.tsv). The first, `W07.064.01`, leads to Marginson’s [*The Dream Is Over*](https://doi.org/10.1525/luminos.17) and [Blackball’s inventory of Marginson’s sources](../../../../authors/roger-l-geiger/recursive/simon-marginson-the-dream-is-over/SOURCES.md).
 - **A wrong identifier.** [Postwar history, p. 336, n. 64](https://hof.uni-halle.de/documents/t2550.pdf#page=358) gives 7895 for Greenwood and colleagues. [NBER’s title and authors](https://www.nber.org/papers/w19829) match paper 19829. Both readings survive in [variants.tsv](variants.tsv).
+- **An enrollment count.** [Geiger’s introduction, p. 283, n. 76](references/endnotes-V.tsv) leads to the [1875 federal report](recovery.md#the-1875-enrollment-count). The regular-course count for schools of science combines two parts of Table X.
 
 ## The two national histories
 
@@ -58,18 +59,18 @@ The Halle copy yielded 812 numbered notes and 1,215 items. For Arabic numerals, 
 
 ## Which books still need pages?
 
-[Page coverage, edition conflicts and CV comparisons](recovery.md) document 184 additional items. The table shows the new coverage. Earlier selections and reissue introductions remain in [research.tsv](references/research.tsv).
+[Page coverage, edition conflicts and CV comparisons](recovery.md) cover 1,232 items across these six books. The [numbered note index](endnote-locations.tsv) records 821 locations, including partial notes and notes without a separate external citation. Earlier selections and reissue introductions remain in [research.tsv](references/research.tsv).
 
 The [catalog](works.tsv) gives each work’s edition, Geiger’s role, inspection limits, access routes and item count. A zero means the record has no item rows yet. [Section starts](research-sections.tsv) and [tables, interviews and precursors](research-context.tsv) help narrow requests for the four research-university books.
 
 | Book | Material indexed | First pages to obtain or check |
 | --- | --- | --- |
-| [To Advance Knowledge](https://wellcomecollection.org/works/uwqvv5mm) | [41 additional items](references/endnotes-A.tsv) on 279–280 | 281–320 |
-| [Research and Relevant Knowledge](https://books.google.com/books?id=b67PDPCcPIEC) | [39 additional items](references/endnotes-R.tsv) on 339–340 and continuation | Remainder of 341–404 |
-| [Knowledge and Money](https://books.google.com/books?id=pnAp3uxrK9wC) | [29 items](references/endnotes-K.tsv) through ch. 1 n. 23 | [Remainder of 277–316](https://doi.org/10.1515/9780804767330-011) |
-| [Tapping the Riches of Science](https://books.google.com/books?id=dKlJEAAAQBAJ), with Creso M. Sá | [28 items](references/endnotes-S.tsv) on 211 and 214 with continuation | 212–213 and remainder of 215–245 |
-| [Private Sectors in Higher Education](https://press.umich.edu/Books/P/Private-Sectors-in-Higher-Education) | [Three fragment items](references/endnotes-P.tsv) on 258 and 271 | Full chapter notes and bibliography 283–288 |
-| [The American College in the Nineteenth Century](https://www.vanderbiltuniversitypress.com/9780826513649/the-american-college-in-the-nineteenth-century/) | [44 items](references/endnotes-V.tsv) on 277–278 and 353 | 279–352 and 354–358 by contributor |
+| [To Advance Knowledge](https://wellcomecollection.org/works/uwqvv5mm) | [220 items](references/endnotes-A.tsv) from 279–280, 282–288 | 281 and 289–320 |
+| [Research and Relevant Knowledge](https://books.google.com/books?id=b67PDPCcPIEC) | [186 items](references/endnotes-R.tsv) from 339–341, 345–346, 348–350 and a continuation on 351 | 342–344, 347 and remainder of 351–404 |
+| [Knowledge and Money](https://books.google.com/books?id=pnAp3uxrK9wC) | [198 items](references/endnotes-K.tsv) from 275–287 and 288 through ch. 3 n. 25 | [Remainder of 288–316](https://doi.org/10.1515/9780804767330-011) |
+| [Tapping the Riches of Science](https://books.google.com/books?id=dKlJEAAAQBAJ), with Creso M. Sá | [282 items](references/endnotes-S.tsv) from 211, 214–218, 222–226, 229–233 | 212–213, 219–221, 227–228 and 234–245 |
+| [Private Sectors in Higher Education](https://press.umich.edu/Books/P/Private-Sectors-in-Higher-Education) | [12 items](references/endnotes-P.tsv) from snippets on 258, 271 and 281 | Full chapter notes and bibliography 283–288 |
+| [The American College in the Nineteenth Century](https://www.vanderbiltuniversitypress.com/9780826513649/the-american-college-in-the-nineteenth-century/) | [334 items](references/endnotes-V.tsv) from 277–280, 283–286, 290, 292–293, 295, 297–300, part of 303 and bibliography 353 | 281–282, 287–289, 291, 294, 296, 301–302, remainder of 303–352 and 354–358 |
 
 The [2000 paper](https://escholarship.org/content/qt3xj0b748/qt3xj0b748.pdf) names a projected book in n. 9. Geiger’s [career account, pp. 8–9](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf#page=8) helps identify it with the project that became *Knowledge and Money*. Keep the paper’s sources under its own ID until the published notes can be compared.
 
@@ -89,7 +90,7 @@ The [2000 paper](https://escholarship.org/content/qt3xj0b748/qt3xj0b748.pdf) nam
 
 ## How far does the bibliography reach?
 
-There are **61 catalog records** with **4,234 items from 34 records**. The catalog mixes books, edited volumes, chapters, articles, reports, working papers, reviews, and bibliographic leads. Item totals include repeat appearances and noncitation material. They cannot measure the number of distinct sources or independent observations.
+There are **61 catalog records** with **5,282 items from 34 records**. The catalog mixes books, edited volumes, chapters, articles, reports, working papers, reviews, and bibliographic leads. Item totals include repeat appearances and noncitation material. They cannot measure the number of distinct sources or independent observations.
 
 - The [CV index](cv-index.tsv) contains 172 records from 163 listings in an [older CV transcription](https://kipdf.com/roger-l-geiger-employment_5ac7bd381723dd62eb729061.html). Compound listings were split, including editions, translations and projected revisions. The preceding page marker can be displaced by the transcription. [42 links](cv-links.tsv) connect selected records to this catalog. These lists overlap.
 - That CV groups the 1988 conference report and an edited volume under Books. The 1989 NSF report appears under sponsored work. The count of eight solo books in the [earlier ledger](../BIBLIOGRAPHY.md) remains unresolved. Compare with Penn State’s archival CV, publication lists and the signed title pages. The public [career account](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf) gives useful research histories but no exhaustive title list.
@@ -103,8 +104,8 @@ All tables use UTF-8, literal tabs between fields and one record per line. Read 
 
 1. Join `work_id` to [works.tsv](works.tsv). For a national history, [chapters.tsv](chapters.tsv) supplies the page interval and [notes.tsv](notes.tsv) the printed location. H and W identify the volumes. Section 00 is the prologue. In `H08.015.01`, the first seven characters identify chapter 8, note 15. The final pair is the local item number. Elsewhere use the explicit section and locator columns.
 2. The notes were identified from page boundaries and numbering, then split into retrieval keys. Continuations and a selection of ambiguous splits were reviewed manually. Keys abbreviate titles and sometimes expand short references. They are unsuitable as quotations. Some items may still be joined, split, misread or missed. A short pointer can depend on multiple prior items.
-3. [locations.tsv](locations.tsv) contains 285 links assigned to a note or individual item. Read the target key, match type and limitation together. A catalog entry, adjacent edition or comparison table cannot establish the cited page. [variants.tsv](variants.tsv) preserves selected disagreements and provisional expansions.
-4. [geiger-links.tsv](geiger-links.tsv) has 240 candidate links based on Geiger’s surname and title or report-number patterns. A link to an edited volume may concern another author’s chapter. [archive-matches.tsv](archive-matches.tsv) matches 142 items to 22 identifiers by surname and normalized title against [the previous archive inventory](../../../../authors/roger-l-geiger/CITED-SOURCES-INTERNET-ARCHIVE.tsv). Confirm title, edition, access and the actual page before using any match.
+3. [locations.tsv](locations.tsv) contains 313 links assigned to a note or individual item. Read the target key, match type and limitation together. A catalog entry, adjacent edition or comparison table cannot establish the cited page. [variants.tsv](variants.tsv) preserves selected disagreements and provisional expansions.
+4. [geiger-links.tsv](geiger-links.tsv) has 268 candidate links, including 28 selected links from the six endnote tables. A link to an edited volume may concern another author’s chapter. [archive-matches.tsv](archive-matches.tsv) matches 142 items to 22 identifiers by surname and normalized title against [the previous archive inventory](../../../../authors/roger-l-geiger/CITED-SOURCES-INTERNET-ARCHIVE.tsv). Confirm title, edition, access and the actual page before using any match.
 5. To extend a branch, preserve the edition, chapter, page, note number, item ID and access route. Add a separately identified target for the upstream edition and page actually inspected. Keep unresolved citations visible. An adjacent paper, later introduction or recollection can guide the search. It cannot supply a missing note from the original book.
 
 The repository holds bibliographic data and links. Access conditions vary. No book files are included.
