@@ -1,10 +1,13 @@
 # Research labs
 
-[**Browse chemistry and biochemistry**](chemistry/README.md) · [Find a group](chemistry/groups.tsv) · [Look up a person](chemistry/directory.tsv) · [Who mentored whom](chemistry/fang-mentors.tsv)
+[**Browse chemistry and biochemistry**](chemistry/README.md) · [Find a group](chemistry/groups.tsv) · [Compare rosters](chemistry/expansion/README.md) · [Who mentored whom](chemistry/fang-mentors.tsv)
 
 A professor’s name tells you whose lab it is. At Michigan Tech, [the Fang group’s records](chemistry/mich.md) also tell you that a master’s student was Ben Johnson’s primary mentor and two doctoral students shared secondary responsibility. One of those doctoral students mentored the master’s student.
 
-Start with [chemistry and biochemistry](chemistry/README.md). The December 2026 index covers 103 group and faculty entries at 14 institutions. Compare a group’s roster, the department’s offer and the evidence for what a student did. Each archived observation has a date and a [Common Crawl record](chemistry/captures.tsv).
+Start with [chemistry and biochemistry](chemistry/README.md). The December 2026 index covers 317 group and faculty entries at 28 institutions. Compare a group’s roster, the department’s offer and the evidence for what a student did. Check the Common Crawl records for the [first collection](chemistry/captures.tsv) and [expansion](chemistry/expansion/captures.tsv).
+
+- **What changed?** [Rice’s roster](chemistry/expansion/rice.tsv) went from 19 doctoral students with a lab to be determined to one. [Oakland’s summer offer](chemistry/expansion/regional.md) went up by $100 for the same 300 hours.
+- **What counts as research credit?** Compare [Purdue, Michigan Tech and Ohio State](chemistry/expansion/README.md#how-much-time-does-research-credit-buy).
 
 - **Who can join?** Compare [graduate recruiting and undergraduate credit](chemistry/README.md#who-can-join) with [a group that has stopped accepting students](gibson.md).
 - **Who did the work?** A [16-author paper](chemistry/mit.md) identifies the work the graduate student did and the work his collaborators did.
