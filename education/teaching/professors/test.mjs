@@ -9,6 +9,22 @@ const find = name => profiles.find(p => p.name === name);
 const file = path => new URL(path, import.meta.url);
 const read = path => readFileSync(file(path), 'utf8');
 
+test('a syllabus brief belongs to one course and adds no counted task', () => {
+  for (const [name, id] of [['Adam Zweber', 'paper-one'], ['Adam D. Moore', 'term-paper']]) {
+    const p = find(name);
+    const body = page(p);
+    assert(body.includes('](#work-' + id + ')'));
+    assert(!body.includes('No writing prompt recorded'));
+    assert.equal(task_count(p.entries), 0);
+    const [c] = p.entries;
+    const another = { ...c, links: [['Course document', 'https://example.org/other.pdf']] };
+    const first = entries => page({ ...p, entries }).split('<a name="course-2">')[0];
+    assert.match(first([another, c]), /No writing prompt recorded/);
+    assert.match(first([c, { ...c }]), /No writing prompt recorded/);
+  }
+  assert.match(page(find('Abigail Mills')), /No writing prompt recorded/);
+});
+
 test('every profile and question link resolves in the committed pages', () => {
   const list = directory();
   for (const p of profiles) {

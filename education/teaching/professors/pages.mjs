@@ -98,7 +98,19 @@ function course(c, person, i) {
   if (c.examples.length) blocks.push('### What Blackball found in the materials', ...c.examples.map(example));
   if (c.assignments.length) {
     blocks.push('### Questions and assignments', ...c.assignments.map(assignment));
-  } else if (!c.examples.length) blocks.push('_No writing prompt recorded here._');
+  } else if (!c.examples.length) {
+    // An assignment described in work evidence is outside the counted task table.
+    // Only point to it for an unambiguous match to this course's own document.
+    const document = c.links[0]?.[1];
+    const unique = document && person.entries.filter(entry => entry.links[0]?.[1] === document).length === 1;
+    const briefs = unique ? [...person.evidence.values()].filter(row =>
+      row.kind === 'assignment brief' && row.url.split('#')[0] === document) : [];
+    if (briefs.length) {
+      blocks.push('### Assignments described in the syllabus',
+        join(briefs.map(row => local(row.title, '#work-' + row.id))),
+        '_These descriptions are outside the directory’s task count._');
+    } else blocks.push('_No writing prompt recorded here._');
+  }
   if (c.readings.length) {
     blocks.push('### Readings · ' + c.readings.length, c.readings.map(reading).join('\n'));
   } else if (!c.examples.length) blocks.push('_No reading list recorded here._');

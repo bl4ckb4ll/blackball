@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Adam Zweber
 
 Zweber studies the foundations of morality and asks what good teaching looks like as artificial intelligence enters the classroom.
 
 [adamzweber.weebly.com](<https://adamzweber.weebly.com/>) · [adamzweber.weebly.com (2)](<https://adamzweber.weebly.com/uploads/1/2/0/2/120214308/zweber_cv_july2025.pdf#page=1>)
+
+[What counts as evidence?](#works-what-counts-as-evidence) · [Who answers the student?](#works-who-answers-the-student)
 
 <a name="course-1"></a>
 
@@ -18,7 +20,11 @@ Adam Zweber
 
 [Course document](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf>)
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[Four classmates, four positions, one paper apiece](#work-paper-one) · [A second paper with less direction](#work-revision)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 32
 
@@ -54,5 +60,71 @@ _No writing prompt recorded here._
 - <a name="read-ph-b3208746b9b873f1bdbb"></a>Lecture 26 · optional · Wolf, **Meaning in Life and Why it Matters**, ch. 2 · [PDF p. 8, layout line 44](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf>)
 - <a name="read-ph-4fb4fb610ef34444a0b4"></a>Lecture 27 · required · Benatar, **The Human Predicament**, ch. 3 · [PDF p. 9, layout line 1–2](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf>)
 - <a name="read-ph-c2ad27d0f6db384a40cd"></a>Lecture 28 · required · Plato, **The Allegory of the Cave** · [PDF p. 9, layout line 6–7](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf>)
+
+[Back to Adam Zweber](#profile)
+
+<a name="works-what-counts-as-evidence"></a>
+
+## What counts as evidence?
+
+<a name="work-positions"></a>**From Wilmington to Pittsburgh** · Zweber lists a 2023 Stanford dissertation on naturalism in metaethics, a lectureship at UNC Wilmington in 2024–25 and a teaching assistant professorship at Pittsburgh beginning in 2025. His CV distinguishes his sole-authored work on naturalism from his collaboration with Robert Smithson.
+
+[Adam Zweber · University of Pittsburgh · CV · p. 1 · Academic Employment, Education and Peer-Reviewed Publications](<https://adamzweber.weebly.com/uploads/1/2/0/2/120214308/zweber_cv_july2025.pdf#page=1>)
+
+See also [Could two people examine the evidence for a moral claim?](#work-naturalism) · [Why ask for a conversation?](#work-dialogue) · [What is disagreement good for?](#work-teaching)
+
+<a name="work-naturalism"></a>**Could two people examine the evidence for a moral claim?** · In *Experience and naturalism*, Zweber proposes a necessary condition for calling a view naturalistic in ethics. It must allow the possibility of evidence for a claim about what ought to be done that others can inspect and that occurs in space and time. This locates a dispute about the resemblance between ethics and science. It leaves open whether any particular claim has such evidence.
+
+> evidence for normative claims that is both public and spatiotemporal
+
+[Adam Zweber · European Journal of Philosophy · Wiley · journal article · First published July 14, 2024 · abstract and §1, DOI 10.1111/ejop.12974](<https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12974>)
+
+See also [From Wilmington to Pittsburgh](#work-positions) · [What is disagreement good for?](#work-teaching)
+
+<a name="work-teaching"></a>**What is disagreement good for?** · Zweber describes curiosity and productive disagreement as habits he tries to cultivate. His list confirms teaching this course at Pittsburgh. The sample schedule pairs a lecture on peer disagreement with Matheson and another on its benefits with Mill. Blackball connects these readings to the teaching statement. Neither entry assigns Zweber’s article on naturalism.
+
+> responsibility for one's thinking
+
+[Adam Zweber · University of Pittsburgh · teaching statement · Opening paragraph and University of Pittsburgh course list](<https://adamzweber.weebly.com/teaching.html>)
+
+See also [Could two people examine the evidence for a moral claim?](#work-naturalism) · [Four classmates, four positions, one paper apiece](#work-paper-one) · [University of Pittsburgh-Pittsburgh Campus · The Epistemology of Disagreement](#read-ph-7f95f084e5dc7449e092) · [University of Pittsburgh-Pittsburgh Campus · On Liberty](#read-ph-7e65629ec8cf4c47a1c8)
+
+[Back to Adam Zweber](#profile)
+
+<a name="works-who-answers-the-student"></a>
+
+## Who answers the student?
+
+<a name="work-dialogue"></a>**Why ask for a conversation?** · A polished paper can conceal how a student arrived at an argument. In *Reviving the Philosophical Dialogue with Large Language Models*, Smithson and Zweber consider recording two students talking. That would let them try again and submit a transcript, but who helps when both miss the issue? The authors propose using a language model as the other speaker. DOI 10.5840/teachphil2024424196.
+
+[Robert Smithson and Adam Zweber · Teaching Philosophy · journal article · 47(2), 143–171 (2024) · The Second Flaw: The Gulf between Product and Process, and Student-Student Conversations](<https://libres.uncg.edu/ir/uncw/f/SmithsonR2024.pdf>)
+
+See also [Should Denise challenge her mother?](#work-case) · [Four classmates, four positions, one paper apiece](#work-paper-one) · [From Wilmington to Pittsburgh](#work-positions)
+
+<a name="work-case"></a>**Should Denise challenge her mother?** · A dying woman makes antisemitic remarks in front of a Jewish friend of her daughter. The student argues that the daughter should speak up. ChatGPT defends keeping the peace. Their exchange turns to what makes friendship valuable, from time together to honesty. The authors say one of them set the exercise without naming which one. This example cannot establish what the Pittsburgh class did.
+
+[Robert Smithson and Adam Zweber · Teaching Philosophy · published teaching example · 2024 · The Promise of LLM Dialogues, opening prompt, exchange and commentary near notes 13–14](<https://libres.uncg.edu/ir/uncw/f/SmithsonR2024.pdf>)
+
+See also [Why ask for a conversation?](#work-dialogue) · [What did the instructors actually count?](#work-observations) · [Four classmates, four positions, one paper apiece](#work-paper-one)
+
+<a name="work-observations"></a>**What did the instructors actually count?** · Smithson and Zweber report two suspected infractions among more than 500 dialogues and dozens of successfully prosecuted infractions among more than 300 papers. Suspicion and prosecution are different thresholds. These counts alone cannot tell us how much cheating went undetected or which group learned more.
+
+[Robert Smithson and Adam Zweber · Daily Nous · authors’ account · March 14, 2024 · Cheating?, first paragraph](<https://dailynous.com/2024/03/14/reviving-the-philosophical-dialogue-with-large-language-models-guest-post/>)
+
+See also [Should Denise challenge her mother?](#work-case) · [Why ask for a conversation?](#work-dialogue)
+
+<a name="work-paper-one"></a>**Four classmates, four positions, one paper apiece** · Students record a 10–15 minute discussion, transcribe it, draw a handwritten argument map and write individual papers. The map goes to section in week 3. The paper is due at the end of week 4. The syllabus mentions AI for transcription. Classmates supply the opposing arguments. Descartes and Chalmers appear on the schedule for skepticism. The assignment permits syllabus readings without requiring those two texts.
+
+> each member of the group must choose a different position
+
+[Adam Zweber · University of Pittsburgh · assignment brief · Assessments · Paper 1 (15%), steps and submission list, pp. 2–3](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
+
+See also [University of Pittsburgh-Pittsburgh Campus · Meditation 1](#read-ph-75c6288a919bd4877587) · [University of Pittsburgh-Pittsburgh Campus · Reality+](#read-ph-c7b4ddb230e81fa8fd66) · [Should Denise challenge her mother?](#work-case) · [A second paper with less direction](#work-revision)
+
+<a name="work-revision"></a>**A second paper with less direction** · Students have more choice of topic and format. They bring a draft to section in week 11, revise after feedback and submit by the end of week 12. The final includes questions on the paper. Permission to use software depends on each assignment. The sample alone cannot date a particular section.
+
+[Adam Zweber · University of Pittsburgh · assignment brief · Assessments · Paper 2 (25%), Final Exam and AI Policy](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
+
+See also [Four classmates, four positions, one paper apiece](#work-paper-one) · [What is disagreement good for?](#work-teaching)
 
 [Back to Adam Zweber](#profile)

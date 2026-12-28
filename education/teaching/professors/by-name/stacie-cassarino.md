@@ -16,7 +16,7 @@ In *Zero at the Bone* (2009), a shopper wants a fish to cheer someone up. The bo
 
 [Zev York on a comment that stayed with them](<https://keepcassarino.wordpress.com/2022/04/29/testimonials/#:~:text=Zev%20York>) · York wrote about the two neighbors in Robert Frost’s *Mending Wall* in 2019. Cassarino asked whether the poem was also about the work of making a poem. York returned to that question in a 2022 letter supporting a longer contract for Cassarino at Middlebury.
 
-[A workshop at UCLA](<https://dailybruin.com/2024/05/23/poetry-workshop-on-why-i-write-brings-poets-together-to-create-and-critique>) · In 2024 a reporter watched each writer read a poem aloud and then listen as someone else read it to the room a second time.
+[A workshop at UCLA](<https://dailybruin.com/2024/05/23/poetry-workshop-on-why-i-write-brings-poets-together-to-create-and-critique>) · At UCLA in May 2024, each poet was asked to read a poem aloud. The workshop invited a second person to read it again before the group gave feedback. The poet was to listen during the critique.
 
 [More syllabi](<https://sites.middlebury.edu/borders2022/syllabus/>) · In the 2022 version of *Literary Borders* at Middlebury, the class opens with Frost and Anzaldúa. Compare the first week at Smith below.
 
@@ -260,11 +260,11 @@ Present and post the creative work. Return to the opening letter and notebook go
 
 ## Julia Child and Gertrude Stein
 
-<a name="work-pair"></a>**A recipe asks something of its reader** · Cassarino reads Stein’s *Tender Buttons* as a recipe book and Julia Child’s *Mastering the Art of French Cooking* as literature. What does each expect of the reader? Both demand time and patience, even in a kitchen full of conveniences.
+<a name="work-pair"></a>**A recipe asks something of its reader** · Cassarino reads the poems in Stein’s *Tender Buttons* as recipes and Julia Child’s *Mastering the Art of French Cooking* as literature. What does each expect of the reader? Both demand time and patience, even in a kitchen full of conveniences.
 
 > just as Stein borrowed from culinary culture, Child adopted literary methods.
 
-[Stacie Cassarino · UCLA · dissertation · 2014, ch. 1, pp. 70–71, excerpt p. 70](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=82>)
+[Stacie Cassarino · UCLA · dissertation · 2014, pp. 29 and 70–71, excerpt p. 70](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=82>)
 
 See also [Orange In](#work-orange) · [Half a minute in the pan](#work-omelet) · [A sauce under another name](#work-variation) · [Avant-Garde Food and Art of the Ordinary](#work-bookchapter) · [Literary Feasts · September 10](#work-feasts-child)
 
@@ -310,9 +310,9 @@ See also [Half a minute in the pan](#work-omelet) · [Who wrote the cookbook?](#
 
 See also [A sauce under another name](#work-variation)
 
-<a name="work-variation"></a>**A sauce under another name** · A cook recognizes one sauce under several guises by turning back to the master recipe. Stein’s readers go back over words whose meanings have changed.
+<a name="work-variation"></a>**A sauce under another name** · Child groups sauces by technique. An egg yolk enriches béchamel. Cheese gives another variation. Cassarino compares recognizing related sauces under different names to moving back and forth through Stein’s words.
 
-[Stacie Cassarino · UCLA · dissertation · 2014, pp. 83–85 and 95](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=95>)
+[Stacie Cassarino · UCLA · dissertation · 2014, pp. 83–87 and 95](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=95>)
 
 See also [Mutton](#work-mutton) · [A recipe asks something of its reader](#work-pair)
 
@@ -360,9 +360,9 @@ See also [Where the title comes from](#work-title) · [Goldfish Are Ordinary](#w
 
 See also [A first book of poems, 2009](#work-zero)
 
-<a name="work-title"></a>**Where the title comes from** · Jason Tandon identifies Dickinson’s closing line and reads the poems’ changes in temperature alongside the experience of desire and loss.
+<a name="work-title"></a>**Where the title comes from** · Jason Tandon traces the title to Dickinson’s poem and contrasts the heat of passion with the cold of absence. Compare the final four words of Dickinson’s last line.
 
-[Jason Tandon · NewPages · review · 2009 review excerpt on Cassarino’s site](<https://www.staciecassarino.com/zero-at-the-bone>)
+[Jason Tandon · NewPages · review · 2009 · paragraph beginning “The title Zero at the Bone”](<https://www.newpages.com/blog/books/book-reviews/zeroat-the-bone/>)
 
 See also [A snake in the grass](#work-snake) · [Ruth Reichl’s Tender at the Bone](#work-reichl)
 
@@ -492,7 +492,7 @@ See also [A first book of poems, 2009](#work-zero) · [A second book of poems, 2
 
 ## Culinary Poetics and the UCLA dissertation
 
-<a name="work-book"></a>**Culinary Poetics and Edible Images in Twentieth-Century American Literature** · The Ohio State University Press published this work of literary criticism. Cassarino treats cookbooks as writing that can change how people eat and poems as things people consume. The press names three chef–poet pairings. Paperback ISBN 9780814254769. PDF ISBN 9780814276266.
+<a name="work-book"></a>**Culinary Poetics and Edible Images in Twentieth-Century American Literature** · The Ohio State University Press describes three pairings of chefs and poets. Cassarino argues that the way they turn eating into an aesthetic experience can change how people consume. Paperback ISBN 9780814254769. PDF ISBN 9780814276266.
 
 [The Ohio State University Press · publisher · May 2018 · description and contents](<https://ohiostatepress.org/books/titles/9780814213704.html>)
 
@@ -649,6 +649,20 @@ See also [Eating Our Words · January 17](#work-january) · [Which Middlebury te
 [Support for Professor Stacie Cassarino · advocacy · Courses · April 29, 2022, Middlebury list](<https://keepcassarino.wordpress.com/2022/04/29/courses/>)
 
 See also [Did hearing Stein help?](#work-response) · [The Walk of the Poem](#work-walk)
+
+<a name="work-border-story"></a>**Two pieces due on September 12** · The response on one line of Anzaldúa was only the first item due. The second asked writers to return to a story they had already shared, revise it and post it to the blog. The reading link identifies the other task that day.
+
+> Revise the border stories you drafted and shared during our 1st class session
+
+[Stacie Cassarino · Smith College · exercise · Fall 2023 · week 2, Tuesday 9/12, item 2](<https://sites.smith.edu/fys195-01-f23/?page_id=10>)
+
+See also [Smith College · Borderlands/La Frontera, chapters 1–7](#read-smith-borders-2023-anzaldua) · [Can a word’s history change a reading?](#work-word-history)
+
+<a name="work-word-history"></a>**Can a word’s history change a reading?** · Choose the word that matters most in one poem and defend the choice. Trace how its meaning changed over time. Reread the poem in light of that history. The response has to fit in one paragraph. Compare Cassarino’s own attention to a verb in Stein. The comparison is Blackball’s.
+
+[Stacie Cassarino · Smith College · exercise · Fall 2023 · week 3, Tuesday 9/19, Poetry, DUE](<https://sites.smith.edu/fys195-01-f23/?page_id=10>)
+
+See also [Two pieces due on September 12](#work-border-story) · [What does the hand do?](#work-whist)
 
 [Back to Stacie Cassarino](#profile)
 

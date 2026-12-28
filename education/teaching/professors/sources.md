@@ -25,6 +25,10 @@ The [work evidence table](work-evidence.tsv) keeps a source and locator with eac
 - `verbatim` holds a short continuous excerpt, displayed as a block quotation. A blank means no quotation. Follow the source for typography, lineation, full text and context. `note` contains Blackball’s prose, including summaries and reading suggestions. The [broadside](by-name/stacie-cassarino.md#work-broadside) shows why dropping italics can change a reader’s answer.
 - `see_also` lists space-separated IDs on this profile. A `read-` prefix points directly into the existing course readings. These links aid comparison. They do not add assignments, readings or courses to the counts. The offline reader also searches titles, subjects, objects, credits, organizations and quotations.
 
+### Assignment descriptions in work evidence
+
+The [Washington term paper](by-name/adam-d-moore.md#work-term-paper) and [Pittsburgh paper on skepticism](by-name/adam-zweber.md#work-paper-one) come from the syllabi. A row marked `assignment brief` can supply a link where a course has no indexed tasks or examples. Its URL before the page fragment must match the first course document exactly and identify only one record on that teacher’s page. A published teaching example or a shared reading alone supplies no such link. The directory counts only tasks in the underlying course tables.
+
 ## Where to check a course
 
 - [Liberal arts](../liberal-arts/README.md) provides courses, scheduled readings, assignment instructions and individual questions. The grouping matters. Stacie Cassarino gives nine possible approaches to a single paper. A link marked “On the schedule” supplies context. The question leaves open whether you need to cite that reading.
