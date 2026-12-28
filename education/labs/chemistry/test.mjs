@@ -107,8 +107,8 @@ test('Keep joint affiliations, department-only cards, repeat students and sectio
 test('Lookup rebuild is deterministic, with no unsupported departments or tracking identifiers',()=>{
   assert.equal(groups.length,103)
   assert.equal(distinct(groups,0),14)
-  assert.equal(combined.length,groups.length+rows('expansion/groups').length)
-  assert.equal(distinct(combined,0),28)
+  assert.equal(combined.length,groups.length+rows('expansion/groups').length+433)
+  assert.equal(distinct(combined,0),79)
   assert(groups.some(r=>r[1]==='Spencer Freeman' && r[5]==='https://lab.research.sickkids.ca/freeman/'))
   assert(!groups.some(r=>r[1]==='Grant Brown'))
   for(const [school,name,,keys,,target] of groups){

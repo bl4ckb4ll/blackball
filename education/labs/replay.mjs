@@ -6,7 +6,7 @@ import {clean} from './directories.mjs'
 import assert from 'node:assert/strict'
 
 const [key,phrase]=process.argv.slice(2)
-const rows=['./captures.tsv','./chemistry/captures.tsv','./chemistry/expansion/captures.tsv']
+const rows=['./captures.tsv','./chemistry/captures.tsv','./chemistry/expansion/captures.tsv','./chemistry/discovery/captures.tsv']
   .flatMap(file=>read(new URL(file,import.meta.url))).filter(row=>row[0]===key)
 assert.equal(rows.length,1,'Expected a page key from captures.tsv')
 const [,url,utc,collection,warc,start,size,gzipHash,sha1,htmlHash]=rows[0]

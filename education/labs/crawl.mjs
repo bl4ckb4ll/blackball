@@ -93,7 +93,7 @@ export function entries(bytes, domains) {
   return found
 }
 export const columns = 'domain source_url capture_utc filename offset compressed_bytes payload_sha1_base32'
-async function discover(collection,cache,scope) {
+export async function discover(collection,cache,scope,accept = () => true) {
   assert(/^CC-MAIN-\d{4}-\d{2}$/.test(collection))
   const dir=join(cache,collection)
   mkdirSync(dir,{recursive:true})
@@ -116,9 +116,9 @@ async function discover(collection,cache,scope) {
     const found=entries(bytes,domains)
     if (!existsSync(cacheFile)) cached(cacheFile,bytes)
     evidence.push([collection,indexHash,file,offset,length,hash(bytes),found.length])
-    rows.push(...found)
+    for(const row of found) if(accept(row)) rows.push(row)
   })
   table(join(dir,'ranges.tsv'),'collection cluster_sha256 file offset length sha256 filtered_rows',evidence.sort((a,b)=>a[2].localeCompare(b[2])||a[3]-b[3]))
   table(join(dir,'index.tsv'),columns,rows.sort())
 }
-if (import.meta.main) await discover(...process.argv.slice(2))
+if (import.meta.main) await discover(...process.argv.slice(2,5))

@@ -4,8 +4,9 @@
 
 A professor’s name tells you whose lab it is. At Michigan Tech, [the Fang group’s records](chemistry/mich.md) also tell you that a master’s student was Ben Johnson’s primary mentor and two doctoral students shared secondary responsibility. One of those doctoral students mentored the master’s student.
 
-Start with [chemistry and biochemistry](chemistry/README.md). The December 2026 index covers 317 group and faculty entries at 28 institutions. Compare a group’s roster, the department’s offer and the evidence for what a student did. Check the Common Crawl records for the [first collection](chemistry/captures.tsv) and [expansion](chemistry/expansion/captures.tsv).
+Start with [chemistry and biochemistry](chemistry/README.md). The December 2026 index covers 750 group and faculty entries at 79 institutions. Compare a group’s roster, the department’s offer and the evidence for what a student did. Check the Common Crawl records for the [first collection](chemistry/captures.tsv), [expansion](chemistry/expansion/captures.tsv) and [lead review](chemistry/discovery/captures.tsv).
 
+- **Where did the new entries come from?** [Review all 146 leads](chemistry/discovery/review.tsv) and [trace 433 additions](chemistry/discovery/README.md) through department rosters, student accounts and grant records.
 - **What changed?** [Rice’s roster](chemistry/expansion/rice.tsv) went from 19 doctoral students with a lab to be determined to one. [Oakland’s summer offer](chemistry/expansion/regional.md) went up by $100 for the same 300 hours.
 - **What counts as research credit?** Compare [Purdue, Michigan Tech and Ohio State](chemistry/expansion/README.md#how-much-time-does-research-credit-buy).
 
