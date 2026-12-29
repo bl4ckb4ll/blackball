@@ -29,6 +29,12 @@ These links go directly to interviews and personal accounts. The WWOOF visit is 
 | **[Aiden on ship repair](https://downtoscuba.com/qa-with-a-commercial-diver/)** | Aiden’s job title in Canada was surface supplied diver. Some construction jobs called for welding underwater. Most of his work at the time was inspecting and repairing ships. On a day without a dive he might paint equipment or tie up a tanker. |
 | **[WWOOF on a strawberry farm](https://corvallisadvocate.com/wp-content/uploads/2016/06/CA_June-2_finalweb1.pdf#page=7)** | Laura Corichi liked collecting eggs. She and farmer Alice Fairfield agreed that hoeing and weeding were the hardest part. They had to pull the wild garlic bulbs out by hand. [What the host provides](https://wwoofusa.org/en/how-it-works) |
 
+## Where else did they work?
+
+[The contractor that worked on two Cedar Point coasters](connections.md#who-poured-the-concrete) also turns up at a solar substation, a wind turbine and a nuclear plant. [Who got hired full time at the fire station?](firefighter-hiring.md) · [Why does a van driver’s job description include cutting lettuce?](connections.md#who-drives-the-crew) · [Who told Josie Trinidad about Disney’s opening?](connections.md#who-told-her-about-the-internship)
+
+[Look up a person or employer and see what’s still open](connections.tsv)
+
 ## Compare two jobs
 
 **Who gets time to learn?** Ryan could [join the coaster mechanics](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=579s) once the go-karts were running. On Tim Fadden’s crew, [time to teach wiring and pipe bending](https://www.youtube.com/watch?v=e3eist2wf9w&t=85s) depended on how quickly they got the panels up.

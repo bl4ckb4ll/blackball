@@ -524,6 +524,8 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 ## Ride updates and park news
 
+[Who built the foundations for Top Thrill 2?](../connections.md#who-poured-the-concrete) Follow the contractor to another Cedar Point coaster and three Ohio power projects.
+
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
 | 2026-09-30 | [Lets talk X2 live](https://www.youtube.com/watch?v=ahEJtNbu9iI) | Replay | 1:02:51 |

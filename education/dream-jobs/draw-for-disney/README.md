@@ -46,6 +46,8 @@ For a film version of the work Wu had in mind, [Brittney Lee](https://thewaltdis
 
 Compare the [accepted portfolio](https://www.youtube.com/watch?v=1fGJZc3rcKw&t=49s) with [CalArts’ current requirements](https://calarts.edu/apply/bfa-character-animation) and [Disney’s trainee review](https://www.disneyanimation.com/talent-development/apprenticeships/). An admissions decision, a film screening, an interview and a promotion each have a different audience. Capili’s retrospective gives us one artist’s judgment. We don’t have the faculty’s reasons for admitting Capili.
 
+[How did Trinidad hear about CalArts?](../connections.md#who-told-her-about-the-internship) Her father knew Ted Ty’s father. One of Ty’s mentors turns up again in her account of working at Disney.
+
 ## When do we see Ralph’s other eye?
 
 [Natalie Nourigat](https://d23.com/deeper-meme-ing/) describes a makeup tutorial in *Ralph Breaks the Internet*. Show Ralph head-on and the audience knows immediately how badly he’s doing. Directors Rich Moore and Phil Johnston suggested a profile. Now he can seem competent until he turns to face us. That’s a decision a [story artist can test with a few drawings](https://disneyanimation.com/process/story/). [Watch Josie Trinidad demonstrate storyboarding](https://www.youtube.com/watch?v=IomgUWKjUxA).
