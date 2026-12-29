@@ -6,9 +6,11 @@
 
 [Firefighters](firefighters.md) · [Six people at South Metro](firefighters.md#inside-south-metro) · [Meals and sleep](firefighters.md#meals-and-sleep) · [On call](firefighters.md#on-call) · [Wildland crews and camp](firefighters.md#wildland-crews-and-camp)
 
+[Scuba instructors](scuba-instructors.md) · [Teaching underwater](scuba-instructors.md#teaching-underwater) · [Boat crews](scuba-instructors.md#boat-crews) · [Who gets the next class](scuba-instructors.md#who-gets-the-next-class)
+
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[83 videos in the work guide](youtube-videos.tsv) · [276 timestamps and 8 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[94 videos in the work guide](youtube-videos.tsv) · [337 timestamps and 8 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 
