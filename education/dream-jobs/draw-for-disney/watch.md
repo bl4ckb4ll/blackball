@@ -1,22 +1,113 @@
 # Drawing for Disney on YouTube
 
-[Read the artists’ accounts](README.md) · [All 22 videos](youtube-videos.tsv) · [103 times and 5 whole-video notes](youtube-moments.tsv)
+[Read the artists’ accounts](README.md) · [All 22 videos](youtube-videos.tsv) · [181 time links](youtube-moments.tsv)
 
-Start with [a sequence and its many redraws](https://www.youtube.com/watch?v=trBHZWRP6OM&t=2297s), [Josie Trinidad’s demonstration](https://www.youtube.com/watch?v=IomgUWKjUxA) or [an ordinary day for a storyboard artist](https://www.youtube.com/watch?v=hDHM046QFvw&t=1486s). The discussion covers several studios.
+[Painting backgrounds](#painting-backgrounds) · [Story artists](#story-artists) · [Park portraits](#park-portraits) · [Gabby Capili at work](#work) · [Getting into CalArts](#admission)
 
-The 16 memoircomics videos have 83 notes from captions and five chapter links from the age-restricted portfolio review. Animation Happy Hour supplies another 15 chapter links. Whole-video entries use the public listings. A dash in the data means the detail was unavailable.
+Compare [what comes back for repainting](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=324s) with [the notes waiting for Laura Price when she starts work](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=139s). For story work, start with [a sequence and its many redraws](https://www.youtube.com/watch?v=trBHZWRP6OM&t=2297s).
+
+The 161 summaries below link to captions, including automatic ones. The 20 chapter links come from the uploaders, five from the age-restricted portfolio review and fifteen from Animation Happy Hour. The artists discuss several studios. A dash in the data marks an unknown detail.
+
+## Painting backgrounds
+
+### [DAY IN THE LIFE OF A DISNEY ARTIST](https://www.youtube.com/watch?v=F3UP3V4SjgM)
+
+Laura Price · 2018-03-09 · Studio diary
+
+- [0:44](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=44s) Price works nine to six. On the way in she points out a poster with a background she painted.
+- [2:12](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=132s) Four painters sit down with the art director, production manager and episode coordinator to find out what each will paint.
+- [2:35](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=155s) She usually gets seven to ten backgrounds for two weeks. The size and complexity of the paintings affect the count.
+- [2:42](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=162s) The animation studio sometimes discovers it needs another view of a location. That goes on somebody’s list at the last minute.
+- [2:58](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=178s) The art director goes through the color script. What time of day is it? What’s the weather doing?
+- [4:03](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=243s) On Tangled the characters keep going to new places. That cuts down on the number of backgrounds the crew can use again.
+- [4:20](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=260s) Sometimes a painter can open an earlier background and paint just the part that’s changed.
+- [4:44](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=284s) If another painter has the next view of the same place, Price checks their work against hers. The colors have to match when the shot changes.
+- [5:02](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=302s) She sends the painting to the episode coordinator. The art director, supervising producer and executive producer all get a look.
+- [5:24](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=324s) A color may be off, two paintings may disagree, or a producer may have changed their mind.
+- [5:47](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=347s) Most fixes go quickly. Once in a while someone redraws the layout and she has to paint the whole thing over.
+- [6:12](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=372s) Around noon she gets an hour to eat and catch up with artists on other shows.
+- [7:14](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=434s) She aims for one a day. A big one can take a day and a half or two.
+- [7:21](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=441s) On a heavy week the studio sometimes offers paid overtime.
+- [10:12](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=612s) Price opens a folder of reference art the crew can consult about the style of the show.
+- [10:35](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=635s) She recognizes one of the paintings. She’d made it for fun and put it on Tumblr.
+
+### [DAY IN THE LIFE OF A DISNEY ARTIST (WORK FROM HOME EDITION)](https://www.youtube.com/watch?v=jMYpYWmOOCI)
+
+Laura Price · 2020-07-30 · Home studio diary
+
+- [1:47](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=107s) At home Price has a drawing tablet and an iMac. She can’t show the work in progress.
+- [2:03](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=123s) She opens Slack and email. She wants two backgrounds ready for review today.
+- [2:11](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=131s) She sent work in the night before.
+- [2:19](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=139s) Notes have come back on an earlier painting. She copies them onto paper so she won’t lose track of them.
+- [2:27](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=147s) She’ll make the quick corrections first.
+- [2:34](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=154s) One of today’s two backgrounds is a partial. She can use an existing painting for the rest.
+- [2:43](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=163s) The painters say good morning to each other on Slack. She misses having them around.
+- [3:47](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=227s) After about three hours of painting she breaks for lunch and a walk with the dog.
+- [3:55](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=235s) She has lunch on Zoom with the other three painters.
+- [5:42](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=342s) She sent the art director a painting before it was finished. The director likes the way it’s going, so she can keep working on it.
+- [6:39](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=399s) Coffee for the last two hours.
+- [7:14](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=434s) Both paintings are in. She met the deadline she set herself that morning.
+- [7:30](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=450s) She wants to work on her own art over the weekend.
+
+### [MY ART JOURNEY / HOW I GOT A JOB AT DISNEY](https://www.youtube.com/watch?v=Tlxh4zWoc3w)
+
+Laura Price · 2018-04-06 · Career retrospective
+
+- [8:17](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=497s) Price learned online that somebody designs the places where the animation will happen.
+- [10:15](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=615s) At Nickelodeon’s artist program she meets one group after another for ten minutes at a time.
+- [11:09](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=669s) The program turns her down. She remembers being told her scores were low.
+- [12:02](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=722s) An art director on a Nickelodeon series emails to ask why she isn’t there. She recalls him saying that he and others had scored her highly.
+- [12:25](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=745s) The art director wants her on his series.
+- [13:35](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=815s) She spent nine months sharing an office with three other background painters at Nickelodeon.
+- [14:24](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=864s) An acquaintance knew both that she painted full time at Nickelodeon and that she loved Tangled.
+- [15:03](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=903s) Price went to Disney for lunch expecting to meet the team. She didn’t know they had an opening.
+- [15:29](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=929s) Later that day they asked whether she’d be interested in painting backgrounds.
+- [15:43](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=943s) Looking back, she counts lunch as her first interview.
+- [16:07](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=967s) She recalls getting an offer and then going through a more formal interview.
 
 ## Story artists
 
 ### [Watch Disney Animation’s Head Of Story Share Animation Secrets & Sketch (Artists Alley) | SYFY WIRE](https://www.youtube.com/watch?v=IomgUWKjUxA)
 
-Josie Trinidad · SYFY · 2019-02-20 · Whole video
+Josie Trinidad · SYFY · 2019-02-20 · Drawing demonstration
 
-The head of story on Ralph Breaks the Internet demonstrates storyboarding.
+- [0:40](https://www.youtube.com/watch?v=IomgUWKjUxA&t=40s) Josie Trinidad reads the script with a pad in front of her. She divides a page into four panels.
+- [1:03](https://www.youtube.com/watch?v=IomgUWKjUxA&t=63s) She draws a character sitting and waiting. The directors want to see the character paying attention to the door.
+- [2:23](https://www.youtube.com/watch?v=IomgUWKjUxA&t=143s) What if the character tapped a finger? She makes a note about repeating the movement.
+- [2:57](https://www.youtube.com/watch?v=IomgUWKjUxA&t=177s) At this stage she only needs to be able to read her own marks and work out where everyone goes.
+- [4:25](https://www.youtube.com/watch?v=IomgUWKjUxA&t=265s) She changes the order of the drawings. Once the sequence works she can spend time making them legible to somebody else.
+- [5:09](https://www.youtube.com/watch?v=IomgUWKjUxA&t=309s) She keeps another artist’s drawings of the character beside her work in Photoshop.
+- [6:21](https://www.youtube.com/watch?v=IomgUWKjUxA&t=381s) A drawing may be on screen for a fraction of a second. She spends particular care on the eyes.
+- [7:25](https://www.youtube.com/watch?v=IomgUWKjUxA&t=445s) The directors see the clearer drawings and give her another round of notes.
 
 ### [#16 - Day In The Life: Storyboard Artist](https://www.youtube.com/watch?v=hDHM046QFvw)
 
-Natalie Nourigat and Isabelle Gedigk · Animation Happy Hour · 2021-05-01 · Chapters
+Natalie Nourigat and Isabelle Gedigk · Animation Happy Hour · 2021-05-01 · Cross-studio discussion
+
+- [3:39](https://www.youtube.com/watch?v=hDHM046QFvw&t=219s) The hosts ask Isabelle Gedigk about television and Natalie Nourigat about feature films. Their examples span several studios.
+- [10:41](https://www.youtube.com/watch?v=hDHM046QFvw&t=641s) Nourigat dates her Disney story apprenticeship to 2015.
+- [25:43](https://www.youtube.com/watch?v=hDHM046QFvw&t=1543s) Gedigk gets a script and finds out which sequences she’ll draw.
+- [25:59](https://www.youtube.com/watch?v=hDHM046QFvw&t=1559s) The director reads through it with the artists. This is a chance to ask what the director has in mind.
+- [26:24](https://www.youtube.com/watch?v=hDHM046QFvw&t=1584s) She looks for designs of the characters, props and locations. Sometimes they’re still being drawn.
+- [26:41](https://www.youtube.com/watch?v=hDHM046QFvw&t=1601s) Gedigk describes six to eight weeks on a TV episode. She pitches rough drawings halfway through, takes notes and pitches again at the end.
+- [27:20](https://www.youtube.com/watch?v=hDHM046QFvw&t=1640s) Once editorial puts a rough cut together, revisionists can take over the changes.
+- [28:08](https://www.youtube.com/watch?v=hDHM046QFvw&t=1688s) Most of her day is at a computer reading the script, drawing and redrawing.
+- [29:11](https://www.youtube.com/watch?v=hDHM046QFvw&t=1751s) Nourigat imagines a Monday on a feature. People take parts and read the script aloud.
+- [29:35](https://www.youtube.com/watch?v=hDHM046QFvw&t=1775s) Early on she can propose a big change. Late in the film she might suggest changing a line.
+- [30:22](https://www.youtube.com/watch?v=hDHM046QFvw&t=1822s) In her example she gets three to seven pages and will pitch a version at the end of the week.
+- [30:39](https://www.youtube.com/watch?v=hDHM046QFvw&t=1839s) She can give the editor an idea of how long to hold each drawing.
+- [31:05](https://www.youtube.com/watch?v=hDHM046QFvw&t=1865s) She recalls eight to ten story screenings over the course of developing a film. When the scene changes, somebody draws it again.
+- [32:41](https://www.youtube.com/watch?v=hDHM046QFvw&t=1961s) She describes the nerves in the five minutes before a pitch.
+- [33:54](https://www.youtube.com/watch?v=hDHM046QFvw&t=2034s) Coordinators take notes while the artist pitches.
+- [51:30](https://www.youtube.com/watch?v=hDHM046QFvw&t=3090s) Gedigk gives an example of two to three weeks to rough out half a 22-minute episode.
+- [53:23](https://www.youtube.com/watch?v=hDHM046QFvw&t=3203s) Nourigat offers a possible week of five pages and 200 panels. She cautions that weeks like that are rare.
+- [54:10](https://www.youtube.com/watch?v=hDHM046QFvw&t=3250s) Two lines on the page might stand for an entire battle.
+- [1:46:22](https://www.youtube.com/watch?v=hDHM046QFvw&t=6382s) Nourigat and two other story artists once had a week to come up with an ending at Disney. The director still had to choose.
+- [1:47:27](https://www.youtube.com/watch?v=hDHM046QFvw&t=6447s) She has to care about the scene to pitch it. The response can be praise, a decision to cut it and a new assignment.
+- [1:48:54](https://www.youtube.com/watch?v=hDHM046QFvw&t=6534s) Gedigk seldom got a say in the television scripts she worked from.
+- [1:49:18](https://www.youtube.com/watch?v=hDHM046QFvw&t=6558s) She wanted time with the writers while they were outlining the story and remembers a production where they worked more closely.
+
+#### Animation Happy Hour chapter links
 
 - [24:46](https://www.youtube.com/watch?v=hDHM046QFvw&t=1486s) **An ordinary day**
 - [31:40](https://www.youtube.com/watch?v=hDHM046QFvw&t=1900s) **Pitching a sequence**
@@ -34,33 +125,20 @@ Natalie Nourigat and Isabelle Gedigk · Animation Happy Hour · 2021-05-01 · Ch
 - [1:54:03](https://www.youtube.com/watch?v=hDHM046QFvw&t=6843s) **Favorite parts of the job**
 - [2:03:55](https://www.youtube.com/watch?v=hDHM046QFvw&t=7435s) **Time for personal work and avoiding burnout**
 
-## Painting backgrounds
-
-### [MY ART JOURNEY / HOW I GOT A JOB AT DISNEY](https://www.youtube.com/watch?v=Tlxh4zWoc3w)
-
-Laura Price · 2018-04-06 · Whole video
-
-Price’s path into Disney. Compare her project list and interview about the email she received at Nickelodeon.
-
-### [DAY IN THE LIFE OF A DISNEY ARTIST](https://www.youtube.com/watch?v=F3UP3V4SjgM)
-
-Laura Price · 2018-03-08 · Whole video
-
-Price’s 2018 workday during her time on Tangled.
-
-### [DAY IN THE LIFE OF A DISNEY ARTIST (WORK FROM HOME EDITION)](https://www.youtube.com/watch?v=jMYpYWmOOCI)
-
-Laura Price · 2020-07-29 · Whole video
-
-Compare the remote workday with the studio video.
-
 ## Park portraits
 
 ### [Meet Bob, Silhouette Artist at Disneyland Resort | How Happy Happens](https://www.youtube.com/watch?v=MnLOLGkFLv4)
 
-Bob · Disney Parks · 2024-07-12 · Whole video
+Bob · Disney Parks · 2024-07-12 · Employer profile
 
-A Disneyland silhouette artist cuts portraits. Compare the part-time posting’s speed and sample requirements.
+- [1:18](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=78s) Bob cuts the outline of the hair, then comes back for a little flip at the end.
+- [2:41](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=161s) His teacher had already been there more than 35 years. He picked up habits from the other artists too.
+- [3:15](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=195s) He started on the pasting side of the operation.
+- [3:28](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=208s) He remembers his first customer on the Fourth of July, a girl with a ponytail.
+- [3:57](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=237s) Sometimes he makes sound effects when he shows a child the finished portrait.
+- [4:55](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=295s) He goes back in with the scissors to bring out a detail inside the outline.
+- [5:40](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=340s) One of his memories of work is being alone on Main Street before the park opens.
+- [6:28](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=388s) On his way out he recognizes people whose silhouettes he cut earlier. He can remember the faces long after he’s forgotten the names.
 
 ## Admission
 

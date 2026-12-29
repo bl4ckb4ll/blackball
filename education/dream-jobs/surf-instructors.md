@@ -4,9 +4,23 @@ Kevin Carillo could still picture the set of five waves he’d let go that morni
 
 [Carillo told Maia Dery about it](https://wavestowisdom.com/kevincarillo/#:~:text=I%20still%20remember%20that%20wave) in Nosara, Costa Rica. Dery had surfed with him. She’d also seen instructors from other schools leave their customers to go catch a wave.
 
-[The first lesson](#the-first-lesson) · [Working in Waikīkī](#working-in-waikīkī) · [Wave pools and returning students](#wave-pools-and-returning-students) · [Making a living](#making-a-living) · [Garrett Lisi](#garrett-lisi)
+[Before and after the lesson](#before-and-after-the-lesson) · [The first lesson](#the-first-lesson) · [Working in Waikīkī](#working-in-waikīkī) · [Wave pools and returning students](#wave-pools-and-returning-students) · [Making a living](#making-a-living) · [Garrett Lisi](#garrett-lisi)
 
 Choose a title to watch from the start. **Captions** link to the start of a remark. **Chapters** link to sections the uploader marked. The other interviews are linked separately.
+
+## Before and after the lesson
+
+The coach at Croyde Bay [brushes his teeth and tongue before the lesson](https://www.youtube.com/watch?v=UpCstX-dtXg&t=21s). He’ll be that close to the pupil. On the beach he has a familiar problem to explain. [Looking down to check where the first foot landed](https://www.youtube.com/watch?v=UpCstX-dtXg&t=139s) makes it harder to bring the second foot through.
+
+In South Beach, [Bryan Locher remembers what the pupil does with their arms](https://www.youtube.com/watch?v=7rB4WicNFTY&t=23s) the first time they stand on a wave. Both arms go up and the pupil lets out a yell.
+
+At the camp in Hoddevik, Norway, the instructors [get the boards ready and check the water before breakfast](https://www.youtube.com/watch?v=satGsipIoL8&t=45s). There’s time after lunch to get to know the guests over a game of Wii. There’s also [cleaning and preparation](https://www.youtube.com/watch?v=satGsipIoL8&t=131s). In summer they sometimes teach three lessons in a day.
+
+| Video and source | Where to start |
+| --- | --- |
+| **[Close enough to smell your breath](https://www.youtube.com/watch?v=UpCstX-dtXg)** · 4:12<br>BROM coach<br>BROM · Aug 2022<br>Instructor’s account · Croyde Bay, England | *Captions*<br>[0:00](https://www.youtube.com/watch?v=UpCstX-dtXg&t=0s) The coach says it has been a while since his last beginner lesson. He decides to film this one.<br>[0:13](https://www.youtube.com/watch?v=UpCstX-dtXg&t=13s) The day is grey and cold. He wants to be warm in his wetsuit before he starts coaching.<br>[0:21](https://www.youtube.com/watch?v=UpCstX-dtXg&t=21s) He brushes his teeth and tongue. He explains that instructor and pupil sometimes have to stand close enough to smell each other’s breath.<br>[1:10](https://www.youtube.com/watch?v=UpCstX-dtXg&t=70s) He names the parts of the board, then explains why a beginner gripping both edges can pull harder on one side and lose balance while standing.<br>[1:35](https://www.youtube.com/watch?v=UpCstX-dtXg&t=95s) When the board turns away from the intended direction he reassures the learner, then talks them through straightening it and building speed.<br>[2:19](https://www.youtube.com/watch?v=UpCstX-dtXg&t=139s) He anticipates the learner looking down to check where the first foot landed. That makes it harder to bring the other foot through, he explains.<br>[3:51](https://www.youtube.com/watch?v=UpCstX-dtXg&t=231s) He thinks the session went well but worries he aimed the camera wrong for the talk on the beach. He wants a shower, warmth and food. |
+| **[Before breakfast in Hoddevik](https://www.youtube.com/watch?v=satGsipIoL8)**<br>Lapoint instructors<br>Lapoint Surf Camps · Feb 2024<br>Camp promotion · Hoddevik, Norway | *Captions*<br>[0:45](https://www.youtube.com/watch?v=satGsipIoL8&t=45s) The instructors describe a fixed morning routine. They get up and drive to the board shack before eating.<br>[0:51](https://www.youtube.com/watch?v=satGsipIoL8&t=51s) They get the boards ready and check the conditions, then go back for breakfast and coffee before the lesson.<br>[1:09](https://www.youtube.com/watch?v=satGsipIoL8&t=69s) In this camp promotion, an instructor singles out the student catching a first wave in cold northern water as the experience the camp sells.<br>[1:39](https://www.youtube.com/watch?v=satGsipIoL8&t=99s) Lunch follows the lessons. The instructors mention watching surfing videos and playing Wii with people at camp.<br>[2:04](https://www.youtube.com/watch?v=satGsipIoL8&t=124s) They use time outside lessons to get to know people. On warm days they might hike or go back out for another surf.<br>[2:11](https://www.youtube.com/watch?v=satGsipIoL8&t=131s) There can also be cleaning and preparation to do after lessons.<br>[2:20](https://www.youtube.com/watch?v=satGsipIoL8&t=140s) The instructors say they teach almost every day. Some days they teach one lesson, other days two or three, especially in summer. |
+| **[The first wave](https://www.youtube.com/watch?v=7rB4WicNFTY)**<br>Bryan Locher<br>SoBe Surf · Nov 2016<br>Surf school interview · South Beach, Miami Beach, Florida | *Captions*<br>[0:08](https://www.youtube.com/watch?v=7rB4WicNFTY&t=8s) Asked what he enjoys most about teaching, Locher picks taking a first-timer into the water and seeing them stand up on their first wave.<br>[0:23](https://www.youtube.com/watch?v=7rB4WicNFTY&t=23s) He remembers the raised arms, the yell and the smile that stays with the pupil through the end of the lesson. |
 
 ## The first lesson
 
@@ -127,4 +141,4 @@ Checked December 29, 2026. We used YouTube captions, including automatic caption
 
 [Video titles and dates](youtube-videos.tsv) · [Times and notes](youtube-moments.tsv) · [Back to the work catalogue](youtube.md) · [Dream jobs](README.md)
 
-Select `surf-instructor` in the topic column and join on YouTube ID. The dates are in UTC. A dash marks an unknown field or an untimed entry.
+Select `surf-instructor` in the topic column and join on YouTube ID. Dates use UTC or the date on the YouTube listing, as marked in the video list. A dash marks an unknown field or an untimed entry.

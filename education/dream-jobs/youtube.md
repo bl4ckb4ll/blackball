@@ -6,19 +6,21 @@
 
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)
 
-[Draw for Disney](draw-for-disney/README.md) · [22 more videos on drawing, hiring and production](draw-for-disney/watch.md) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
+[Draw for Disney](draw-for-disney/README.md) · [22 videos and 181 time links in the artists’ guide](draw-for-disney/watch.md) · [Two days painting backgrounds](draw-for-disney/watch.md#painting-backgrounds) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
 
 [Firefighters](firefighters.md) · [Six people at South Metro](firefighters.md#inside-south-metro) · [Meals and sleep](firefighters.md#meals-and-sleep) · [On call](firefighters.md#on-call) · [Wildland crews and camp](firefighters.md#wildland-crews-and-camp)
 
 [Scuba instructors](scuba-instructors.md) · [Teaching underwater](scuba-instructors.md#teaching-underwater) · [Boat crews](scuba-instructors.md#boat-crews) · [Who gets the next class](scuba-instructors.md#who-gets-the-next-class)
 
-[Underwater welding](underwater-welding.md) · [Under the pier](underwater-welding.md#under-the-pier) · [The first assignment](underwater-welding.md#the-first-assignment) · [Who gets the radio](underwater-welding.md#who-gets-the-radio) · [Cleaning and inspection](underwater-welding.md#cleaning-and-inspection)
+[Underwater welding](underwater-welding.md) · [Under the pier](underwater-welding.md#under-the-pier) · [The first assignment](underwater-welding.md#the-first-assignment) · [Who gets the radio](underwater-welding.md#who-gets-the-radio) · [Cleaning and inspection](underwater-welding.md#cleaning-and-inspection) · [Measuring a wall](underwater-welding.md#measuring-a-wall)
 
-[Surf instructors](surf-instructors.md) · [The first lesson](surf-instructors.md#the-first-lesson) · [Wave pools](surf-instructors.md#wave-pools-and-returning-students) · [Making a living](surf-instructors.md#making-a-living)
+[Surf instructors](surf-instructors.md) · [Before and after the lesson](surf-instructors.md#before-and-after-the-lesson) · [The first lesson](surf-instructors.md#the-first-lesson) · [Wave pools](surf-instructors.md#wave-pools-and-returning-students) · [Making a living](surf-instructors.md#making-a-living)
+
+[WWOOF](wwoof.md) · [Along the row](wwoof.md#along-the-row) · [Registering the goats](wwoof.md#photographing-the-goats) · [Paid shifts after farm chores](wwoof.md#where-does-the-cash-come-from)
 
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[120 videos in the work guide](youtube-videos.tsv) · [456 timestamps and 15 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[131 videos in the main catalogue](youtube-videos.tsv) · [536 timestamps and 15 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 

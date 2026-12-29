@@ -8,7 +8,7 @@ Years later she was already working in the park and going to art school when she
 
 What if the child came out of a movie wanting to draw the character who made them laugh? The person who decided when to show the joke, the one who built the controls for the character’s face and the one who moved an eyebrow may never have shared a room.
 
-[22 videos and 103 time links](watch.md) · [Four job notices](#what-the-hourly-rate-buys) · [60 source records](work.tsv)
+[Two backgrounds by Friday afternoon](#two-backgrounds-by-friday-afternoon) · [Who redraws the scene?](#who-redraws-the-scene) · [22 videos and 181 time links](watch.md) · [Four job notices](#what-the-hourly-rate-buys) · [60 source records](work.tsv)
 
 ## The job up the road from SeaWorld
 
@@ -50,7 +50,15 @@ Compare the [accepted portfolio](https://www.youtube.com/watch?v=1fGJZc3rcKw&t=4
 
 ## When do we see Ralph’s other eye?
 
-[Natalie Nourigat](https://d23.com/deeper-meme-ing/) describes a makeup tutorial in *Ralph Breaks the Internet*. Show Ralph head-on and the audience knows immediately how badly he’s doing. Directors Rich Moore and Phil Johnston suggested a profile. Now he can seem competent until he turns to face us. That’s a decision a [story artist can test with a few drawings](https://disneyanimation.com/process/story/). [Watch Josie Trinidad demonstrate storyboarding](https://www.youtube.com/watch?v=IomgUWKjUxA).
+[Natalie Nourigat](https://d23.com/deeper-meme-ing/) describes a makeup tutorial in *Ralph Breaks the Internet*. Show Ralph head-on and the audience knows immediately how badly he’s doing. Directors Rich Moore and Phil Johnston suggested a profile. Now he can seem competent until he turns to face us. That’s a decision a [story artist can test with a few drawings](https://disneyanimation.com/process/story/).
+
+## Who redraws the scene?
+
+[Josie Trinidad draws somebody waiting](https://www.youtube.com/watch?v=IomgUWKjUxA&t=63s). The directors want the character watching the door. Trinidad tries [tapping a finger](https://www.youtube.com/watch?v=IomgUWKjUxA&t=143s). She [changes the order of the pictures](https://www.youtube.com/watch?v=IomgUWKjUxA&t=265s) while they’re still scribbles on a pad. By the time she shows them to the directors again she’s [worked on the eyes](https://www.youtube.com/watch?v=IomgUWKjUxA&t=381s). The audience may get only a fraction of a second to read them.
+
+On a TV show, [Isabelle Gedigk](https://www.youtube.com/watch?v=hDHM046QFvw&t=1601s) might work six to eight weeks on an episode, showing rough drawings halfway through and pitching again at the end. Someone else may get the corrections. Once the editor has assembled a rough cut, [revisionists take over](https://www.youtube.com/watch?v=hDHM046QFvw&t=1640s).
+
+On a feature, [Nourigat describes a Monday read-through](https://www.youtube.com/watch?v=hDHM046QFvw&t=1751s). By the end of the week she might have to perform several pages of that script for the room, drawing by drawing. How much drawing is that? [Two lines might be a battle](https://www.youtube.com/watch?v=hDHM046QFvw&t=3250s). At Disney she once [spent a week with two other artists working out an ending](https://www.youtube.com/watch?v=hDHM046QFvw&t=6382s). She describes the peculiar business of selling a scene so well that everyone loves it, [then hearing it’s been cut](https://www.youtube.com/watch?v=hDHM046QFvw&t=6447s).
 
 On that film [about 15 story artists](https://news.disney.com/ralph-breaks-the-internet-story-interview) drew 283,839 boards. They made 7,883 versions of 153 sequences. The film contained 45 sequences. A viewer can see the result of the decision about Ralph’s face without ever seeing the drawings that settled it.
 
@@ -66,9 +74,17 @@ In a [joint interview about *Sofia the First*](https://cicamuseum.com/c-a-n-peop
 
 Once the director approved the cut, the work went to Korea. The team there modeled characters, built their controls and backgrounds, and animated the scenes. The footage came back for editing. The interview names the two people on the US side. It leaves the individual Korean artists, their hours and their pay unidentified.
 
-On another series, *Tangled*, [Laura Price](https://conceptartempire.com/laura-price-lulusketches-interview/) got a batch of layouts every two weeks. The number changed more often than the deadline. She found each scene number in the animatic, looked up the colors on the production’s color chart and painted most of the day.
+## Two backgrounds by Friday afternoon
 
-Disney artists had found her on Tumblr while she was at Nickelodeon. Compare [how she got hired](https://www.youtube.com/watch?v=Tlxh4zWoc3w), [a day at the studio](https://www.youtube.com/watch?v=F3UP3V4SjgM) and [working from home](https://www.youtube.com/watch?v=jMYpYWmOOCI). [Her credits](https://www.luludraws.com/about) list nearly four years on *Tangled*, two months on *The Owl House*, a stint at Cartoon Network and a return to Disney for *Amphibia*.
+On the television series *Tangled*, [Laura Price](https://conceptartempire.com/laura-price-lulusketches-interview/) got a batch of layouts every two weeks. The number changed more often than the deadline. She found each scene number in the animatic, looked up the colors on the production’s color chart and painted most of the day.
+
+At the studio the [four painters sit down with the art director and production staff](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=132s). Price usually comes away with seven to ten backgrounds. Say the camera turns around. Somebody else may be painting the other side of the room. [They check each other’s colors](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=284s) so the room won’t change color when the shot changes.
+
+[Price sends the painting to the episode coordinator](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=302s), who passes it to the art director and two producers. A color change can be quick. [A new layout](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=347s) can mean painting the whole thing again. Price aims for [one background a day](https://www.youtube.com/watch?v=F3UP3V4SjgM&t=434s). A large one can take two.
+
+On a Friday working from home in 2020, she wants to finish **two**. First she [copies corrections onto paper](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=139s) and fixes an earlier painting. [One of the two is a partial](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=154s). She can keep most of an existing painting. After about three hours she breaks for lunch with the other painters [over Zoom](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=235s). This time she checks with the art director [while the painting is still unfinished](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=342s). [Both go in that afternoon](https://www.youtube.com/watch?v=jMYpYWmOOCI&t=434s).
+
+How did she get there? Disney artists had found her on Tumblr while she was at Nickelodeon. She remembers [going to Disney for lunch](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=903s) without knowing there was an opening. Later that day [they asked her about painting backgrounds](https://www.youtube.com/watch?v=Tlxh4zWoc3w&t=929s). [Her credits](https://www.luludraws.com/about) list nearly four years on *Tangled*, two months on *The Owl House*, a stint at Cartoon Network and a return to Disney for *Amphibia*.
 
 ## What counts as a day’s work?
 
@@ -96,7 +112,7 @@ Then there’s [Don Rosa](https://www.klikk.no/kids/donald/don-rosa-svarte-vare-
 
 These four California listings were published in 2026. The two Glendale listings collect applications for positions that may arise through April 30, 2027. The four ads don’t establish four vacancies. They give no basis for estimating a year’s earnings or the odds that a particular applicant will get hired.
 
-The Anaheim jobs involve an audience. [Watch Bob cut a silhouette](https://www.youtube.com/watch?v=MnLOLGkFLv4) in a Disney Parks profile. Compare the single portrait speed target with the number of portraits per shift. Greeting people, taking payment and mounting the paper are part of the job too.
+The Anaheim jobs involve an audience. In a Disney Parks profile, Bob recalls [learning to paste the silhouettes](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=195s) before he got to cut one for a customer. He remembers the girl’s ponytail. He’ll [go back for a flip of hair](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=78s) and sometimes [supply sound effects](https://www.youtube.com/watch?v=MnLOLGkFLv4&t=237s) when he shows a child the result. Compare the single portrait speed target with the number of portraits per shift. Greeting people, taking payment and mounting the paper are part of the job too.
 
 | Role | Place | Per hour | Posted in 2026 | Work |
 |---|---|---|---|---|
