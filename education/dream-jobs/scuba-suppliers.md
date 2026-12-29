@@ -1,5 +1,7 @@
 # Who supplies a scuba class?
 
+[Dream jobs](README.md)
+
 An instructor in North Carolina is going through his stock list. The order he needs to place for a customer is too small. Follow the people who buy, make, deliver and repair the gear.
 
 [The instructor’s workday](scuba-instructors.md#between-lessons) · [All the connections and sources](scuba-suppliers.tsv)
@@ -16,7 +18,7 @@ Bryan Stafford has a class at six. A customer needs freediving gear by the end o
 
 **Buying for one customer** · Bryan Stafford / Lake Hickory Scuba<br>
 At 3:06 in the recording Stafford is looking through the stock list. He needs enough other merchandise to meet the supplier’s minimum. The supplier and the dollar threshold are unidentified.<br>
-[Shop day, 3:06](https://www.youtube.com/watch?v=5utGDw40MXE&t=186s) · [Blackball caption notes](https://github.com/bl4ckb4ll/blackball/blob/e077e98336bad886bf854495152f6d086e3149cc/education/dream-jobs/scuba-instructors.md#between-lessons) · *Workday · 2018 · S001*
+[Shop day, 3:06](https://www.youtube.com/watch?v=5utGDw40MXE&t=186s) · [Blackball caption notes](https://github.com/bl4ckb4ll/blackball/blob/b68dd296326323e0d1c37c9a8447788278d53769/education/dream-jobs/scuba-instructors.md#between-lessons) · *Workday · 2018 · S001*
 
 **Trading floor space for referrals** · Lake Hickory Scuba / Local bicycle shop<br>
 A bike shop gets a cut of the introductory dives it sells. A father and son have bought gear from Stafford. The only vest in the son’s size and model is on the bike shop’s mannequin, so Stafford takes another one over to swap.<br>
@@ -308,7 +310,7 @@ Two cylinders have returned from pressure testing in Stafford’s workday. He st
 
 **Two cylinders before class** · Bryan Stafford / An unnamed cylinder tester<br>
 At 20:18 in the recording Stafford inspects two returned cylinders. At 20:53 the entries and fills are still to come. The account gives no testing company to attach to this job.<br>
-[Inspection](https://www.youtube.com/watch?v=5utGDw40MXE&t=1218s) · [Remaining work](https://www.youtube.com/watch?v=5utGDw40MXE&t=1253s) · [Blackball caption notes](https://github.com/bl4ckb4ll/blackball/blob/e077e98336bad886bf854495152f6d086e3149cc/education/dream-jobs/scuba-instructors.md#between-lessons) · *Workday · 2018 · S058*
+[Inspection](https://www.youtube.com/watch?v=5utGDw40MXE&t=1218s) · [Remaining work](https://www.youtube.com/watch?v=5utGDw40MXE&t=1253s) · [Blackball caption notes](https://github.com/bl4ckb4ll/blackball/blob/b68dd296326323e0d1c37c9a8447788278d53769/education/dream-jobs/scuba-instructors.md#between-lessons) · *Workday · 2018 · S058*
 
 **Who else uses the filling station?** · Huron Scuba / Haskel<br>
 The Ann Arbor shop names its Haskel gas booster. It also fills breathing apparatus cylinders for local businesses. The page leaves those customers unnamed.<br>
