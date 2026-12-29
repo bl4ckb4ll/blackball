@@ -1,6 +1,6 @@
 # Underwater welding and commercial diving
 
-[Dream jobs](README.md) · [Work on YouTube](youtube.md)
+[Dream jobs](README.md) · [Work on YouTube](youtube.md) · [Can a welder earn $250,000 a year?](welding-pay.md)
 
 Kendal Keating was taking shop because he already had enough credits to graduate. His teacher mentioned underwater welding. Keating had been thinking about pharmacy. He’d applied to welding as a backup and [ended up choosing it](https://bruntworkwear.com/blogs/bucket-talk-podcast/kendal-keating).
 
