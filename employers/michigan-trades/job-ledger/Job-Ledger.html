@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Job Ledger · Welding &amp; fabrication</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#172a2c;--sub:#536566;--line:#dae1df;--green:#10604d;--paper:#f5f6f2;--muted:#eef3f0;--bright:#d6f798;--red:#994528;--amber:#84580b}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.wrap{width:min(1160px,92%);margin:auto}
+.flex,.brand,.link,.inputbox,.badge,.rowtitle label,.filterbar label,.tinyline{display:flex;align-items:center;gap:8px}
+.between{justify-content:space-between}
+header{background:white;border-bottom:1px solid var(--line)}
+header>.wrap{min-height:68px}
+.brand{gap:11px;font-weight:760;font-size:22px;letter-spacing:-.8px}
+nav.flex{gap:24px}
+button,input,select{font:inherit;color:inherit;accent-color:var(--green)}
+button,select,summary,label:has(input[type=checkbox]){cursor:pointer}
+button{border:none;background:none;padding:0;font-weight:600}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #2888c9;outline-offset:2px}
+button:disabled{opacity:.55;cursor:not-allowed}
+input,select,.inputbox{background:#fff;border:1px solid #cdd7d4;border-radius:9px;padding:9px 10px;min-width:0}
+input[type=checkbox]{width:16px;height:16px;margin:0;flex-shrink:0}
+.offline{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:7px}
+.offline i,.dot{height:7px;width:7px;border-radius:50%;background:#3a8873}
+a,.link{color:var(--green);font-weight:600;text-underline-offset:3px}
+.link{font-size:14px;gap:6px}
+.link:hover{text-decoration:underline}
+svg{vertical-align:middle;flex-shrink:0}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:clamp(30px,3.2vw,43px);line-height:1.15;letter-spacing:-1.5px;font-weight:730}
+h2{font-size:20px;letter-spacing:-.5px;line-height:1.3}
+h3{font-size:17px;letter-spacing:-.2px}
+.intro{padding:36px 0 26px}
+.intro p{margin-top:9px;color:var(--sub);font-size:16px}
+.results{min-width:0}
+.layout{display:grid;grid-template-columns:304px minmax(0,1fr);gap:30px;align-items:start;padding-bottom:48px}
+aside{display:grid;gap:17px;min-width:0}
+.panel{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 2px 4px #132b2204;min-width:0}
+.dark{color:white;background:#123e38;padding:21px 21px 17px;border-color:#123e38}
+.dark .small{color:#c7dbd7}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.25px;font-weight:700}
+.dark .eyebrow{color:var(--bright)}
+.dark h2{margin:13px 0 2px;font-size:23px}
+.dark button{color:white}
+.dark .alt{border:1px solid #71918b;padding:9px 8px;border-radius:8px;width:100%;margin-top:17px;display:flex;justify-content:center;align-items:center;gap:7px;font-size:14px}
+.dark .alt:hover{background:#23564e}
+.dark .link{font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.timeline{margin:18px 0 13px;list-style:none;padding:0}
+.timeline li{padding:0 0 13px 20px;position:relative;line-height:1.35;overflow-wrap:anywhere}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:before{content:'';position:absolute;top:5px;left:0;width:8px;height:8px;border:2px solid #aad6c6;background:#123e38;border-radius:10px;z-index:1}
+.timeline li:last-child:before{background:var(--bright);border-color:var(--bright)}
+.timeline li:not(:last-child):after{content:'';position:absolute;left:5px;top:10px;bottom:-8px;border-left:1px solid #81a69c}
+.timeline b{font-size:15px}
+.timeline small{display:block;font-size:12px;color:#c7dbd7;margin-top:2px}
+.timeline span{font-size:13px;flex-shrink:0}
+.small,.foot{font-size:13px;line-height:1.5;color:var(--sub)}
+.scenarios{padding:20px}
+.scenarios h2{margin-bottom:3px}
+#choices{display:grid;gap:5px;margin:15px 0 0}
+.choice{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 9px;border:1px solid transparent;border-radius:8px;font-size:14px;font-weight:550}
+.choice:before{content:'';width:14px;height:14px;box-shadow:inset 0 0 0 1.4px #94a59f;border-radius:50%;background:white;flex:none}
+.choice:hover{background:#f6f8f5}
+.choice[aria-pressed=true]{color:var(--green);border-color:#8bb8a9;background:#eaf6ee}
+.choice[aria-pressed=true]:before{box-shadow:inset 0 0 0 4.5px var(--green)}
+#duration label{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:14px}
+#months{width:82px}
+#outcome:not(:empty){margin-top:12px;border-top:1px solid var(--line);padding-top:14px}
+#outcome b{display:block;color:var(--green);font-size:15px;margin-bottom:4px}
+.searchrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,33%);gap:12px}
+.inputbox{min-height:51px;position:relative;gap:11px;padding:0 15px;font-size:16px}
+.inputbox input,.inputbox input:focus-visible{border:0;padding:10px 0;flex:1;outline:none;width:100%}
+.inputbox:focus-within{box-shadow:0 0 0 2px #167362}
+.inputbox svg{color:var(--sub)}
+#places{font-weight:500}
+#area{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#places svg:last-child{margin-left:auto}
+.filterbar{flex-wrap:wrap;font-size:13px;color:var(--sub);margin:13px 0 21px;justify-content:flex-start;gap:24px}
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.count{background:white;padding:13px 15px;text-align:left;border:1px solid var(--line);border-radius:12px}
+.count:hover{border-color:#8da9a2}
+.count b{display:block;font-size:29px;line-height:1.15;margin-top:7px;letter-spacing:-.8px;font-variant-numeric:tabular-nums}
+.count .tinyline{font-size:13px;font-weight:600;gap:6px}
+.count[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px #18584f;border-color:#18584f;background:#f5fbf8}
+.met{--tone:#126448;--wash:#e1f5e8}
+.ask{--tone:#855a03;--wash:#fcf1cf}
+.unmet{--tone:#a1422a;--wash:#fcebe4}
+.count .tinyline,.state{color:var(--tone,var(--ink))}
+.rowtitle{padding:19px 0 12px;font-size:14px;font-weight:600}
+.rowtitle label{font-size:13px;color:var(--sub);font-weight:400}
+.rowtitle select{padding:3px 0;border:none;background:transparent;font-weight:600;color:var(--ink);max-width:155px}
+#list{overflow:hidden}
+.job+.job{border-top:1px solid var(--line)}
+.summary{padding:18px 20px;display:grid;align-items:start;grid-template-columns:minmax(0,1fr) auto 17px;gap:14px;width:100%;text-align:left;font-weight:400}
+.summary:hover,.job.active .summary{background:#f9fbf9}
+.summary .caret{align-self:center;color:#70847f;display:flex}
+.active .caret{transform:rotate(180deg)}
+.jobname{display:block;line-height:1.29;font-weight:680;font-size:18px;letter-spacing:-.35px}
+.company,.reason,.pay,.date{display:block;font-size:13px;line-height:1.45}
+.company{margin-top:4px;color:var(--sub)}
+.reason{margin-top:9px;font-size:14px;display:flex;gap:6px;align-items:baseline}
+.reason svg{transform:translateY(2px)}
+.rowright{text-align:right;min-width:100px}
+.badge{display:inline-flex;background:var(--wash);color:var(--tone);padding:4px 9px;font-size:12px;line-height:1.35;font-weight:650;border-radius:7px;gap:5px;white-space:nowrap}
+.pay{font-weight:550;margin-top:6px}
+.date{color:var(--sub);font-size:12px;margin-top:3px}
+.change{display:block;color:var(--green);font-size:12px;font-weight:700;margin-bottom:6px}
+.new .summary{box-shadow:inset 4px 0 #238360;background:#f5fbf5}
+.foot{margin-top:17px}
+.detail{padding:0 20px 20px;background:#f9fbf9}
+.sourcequote{border-top:1px solid var(--line);padding:15px 0}
+.sourcequote p{font-size:16px;font-weight:550;line-height:1.45;margin:5px 0}
+.rulebox{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.rule{padding:12px 13px;font-size:14px}
+.rule+.rule{border-top:1px solid #e9edeb}
+.rule .label{display:flex;gap:9px;align-items:flex-start}
+.label svg{margin-top:2px}
+.rulebody{flex:1}
+.rule .small{margin-top:3px;overflow-wrap:anywhere}
+.rule .flag{font-size:12px;font-weight:600;padding-top:2px}
+.subrules{margin:9px 0 0 7px;border-left:2px solid var(--line)}
+.subrules .rule{padding:7px 0 7px 14px}
+.groupmark{font-size:10px;letter-spacing:.7px;color:var(--sub);font-weight:700;text-transform:uppercase}
+.mini{font-size:12px;color:var(--green);text-decoration:underline;margin-top:4px}
+.delta{background:#e0f1e7;color:#185541;padding:10px 14px;font-size:14px;border-radius:9px;margin-bottom:14px}
+.notes{padding:13px 0 0;font-size:14px;color:var(--sub)}
+.links{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;margin-top:11px}
+.details-title{display:flex;align-items:center;justify-content:space-between;margin:0 0 9px;gap:8px}
+.empty{padding:28px}
+.empty p{margin-bottom:8px}
+#missed:not(:empty){margin-top:14px;background:#e2f1ea;border-radius:10px;font-size:14px;padding:15px}
+#missed .link{margin-top:6px}
+dialog{background:white;color:var(--ink);border:none;border-radius:17px;padding:0;width:min(680px,95%);max-height:90vh;max-height:90dvh;box-shadow:0 20px 80px #06201e33}
+dialog::backdrop{background:#102b2e88}
+body:has(dialog[open]){overflow:hidden}
+.top,.bottom{position:sticky;background:white;padding:17px 23px;z-index:2}
+.top{top:0;border-bottom:1px solid var(--line)}
+.bottom{bottom:0;border-top:1px solid var(--line);flex-wrap:wrap;gap:12px}
+.inside{padding:20px 23px}
+.top button{width:32px;height:32px;border-radius:50%;background:var(--muted)}
+.primary,.secondary{padding:10px 16px;border-radius:8px;font-size:14px;font-weight:650}
+.primary{background:var(--green);color:white}
+.secondary{border:1px solid #c3ceca}
+.primary:hover{background:#084a3e}
+#locations{width:min(430px,94%)}
+#locations label,.check{display:flex;align-items:center;gap:9px;padding:8px 0;font-size:14px}
+#locations .inside{padding-top:12px}
+#locations .flex.group{gap:16px;flex-wrap:wrap;margin:0 0 6px}
+#about h3,#editor h3{margin:19px 0 6px}
+#about h3:first-child{margin-top:0}
+#about p{font-size:14px;margin-bottom:10px}
+#about table{width:100%;font-size:13px;border-collapse:collapse;text-align:right;margin:15px 0}
+td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+.period{padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin:12px 0}
+.period label,.period input:not([type=checkbox]),.answer input{font-size:14px}
+.full{width:100%;margin:4px 0}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:5px}
+.dates label{min-width:0}
+.tags{display:flex;flex-wrap:wrap;gap:0 14px;padding:6px 0}
+.tags label{font-size:13px}
+.remove{font-size:13px;color:var(--red)}
+details{border-top:1px solid var(--line);margin-top:9px}
+summary{font-size:15px;font-weight:650;padding:12px 0;color:var(--green)}
+.answer{padding:10px 0;font-size:14px;border-top:1px solid #edf1ef}
+.answer select{padding:7px;min-width:105px;flex-shrink:0}
+.answer input{width:100%;font-size:13px;padding:7px 10px}
+.answer input:placeholder-shown:not(:focus){border:1px dashed #dce4de}
+.answer.picked{background:#eaf6ee;padding:12px;border-radius:9px}
+#error{color:var(--red);font-size:13px;width:100%}
+#error:empty{display:none}
+@media (max-width:960px){
+  .layout{grid-template-columns:255px minmax(0,1fr);gap:17px}
+  .count{padding:12px 10px}.counts{gap:6px}
+  .dark,.scenarios{padding:17px}
+  .count .tinyline{font-size:12px}.count .tinyline svg{display:none}
+  .summary{padding:15px 14px;gap:9px}
+}
+@media(max-width:765px){
+  .wrap{width:min(92%,640px)}
+  header>.wrap{min-height:59px}.brand{font-size:19px;gap:8px}.brand svg{width:27px}
+  nav .link{font-size:13px}.offline{display:none}
+  .intro{padding:23px 0 18px}.intro p{font-size:14px}.intro span{display:block}
+  .layout{grid-template-columns:minmax(0,1fr);gap:19px}aside{gap:12px}
+  .dark h2{font-size:19px;margin:9px 0 0}.dark .alt{width:auto;padding:7px 12px;margin-top:11px;font-size:13px}
+  .timeline{display:none}.scenarios{padding:15px}
+  .scenarios h2{font-size:17px}
+  #choices{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .choice{font-weight:550;font-size:12px;border:1px solid var(--line);padding:8px;gap:6px}
+  .choice:before{display:none}
+  .filterbar{gap:15px;font-size:12px;margin:11px 0 14px}
+  .rowtitle{padding:15px 0 10px;font-size:13px}
+  .rowtitle label{font-size:12px;gap:3px}
+  .count{padding:10px 7px;border-radius:10px}
+  .count b{font-size:23px;margin-top:4px}
+  .count .tinyline{font-size:11px}
+  .inputbox{min-height:45px;gap:7px;padding:0 10px}
+  .searchrow{grid-template-columns:1fr 44%;gap:8px}
+  #places{font-size:14px}
+  .jobname{font-size:16px}
+  .company{font-size:12px}
+  .reason{font-size:13px}
+  .summary{grid-template-columns:1fr auto;gap:9px;position:relative;padding:15px}
+  .summary .caret{position:absolute;right:14px;bottom:15px}
+  .summary .rowleft{display:contents}
+  .jobname,.company,.reason,.change{grid-column:1/3;padding-right:20px;margin:0}
+  .company{margin-top:-5px}
+  .rowright{grid-column:1/3;text-align:left;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-right:15px}
+  .pay,.date{margin:0;font-size:11px}.badge{font-size:11px}
+  .detail{padding:0 11px 15px}.sourcequote p{font-size:15px}.rule{padding:10px;font-size:13px}.rule .flag{font-size:11px}
+  .inside,.top,.bottom{padding:14px}
+  .period input:not([type=checkbox]),.answer input,.answer select{font-size:16px}
+}
+@media(max-width:380px){
+  .brand{font-size:17px}nav .link{font-size:12px}
+  .count .tinyline{font-size:10px}
+  .count{padding:9px 4px}.rowtitle label{font-size:0}.rowtitle select{font-size:12px}
+  .filterbar{font-size:11px;gap:10px}
+  .dates{grid-template-columns:1fr}
+  .rowtitle select{max-width:115px}
+}
+@media print{header,aside,.searchrow,.filterbar,.rowtitle label,.mini,.caret,.link{display:none}.layout{display:block}.job{break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<header><div class="wrap flex between">
+  <div class="brand flex"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#15584d"/><path d="M7 9h18M7 15h11M7 21h6" fill="none" stroke="white" stroke-width="2.5"/><path d="M16 21l3 3 7-9" stroke="#d6f798" fill="none" stroke-width="2.8"/></svg>Job Ledger</div>
+  <nav class="flex"><span class="offline"><i></i> Offline sample</span><button id="method" class="link">Sources &amp; method <span data-icon="info"></span></button></nav>
+</div></header>
+<main class="wrap">
+<div class="intro">
+  <h1>Welding &amp; fabrication</h1>
+  <p>Check your work history against 12 real ads. Some have closed. <span>Reviewed December 25, 2026.</span></p>
+</div>
+<div class="layout">
+  <aside>
+    <section id="history" class="panel dark" aria-label="Applicant history"></section>
+    <section class="panel scenarios">
+      <h2>What would change?</h2>
+      <p class="small">Try one change to the same record.</p>
+      <div id="choices"></div>
+      <div id="duration" hidden><label>Additional months <input type="number" min="1" max="600" id="months" inputmode="numeric"></label></div>
+      <div id="outcome" aria-live="polite"></div>
+    </section>
+  </aside>
+  <section class="results" aria-label="Advertised requirements">
+    <div class="searchrow">
+      <label class="inputbox"><span data-icon="search"></span><input id="query" type="search" aria-label="Search ads by keyword" placeholder="Title or keyword" value="weld"></label>
+      <button id="places" class="inputbox"><span data-icon="pin"></span><span id="area">All locations</span><span data-icon="down"></span></button>
+    </div>
+    <div class="filterbar flex between">
+      <label><input type="checkbox" id="title_only"> Title only</label>
+      <label><input type="checkbox" id="hide_old"> Hide closed &amp; historical</label>
+    </div>
+    <div class="counts" id="counts" role="group" aria-label="Filter by result"></div>
+    <div class="rowtitle flex between">
+      <span id="version" aria-live="polite"></span>
+      <label>Sort <select id="sort"><option value="fit">By result</option><option value="recent">Dated ads first</option><option value="place">By location</option></select></label>
+    </div>
+    <div id="list" class="panel"></div>
+    <div id="missed"></div>
+    <p class="foot">“Meets” covers the requirements checked here. A closed ad stays closed. Confirm current terms with the employer.</p>
+  </section>
+</div>
+</main>
+<dialog id="editor" aria-labelledby="edit_title"></dialog>
+<dialog id="locations" aria-label="Filter locations"></dialog>
+<dialog id="about" aria-label="Sources and method"></dialog>
+<noscript>Open this file in a browser with JavaScript enabled.</noscript>
+<script>const evidence={"api":[{"source_id":"743999722698477","source":"SmartRecruiters","company":"Progressive Metal Manufacturing Company","jobtitle":"2nd Shift Robotic Weld Operator","formattedLocation":"Ferndale, MI","date":"2020-10-23","updated":"","url":"https://jobs.smartrecruiters.com/ProgressiveMetalManufacturingCom/743999722698477-2nd-shift-robotic-weld-operator","api":"https://api.smartrecruiters.com/v1/companies/ProgressiveMetalManufacturingCom/postings/743999722698477","anchor":"Six months or more of welding experience.","text_sha256":"2aa042761dba8939ac697795eb5b36b04d4f3cc604228e884695f881a379417e"},{"source_id":"743999722698026","source":"SmartRecruiters","company":"Progressive Metal Manufacturing Company","jobtitle":"2nd Shift MIG Welder","formattedLocation":"Ferndale, MI","date":"2020-10-23","updated":"","url":"https://jobs.smartrecruiters.com/ProgressiveMetalManufacturingCom/743999722698026-2nd-shift-mig-welder","api":"https://api.smartrecruiters.com/v1/companies/ProgressiveMetalManufacturingCom/postings/743999722698026","anchor":"Two or more years of welding experience.","text_sha256":"bbc36d607cd52965d63cdb5ea3b55995d91227725a996645677a1a6ba9726cf9"},{"source_id":"8806190002","source":"Greenhouse","company":"SpaceX","jobtitle":"TIG Welder (Starship Electronics)","formattedLocation":"Hawthorne, CA","date":"2026-09-14","updated":"2026-12-12T18:48:43-05:00","url":"https://boards.greenhouse.io/spacex/jobs/8806190002?gh_jid=8806190002","api":"https://boards-api.greenhouse.io/v1/boards/spacex/jobs/8806190002","anchor":"certificate of completion for welding from an accredited program","text_sha256":"0e63079fdd78bb7736cbf9565233e62411867b97a92d043313141ef22e00ff9c"}],"blackball":[{"employer":"Quantum Signal AI","capture_date":"2026-11-27","gate_type":"historical_requisition","title_or_program":"Fabrication Technician (posted 2026-07-14)","minimum_or_audience":"associate degree or equivalent experience; 2–5 years related work; CAD","worker_cost_or_constraint":"in person; starting wage unpublished; role absent from current company career board","location_or_scope":"Saline MI","source_url":"https://jobs.annarborusa.org/companies/quantum-signal-ai-llc-2/jobs/86208122-fabrication-technician","evidence_status":"dated_regional_board_copy"},{"employer":"Watson Engineering","capture_date":"2026-11-27","gate_type":"weld_test","title_or_program":"Manual MIG and TIG / production robot welding","minimum_or_audience":"weld test score sets advertised starting rate; physical, drug screen and background check","worker_cost_or_constraint":"MIG $20–$23/hr; TIG $23–$26/hr; robot $18–$20/hr; $2/hr off-shift premium; contract-to-hire","location_or_scope":"Taylor MI","source_url":"https://www.indeed.com/viewjob?jk=e0c2bb4366c6a81d","evidence_status":"expired_employer_ad_on_job_board"},{"employer":"Heat Treat Equipment","capture_date":"2026-11-27","gate_type":"weld_test","title_or_program":"Welder/Fabricator","minimum_or_audience":"steel and stainless MIG test; basic shop tools and independent work; stick preferred","worker_cost_or_constraint":"$22–$28/hr pay field; listing image differs; offer rate unverified","location_or_scope":"Canton MI","source_url":"https://www.ziprecruiter.com/c/heat-treat-equipment/Job/Welder-Fabricator/-in-Canton,MI?jid=34066b85af7f7118","evidence_status":"employer_ad_on_job_board"}]};
+/* Pure decisions. No DOM, external data access, clock, title matching or network. */
+const Eligibility = (() => {
+  'use strict';
+  const MET = 'met', UNMET = 'unmet', ASK = 'ask';
+  const activities = {
+    weld: 'Welding', tig: 'TIG welding', fab: 'Related fabrication',
+    sector: 'Wabtec qualifying field', other: 'Other work'
+  };
+  const month_number = stamp => {
+    if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(stamp)) throw Error('Enter a valid year and month.');
+    return Number(stamp.slice(0,4)) * 12 + Number(stamp.slice(5)) - 1;
+  };
+  function month_stamp(n) {
+    return Math.floor(n/12) + '-' + String(n%12+1).padStart(2,'0');
+  }
+  function months_in(profile, activity) {
+    if (!Object.hasOwn(activities, activity)) throw Error('Unmapped activity');
+    const counted = new Set(), witnesses = [];
+    for (const row of profile.periods) {
+      const first = month_number(row.start), last = month_number(row.end);
+      if (last < first || first < 1900 * 12 || last > month_number(profile.through))
+        throw Error('Check period dates and last completed month.');
+      if (!row.label.trim() || !row.tags.length || row.tags.some(t => !Object.hasOwn(activities,t)))
+        throw Error('Enter the work performed and select its activities.');
+      // Only an explicit TIG tag implies welding. No title or sector inference.
+      if (row.tags.includes(activity) || (activity === 'weld' && row.tags.includes('tig'))) {
+        for (let m=first; m<=last; m++) counted.add(m);
+        witnesses.push(row);
+      }
+    }
+    return {count:counted.size, witnesses};
+  }
+  function combine(kind, states) {
+    if (!states.length || states.some(x=>![MET, UNMET, ASK].includes(x)))
+      throw Error('Expected nonempty list of gate findings');
+    if (kind === 'any') return states.includes(MET) ? MET : states.includes(ASK) ? ASK : UNMET;
+    if (kind === 'all') return states.includes(UNMET) ? UNMET : states.includes(ASK) ? ASK : MET;
+    // Incompatible versions of the same rule require agreement.
+    if (kind === 'conflict') return states.every(x=>x===states[0]) ? states[0] : ASK;
+    throw Error('Unknown requirement operator');
+  }
+  function assess(rule,profile,facts) {
+    if (rule.kind === 'fact') {
+      const fact = facts[rule.key];
+      if (!fact) throw Error('Missing declaration definition ' + rule.key);
+      const state = profile.answers[rule.key] ?? ASK;
+      if (![MET, UNMET, ASK].includes(state)) throw Error('Invalid declaration');
+      return {...rule, label:fact.label, state,
+        detail:state===ASK ? fact.question : (profile.notes?.[rule.key] ||
+          (state===MET ? 'Applicant confirmed.' : 'Applicant answered no.'))};
+    }
+    if (rule.kind === 'time') {
+      const {count,witnesses}=months_in(profile,rule.activity);
+      if (!Number.isInteger(rule.minimum) || rule.minimum<1) throw Error('Bad minimum');
+      const short=rule.minimum-count;
+      const state=short<=0 ? MET : profile.complete===true && !rule.target ? UNMET : ASK;
+      const detail=count+' months documented · '+rule.minimum+' requested' +
+        (state===UNMET ? ' · '+short+' more needed' : state===ASK ? (rule.target?' · ask about flexibility':' · history incomplete') : '');
+      return {...rule, count,witnesses,state,detail};
+    }
+    if (rule.kind === 'review') return {...rule,state:ASK,detail:rule.question};
+    const children=rule.children.map(r=>assess(r,profile,facts));
+    return {...rule,children,state:combine(rule.kind,children.map(c=>c.state))};
+  }
+  function evaluate(ad,profile,facts) {
+    if (!ad.rules?.length) return {ad,state:ASK,findings:[],reason:'No reviewed requirements. Check the full ad.'};
+    const findings=ad.rules.map(rule=>assess(rule,profile,facts));
+    const state=combine('all',findings.map(f=>f.state));
+    const lead=findings.find(f=>f.state===state);
+    const reason=state===MET ? ad.success :
+      lead.kind==='time' ? (lead.state===UNMET ? (lead.minimum-lead.count)+' more months needed · '+lead.count+' of '+lead.minimum+' in '+activities[lead.activity].toLowerCase() : lead.label+' · '+lead.detail) :
+      lead.state===ASK ? (lead.question || lead.detail || lead.label) :
+      lead.kind==='fact' ? 'Missing · '+lead.label : lead.label;
+    return {ad,state,findings,reason};
+  }
+  function project(profile,change) {
+    if (!change || !change.kind) return profile;
+    const future={...profile,answers:{...profile.answers},notes:{...profile.notes},periods:[...profile.periods]};
+    if (change.kind==='credential') {
+      for (const key of change.keys) {
+        future.answers[key]=MET;
+        future.notes[key]='Assumed for this comparison only.';
+      }
+    } else if (change.kind==='work') {
+      if (!Number.isInteger(change.months)||change.months<1||change.months>600)
+        throw Error('Use 1 through 600 months.');
+      if (change.tags.includes('weld')) {future.answers.on_job=MET;future.notes.on_job='Assumed additional work.';}
+      const last=month_number(profile.through);
+      future.through=month_stamp(last+change.months);
+      future.periods.push({label:change.label,start:month_stamp(last+1),end:future.through,
+        tags:[...change.tags],note:'What-if period only.'});
+    } else throw Error('Unknown change');
+    return future;
+  }
+  function changed_evidence(before,after) {
+    const changes=[];
+    function visit(old,current) {
+      if (current.children) current.children.forEach((item,i)=>visit(old.children[i],item));
+      else if (current.state!==old.state) changes.push({label:current.label,
+        from:old.state,to:current.state,previous_count:old.count,count:current.count});
+    }
+    after.findings.forEach((item,i)=>visit(before.findings[i],item));
+    return changes;
+  }
+  function compare(ads,profile,facts,change) {
+    const future=project(profile,change);
+    return ads.map(ad=>{
+      const before=evaluate(ad,profile,facts),after=evaluate(ad,future,facts);
+      return {...after,before,differences:changed_evidence(before,after),changed:before.state!==after.state,
+        opened:before.state!==MET && after.state===MET};
+    });
+  }
+  return {MET,UNMET,ASK,activities,months_in,month_number,month_stamp,combine,assess,evaluate,project,compare};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = Eligibility;
+
+/* Adapt the ten-location search contract, preserving each observation outside its eight-field projection. */
+const Collection = (() => {
+  'use strict';
+  const fields=['jobtitle','company','formattedLocation','date','source','snippet','url','formattedRelativeTime'];
+  function basic(record) {
+    return Object.fromEntries(fields.map(k=>[k,record[k]??'']));
+  }
+  function collect(cities,observations) {
+    const selected=new Set(cities);
+    if(selected.size>10) throw Error('Select up to ten locations.');
+    const result=new Map();
+    for (const city of selected) for (const obs of observations) {
+      if (obs.formattedLocation!==city) continue;
+      const key=obs.id||obs.url;
+      if (!key) throw Error('Missing source identity');
+      if (!result.has(key)) result.set(key,{...obs,observations:[]});
+      const ad=result.get(key);
+      if (ad.formattedLocation!==city || ad.company!==obs.company)
+        throw Error('Conflicting identity for '+key);
+      if (!ad.observations.some(o=>o.url===obs.url && o.date===obs.date)) ad.observations.push(obs);
+    }
+    return [...result.values()].sort((a,b)=>b.date.localeCompare(a.date));
+  }
+  function keyword(ad,query,title_only=false) {
+    const {jobtitle,snippet}=basic(ad);
+    const haystack=(jobtitle+(title_only?'':' '+snippet)).toLowerCase();
+    return query.toLowerCase().trim().split(/\s+/).every(word=>haystack.includes(word));
+  }
+  // Only transport and provenance here. No new ad inherits rules from a matching title.
+  function from_api(payload,url) {
+    if (url.startsWith('https://boards-api.greenhouse.io/v1/boards/')) {
+      if (!payload.content || !payload.title || !url.endsWith('/'+payload.id)) throw Error('Missing Greenhouse detail');
+      return {source:'Greenhouse',jobtitle:payload.title,company:payload.company_name,
+        formattedLocation:payload.location.name,url:payload.absolute_url,date:payload.first_published.slice(0,10),
+        api:url,source_id:String(payload.id),qualification_text:payload.content,updated:payload.updated_at};
+    }
+    if (url.startsWith('https://api.smartrecruiters.com/v1/companies/')) {
+      const text=payload.jobAd?.sections?.qualifications?.text;
+      if (!text || !payload.name || !url.endsWith('/'+payload.id)) throw Error('Missing SmartRecruiters detail');
+      return {source:'SmartRecruiters',jobtitle:payload.name,company:payload.company.name,
+        formattedLocation:payload.location.city+', '+payload.location.region,url:payload.postingUrl,
+        date:payload.releasedDate.slice(0,10),api:url,source_id:String(payload.id),qualification_text:text,updated:''};
+    }
+    throw Error('Unsupported feed');
+  }
+  function search(cities,observations) {
+    const places=[...new Set(cities)], result=[];
+    for (let i=0;i<places.length;i+=10)
+      result.push(...collect(places.slice(i,i+10),observations));
+    if (new Set(result.map(ad=>ad.id||ad.url)).size!==result.length) throw Error('Check cross-location identity');
+    return result.sort((a,b)=>b.date.localeCompare(a.date));
+  }
+  return {basic,collect,search,keyword,from_api};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports=Collection;
+
+const Applicants = (() => {
+  'use strict';
+  const facts={};
+  function group(section,definitions) {
+    for (const [key,label,question] of definitions)
+      facts[key]={label,section,question:question || 'Can you confirm this requirement?'};
+  }
+  group('Credentials and enrollment',[
+    ['hs','High school diploma or equivalent'],
+    ['cert','Certificate in welding','Do you have a welding certificate?'],
+    ['accredited','Welding completion certificate from an accredited program','Is the welding program accredited and completed?'],
+    ['associate','Associate degree in fabrication, advanced manufacturing or similar'],
+    ['equivalent','Quantum Signal accepts the experience as degree-equivalent','Ask Quantum Signal which experience it accepts in place of the degree.'],
+    ['bachelor','Bachelor’s degree from an accredited university'],
+    ['cwi','Current CWI certification as specified by Wabtec (AWS D15.1)'],
+    ['cwi_year','Willing and able to obtain CWI during the first year','Confirm both willingness and ability to obtain CWI within 12 months.'],
+    ['student','Currently in good standing at a high school career or technical program','Are you currently enrolled and in good standing?']
+  ]);
+  group('Work in the shop',[
+    ['on_job','Any on-the-job welding experience'],
+    ['mig','Demonstrated hands-on MIG or wire-feed experience'],
+    ['prints','Can read blueprints and weld symbols'],
+    ['instructions','Can follow detailed work instructions'],
+    ['tape','Can read tape measures, work orders and routings'],
+    ['fit','Experience laying out and fitting parts in weld fixtures'],
+    ['detail','Strong attention to detail and focus'],
+    ['team','Dependable production work, communication, critical thinking and problem solving'],
+    ['machines','Can operate shop machinery including a drill press and bench grinder'],
+    ['independent','Can work independently'],
+    ['stainless_tig','Hands-on TIG experience with stainless steel and similar alloys'],
+    ['multi','Proficient in several welding processes'],
+    ['weld_safety','Understands welding safety rules and follows shop protocols'],
+    ['lift50','Can lift up to 50 lb as described'],
+    ['overtime','Can work overtime when needed']
+  ]);
+  group('Macomb and Wayland',[
+    ['teach','Can communicate, support and motivate a diverse group of students patiently'],
+    ['organize','Organization, time management and problem solving'],
+    ['lab','Can work around shop machinery, stand for long periods and occasionally lift materials'],
+    ['recco_status','Meets Recco’s stated U.S. citizenship condition','Check the specific condition with Recco. No personal details are needed.'],
+    ['vision','Meets Recco’s stated corrected 20/20 vision requirement'],
+    ['screen','Can pass Recco’s five-panel screen including marijuana','Check Recco’s screen requirement.'],
+    ['first','Available weekdays for Recco’s 7 am to 3:30 pm shift']
+  ]);
+  group('Employer tests and production conditions',[
+    ['canton_steel','Canton shop test confirmed for MIG on steel','Will the shop accept a sample, or arrange its steel MIG test?'],
+    ['canton_stainless','Canton shop test confirmed for MIG on stainless','Can you arrange or document the stainless MIG test?'],
+    ['physical','Taylor pre-employment physical passed','Confirm the physical before starting.'],
+    ['drug','Taylor drug screen completed','Confirm the required drug screen before starting.'],
+    ['background','Taylor background check completed','Confirm the background check before starting.'],
+    ['aristo_test','Can take the Aristo weld test with own helmet'],
+    ['wire','Can change wire drums and spool with little or no help'],
+    ['aristo_shift','Available for Aristo’s 6 am to 2:30 pm shift'],
+    ['aristo_team','Can work to quality and output targets, keep the area orderly and collaborate'],
+    ['crane','Familiar with overhead cranes'],
+    ['second','Available to work second shift'],
+    ['physical75','Can perform repeated bending, reaching and lifting up to 75 lb'],
+    ['robot_test','Ferndale robot operator initial testing confirmed','What does the initial operator test cover, and when can you take it?'],
+    ['mig_test','Ferndale MIG initial testing confirmed','Confirm the initial MIG role test. The ad does not say what it covers.'],
+    ['computer','Familiar with Windows, keyboard, mouse and scanner'],
+    ['basic','Basic reading and math skills'],
+    ['robot','Can adjust and change over robot equipment, inspect and repair welds'],
+    ['robot_work','Can handle fine parts accurately, monitor quality, communicate and stand for long periods'],
+    ['gauges','Can use fillet gauges and calipers'],
+    ['metals','Skilled in aluminum and steel MIG, including machine setup']
+  ]);
+  group('Fabrication and aerospace',[
+    ['cad','Proficient with CAD'],
+    ['mechanical','Understands mechanical designs, machines, tools and fasteners'],
+    ['learn','Can solve unfamiliar problems, learn new techniques and follow PPE rules'],
+    ['saline','Able to work on site in Saline, with extended standing, walking, climbing, reaching and bending'],
+    ['work','Meets Quantum Signal’s U.S. work authorization requirement without sponsorship'],
+    ['export','Meets SpaceX’s listed export condition or can obtain the specified authorization','Check the listed alternatives with the employer. No identity details are needed.'],
+    ['shifts','Can cover SpaceX production shifts, overtime and weekends'],
+    ['physical25','Can lift 25 lb unaided and handle prolonged standing, climbing, bending, grasping and stretching']
+  ]);
+  function blank() {return {through:'2026-11',complete:false,periods:[],answers:{},notes:{},sample:false};}
+  function sample() {
+    const p=blank();
+    p.sample=true;
+    p.complete=true;
+    p.periods=[
+      {label:'Dishwasher',start:'2021-06',end:'2026-05',tags:['other'],note:'Example employment record. No welding duties.'},
+      {label:'Shop assistant',start:'2026-06',end:'2026-11',tags:['weld','tig','fab','sector'],note:'Example shop log. Six full months of production MIG, stainless TIG and related fabrication in manufacturing.'}
+    ];
+    const yes='hs on_job mig prints instructions tape fit detail team machines independent stainless_tig multi weld_safety lift50 overtime teach organize lab recco_status vision screen first aristo_test wire aristo_shift aristo_team crane second physical75 robot_test computer basic robot robot_work gauges metals mechanical learn saline work export shifts physical25';
+    const no='cert accredited associate bachelor cwi student cad';
+    for (const key of yes.split(' ')) p.answers[key]='met';
+    for (const key of no.split(' ')) p.answers[key]='unmet';
+    p.notes={mig:'Example shop log records MIG on fixtures.',robot_test:'Example employer result for the robotic operator test only.',
+      teach:'Example applicant reports mentoring new trainees.',student:'Example applicant has finished school.',cad:'No CAD proficiency reported by the example applicant.'};
+    return p;
+  }
+  const changes=[
+    {name:'Recorded history',title:'Use the facts on file'},
+    {name:'More dishwashing',kind:'work',months:60,label:'Additional dishwashing',tags:['other'],title:'No welding or industrial duties'},
+    {name:'More welding',kind:'work',months:6,label:'Additional production welding',tags:['weld','sector'],title:'Manufacturing work, no added TIG'},
+    {name:'Welding certificate',kind:'credential',keys:['cert'],title:'No accreditation assumed'},
+    {name:'Accredited certificate',kind:'credential',keys:['cert','accredited'],title:'Welding program completed'},
+    {name:'Pass both Canton tests',kind:'credential',keys:['canton_steel','canton_stainless'],title:'Steel and stainless MIG'}
+  ];
+  return {facts,blank,sample,changes};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports=Applicants;
+
+/* One reviewed interpretation per posting. Keywords only ever see title and snippet. */
+function vacancies(evidence) {
+  const F=key=>({kind:'fact',key});
+  const T=(activity,minimum,label)=>({kind:'time',activity,minimum,label});
+  const welding=n=>T('weld',n,n+' months of welding');
+  const group=(kind,label,...children)=>({kind,label,children});
+  const any=(label,...children)=>group('any',label,...children);
+  const all=(label,...children)=>group('all',label,...children);
+  const rules=(...args)=>args.map(r=>typeof r==='string'?F(r):r);
+  const region=name=>{
+    const record=evidence.blackball.find(r=>r.employer===name);
+    if (!record) throw Error('Missing regional source');
+    return {record,company:name,url:record.source_url};
+  };
+  const feed=id=>{
+    const receipt=evidence.api.find(r=>r.source_id===id);
+    if (!receipt) throw Error('Missing API receipt');
+    return receipt;
+  };
+  const common={date:'',source:'Indeed',status:'Unconfirmed',formattedRelativeTime:''};
+  const progressive=['hs','crane','prints','overtime','second','physical75'];
+  const taylor={
+    ...common,...region('Watson Engineering'),id:'watson',formattedLocation:'Taylor, MI',status:'Expired',
+    jobtitle:'Welders NEEDED! Manual MIG & TIG',short:'Manual MIG & TIG welders',
+    snippet:'Manual and robot welding. Test score determines starting pay. Pre-employment checks.',
+    pay:'$18–26/hr',entry:'No minimum stated',
+    anchor:'dependent on your weld test score',section:'Pay and pre-employment requirements',
+    rules:rules('physical','lift50','drug','background'),
+    success:'All listed pre-start checks confirmed. Test score still affects pay.',
+    note:'A single campaign covers MIG ($20–23), TIG ($23–26) and robot work ($18–20), plus $2 on off shifts. No passing score is specified. Night shift is preferred. The mirrors disagree on 30 versus 45 days before possible conversion. Ask which term applies.'};
+  return [
+    {...common,id:'macomb',source:'SchoolJobs',company:'Macomb Community College',formattedLocation:'Campus TBD, MI',
+      jobtitle:'Welding Instructor Aide',date:'2026-12-04',status:'Closes Jan 3, 2027',pay:'$52,948 hire cap',
+      url:'https://www.schooljobs.com/jobs/5569424-0/welding-instructor-aide',snippet:'Support students in a welding lab. A welding certificate or equivalent experience is accepted.',
+      entry:'Certificate route',section:'Education, skills, conditions and question 02',
+      anchor:'Certificate in welding OR equivalent 1.5 years of welding experience.',
+      rules:rules(any('Welding certificate or 18 months of welding',F('cert'),welding(18)),
+        'multi','weld_safety','teach','organize','detail','lab'),
+      success:'The education route and stated lab skills are covered.',
+      note:'Prior teaching or training is preferred, even though the application asks about it. The college lists MIG, TIG, stick and flux-core in the duties. Job 202301400 gives a Jan 3, 2027 deadline at 11:59 pm Eastern. Verify availability and campus.'},
+    {...common,id:'dexter',company:'ES MFG',formattedLocation:'Dexter, MI',status:'Expired',
+      jobtitle:'MIG Welder – 1st & 2nd Shift | $22/hr | Immediate Openings',short:'MIG Welder · 1st & 2nd Shift',
+      url:'https://www.indeed.com/viewjob?jk=34f886d7dad12be0',pay:'$22–24/hr',entry:'Prior work required',
+      snippet:'Production MIG welding to print. Fit components into fixtures, inspect and maintain equipment.',
+      section:'What we’re looking for',anchor:'Minimum 1 year of welding experience.',
+      rules:rules(welding(12),'mig','prints','instructions','tape','fit','detail','team'),
+      success:'One year of welding and separate MIG evidence both count here.',
+      note:'The duration applies to welding. MIG experience is a separate requirement with no stated duration. ES MFG is the advertiser. The shop is unnamed. Check shift options of 4 am–2:30 pm and 2:30 pm–1 am.'},
+    {...common,...region('Heat Treat Equipment'),source:'ZipRecruiter',id:'canton',formattedLocation:'Canton, MI',
+      jobtitle:'welder/fabricator',short:'Welder / Fabricator',pay:'Pay disputed',status:'Expired',
+      snippet:'Build industrial furnaces. MIG tests on steel and stainless steel. Stick welding preferred.',
+      entry:'Test required',section:'Job description',anchor:'MUST BE ABLE TO PASS A WELD TEST, FOR MIG STEEL, MIG STAINLESS STEEL',
+      rules:rules('canton_steel','canton_stainless','independent','machines'),
+      success:'Both MIG materials and independent shop work confirmed.',
+      note:'A pending test stays unresolved. Stick welding is preferred. Blackball recorded $22–28/hr versus $21–26 in the image. The later expired page shows an estimate. Confirm actual pay and occasional overtime.'},
+    taylor,
+    {...taylor,source:'Career.com',date:'2026-10-17',url:'https://www.career.com/job/watson-engineering/welders-needed-manual-mig-tig/j202610161421090932222',status:'Mirror',note:'45 days instead of 30 in the Indeed version.'},
+    {...common,...region('Quantum Signal AI'),id:'saline',source:'Ann Arbor SPARK',date:'2026-07-14',status:'Closed',
+      formattedLocation:'Saline, MI',jobtitle:'Fabrication Technician',pay:'Pay unlisted',
+      snippet:'Prototype fabrication, 3D printing, welding, wiring, CAD review and lab maintenance.',
+      entry:'Mid-level target',section:'What you’ll bring, location and work authorization',
+      anchor:'2 to 5 years of related working experience.',
+      rules:rules({...T('fab',24,'Two years of related fabrication'),target:true},
+        any('Related associate degree or accepted equivalent',F('associate'),F('equivalent')),
+        'cad','mechanical','learn','lift50','saline','work'),
+      success:'Reported experience and the education route cover the advertised profile.',
+      note:'The employer welcomes imperfect matches. Treat two years as the lower end of a target and five as no hard ceiling. It gives no formula for equivalence. CNC, CAM, printing, pick-and-place, electrical knowledge, reverse engineering and team experience are bonuses.'},
+    {...common,id:'recco',company:'Recco Products',formattedLocation:'Wayland, MI',
+      jobtitle:'Welding Operator - Training Provided!',short:'Welding Operator · Training Provided',
+      url:'https://www.indeed.com/viewjob?jk=5242ad89e3de2437',pay:'$16–17/hr',entry:'Training provided',
+      snippet:'Precision resistance welding of stainless steel filter parts on first shift. Training provided.',
+      section:'Qualifications and shift',anchor:'no prior welding experience required!',
+      rules:rules('detail','recco_status','vision','screen','first'),
+      success:'Training provided. No prior welding required.',
+      note:'Manufacturing or welding is a preference. The five-panel screen includes marijuana. The citizenship wording belongs to this ad. Check applicability directly with the employer.'},
+    {...common,id:'aristo',company:'Aristo Industries',formattedLocation:'Harrison Township, MI',
+      jobtitle:'Production Mig Welders ***MUST HAVE EXPERIENCE***',short:'Production MIG Welders',
+      url:'https://www.indeed.com/viewjob?jk=4a94646b4fe50afa',pay:'$18–20/hr',entry:'Conflicting terms',
+      snippet:'First shift production MIG welding. Bring a helmet for the weld test. Rack work preferred.',
+      section:'Job description versus Experience field',anchor:'Welding: 1 year (Required)',
+      rules:rules({...group('conflict','Body versus required experience field',
+          any('Body allows either a certificate or on-the-job welding',F('cert'),F('on_job')),
+          welding(12)),question:'Does a certificate or shorter work history override the one-year field?'},
+        'aristo_test','wire','lift50','aristo_team','aristo_shift','overtime'),
+      success:'Both versions of the experience requirement are covered.',
+      note:'One section accepts a welding certificate or on-the-job experience. Another requires a year. Below a year, confirm which controls. Rack welding is preferred. Test performance and experience determine pay.'},
+    {...common,...feed('743999722698477'),id:'robot',status:'Historical',pay:'Pay unlisted',
+      entry:'Prior work required',snippet:'Set up robotic welding equipment, inspect and repair welds. Second shift.',
+      section:'Technical knowledge and minimum requirements',
+      rules:rules(welding(6),'robot_test',...progressive,'computer','basic','robot','robot_work'),
+      success:'Six months of welding and the operator test are covered.',
+      note:'The employer does not identify the initial test. The robot and manual positions have distinct requisitions. The public feed still returned this 2020 posting.'},
+    {...common,...feed('743999722698026'),id:'manual',status:'Historical',pay:'Pay unlisted',
+      entry:'Prior work required',snippet:'MIG welding aluminum and steel on second shift. Use fillet gauges and calipers.',
+      section:'Qualifications, duties and minimum requirements',
+      rules:rules(welding(24),'mig_test',...progressive,'gauges','metals'),
+      success:'Two years of welding and the MIG role tests are covered.',
+      note:'A current welding certification is preferred. It does not replace the experience minimum. The employer does not identify the initial test.'},
+    {...common,...feed('8806190002'),id:'spacex',url:'https://job-boards.greenhouse.io/spacex/jobs/8806190002',
+      pay:'$23–38/hr',entry:'Certificate route',snippet:'TIG welding stainless flight hardware. One year of TIG or an accredited welding certificate.',
+      section:'Basic qualifications, additional requirements and export terms',
+      rules:rules(any('12 months of TIG or accredited welding completion',T('tig',12,'12 months of TIG'),F('accredited')),
+        'hs','prints','instructions','stainless_tig','physical25','shifts','export'),
+      success:'The TIG duration or program route and separate stainless experience are covered.',
+      note:'An accredited completion certificate substitutes only for the TIG duration. The ad still requires stainless TIG experience. Aerospace qualification, MIG and assembly experience are preferred. Levels 1–3 span the displayed range.'},
+    {...common,id:'advisor',company:'Wabtec',source:'Wabtec Careers',formattedLocation:'Fort Worth, TX',
+      jobtitle:'Quality Technical Advisor – Weld Qualification',pay:'$55,900–74,100',status:'Expired',url:'https://careers.wabtec.com/job/quality-technical-advisor-weld-qualification-in-fort-worth-tx-united-states-jid-5054',
+      entry:'Prior work required',snippet:'Manage the welder qualification program and quality audits in locomotive manufacturing.',
+      section:'Qualifications and requirements',anchor:'high school diploma/GED with at least 5 years of welding experience',
+      rules:rules(any('Bachelor’s + 36 welding months or HS/GED + 60',all('Degree route',F('bachelor'),welding(36)),
+        all('Diploma route',F('hs'),welding(60))),T('sector',36,'36 months in quality, manufacturing, engineering or services'),
+        any('CWI now or willing and able to obtain it within a year',F('cwi'),F('cwi_year'))),
+      success:'One education route, sector experience and a CWI route are covered.',
+      note:'Only count work explicitly identified as qualifying in one of the four named fields. Ask about borderline services work. Auditing, extra processes and software knowledge are desired.'},
+    {...common,id:'intern',company:'Wabtec',source:'Wabtec Careers',formattedLocation:'Duquesne, PA',
+      jobtitle:'Welding Intern',pay:'$20/hr',status:'Expired',url:'https://careers.wabtec.com/job/welding-intern-in-duquesne-pa-united-states-jid-5157',
+      entry:'Student only',snippet:'Welding in a manufacturing plant through a secondary technical program.',
+      section:'Job description',anchor:'Must currently be a student in good standing',rules:rules('student'),
+      success:'The student-only route is available under the stated enrollment condition.',
+      note:'Current enrollment matters. Additional years of work and a completed diploma cannot establish it.'}
+  ];
+}
+if (typeof module !== 'undefined' && module.exports) module.exports=vacancies;
+
+(() => {
+'use strict';
+const $=id=>document.getElementById(id);
+const escape_html=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const h=escape_html;
+const paths={
+  search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6',
+  pin:'M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+  down:'M5 9l7 7 7-7',edit:'M4 16L16 4l4 4L8 20l-5 1z M13 7l4 4',close:'M6 6l12 12M18 6L6 18',
+  met:'M5 12l5 5 9-10',unmet:'M6 12h12',ask:'M9 8a3.3 3.3 0 1 1 5 3q-2 1-2 3 M12 17h.01',
+  info:'M12 11v5 M12 7h.01',all:'M4 6h16M4 12h16M4 18h16',
+  history:'M4 11a8 8 0 1 1 2 7M4 5v6h6M12 7v5l3 2',
+  link:'M7 17L18 6M8 6h10v10'
+};
+function icon(name,size=17) {
+  const circle=['info','met','unmet','ask'].includes(name)?'<circle cx="12" cy="12" r="10"/>':'';
+  return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${circle}<path d="${paths[name]}"/></svg>`;
+}
+for(const el of document.querySelectorAll('[data-icon]'))el.outerHTML=icon(el.dataset.icon,el.dataset.icon==='down'?15:18);
+const {facts,changes}=Applicants;
+const observations=vacancies(evidence);
+const cities=[...new Set(observations.map(j=>j.formattedLocation))].sort();
+const all_ads=Collection.search(cities,observations);
+let selected=[...cities],profile=Applicants.sample(),change_index=0,filter='all',expanded=new Set(),draft;
+const states={all:'Keyword hits',met:'Meets',ask:'Clarify',unmet:'Unmet'};
+const rank={met:1,ask:2,unmet:3};
+const delta_text=r=>r.differences.map(d=>d.count!==undefined?
+    d.label+' ('+d.previous_count+' → '+d.count+' months)':
+    d.label+' ('+states[d.from]+' → '+states[d.to]+')').join(' · ');
+const pretty=s=>new Date(s+'-01T12:00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'});
+function link(url,text) {
+  return `<a href="${h(url)}" target="_blank" rel="noreferrer noopener">${h(text)} ${icon('link',13)}</a>`;
+}
+function period_item(p) {
+  const total=Eligibility.month_number(p.end)-Eligibility.month_number(p.start)+1;
+  return `<li><div class="flex between"><b>${h(p.label)}</b><span>${total} mo</span></div><small>${pretty(p.start)} – ${pretty(p.end)}</small></li>`;
+}
+function history_card() {
+  const months=Eligibility.months_in(profile,'weld').count;
+  const cert=profile.answers.cert==='met'?'Certificate held':profile.answers.cert==='unmet'?'No certificate':'Certificate unknown';
+  $('history').innerHTML=`<div class="flex between"><span class="eyebrow">${profile.sample?(profile.edited?'Edited example':'Example applicant'):'Custom record'}</span>
+    <button class="link" id="switch">${profile.sample?'Start blank':'Load example'}</button></div>
+    <h2>${months} mo welding</h2><p class="small">${cert} · ${profile.complete?'Full history':'Partial history'}</p>
+    <ol class="timeline">${profile.periods.map(period_item).join('')}</ol>
+    <button class="alt" id="edit">${icon('edit',15)} Edit work history &amp; skills</button>`;
+  $('edit').onclick=()=>edit_profile();
+  $('switch').onclick=()=>edit_profile(null,profile.sample?Applicants.blank():Applicants.sample());
+}
+function choice_label(i) {
+  const c=changes[i];
+  return c.kind==='work'?'+'+c.months+' mo '+(i===1?'dishwashing':'production welding'):c.name;
+}
+function choices() {
+  $('choices').innerHTML=changes.map((c,i)=>`<button data-change="${i}" class="choice" aria-pressed="${change_index===i}">${h(choice_label(i))}</button>`).join('');
+  $('duration').hidden=changes[change_index].kind!=='work';
+  if(!$('duration').hidden)$('months').value=changes[change_index].months;
+}
+function why(finding) {
+  const f=finding, parents={all:'Both required',any:'Either route',conflict:'Compare wording'};
+  const sub=f.children?`<div class="subrules">${f.children.map(why).join('')}</div>`:'';
+  const records=f.witnesses?.map(row=>`<p class="small">${h(row.label)} · ${h(row.start)} – ${h(row.end)} ${h(row.note)}</p>`).join('')||'';
+  const edit=f.key?`<button class="mini" data-fact="${f.key}">Review answer</button>`:
+    f.kind==='time'?'<button class="mini" data-fact="">Review work periods</button>':'';
+  return `<div class="rule ${f.state}"><div class="label"><span class="state">${icon(f.state,16)}</span><div class="rulebody">
+    ${sub?`<div class="groupmark">${parents[f.kind]}</div>`:''}<b>${h(f.label)}</b>
+    ${f.detail || f.question?`<p class="small">${h(f.detail||f.question)}</p>`:''}${records}${edit}
+    </div><span class="state flag">${states[f.state]}</span></div>${sub}</div>`;
+}
+const regional='https://github.com/bl4ckb4ll/blackball/blob/bd2db40a4fb2a3b2f0483b76909991579425b174/employers/industrial/washtenaw-fabrication-and-welding.md';
+function detail(r) {
+  const a=r.ad;
+  const sources=a.observations.map(o=>link(o.url,o.source+(o.date?' · '+o.date:'')));
+  if (a.record||a.id==='dexter') sources.push(link(regional,'Blackball · Nov 27'));
+  if (a.api) sources.push(link(a.api,'API record'));
+  return `<section class="detail" id="detail-${a.id}"><div class="sourcequote"><span class="small">${h(a.section)}</span>
+    <p>“${h(a.anchor)}”</p>
+    <span class="small">${h(a.entry)} · ${h(a.short?a.jobtitle:a.company)}</span></div>
+    ${r.differences.length?'<div class="delta"><b>What changed</b><br>'+h(delta_text(r))+'</div>':''}
+    <div class="details-title"><h3>Advertised requirements</h3><button class="link" data-tailor="${a.id}">Edit for this ad ${icon('edit',14)}</button></div>
+    <div class="rulebox">${r.findings.map(why).join('')}</div>
+    <p class="notes">${h(a.note)}</p>
+    <div class="links">${sources.join('')}</div></section>`;
+}
+function job(r) {
+  const a=r.ad, open=expanded.has(a.id);
+  return `<article class="job ${open?'active':''} ${r.opened?'new':''}" id="ad-${a.id}">
+    <button class="summary" data-ad="${a.id}" aria-expanded="${open}">
+      <span class="rowleft">${r.changed?`<span class="change">${states[r.before.state]} → ${states[r.state]} · ${h(choice_label(change_index))}</span>`:''}
+        <span class="jobname">${h(a.short||a.jobtitle)}</span>
+        <span class="company">${h(a.company)} · ${h(a.formattedLocation)}</span>
+        <span class="reason">${h(r.opened?delta_text(r):r.reason)}</span>
+      </span>
+      <span class="rowright"><span class="badge ${r.state}">${icon(r.state,14)}${states[r.state]}</span>
+        <span class="pay">${h(a.pay)}</span><span class="date">${h(a.status==='Historical'?'Historical · 2020':a.status)}</span></span>
+      <span class="caret">${icon('down')}</span>
+    </button>${open?detail(r):''}</article>`;
+}
+function match_counts(results) {
+  return Object.fromEntries(Object.keys(states).map(state=>[state,results.filter(r=>state==='all'||r.state===state).length]));
+}
+function refresh() {
+  const change=changes[change_index], q=$('query').value, titles=$('title_only').checked;
+  const in_scope=Collection.search(selected,observations).filter(a=>!$('hide_old').checked||!['Closed','Expired','Historical'].includes(a.status));
+  const results=Eligibility.compare(in_scope,profile,facts,change);
+  const matches=results.filter(r=>Collection.keyword(r.ad,q,titles));
+  const counts=match_counts(matches);
+  const missed=results.filter(r=>r.state==='met'&&!matches.includes(r));
+  $('area').textContent=selected.length===cities.length?'All locations':selected.length===1?selected[0]:selected.length+' locations';
+  $('counts').innerHTML=Object.entries(states).map(([key,name])=>`<button data-filter="${key}" class="count ${key}" aria-pressed="${key===filter}"><span class="tinyline">${icon(key,16)}${name}</span><b>${counts[key]}</b></button>`).join('');
+  const opened=matches.filter(r=>r.opened),changed=matches.filter(r=>r.changed),revised=matches.filter(r=>r.differences.length);
+  const show=matches.filter(r=>filter==='all'||r.state===filter);
+  const sort=$('sort').value;
+  show.sort((a,b)=>sort==='recent'?b.ad.date.localeCompare(a.ad.date):sort==='place'?a.ad.formattedLocation.localeCompare(b.ad.formattedLocation):
+    b.opened-a.opened||b.changed-a.changed||rank[a.state]-rank[b.state]||Number(a.ad.status==='Historical')-Number(b.ad.status==='Historical'));
+  $('version').textContent=show.length+' '+(show.length===1?'ad':'ads')+' · '+(change_index?'What-if record':'Current record');
+  $('list').innerHTML=show.length?show.map(job).join(''):`<div class="empty"><p>${matches.length?'No ads in this result group.':'No keyword hits in these locations.'}</p><button class="link" id="reset">Show all ads</button></div>`;
+  if ($('reset'))$('reset').onclick=()=>{selected=[...cities];$('query').value='';$('hide_old').checked=false;filter='all';refresh();};
+  $('outcome').innerHTML=change_index?`<b>${changed.length?opened.length+' newly met · '+changed.length+' changed':matches.length?'No ad changed group':'No hits to compare'}</b>
+     <p class="small">${h(change.title)}. ${match_counts(matches.map(r=>r.before)).met} → ${counts.met} meet the checked requirements in these keyword hits.</p>
+     <p class="small">${revised.length?'Individual requirements changed in '+revised.length+' '+(revised.length===1?'ad.':'ads.'):''} Ads and other facts held fixed.</p>`:'';
+  $('missed').innerHTML=missed.length?`<b>Outside this search</b><br>${missed.map(r=>h(r.ad.short||r.ad.jobtitle)).join(' · ')}
+    <button class="link" id="see_more">Show all ads I meet ${icon('link',14)}</button>`:'';
+  if ($('see_more'))$('see_more').onclick=()=>{$('query').value='';filter='met';refresh();};
+}
+function dialog_top(title) {
+  return `<div class="top flex between"><h2 ${title.includes('record')?'id="edit_title"':''}>${title}</h2><button aria-label="Close" data-close>${icon('close')}</button></div>`;
+}
+function location_modal() {
+  const modal=$('locations');
+  modal.innerHTML=dialog_top('Locations')+`<div class="inside"><div class="flex group">
+    <button class="link" data-area="all">All</button><button class="link" data-area="mi">Michigan</button>
+    <button class="link" data-area="none">Clear</button></div>
+    ${cities.map((city,i)=>`<label><input type="checkbox" value="${i}" ${selected.includes(city)?'checked':''}>${h(city)}</label>`).join('')}</div>
+    <div class="bottom flex between"><span class="small">The campus for Macomb is unspecified.</span><button id="apply_places" class="primary">Apply</button></div>`;
+  const boxes=Array.from(modal.querySelectorAll('input'));
+  const valid=()=>{$('apply_places').disabled=!boxes.some(b=>b.checked);};
+  modal.onchange=valid;
+  for (const button of modal.querySelectorAll('[data-area]'))button.onclick=()=>{
+    boxes.forEach(b=>b.checked=button.dataset.area==='all'||(button.dataset.area==='mi'&&cities[b.value].endsWith(', MI'))); valid();
+  };
+  $('apply_places').onclick=()=>{selected=boxes.filter(b=>b.checked).map(b=>cities[b.value]);filter='all';refresh();modal.close();};
+  modal.showModal();
+}
+function draw_periods() {
+  $('periods').innerHTML=draft.periods.map((p,i)=>`<div class="period" data-idx="${i}">
+    <div class="flex between"><b>Work period ${i+1}</b><button class="remove" data-delete="${i}">Remove</button></div>
+    <input type="text" aria-label="Work performed" class="full" data-prop="label" maxlength="80" value="${h(p.label)}" placeholder="Work performed">
+    <div class="dates">${['start','end'].map(k=>`<label>${k==='start'?'First full month':'Last full month'}<input type="month" class="full" data-prop="${k}" min="1900-01" max="${draft.through}" value="${h(p[k])}" placeholder="YYYY-MM"></label>`).join('')}</div>
+    <div class="tags">${Object.entries(Eligibility.activities).map(([k,name])=>`<label class="check"><input type="checkbox" data-tag="${k}" ${p.tags.includes(k)?'checked':''}>${name}</label>`).join('')}</div>
+    <input aria-label="Work evidence" class="full" maxlength="240" data-prop="note" value="${h(p.note)}" placeholder="Evidence, e.g. logbook or reference (optional)">
+    </div>`).join('');
+}
+function answer(key) {
+  return `<div class="answer" id="answer-${key}"><label class="flex between">${h(facts[key].label)}
+    <select data-answer="${key}">${[['ask','Unknown'],['met','Yes'],['unmet','No']].map(([v,name])=>`<option value="${v}" ${(draft.answers[key]||'ask')===v?'selected':''}>${name}</option>`).join('')}</select></label>
+    <input aria-label="Evidence note for ${h(facts[key].label)}" class="full" data-note="${key}" value="${h(draft.notes[key])}" maxlength="240" placeholder="Optional evidence note"></div>`;
+}
+function fact_keys(ad) {
+  const keys=new Set();
+  function gather(rule) {
+    if(rule.key)keys.add(rule.key);
+    if(rule.children)rule.children.forEach(gather);
+  }
+  ad.rules.forEach(gather);
+  return keys;
+}
+function edit_profile(key,record=profile,ad=null) {
+  draft={...record,answers:{...record.answers},notes:{...record.notes},
+    periods:record.periods.map(row=>({...row,tags:[...row.tags]}))};
+  const modal=$('editor');
+  const keys=ad?[...fact_keys(ad)]:Object.keys(facts);
+  const sections=[...new Set(keys.map(k=>facts[k].section))];
+  modal.innerHTML=dialog_top('Applicant record')+`<div class="inside">
+    <p class="small">${draft.sample?'This is a fictional example. Use Start blank to enter your own facts.':'Enter only what you can confirm.'} Edits stay in this tab until you reload. Leave pending tests unknown. Omit identifying details.</p>
+    ${change_index?'<p class="notes">Editing the original record. Saving clears the comparison.</p>':''}
+    <h3>Work through November 2026</h3>
+    <p class="small">Check only the activities performed for each full month. Overlapping months count once per activity. TIG also counts as welding. Wabtec names quality, manufacturing, engineering or services. Select that field only for confirmed qualifying work.</p>
+    <div id="periods"></div><button class="secondary" id="add_period">+ Add work period</button>
+    <label class="check"><input type="checkbox" id="complete" ${draft.complete?'checked':''}> This covers all relevant work and activities.</label>
+    <p class="small">If unchecked, time below a minimum needs clarification.</p>
+    <h3>${ad?h(ad.short||ad.jobtitle):'Skills, credentials and conditions'}</h3>
+    ${ad?'<p class="notes">Showing only answers used in this ad. Shared answers update the whole record.</p>':''}
+    <p class="small">Yes confirms the whole statement. Select No only for a known gap. You can also review an answer directly from any ad.</p>
+    ${sections.map(s=>`<details ${ad?'open':''}><summary>${s}</summary>${keys.filter(k=>facts[k].section===s).map(answer).join('')}</details>`).join('')}
+    </div><div class="bottom flex between"><div id="error" role="alert"></div><button class="secondary" data-close>Cancel</button><button class="primary" id="save_profile">Use this record</button></div>`;
+  draw_periods();
+  $('add_period').onclick=()=>{draft.periods.push({label:'',start:'',end:'',tags:[],note:''});draw_periods();$('periods').lastElementChild.querySelector('input').focus();};
+  $('periods').onclick=event=>{
+    const row=event.target.dataset.delete;
+    if (row!==undefined) {draft.periods.splice(Number(row),1);draw_periods();}
+  };
+  modal.oninput=event=>{
+    const el=event.target,d=el.dataset;
+    if(d.prop||d.tag) {
+      const row=draft.periods[el.closest('.period').dataset.idx];
+      if(d.prop)row[d.prop]=el.value;
+      if(d.tag)row.tags=el.checked?[...row.tags,d.tag]:row.tags.filter(t=>t!==d.tag);
+    }
+    if (d.answer) {
+      draft.answers[d.answer]=el.value;
+      if(d.answer==='accredited'&&el.value==='met'){
+        draft.answers.cert='met';
+        draft.notes.cert='Accredited welding completion certificate reported.';
+        if($('answer-cert')){
+          $('answer-cert').querySelector('select').value='met';
+          $('answer-cert').querySelector('input').value=draft.notes.cert;
+        }
+      }
+      draft.notes[d.answer]='';
+      $('answer-'+d.answer).querySelector('input').value='';
+    }
+    if (d.answer==='cert'&&el.value==='unmet'){
+      draft.answers.accredited='unmet';
+      draft.notes.accredited='No welding certificate reported.';
+      if($('answer-accredited')){
+        $('answer-accredited').querySelector('select').value='unmet';
+        $('answer-accredited').querySelector('input').value=draft.notes.accredited;
+      }
+    }
+    if (d.note)draft.notes[d.note]=el.value;
+    if(el.id==='complete')draft.complete=el.checked;
+  };
+  $('save_profile').onclick=()=>{
+    try {
+      Eligibility.months_in(draft,'weld');
+      if(draft.answers.accredited==='met'&&draft.answers.cert==='unmet')
+        throw Error('The accredited completion certificate conflicts with No for the general welding certificate.');
+      if(draft.answers.accredited==='met'&&draft.answers.cert!=='met'){
+        draft.answers.cert='met';draft.notes.cert='Accredited welding completion certificate reported.';
+      }
+      if(draft.answers.cert==='unmet' && draft.answers.accredited!=='unmet'){
+        draft.answers.accredited='unmet';draft.notes.accredited='No welding certificate reported.';
+      }
+    } catch(e) {$('error').textContent=e.message;return;}
+    draft.sample=record.sample;
+    draft.edited=record===profile||record.edited;
+    profile=draft;change_index=0;filter='all';modal.close();history_card();choices();refresh();
+  };
+  modal.showModal();modal.scrollTop=0;
+  if(key){
+    const el=$('answer-'+key);
+    el.closest('details').open=true;el.classList.add('picked');
+    el.scrollIntoView({block:'center'});el.querySelector('select').focus({preventScroll:true});
+  }
+}
+function about() {
+  const baseline=Applicants.sample();
+  const table=changes.map((change,i)=>{
+    const counts=match_counts(Eligibility.compare(all_ads,baseline,facts,change));
+    return `<tr><td>${h(choice_label(i))}</td><td>${counts.met}</td><td>${counts.ask}</td><td>${counts.unmet}</td></tr>`;
+  }).join('');
+  const modal=$('about');
+  modal.innerHTML=dialog_top('Sources &amp; method')+`<div class="inside">
+    <h3>What can I apply for with this history?</h3>
+    <p>Open an ad to inspect its wording, your evidence, gaps and questions to ask. “Meets” means every modeled requirement has support. “Unmet” means at least one known gap. “Clarify” means an unresolved point with no known gap. A blocked ad still shows all of its questions.</p>
+    <p>These are applicant-side reading aids. The employer decides what counts. Preferences are kept separate. Tests may take place later. Missing test results stay open. No estimate of hiring odds is made.</p>
+    <h3>Same keyword, different histories</h3>
+    <p>Fixed example with six months of welding and five years of dishwashing. All 12 ads contain “weld” in the title or hand-written snippet. The table uses the example regardless of edits. Only the duration controls change its scenarios.</p>
+    <table><thead><tr><th>Example</th><th>Meets</th><th>Clarify</th><th>Unmet</th></tr></thead><tbody>${table}</tbody></table>
+    <p>Try “welder” with Title only. That misses the Wayland training role. If an ad outside the keyword results meets the checked gates, it appears below the list. Search requires all space-separated fragments, case-insensitive. It does not simulate a board’s ranking.</p>
+    <h3>Boundaries of this sample</h3>
+    <p>Reviewed December 25, 2026. The 13 posting observations include two Taylor copies of one campaign. The 12 results represent ads, not a count of open seats. An unconfirmed ad may have closed. The posting deadline at Macomb is what its page stated.</p>
+    <p>The example treats time as completed calendar months through November 2026. Only explicitly tagged activities count. A what-if appends full months or changes the indicated fact while holding all other facts and ads fixed. It compares qualifications, even when an ad would expire before that work could be done.</p>
+    <p>Statements about tests, physical demands or authorization reflect the ad. Answer only for yourself. Entries stay in memory and disappear when the page reloads. No data is transmitted. Following a source link visits that site.</p>
+    <h3>Collection and live access</h3>
+    <p>${link('https://github.com/one-room-schoolhouse/multi-city-indeed-search/blob/327cb25ac1251a7f7b2dcb0dff2f4c26fbae8a05/app/models/search.rb','Original search')} supplied the ten-location collection pattern. Reviewed rules sit alongside its eight search fields. ${link('https://github.com/bl4ckb4ll/blackball/issues/108','Blackball issue #108')} and the ${link(regional,'regional evidence')} supplied the source and deduplication model.</p>
+    <p>Public posting data were retrieved from ${link('https://docs.greenhouse.io/job-board.html','Greenhouse')} and ${link('https://developers.smartrecruiters.com/docs/endpoints','SmartRecruiters')}. The Ferndale feed returned ads released in 2020. This offline app makes no live requests. Individual ads link to the source pages and available API records.</p>
+    <p>The old Indeed publisher endpoint was not verified. ${link('https://docs.indeed.com/mcp','Indeed’s documented search connection')} currently describes signed-in Claude connectors. ${link('https://docs.indeed.com/job-sync-api/','Job Sync')} manages employer postings. ${link('https://docs.indeed.com/indeed-plus/publisher-js-plugin','Publisher job cards')} require partner access and HTTPS. No Indeed search service is connected.</p>
+    </div>`;
+  modal.showModal();modal.scrollTop=0;
+}
+$('method').onclick=about;
+$('places').onclick=location_modal;
+$('query').oninput=()=>{filter='all';refresh();};
+for (const id of ['title_only','hide_old','sort'])$(id).onchange=()=>{if(id!=='sort')filter='all';refresh();};
+$('months').oninput=()=>{
+  const input=$('months');
+  if(input.value && input.checkValidity()){
+    changes[change_index].months=Number(input.value);
+    document.querySelector('[data-change="'+change_index+'"]').textContent=choice_label(change_index);
+    refresh();
+  }
+};
+$('months').onchange=()=>$('months').value=changes[change_index].months;
+document.addEventListener('click',event=>{
+  const b=event.target.closest('button');
+  if(!b)return;
+  const d=b.dataset;
+  if ('close' in d)b.closest('dialog').close();
+  if ('change' in d){change_index=Number(d.change);filter='all';choices();refresh();document.querySelector('[data-change="'+change_index+'"]').focus({preventScroll:true});}
+  if (d.filter){filter=d.filter;refresh();document.querySelector('[data-filter="'+filter+'"]').focus({preventScroll:true});}
+  if (d.ad) {
+    const top=b.getBoundingClientRect().top;
+    if (expanded.has(d.ad))expanded.delete(d.ad);else expanded.add(d.ad);
+    refresh();
+    const next=$('ad-'+d.ad).querySelector('button');next.focus({preventScroll:true});
+    window.scrollBy(0,next.getBoundingClientRect().top-top);
+  }
+  if ('fact' in d)edit_profile(d.fact);
+  if (d.tailor)edit_profile(null,profile,all_ads.find(a=>a.id===d.tailor));
+});
+history_card();choices();refresh();
+})();
+</script>
+</body></html>

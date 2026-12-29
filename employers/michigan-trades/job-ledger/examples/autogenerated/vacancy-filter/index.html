@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Job Ledger · Welding &amp; fabrication</title>
+<style>/* BUNDLE_CSS */</style>
+</head>
+<body>
+<header><div class="wrap flex between">
+  <div class="brand flex"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#15584d"/><path d="M7 9h18M7 15h11M7 21h6" fill="none" stroke="white" stroke-width="2.5"/><path d="M16 21l3 3 7-9" stroke="#d6f798" fill="none" stroke-width="2.8"/></svg>Job Ledger</div>
+  <nav class="flex"><span class="offline"><i></i> Offline sample</span><button id="method" class="link">Sources &amp; method <span data-icon="info"></span></button></nav>
+</div></header>
+<main class="wrap">
+<div class="intro">
+  <h1>Welding &amp; fabrication</h1>
+  <p>Check your work history against 12 real ads. Some have closed. <span>Reviewed December 25, 2026.</span></p>
+</div>
+<div class="layout">
+  <aside>
+    <section id="history" class="panel dark" aria-label="Applicant history"></section>
+    <section class="panel scenarios">
+      <h2>What would change?</h2>
+      <p class="small">Try one change to the same record.</p>
+      <div id="choices"></div>
+      <div id="duration" hidden><label>Additional months <input type="number" min="1" max="600" id="months" inputmode="numeric"></label></div>
+      <div id="outcome" aria-live="polite"></div>
+    </section>
+  </aside>
+  <section class="results" aria-label="Advertised requirements">
+    <div class="searchrow">
+      <label class="inputbox"><span data-icon="search"></span><input id="query" type="search" aria-label="Search ads by keyword" placeholder="Title or keyword" value="weld"></label>
+      <button id="places" class="inputbox"><span data-icon="pin"></span><span id="area">All locations</span><span data-icon="down"></span></button>
+    </div>
+    <div class="filterbar flex between">
+      <label><input type="checkbox" id="title_only"> Title only</label>
+      <label><input type="checkbox" id="hide_old"> Hide closed &amp; historical</label>
+    </div>
+    <div class="counts" id="counts" role="group" aria-label="Filter by result"></div>
+    <div class="rowtitle flex between">
+      <span id="version" aria-live="polite"></span>
+      <label>Sort <select id="sort"><option value="fit">By result</option><option value="recent">Dated ads first</option><option value="place">By location</option></select></label>
+    </div>
+    <div id="list" class="panel"></div>
+    <div id="missed"></div>
+    <p class="foot">“Meets” covers the requirements checked here. A closed ad stays closed. Confirm current terms with the employer.</p>
+  </section>
+</div>
+</main>
+<dialog id="editor" aria-labelledby="edit_title"></dialog>
+<dialog id="locations" aria-label="Filter locations"></dialog>
+<dialog id="about" aria-label="Sources and method"></dialog>
+<noscript>Open this file in a browser with JavaScript enabled.</noscript>
+<script>/* BUNDLE_JS */</script>
+</body></html>

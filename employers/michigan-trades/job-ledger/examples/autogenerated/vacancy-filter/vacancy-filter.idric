@@ -1,0 +1,28 @@
+module VacancyFilter
+
+choice finding one_of
+  met
+  unmet
+  unresolved
+
+either_route : finding → finding → finding
+either_route met _ = met
+either_route _ met = met
+either_route unmet unmet = unmet
+either_route _ _ = unresolved
+
+aide_education : finding → finding → finding
+aide_education welding_certificate eighteen_months_welding =
+  either_route welding_certificate eighteen_months_welding
+
+both_required : finding → finding → finding
+both_required unmet _ = unmet
+both_required _ unmet = unmet
+both_required met met = met
+both_required _ _ = unresolved
+
+certificate_route : aide_education met unmet = met
+certificate_route = Refl
+
+missing_history : aide_education unmet unresolved = unresolved
+missing_history = Refl
