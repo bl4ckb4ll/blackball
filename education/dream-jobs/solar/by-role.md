@@ -1,6 +1,6 @@
 # Solar job advertisements
 
-[Read the comparisons](README.md) · [All fields and source locations](postings.tsv) · [Working relationships](relationships.tsv)
+[Life on a solar crew](README.md) · [Read the comparisons](job-ads.md) · [All fields and source locations](postings.tsv) · [Working relationships](relationships.tsv)
 
 Reviewed December 29, 2026. These include past ads, undated job descriptions and closed applications. A title links to its source. Dates in parentheses identify the kind of date available when a posting date is missing. A dash means the field is unknown. Pay figures come from different periods, places and levels of experience. The longer records include tools, licenses, education, hours and work assignments.
 
