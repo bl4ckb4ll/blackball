@@ -8,6 +8,8 @@ Bryan Stafford has a gap between a morning dive and a six o’clock class. A fat
 
 ## Between lessons
 
+**[Who supplies a scuba class?](scuba-suppliers.md)** Stafford checks the stock list to see what else he could buy to reach a supplier’s minimum. A dealer guide puts a price on a small order. Dive Rite hired an Ohio shop manager for international sales and a Tennessee auto supplier’s engineer to buy and design equipment.
+
 [The bike shop earns a share](https://www.youtube.com/watch?v=5utGDw40MXE&t=691s) of the introductory classes it sells. Stafford is friends with one of the men who works there and taught that man’s wife to dive. [Lake Hickory Scuba](https://lakehickoryscuba.com/staff/) lists him as vice president and instructor trainer. He describes the day [as both owner and instructor](https://www.youtube.com/watch?v=5utGDw40MXE&t=1801s).
 
 | Video and source | Where to start |
