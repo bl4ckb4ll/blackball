@@ -1,0 +1,5 @@
+node_id	role_or_office	power_type	evidence_status	source_id	scope	limit
+company	Chair and CEO	segment_performance_review	documented	q3	Chief operating decision maker evaluates reportable segments	No local headcount approval evidence
+global-mfg	Mike Trevorrow, SVP Global Manufacturing (2025 appointment)	organizational_leadership	historical	mfg-lead	Global manufacturing and manufacturing engineering; reports to President Mark Reuss	Current holder and plant hiring authority require refresh
+lansing-maint	Maintenance Group Leader	labor_resource_supervision	documented	lansing	Directs maintenance labor, stock and equipment; applies UAW agreements	Does not establish hiring, purchase-order or budget approval
+global-markets	Rory Harvey, EVP and President Global Markets	organizational_leadership	documented	markets	Commercial strategy and customer ownership	No requisition approval evidence

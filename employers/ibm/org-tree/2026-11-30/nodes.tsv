@@ -1,0 +1,29 @@
+node_id	label	node_type	status	source_id	responsibility
+company	IBM	employer	documented	q3	Technology products, infrastructure, consulting and financing
+software	Software	reportable_segment	documented	q3	Enterprise software
+consulting	Consulting	reportable_segment	documented	q3	Client transformation and operations
+infrastructure	Infrastructure	reportable_segment	documented	q3	Systems and support
+financing	Financing	reportable_segment	documented	q3	Financing services
+hybrid-cloud	Hybrid Cloud (Red Hat)	reported_business_grouping	documented	q3	Hybrid cloud
+automation	Automation	reported_business_grouping	documented	q3	Automation tools
+data	Data	reported_business_grouping	documented	q3	Data products
+transaction	Transaction Processing	reported_business_grouping	documented	q3	Transaction systems
+strategy-tech	Strategy and Technology	reported_business_grouping	documented	q3	Client strategy and technology
+intelligent-ops	Intelligent Operations	reported_business_grouping	documented	q3	Client operating processes
+hybrid-infra	Hybrid Infrastructure	reported_business_grouping	documented	q3	Systems infrastructure
+z	IBM Z	reported_business_grouping	documented	q3	Mainframe systems
+distributed	Distributed Infrastructure	reported_business_grouping	documented	q3	Distributed systems
+infra-support	Infrastructure Support	reported_business_grouping	documented	q3	Infrastructure services and support
+enterprise-ops	Enterprise Operations	recruiting_label	documented	areas	Career area; function details unresolved
+infra-career	Infrastructure & Technology	recruiting_label	documented	areas	Career area; hardware and support routes
+research-career	Research	recruiting_label	documented	areas	Career area
+sales-career	Sales	recruiting_label	documented	areas	Career area
+security-career	Security	recruiting_label	documented	areas	Career area
+pm-career	Project Management	recruiting_label	documented	areas	Career area
+hardware-dev	Hardware development organization	organization	historical	seed	Hardware engineering and manufacturing readiness
+ai-on-z	AI on Z	team	historical	seed	Accelerators and software for IBM Z
+apprentice	IBM Apprenticeship Program	central_hiring_pool	documented	entry	Full-time skills and credential pathway; team destination varies
+poughkeepsie	IBM Systems Poughkeepsie, NY	facility	historical	cert	Z and Power development, testing, manufacture and remanufacture
+rochester	IBM Systems Rochester, MN	facility	historical	cert	Power and storage development, testing and support
+tucson	IBM Systems Tucson, AZ	facility	historical	cert	Storage engineering/test and support; Z DFSMS
+austin	IBM Systems Austin, TX	facility	historical	cert	Power engineering/test and level-3 support

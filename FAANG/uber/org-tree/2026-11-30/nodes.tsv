@@ -1,0 +1,18 @@
+node_id	label	node_type	status	source_id	responsibility
+company	Uber Technologies	employer	documented	q3	Mobility, delivery and freight platforms
+mobility	Mobility	reportable_segment	documented	q3	Ride marketplace
+delivery	Delivery	reportable_segment	documented	q3	Food and other local delivery
+freight	Freight	reportable_segment	documented	q3	Freight marketplace and logistics
+finance	Finance	recruiting_label	documented	teams	Financial work career surface
+insurance	Insurance	recruiting_label	documented	teams	Insurance career surface
+people	People & Places	recruiting_label	documented	teams	Employee and workplace career surface
+operations	Strategy & Operations	recruiting_label	documented	teams	Operating processes and strategy
+engineering	Engineering	recruiting_label	documented	teams	Technical career area
+community-ops	Community Operations	department_or_function	historical	seed	Customer support, Greenlight, frontline and regional operations
+usca-mobility-ops	US & Canada Mobility Operations	team	documented	mobility-job	Marketplace balancing, driver promotions and local market improvement
+grocery-merchant-ops	US & Canada Merchant Operations – Grocery	team	documented	grocery-job	Grocery merchant growth, campaigns and merchandising
+people-org	People team (HR organization)	organization	documented	people-job	HR and departmental operations
+people-sp	People Strategy & Planning	team	documented	people-job	Department-wide headcount, procurement and planning workflows
+people-opx	People Operational Excellence	functional_slice	documented	people-job	Operational tracking and coordination
+finops	Financial Operations	organization	documented	finance-job	Financial transaction operations
+finops-analytics	FinOps Analytics	team	documented	finance-job	Operational metrics and analytics

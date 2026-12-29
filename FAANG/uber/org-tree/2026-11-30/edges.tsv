@@ -1,0 +1,15 @@
+from_node	relation	to_node	status	source_id	basis
+mobility	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+delivery	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+freight	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+finance	associated_with	company	documented	teams	Named company surface; parent line not asserted
+insurance	associated_with	company	documented	teams	Named company surface; parent line not asserted
+people	associated_with	company	documented	teams	Named company surface; parent line not asserted
+operations	associated_with	company	documented	teams	Named company surface; parent line not asserted
+engineering	associated_with	company	documented	teams	Named company surface; parent line not asserted
+usca-mobility-ops	associated_with	mobility	documented	mobility-job	Role explicitly names mobility business; reporting not specified
+usca-mobility-ops	associated_with	operations	documented	mobility-job	ATS team Operations / subteam Business Operations; label not parent proof
+grocery-merchant-ops	associated_with	delivery	documented	grocery-job	Uber Eats grocery work; no formal reporting line
+people-opx	role_reports_to	people-sp	documented	people-job	Posting specifies the Director of People Strategy & Planning as role supervisor
+people-sp	associated_with	people-org	documented	people-job	HR planning and operations scope
+finops-analytics	supports	finops	documented	finance-job	Analytical support and metrics; exact line not stated

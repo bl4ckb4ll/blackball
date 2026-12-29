@@ -1,5 +1,7 @@
 # Uber employment map
 
+[Organization-demand expansion, 2026-11-30](org-tree/2026-11-30/) — non-software work, authority evidence and pinned PR #219 inventory handoff.
+
 This is an employer case in Blackball's large-technology-employer area. Uber is useful because its engineering surface includes ordinary software work, infrastructure, information security, applications engineering, machine learning, maps, marketplace systems, and autonomous-mobility work, while also exposing explicit university/new-graduate pathways.
 
 Primary sources:

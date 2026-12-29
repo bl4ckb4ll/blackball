@@ -1,5 +1,7 @@
 # Large-employer opportunity map
 
+[Five-employer organization-demand expansion (2026-11-30)](five-employer-maps/2026-11-30/) — Bank of America, IBM, GM, Ford and Uber, with dated seeds and Sun/Earth/Moon assignments.
+
 This directory generalizes the employer work beyond the initial `FAANG/` seed.
 
 The unit is not a job title. The target relation is:

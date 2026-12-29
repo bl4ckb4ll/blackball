@@ -1,0 +1,10 @@
+node_id	role_or_office	power_type	evidence_status	source_id	scope	limit
+enterprise-credit	Bruce R. Thompson, Head of Enterprise Credit	organizational_leadership	documented	exec	Published role leadership	Local requisition approval and spending delegation unknown
+operations	Tom Scrivener, Chief Operations Executive	organizational_leadership	documented	exec	Published role leadership	Local requisition approval and spending delegation unknown
+cfo	Alastair Borthwick, CFO	organizational_leadership	documented	exec	Published role leadership	Local requisition approval and spending delegation unknown
+gcb	Wendy Stewart, President Global Commercial Banking	organizational_leadership	documented	exec	Published role leadership	Local requisition approval and spending delegation unknown
+gcib	Matthew Koder, President Global Corporate & Investment Banking	organizational_leadership	documented	exec	Published role leadership	Local requisition approval and spending delegation unknown
+risk	Chief Risk Officer	risk_governance	documented	10k	Risk framework and independent oversight; reports to CEO and enterprise risk committee	Not a hiring delegation
+audit	Chief Audit Executive	independent_reporting	documented	10k	Reports to Audit Committee, administratively to CEO	Not hiring/budget approval
+briarwood	Financial center leaders / market leaders	work_coordination	documented	briar	Partner with and coach associates	No evidence that they authorize hiring
+abf	Credit Officer II	work_supervision	documented	abf	Reviews junior associates’ credit analysis; recommends approvals	Loan approval is not headcount authority; no direct reports stated

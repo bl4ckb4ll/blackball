@@ -1,0 +1,10 @@
+req_id	city	region	country	site_node	address	evidence_status	source_id	address_source_id
+26043991	Ann Arbor	MI	US	briarwood	395 Briarwood Cir, Ann Arbor MI 48108	listed	briar	briar
+26039291	Chicago	IL	US	unknown	110 N Wacker Dr	listed	abf	abf
+26039291	Milwaukee	WI	US	unknown	833 E Michigan St	listed	abf	abf
+26039291	Cleveland	OH	US	unknown	1375 E 9th St	listed	abf	abf
+26039291	Auburn Hills	MI	US	unknown	3030 Cross Creek Pkwy	listed	abf	abf
+26030466	Charlotte	NC	US	unknown	unknown	listed	risk-job	unknown
+26030466	Chicago	IL	US	unknown	unknown	listed	risk-job	unknown
+26030466	Pennington	NJ	US	unknown	unknown	listed	risk-job	unknown
+26030466	Plano	TX	US	unknown	unknown	listed	risk-job	unknown

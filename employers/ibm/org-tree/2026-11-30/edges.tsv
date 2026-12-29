@@ -1,0 +1,26 @@
+from_node	relation	to_node	status	source_id	basis
+software	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+consulting	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+infrastructure	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+financing	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+hybrid-cloud	within	software	documented	q3	Financial disclosure grouping only
+automation	within	software	documented	q3	Financial disclosure grouping only
+data	within	software	documented	q3	Financial disclosure grouping only
+transaction	within	software	documented	q3	Financial disclosure grouping only
+strategy-tech	within	consulting	documented	q3	Financial disclosure grouping only
+intelligent-ops	within	consulting	documented	q3	Financial disclosure grouping only
+hybrid-infra	within	infrastructure	documented	q3	Financial disclosure grouping only
+z	within	hybrid-infra	documented	q3	Financial disclosure grouping only
+distributed	within	hybrid-infra	documented	q3	Financial disclosure grouping only
+infra-support	within	infrastructure	documented	q3	Financial disclosure grouping only
+enterprise-ops	associated_with	company	documented	areas	Named company surface; parent line not asserted
+infra-career	associated_with	company	documented	areas	Named company surface; parent line not asserted
+research-career	associated_with	company	documented	areas	Named company surface; parent line not asserted
+sales-career	associated_with	company	documented	areas	Named company surface; parent line not asserted
+security-career	associated_with	company	documented	areas	Named company surface; parent line not asserted
+pm-career	associated_with	company	documented	areas	Named company surface; parent line not asserted
+ai-on-z	associated_with	z	historical	seed	Product association, not exact reporting
+poughkeepsie	associated_with	infrastructure	historical	cert	Historic system activity; no current reporting line or headcount established
+rochester	associated_with	infrastructure	historical	cert	Historic system activity; no current reporting line or headcount established
+tucson	associated_with	infrastructure	historical	cert	Historic system activity; no current reporting line or headcount established
+austin	associated_with	infrastructure	historical	cert	Historic system activity; no current reporting line or headcount established

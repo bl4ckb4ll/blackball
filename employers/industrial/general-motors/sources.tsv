@@ -1,0 +1,9 @@
+source_id	kind	source_date	observed_date	access	url	evidence_scope
+q3	issuer_filing	2026-09-30	2026-11-30	indexed_primary_extract	https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm	Note 18: three current reportable segments; CEO CODM
+fy25	issuer_filing	2025-12-31	2026-11-30	indexed_primary_extract	https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm	FY2025 included Cruise separately
+sites	company_facilities	unknown	2026-11-30	indexed_primary_extract	https://www.gm.com/company/us-operations?evar25=media_facility&id=1568662941330	US facilities, products and UAW locals
+mfg-lead	company_appointment	2025-06-06	2026-11-30	indexed_primary_extract	https://news.gm.com/home.detail.html/Pages/news/us/en/2025/jun/0606-GM-names-Mike-Trevorrow-senior-vice-president-global-manufacturing.html	Appointment, scope and explicit reporting to president; do not assert still current without checking
+lansing	job_detail	2026-10-16	2026-11-30	inspected_primary_text	https://search-careers.gm.com/en/jobs/jr-202614010/manufacturing-group-leader-maintenance-lansing/	Current/potential future openings; direct body and requirements
+flint	job_detail	2026-11-02	2026-11-30	inspected_primary_text	https://search-careers.gm.com/en/jobs/jr-202623531/electrician-journeyperson-flint-engine/	Direct body, named facility, trade gate
+zero	job_detail	2026-11-13	2026-11-30	indexed_then_404	https://search-careers.gm.com/en/jobs/jr-202618635/electrical-journeyperson-factory-zero/	First-party search extract then direct 404; no confirmed open status
+markets	company_leadership	unknown	2026-11-30	indexed_primary_extract	https://www.gm.com/company/leadership.detail.html/Pages/bios/global/en/corporate-officers/Rory-Harvey	Global Markets commercial scope

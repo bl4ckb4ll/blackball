@@ -1,0 +1,6 @@
+employer	nodes	edges	req_records	location_rows	authority_observations	primary_sources_and_prior_dossiers	coverage_status	blocker
+Bank of America	24	27	3	9	9	10	partial_seed	Indexed job bodies; state filter fallback; local signoff unknown
+IBM	28	25	3	3	1	10	partial_seed	JS challenge; three September seed records not November jobs; Michigan unverified
+General Motors	22	19	3	3	4	8	partial_seed	One direct body, one pipeline, one 404; site census and delegation absent
+Ford	19	20	3	3	2	7	partial_seed	Dynamic body unavailable for two jobs; hourly and Credit census pending
+Uber	17	14	4	8	4	9	partial_seed	PR 219 raw replay not executed; removed/legacy details; no verified Michigan corporate worksite

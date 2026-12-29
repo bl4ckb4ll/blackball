@@ -1,0 +1,20 @@
+from_node	relation	to_node	status	source_id	basis
+gmna	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+gmi	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+gm-financial	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+cruise-fy25	within	company	historical	fy25	FY2025 only; Q3 2026 not a separate reportable segment
+global-mfg	associated_with	mfg-eng	documented	mfg-lead	Shared SVP oversight documented at appointment, not mutual reporting
+facilities-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+finance-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+purchasing-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+quality-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+service-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+eng-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+safety-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+trades-career	associated_with	company	documented	lansing	Named company surface; parent line not asserted
+factory-zero	associated_with	company	documented	sites	Official US operations listing; no reporting chain claimed
+flint-engine	associated_with	company	documented	sites	Official US operations listing; no reporting chain claimed
+flint-assembly	associated_with	company	documented	sites	Official US operations listing; no reporting chain claimed
+flint-metal	associated_with	company	documented	sites	Official US operations listing; no reporting chain claimed
+flint-tooling	associated_with	company	documented	sites	Official US operations listing; no reporting chain claimed
+lansing-maint	associated_with	global-mfg	provisional	lansing	Manufacturing Group wording, not verified specific reporting chain
