@@ -6,6 +6,8 @@
 
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)
 
+[Draw for Disney](draw-for-disney/README.md) · [22 more videos on drawing, hiring and production](draw-for-disney/watch.md) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
+
 [Firefighters](firefighters.md) · [Six people at South Metro](firefighters.md#inside-south-metro) · [Meals and sleep](firefighters.md#meals-and-sleep) · [On call](firefighters.md#on-call) · [Wildland crews and camp](firefighters.md#wildland-crews-and-camp)
 
 [Scuba instructors](scuba-instructors.md) · [Teaching underwater](scuba-instructors.md#teaching-underwater) · [Boat crews](scuba-instructors.md#boat-crews) · [Who gets the next class](scuba-instructors.md#who-gets-the-next-class)
