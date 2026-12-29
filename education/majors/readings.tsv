@@ -1,0 +1,91 @@
+id	course_id	prior_reading	when	author	work	portion_or_edition	status	source
+h1	s91		Sep 10/11	Tyler Stovall	White Freedom and the Lady of Liberty	American Historical Review 123.1 (2018), 1–27. Revisit in week 11.	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/AzfarWeinberg_HIST091_2020.pdf#page=1
+h2	s91		Sep 10/11	Wayne C. Booth et al.	The Craft of Research	4th ed. (2016), 33–48 and 60–64	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/AzfarWeinberg_HIST091_2020.pdf#page=1
+h3	s91		Week 6	Martin Duberman	“Writhing Bedfellow” in Antebellum South Carolina	In About Time (1986)	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/AzfarWeinberg_HIST091_2020.pdf#page=1
+h4	s91		Week 8	Jonathan Saha	Histories of Everyday Violence in British India	Model A. Read at least one of A and B.	choice	https://www.swarthmore.edu/sites/default/files/assets/documents/history/AzfarWeinberg_HIST091_2020.pdf#page=1
+h5	s91		Week 8	Kim Gallon	Silences Kept	Model B. On omissions in histories of the Black press.	choice	https://www.swarthmore.edu/sites/default/files/assets/documents/history/AzfarWeinberg_HIST091_2020.pdf#page=1
+h6	s48		Jan 31	Catherine Williams	Fall River	Preface, 3–15, 65–86, 107–08 (letter 5), 167–70	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h7	s48	swarthmore-mill-2008-williams	Jan 31	Gurdon Williams	Brief and Impartial Narrative of the Life of Sarah Maria Cornell	1–16	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h8	s48	swarthmore-mill-2008-cott	Jan 31	Nancy Cott	The Bonds of Womanhood	19–62	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h9	s48		Jan 31	Thomas Dublin	Women at Work	Chapter 3, excerpts	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h10	s48		Jan 31	Thomas Bender	Toward an Urban Vision	19–51 and 201–14	supplement	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h11	s48		Feb 7	Nancy Cott	The Bonds of Womanhood	63–100	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h12	s48		Feb 14	Nancy Cott	The Bonds of Womanhood	126–59	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h13	s48	swarthmore-mill-2008-cohen	Mar 6	Patricia Cline Cohen	Unregulated Youths	Radical History Review (1992), 33–52	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h14	s48	swarthmore-mill-2008-wyatt	Mar 6	Bertram Wyatt-Brown	Southern Honor	Chapter 17, 462–93	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h15	s48	swarthmore-mill-2008-halttunen	Mar 6	Karen Halttunen	Murder Most Foul	Chapter 4	scheduled	https://www.swarthmore.edu/sites/default/files/assets/documents/history/48_Syllabus_2008.pdf#page=1
+h16	o322		Sep 30	Leslie A. Schwalm	Sweet Dreams of Freedom	Journal of Women’s History 9 (1997), 9–38	scheduled	https://www2.oberlin.edu/faculty/classer/History322/default.html
+h17	o322	oberlin-power-2002-hunter	Sep 30	Tera Hunter	Domination and Resistance	Atlanta domestic labor. In We Specialize in the Wholly Impossible, 343–57	scheduled	https://www2.oberlin.edu/faculty/classer/History322/default.html
+h18	o322		Sep 30	Elsa Barkley Brown	To Catch a Vision of Freedom	Unequal Sisters, 3rd ed., 124–46	scheduled	https://www2.oberlin.edu/faculty/classer/History322/default.html
+h19	o322		Sep 30	—	Document collection on white women’s aid to formerly enslaved people	Abstract, introduction and at least two documents	scheduled	https://www2.oberlin.edu/faculty/classer/History322/default.html
+p1	s27		Feb 7	Kate Crawford	Atlas of AI	Chapter 1	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p2	s27		Feb 7	Nathan Ensmenger	The Cloud Is a Factory	Week 3	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p3	s27		Feb 14	Kate Crawford	Atlas of AI	Chapter 2	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p4	s27		Feb 14	Mar Hicks	Sexism Is a Feature, Not a Bug	Week 4	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p5	s27		Feb 14	Film	Top Secret Rosies	Week 4	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p6	s27		Feb 28	Kate Crawford	Atlas of AI	Chapter 3	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p7	s27		Mar 27	Kate Crawford	Atlas of AI	Chapter 4	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p8	s27		Apr 3	Kate Crawford	Atlas of AI	Chapter 5	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p9	s27		Apr 3	Film	Coded Bias	Week 10	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p10	s27		Apr 10	Kate Crawford	Atlas of AI	Chapter 6	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p11	s27		Apr 10	US Office of Science and Technology Policy	Blueprint for an AI Bill of Rights	Week 11	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p12	s27		Apr 17	C. Thi Nguyen	Echo Chambers and Epistemic Bubbles	Week 12	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p13	s27		Apr 17	Tracy Llanera	The Misogyny Paradox and the Alt-Right	Week 12	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p14	s27		Apr 24	Thomas Nagel	What Is It Like to Be a Bat?	Lab 4 points to p. 441	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p15	s27		Apr 24	Hubert Dreyfus	What Computers Can’t Do	Chapters 7–9. Lab 4 points to p. 147.	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p16	s27		Apr 24	Film	The Machine That Changed the World	The Thinking Machine	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p17	s27		May 1	Kate Crawford	Atlas of AI	Conclusion	scheduled	https://www.cs.swarthmore.edu/~meeden/phil27/s24/schedule.php
+p18	o208	oberlin-metaphysics-2009-lewis	Oct 14	David and Stephanie Lewis	Holes	Review and catch-up meeting	scheduled	https://www2.oberlin.edu/faculty/mwallace/Phil208F09ReadingSchedule.html
+p19	e330a		After Plato and the Sophists	Aristotle	Physics	Natural processes, growth and change. No pages listed.	described	https://www.emich.edu/history-philosophy/philosophy/documents/w23philug.pdf#page=7
+p20	e330a		After Plato and the Sophists	Aristotle	Metaphysics	Natural processes, growth and change. No pages listed.	described	https://www.emich.edu/history-philosophy/philosophy/documents/w23philug.pdf#page=7
+p21	e330b		After Plato	Aristotle	Nicomachean Ethics	Before Epicurean and Stoic approaches. No pages listed.	described	https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf
+p22	e291		Unit 3	—	Yoga Sutras	No edition specified	described	https://www.emich.edu/history-philosophy/philosophy/documents/w24_phil_ug.pdf#page=6
+p23	e291		Unit 3	—	Bhagavad Gita	No edition specified	described	https://www.emich.edu/history-philosophy/philosophy/documents/w24_phil_ug.pdf#page=6
+p24	e494		Opening	—	Analects	Conceptual background	described	https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf#page=8
+p25	e494		Opening	—	Dao De Jing	Conceptual background	described	https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf#page=8
+p26	e494		After introductory texts	—	Dialogues of Confucius	Draft English translation. The department describes it as the first complete one.	described	https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf#page=8
+p27	e481		Psychiatry	Jon Tsou	Philosophy of Psychiatry	One of two books named	described	https://www.emich.edu/history-philosophy/philosophy/documents/w24_phil_ug.pdf
+p28	e481		Biology	Sarah Richardson	The Maternal Imprint	One of two books named	described	https://www.emich.edu/history-philosophy/philosophy/documents/w24_phil_ug.pdf
+l1	s53		Jan 21	Walt Whitman	There Was a Child Went Forth	Handout	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l2	s53		Jan 21	Emily Dickinson	They shut me up in Prose	No. 613 in syllabus	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l3	s53		Feb 11	Muriel Rukeyser	The Book of the Dead	Two poems and commentary, titles unspecified	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l4	s53		Feb 25	Allen Ginsberg	Howl	Complete poem, graphic edition	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l5	s53		Feb 25	Langston Hughes	Montage of a Dream Deferred	Course PDF. Also on March 4.	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l41	s53		Apr 22	Walt Whitman	Song of Myself	Sections 1–24	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l42	s53		Apr 29	Walt Whitman	Song of Myself	Sections 12–52. Focus on 24, 41, 43, 44 and 52.	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l43	s53		Apr 29	Emily Dickinson	Poem 613	No. 613 in the anthology list. Also on the handout list in January.	scheduled	https://blogs.swarthmore.edu/pschmid1/wp-content/uploads/2013/08/Engl-53-S2013-syllabus.pdf#page=1
+l6	o302		Sep 7	Virginia Woolf	A Room of One’s Own	Chapter 1	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l7	o302		Sep 9	Virginia Woolf	A Room of One’s Own	Chapter 3	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l8	o302		Sep 16	Abelard and Heloise	The Letters of Abelard and Heloise	Penguin, 3–55 and appendix 237–44	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l9	o302		Sep 21	Abelard and Heloise	The Letters of Abelard and Heloise	Penguin, 56–89, 93–111, 215–28	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l10	o302		Sep 28	Marie de France	Lais	Penguin, introduction 7–36 and text 42–72	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l11	o302		Sep 30	Marie de France	Lais	Penguin, 73–96	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l12	o302		Oct 5	Marie de France	Lais	Penguin, 97–126	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l13	o302		Oct 26	Virginia Woolf	A Room of One’s Own	Chapter 2	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l14	o302		Oct 26	Geoffrey Chaucer	The Wife of Bath	Bedford. General Prologue lines 445–76, Wife’s Prologue 1–193	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l15	o302		Oct 28	Geoffrey Chaucer	The Wife of Bath	Remainder of the Prologue	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l16	o302		Nov 2	Geoffrey Chaucer	The Wife of Bath’s Tale	Bedford, with Hansen 273–82 and Delany 62–66	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l17	o302		Nov 9	Christine de Pizan	The Book of the City of Ladies	Selected Writings, Norton, 116–55 plus reserve selections	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l18	o302		Nov 11	Christine de Pizan	The Path of Long Study	Selected Writings, 59–70, 80–87	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l19	o302		Nov 11	Christine de Pizan	The Book of Fortune’s Transformations	Selected Writings, 88–109	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l20	o302		Nov 11	Christine de Pizan	Christine’s Vision	Selected Writings, 173–201	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l21	o302		Nov 30	Margery Kempe	The Book of Margery Kempe	Norton, 21–39 and 44–70	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l22	o302		Nov 30	Beckwith	Essay on Kempe	Norton, 284–87	supplement	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l23	o302		Dec 14	Virginia Woolf	A Room of One’s Own	Chapter 6	scheduled	https://www2.oberlin.edu/gaws/syllabi/fall04/ENGL302bryan_f04.pdf#page=2
+l24	o323		Week 4	John Ford	The Grapes of Wrath	Film, 1940	scheduled	https://www2.oberlin.edu/faculty/pday/English323/American_Literature_and_Cu.html
+l25	o323		Week 5	F. Scott Fitzgerald	Tender Is the Night	Novel	scheduled	https://www2.oberlin.edu/faculty/pday/English323/American_Literature_and_Cu.html
+l26	o323		Week 6	John Dos Passos	The Big Money	Novel	scheduled	https://www2.oberlin.edu/faculty/pday/English323/American_Literature_and_Cu.html
+l27	o323		Weeks 8 and 9	William Faulkner	Absalom, Absalom!	Listed in both weeks	scheduled	https://www2.oberlin.edu/faculty/pday/English323/American_Literature_and_Cu.html
+l28	m243		Feb 24	Marie de France	Lanval	Slow reading, two passes preferred	scheduled	https://msuweb.montclair.edu/~furrg/arthur/arhw22.html
+l29	m243		Mar 14	Boethius	Consolation of Philosophy	Linked passages	scheduled	https://msuweb.montclair.edu/~furrg/arthur/arhw22.html
+l30	m243		Mar 14	Giovanni Boccaccio	Decameron	Day 5, story 9. Read and bring the text. Written task waived.	scheduled	https://msuweb.montclair.edu/~furrg/arthur/arhw22.html
+l31	m243		Apr 21	Geoffrey Chaucer	The Wife of Bath’s Tale	Cambridge School Chaucer (1999), from p. 71. Middle English encouraged, interlinear version linked.	scheduled	https://msuweb.montclair.edu/~furrg/arthur/arhw22.html
+l32	m243		Apr 25	John V. Fleming	Sacred and Secular Exegesis in the Wyf of Bath’s Tale	Read with Chaucer again	scheduled	https://msuweb.montclair.edu/~furrg/arthur/arhw22.html
+l33	e451		Jan 23	Katherine Paterson	Bridge to Terabithia	HarperCollins, 1987	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l34	e451		Jan 28 and 30	Sue Stauffacher	Harry Sue	Knopf, 2005	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l35	e451		Feb 6 and 11	Suzanne Collins	Gregor the Overlander	Scholastic, 2005	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l36	e451		Mar 11 and 13	Laurie Halse Anderson	Speak	Square Fish, 2011. One of two alternatives in week 10.	choice	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l37	e451		Mar 11 and 13	Chris Lynch	Inexcusable	Atheneum, 2007. One of two alternatives in week 10.	choice	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l38	e451		Mar 18 and 20	Matt de la Peña	Mexican WhiteBoy	Ember, 2010	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l39	e451		Mar 25 and 27	Claudia Mills	Zero Tolerance	Farrar, Straus and Giroux, 2013	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
+l40	e451		Apr 1 and 3	Harper Lee	To Kill a Mockingbird	Grand Central, 1988	scheduled	https://www.emich.edu/engage/academic/documents/chl451wsyllabus2014winter.pdf#page=1
