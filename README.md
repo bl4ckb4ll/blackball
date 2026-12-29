@@ -24,6 +24,8 @@ It is built to make later answers inspectable.
 
 **[Underwater welding](education/dream-jobs/underwater-welding.md)** · On an Ontario dam job Kendal Keating spent about three hours in the water on a 10–12-hour shift. What did he do with the rest of the day?
 
+**[Surf instructors](education/dream-jobs/surf-instructors.md)** · Kevin Carillo remembers the five waves he let go while teaching a family. Rabbit Kekai found a job that gave him more time in the water. He worked nights on the docks.
+
 ## Using Blackball
 
 The basic retrieval path is:

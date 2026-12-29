@@ -6,17 +6,19 @@
 
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)
 
+[Draw for Disney](draw-for-disney/README.md) · [22 more videos on drawing, hiring and production](draw-for-disney/watch.md) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
+
 [Firefighters](firefighters.md) · [Six people at South Metro](firefighters.md#inside-south-metro) · [Meals and sleep](firefighters.md#meals-and-sleep) · [On call](firefighters.md#on-call) · [Wildland crews and camp](firefighters.md#wildland-crews-and-camp)
 
 [Scuba instructors](scuba-instructors.md) · [Teaching underwater](scuba-instructors.md#teaching-underwater) · [Boat crews](scuba-instructors.md#boat-crews) · [Who gets the next class](scuba-instructors.md#who-gets-the-next-class)
 
 [Underwater welding](underwater-welding.md) · [Under the pier](underwater-welding.md#under-the-pier) · [The first assignment](underwater-welding.md#the-first-assignment) · [Who gets the radio](underwater-welding.md#who-gets-the-radio) · [Cleaning and inspection](underwater-welding.md#cleaning-and-inspection)
 
-[Draw for Disney](draw-for-disney/README.md) · [22 more videos on drawing, hiring and production](draw-for-disney/watch.md) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
+[Surf instructors](surf-instructors.md) · [The first lesson](surf-instructors.md#the-first-lesson) · [Wave pools](surf-instructors.md#wave-pools-and-returning-students) · [Making a living](surf-instructors.md#making-a-living)
 
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[105 videos in the work guide](youtube-videos.tsv) · [410 timestamps and 11 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[120 videos in the work guide](youtube-videos.tsv) · [456 timestamps and 15 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 
@@ -138,7 +140,7 @@ Ryan tells two stories about how a mechanic gets a reputation. Other mechanics w
 
 Checked December 29, 2026. The left column uses short descriptions. The [video list](youtube-videos.tsv) preserves the titles and channels as indexed. YouTube can localize titles and dates. Dates use UTC where available and the listing date otherwise. Places refer to what the source identifies. POV means the camera is presented as the worker’s point of view.
 
-The notes come from public video descriptions, chapter lists and transcripts, including automatic captions. English summaries of French and Spanish videos are ours. The links point to starts, so a remark may continue across several captions. The 16 ride maintenance videos in this guide are personal accounts and examples from one channel. We checked their timed captions. Several speakers contribute to the roundtable, and the captions don’t always identify who’s speaking. We left those remarks with the group.
+The notes come from public video descriptions, chapter lists and transcripts, including automatic captions. English summaries of French, German and Spanish videos are ours. The links point to starts, so a remark may continue across several captions. The 16 ride maintenance videos in this guide are personal accounts and examples from one channel. We checked their timed captions. Several speakers contribute to the roundtable, and the captions don’t always identify who’s speaking. We left those remarks with the group.
 
 Playback stalled during spot checks of the solar and electrical videos. Across the catalogue we haven’t verified the pictures, cuts or pace of work. A running time measures the video alone.
 
