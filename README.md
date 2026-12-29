@@ -6,7 +6,7 @@ It is built to make later answers inspectable.
 
 **[The value of a dollar](history/labor/house-of-labor/README.md)** · In summer an iron puddler in Pennsylvania kept about a dollar less each day because he needed a second helper. He knew what two hours out of the heat would cost, too. Start with his account and [David Montgomery's *The Fall of the House of Labor*](history/labor/house-of-labor/READING.md).
 
-**[What did you want to be?](education/dream-jobs/README.md)** · A Marine who wanted his own comic strip, a Detroit preschool teacher who applied to fly in space, and an illustrator whose publisher wanted only her words. Follow people through the work they wanted, the work they got and the jobs they held while they tried.
+**[How did you become a museum curator?](education/dream-jobs/README.md)** · A Detroit internship supervisor remembered Bill Pringle's work and wrote to tell him about an opening. Tracee Glab lost a full-time museum job and was volunteering in one department while working part-time in another. [Compare their paths with job ads and graduate outcomes](education/dream-jobs/museum-work.md).
 
 The basic retrieval path is:
 

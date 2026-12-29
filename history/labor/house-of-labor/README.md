@@ -16,9 +16,9 @@ In *Never Split the Difference*, Chris Voss and Tahl Raz describe a Harvard stud
 
 Montgomery found a case where we can watch the authority change hands. Edwin Hatch, a machinist at Tabor, saw that somebody had ground the cutters with too little clearance for the specified speed. The toolroom had no time to regrind them. His gang boss told him to run slowly. The speed boss came over and shifted the belt himself. Hatch shifted it back. The company fired him. After consulting the foremen, the superintendent reinstated him and advised him to do as he was told.
 
-**Which man had he disobeyed when he did as he was told?**
+Hatch had done as he was told. Which boss was he supposed to obey?
 
-Hatch's story is on p. 224, note 25. Turn to pp. 251–252. The president of that same company, Wilfred Lewis, explained why the work of managers and planners was too creative to subject to time and motion study. He had a theory of where the thinking happened. Hatch had already figured out what would go wrong at the prescribed speed. [Follow the testimony and the management literature](READING.md#who-could-give-an-order).
+Hatch's story is on p. 224, note 25. Turn to pp. 251–252. The president of that same company, Wilfred Lewis, explained why the work of managers and planners was too creative to subject to time and motion study. Hatch had already identified the problem with the prescribed speed. [Follow the testimony and the management literature](READING.md#who-could-give-an-order).
 
 ## A boy who wanted to get into the mill
 
@@ -44,6 +44,6 @@ The [Registrar General's example](https://stacks.cdc.gov/view/cdc/68418/cdc_6841
 
 ## What did you want to be?
 
-[**Start with the people who wanted to draw cartoons, make books or fly in space.**](../../../education/dream-jobs/README.md) One tried nursing-home work during a year of rejections. Another retired at forty-two before he took up drawing again. A Detroit preschool teacher applied to fly on a space shuttle. She watched a launch from the ground.
+[**How did you become a museum curator?**](../../../education/dream-jobs/README.md) Dana Kopel had already curated an exhibition when she went looking for a museum job. The New Museum hired her to edit. Bard's Hessel Museum lists her as curator. The New Museum union agreement identifies her as senior editor and publications coordinator.
 
 [Reading Montgomery across all nine chapters](READING.md) · [Passages and sources](sources.tsv) · [Connections](links.tsv) · [Unverified references](open-references.tsv) · [Who gets an afternoon?](../../patronage/ambition/README.md) · [Voss's account of Harvard](../../../education/chris-voss-expert-performance-and-customer-outcomes.md)

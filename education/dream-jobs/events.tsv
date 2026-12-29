@@ -1,49 +1,67 @@
 person	when	stage	what_happened	source_id
-James J. Davis	age 12	entry	Left nail sorting for chores with an older puddler and his helper.	JD1
-James J. Davis	age 16	practice	Reported mastering puddling.	JD1
-James J. Davis	age 18	opening	Got a furnace in Pittsburgh after finding none at home in Sharon. Work proved irregular.	JD1
-James J. Davis	May 1898	selection	Elected clerk in Elwood, Indiana.	JD1
-James J. Davis	summer 1898	study	Took a business course to prepare to serve.	JD1
-James J. Davis	summer 1898	work	Relieved his father for one or two heats in the afternoons.	JD1
-James J. Davis	summer 1898	ambition	Aimed at county recorder and imagined becoming state auditor.	JD1
-James J. Davis	November 1902	selection	Elected county recorder.	JD1
-Jeff Sornig	childhood	ambition	Wanted a syndicated newspaper comic strip.	JS1
-Jeff Sornig	age 18	work	Joined the Marines.	JS1
-Jeff Sornig	about 1995–96	publication	Drew comics for a base newspaper. No syndication reported.	JS1
-Jeff Sornig	2012	exit	Retired from the Marines at 42.	JS1
-Jeff Sornig	around 2013	practice	Resumed drawing at his wife's suggestion.	JS1
-Jeff Sornig	before internship	study	Chose illustration using education benefits.	JS1
-Jeff Sornig	December 2015	selection	Nickelodeon accepted him for a college internship.	JS1
-Jeff Sornig	February 2016	move	Drove from Detroit to Burbank for ten weeks.	JS1
-Jeff Sornig	while in California	support	Stayed with family while his household remained in Michigan.	JS2
-Jeff Sornig	out of internship	offer	Offered production assistant job on Pig Goat Banana Cricket.	JS1
-Jeff Sornig	show ended	contract_end	Contract ended. A position opened on Pinky Malinky.	JS2
-Jeff Sornig	date unknown	work	Credited with freelance character design for Nickelodeon.	JS3
-Sarah Visel	2014	study	Graduated from College for Creative Studies in Detroit.	SV1
-Sarah Visel	year before break	rejection	Repeated storyboard tests and rejections.	SV1
-Sarah Visel	before break	work	Tried nursing-home work to explore nursing.	SV1
-Sarah Visel	date unknown	introduction	Chris Houghton recommended her to Matt Whitlock.	SV1
-Sarah Visel	first break	test	Storyboard revisionist test on Wacky Races led to her break.	SV1
-Sarah Visel	by summer 2025	work	Reported storyboard artist and assistant director roles.	SV1
-Amy Tseng	2016	discovery	Met another engineering student whose father had worked at Pixar.	AT1
-Amy Tseng	2018	study	Graduated from the University of Michigan.	AT1
-Amy Tseng	after graduation	work	Worked in software at Nordstrom.	AT1
-Amy Tseng	2021	introduction	Met a Disney recruiter at a conference.	AT1
-Amy Tseng	by fall 2026	work	Worked as a technical director at Disney Animation.	AT1
-Deb Pilutti	before first book	ambition	Sent postcards to obtain illustration work.	DP1
-Deb Pilutti	before first book	speculative_work	Submitted both text and art to Sterling without a contract.	DP1
-Deb Pilutti	before publication	partial_acceptance	Sterling accepted her text and chose a different illustrator.	DP1
-Deb Pilutti	2008	publication	Wrote The City Kid and the Suburb Kid. Linda Bleck illustrated.	DP2
-Deb Pilutti	2010	publication	Illustrated The Twelve Days of Christmas in Michigan by Susan Collins Thoms.	DP2
-Deb Pilutti	between 2010 and 2014	work	Worked as a graphic designer and co-parented while submitting intermittently.	DP1
-Deb Pilutti	2014	publication	Wrote and illustrated Ten Rules of Being a Superhero.	DP2
-Nancy Swartz	1985 competition	application	Applied as a Detroit preschool teacher to communicate a flight to children.	NS1
-Nancy Swartz	May 1985	nonselection	Absent from the 114 nominees. Michigan nominated Fries and Newman. Earlier screening and reasons unknown.	NA2
-Nancy Swartz	October 1985	participation	Attended an education conference and watched a shuttle launch.	NS1
-Barbara Morgan	May 1985	nomination	One of two teachers nominated by Idaho.	NA2
-Barbara Morgan	July 1985	selection	Idaho teacher selected as backup to Christa McAuliffe.	NA1
-Barbara Morgan	September 1985–January 1986	training	Trained with the Challenger crew.	BM1
-Barbara Morgan	fall 1986	return	Went back to teaching in Idaho.	BM1
-Barbara Morgan	1998	selection	Joined a separate astronaut class as a mission specialist.	NA1
-Barbara Morgan	2002	assignment	Assigned to STS-118.	NA1
-Barbara Morgan	August 2007	work	Helped install a stowage platform and answered children's questions on STS-118.	BM2
+Tracee Glab	grade school	encounter	Saw Hughes's Ophelia in Toledo.	TG1
+Tracee Glab	2000	internship	Detroit Institute of Arts.	TG1
+Tracee Glab	2001	degree	Art history BA at UM–Dearborn.	TG1
+Tracee Glab	before 2009	work	Museum education and publications including editing the Bulletin.	TG1
+Tracee Glab	2008	study	Began the Wayne State MA while working full time.	TG1
+Tracee Glab	2009	job_loss	Full-time position eliminated.	TG1
+Tracee Glab	after loss	volunteer	Curatorial intern in European art.	TG1
+Tracee Glab	while volunteering	part_time	Exhibitions assistant.	TG1
+Tracee Glab	2009	appointment	Flint assistant curator according to the 2021 interview.	TG3
+Tracee Glab	December 2010	degree	MA in art history. Self-description at that date is associate curator.	TG1
+Tracee Glab	2021	authority	As curator of collections and exhibitions recommended gifts to committee. Trustees decided.	TG3
+Tracee Glab	September 2022	title	Identified as executive director in notice for her former role.	TG4
+Bill Pringle	undergraduate	discovery	Class introduced public history at Detroit Mercy.	BP1
+Bill Pringle	before graduation	internship	Exhibition work at Detroit Historical Society, other placements in collections and registration.	BP1
+Bill Pringle	graduation	degree	BA history with museum studies minor.	BP1
+Bill Pringle	about a year	work	Detroit Institute of Arts front desk.	BP1
+Bill Pringle	before applying to graduate school	introduction	Previous internship supervisor emailed about an opening.	BP1
+Bill Pringle	after applying	appointment	Got the curatorial assistant job at Detroit Historical Society and put graduate study on hold.	BP1
+Bill Pringle	2015	work	Curatorial assistant on team completing three exhibitions.	BP2
+Bill Pringle	May 2026	title	Curator of collections in event listing.	BP3
+Laura Mott	undergraduate	practice	Organized small shows in Austin.	LM1
+Laura Mott	senior year	internship	Whitney internship and return after graduation.	LM1
+Laura Mott	2002	work	Whitney Biennial then a commercial gallery.	LM2
+Laura Mott	before San Francisco	degree	MA in curatorial studies at Bard.	LM2
+Laura Mott	after Bard	move	San Francisco, Mission 17 curator and assistant director.	LM2
+Laura Mott	2009	move	Sweden, curating and teaching in Gothenburg.	LM2
+Laura Mott	November 2013	appointment	Joined Cranbrook Art Museum.	LM2
+Laura Mott	April 2022	promotion	Senior to chief curator within Cranbrook.	LM3
+Jennifer Levasseur	undergraduate	change_of_field	Switched focus from business toward history.	JL1
+Jennifer Levasseur	1999	degree	University of Michigan BA in history.	JL2
+Jennifer Levasseur	before Air and Space	work	Mount Vernon interpretation and National Portrait Gallery photo internship.	JL2
+Jennifer Levasseur	2002	degree	George Washington MA in American studies.	JL2
+Jennifer Levasseur	2002	institution_entry	Joined Smithsonian. Date of curator appointment undetermined.	JL3
+Jennifer Levasseur	2014	degree	George Mason history doctorate on astronaut photography.	JL2
+Jennifer Levasseur	2020	authority	Explained why she wanted the doctorate and curator role.	JL1
+Anna Gibson Holloway	1990	seasonal_work	Minimum-wage ship interpreter, Jamestown Settlement.	AH1
+Anna Gibson Holloway	1997	degree	History MA at William and Mary.	AH4
+Anna Gibson Holloway	while directing education	assignment	Asked to develop USS Monitor Center for a broader public.	AH1
+Anna Gibson Holloway	March 2004	title	Education director and acting curator.	AH2
+Anna Gibson Holloway	April 2005	title	Curator in conference biography.	AH3
+Anna Gibson Holloway	2012	degree	PhD on the USS Monitor.	AH4
+Jack Horner	1973	study	Left university without a degree.	JH1
+Jack Horner	next eighteen months	work	Drove trucks and tractors and looked for fossils on weekends.	JH1
+Jack Horner	1975	move	Chose the lowest of three offers and moved with family to Princeton for technician post.	JH1
+Jack Horner	two years later	promotion	Baird promoted him to research assistant.	JH1
+Jack Horner	1982	appointment	Recruited back to Montana by Museum of the Rockies.	JH1
+Jack Horner	after return	authority	Director agreed to co-sign grant application. Horner says he could later sign for himself.	JH1
+Jack Horner	2016	retirement	Museum lists its former paleontology curator's retirement.	JH2
+Jon Ablett	2002	degree	Cardiff BSc.	JA1
+Jon Ablett	2002–03	appointment	Assistant curator at the Grant Museum.	JA1
+Jon Ablett	2003	work	Lower vertebrates research assistant at Natural History Museum.	JA1
+Jon Ablett	2003–15	title	Curator for non-marine molluscs and cephalopods.	JA1
+Jon Ablett	specimen caught in 2004	assignment	Responsible for preserving, storing and displaying a donated giant squid.	JA1
+Jon Ablett	from 2015	title	Senior curator.	JA1
+Dana Kopel	May 2016	student_credit	Thesis exhibition at Hessel Museum of Art.	DK1
+Dana Kopel	summer 2016	search	Unsuccessful museum applications after a master's in curatorial studies.	DK2
+Dana Kopel	September 2016	work	Began editing at New Museum while still hoping to curate.	DK2
+Dana Kopel	2019	representation	Elected to bargaining committee.	DK2
+Dana Kopel	2019 agreement	title	Named as senior editor and publications coordinator.	DK3
+Dana Kopel	June 2020	job_loss	Reports layoff.	DK2
+Dana Kopel	by 2021	work	Organizer at OPEIU Local 153.	DK2
+Laura Pasquini	start of college	ambition	Wanted to curate exhibitions.	LP1
+Laura Pasquini	junior year	change_of_aim	Found she preferred teaching children through an internship with an elementary school.	LP1
+Laura Pasquini	1998	degree	UMBC visual arts graduate.	LP1
+Laura Pasquini	after college	study	Master's in teaching at the Corcoran.	LP1
+Laura Pasquini	by 2010	work	Directed youth and family programs at the Corcoran.	LP1

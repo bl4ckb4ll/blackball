@@ -1,87 +1,97 @@
-# What did you want to be?
+# How did you become a museum curator?
 
-Jeff Sornig grew up in Michigan watching cartoons. It never occurred to him that he could work in television animation. The job he knew enough to want was drawing a comic strip that ran in newspapers all over the country.
+Tracee Glab grew up in southwest Detroit. When she was in grade school she visited the Toledo Museum of Art. She remembered one painting, Arthur Hughes's *Ophelia*. Years later she went to Oxford to study a mural project by Dante Gabriel Rossetti. One of the other painters on the project was Hughes.
 
-He got cartoons into a newspaper. It was the paper at a Marine Corps air station.
+The story is on the last page of [her master's thesis](https://www.academia.edu/14442908/More_than_pictures_Dante_Gabriel_Rossetti_and_the_Oxford_mural_project). So is the account of how she got her first curatorial job. By the time she submitted the thesis she already had it.
 
-[Start at the iron furnace](../../history/labor/house-of-labor/README.md) for the reason Blackball follows people across jobs. The boy who couldn't wait to get into the mill grew up to take a pay cut for a chance at elected office. One summer he worked in the mill, went to business college and had already been elected to public office.
+[Glab in Flint](#tracee-glab) · [Pringle in Detroit](#bill-pringle) · [Mott at Cranbrook](#laura-mott) · [Levasseur at the Smithsonian](#jennifer-levasseur) · [Holloway and the *Monitor*](#anna-gibson-holloway) · [Horner and the dinosaurs](#jack-horner) · [Ablett and the giant squid](#jon-ablett) · [Kopel in publishing](#dana-kopel) · [Pasquini in education](#laura-pasquini)
 
-These first profiles start in Michigan, with one comparison from Idaho. Each starts with something you could want to do before you knew who hired anyone to do it. Some people tell us what they wanted as children. Others didn't know the work existed until well into adulthood.
+**[What does the job pay, and how many students got one?](museum-work.md)** Compare four Michigan advertisements, paid and volunteer docents, a union contract, and the parts of two universities' placement figures that can be checked.
 
-## I want to make cartoons
+## The museum on television
 
-### Jeff Sornig
+The episode was [*Hand & Wheel*, Critical Role, Campaign 4, episode 19](https://www.youtube.com/watch?v=2a2bxnSgoY8). Murray and Dean Kora discuss finding interns for the museum. Then the curators learn what combining two collections means when one wing is about half the size of the other. Something has to stay off display. Taliesin Jaffe jokes about how exceptionally nice the two curators have been to each other.
 
-At eighteen Sornig saw little prospect of college. He joined the Marines. Around 1995–96, he drew freelance cartoons for *The Windsock* at Cherry Point. One was reprinted in another paper. He counted getting a cartoon into print as a win even without syndication.
+The [official recap](https://critrole.com/critical-recap-critical-role-c4e19-hand-wheel/) identifies the two meetings. The transcript has the [internship proposal](https://www.kryogenix.org/crsearch/html/cr4-19.html#:~:text=an%20internship%20program), [decision about space](https://www.kryogenix.org/crsearch/html/cr4-19.html#:~:text=make%20some%20curatorial%20choices) and [closing joke](https://www.kryogenix.org/crsearch/html/cr4-19.html#:~:text=Never%20have%20two%20curators). The practical question for a museum in Michigan is who gets to decide what the public sees. Glab explains how far her own authority went.
 
-He retired in 2012 at forty-two after twenty-four years. His wife Heather suggested he get out a sketchbook again. He took some drawings to a Detroit-area comic convention, met local artists and decided to spend his education benefits on illustration. He found a video of a cartoon creator from his own small Michigan town and learned of Nickelodeon's college internship.
+## Tracee Glab
 
-Accepted just before Christmas 2015, he drove from Detroit to Burbank in February 2016 for ten weeks. His mother-in-law helped with a place to stay in California. His family kept their home in Michigan. Sornig mentions his son's ties to his high school and the possibility that the job could disappear with a show.
+**Who decides whether to take a gift?** At the Flint Institute of Arts, Glab checked an object for condition and fit with the collection. She could recommend it to a committee of board and community members. That committee could recommend it to the trustees. The trustees decided. In 2021 she estimated that 95% of the institute's nearly 9,000 objects were in storage. One of her earliest assignments there was the Bray Gallery's French tapestries.
 
-Nickelodeon offered him a production assistant job on *Pig Goat Banana Cricket*. Sornig calls the offer permanent. A few questions later he explains what happened when production ended. His contract ended too. A position happened to open on *Pinky Malinky*. A later biography credits him separately with freelance character design. His first studio job tells us when he got in. It leaves open when the studio first paid him to draw.
+Her [autobiographical statement, p. 104](https://www.academia.edu/14442908/More_than_pictures_Dante_Gabriel_Rossetti_and_the_Oxford_mural_project#:~:text=Growing%20up%20in%20southwest%20Detroit), gives this sequence.
 
-[Ralph Thomas's 2018 interview, from the newspaper strip through the contract and housing questions](https://www.sketchwallet.com/blogs/news/featured-artist-jeff-sornig) · [Contest judges, Jeff Sornig's credits](https://hottopic.votigo.com/fbcontests/1/profiletab/NICKREWINDFANARTCONTEST). The sources don't price the trip, the housing or the internship. He was still pursuing a degree when the college program gave him a way in.
+- In 2000 she interned at the Detroit Institute of Arts. In 2001 she finished her BA in art history at UM–Dearborn. She worked in education and publications, including editing the museum's *Bulletin*.
+- In 2008 she started graduate work at Wayne State while working full time. In 2009 the museum eliminated her position. She worked part time as an exhibitions assistant and volunteered as a curatorial intern in European art.
+- In [a 2021 interview](https://www.mycitymag.com/a-conversation-with-tracee-glab-curator-of-collections-and-exhibitions-flint-institute-of-arts/) she dates the Flint hire to 2009 and calls it assistant curator. In her [December 2010 MA thesis](https://digitalcommons.wayne.edu/oa_theses/56/) she calls herself associate curator. These are the titles she used at two dates. We have no intervening appointment letter.
 
-### Sarah Visel
+Two scholarships paid for research trips to London and Oxford. Colleagues at both museums accommodated her time away. She names those forms of support in the acknowledgments. Her account doesn't say how much the change in hours cost her.
 
-Sarah Visel spent a year taking storyboard tests and getting turned down. She took a job in a nursing home to see whether she might like nursing.
+By 2022, the person receiving applications for [Flint's curator of collections and exhibitions job](https://aamd.org/museum-careers/current-opportunities/7730) was Executive Director Tracee Glab. The museum wanted an art history master's and five years of art museum curatorial experience for that post. Those requirements belong to the senior position advertised thirteen years after she joined.
 
-Visel grew up in Michigan and graduated from Detroit's College for Creative Studies in 2014. The test that led to work was a surprise. She couldn't remember applying to Warner Bros. Chris Houghton had recommended her to Matt Whitlock. She credits Whitlock with taking a chance on an out-of-state artist. The assignment was to try revising storyboards for *Wacky Races*. She went on to storyboard *Mating Season* and work as an assistant director on the *King of the Hill* revival.
+## Bill Pringle
 
-[Visel, first two answers in the Animation Guild's *Keyframe*, summer 2025](https://keyframemagazine.org/2025/08/22/sarah-visel/). She names the people who helped. How she met Houghton and what part the college played in the recommendation remain open.
+**How did he hear about the opening?** Pringle was working at the front desk of the Detroit Institute of Arts. He'd been there about a year and was getting ready to apply to graduate school when an email came from a curator who remembered his work as an intern at the Detroit Historical Society. There was a vacancy. Pringle applied, got the curatorial assistant job and put the master's plans on hold.
 
-**How much drawing can a studio ask for before it hires you?** The union raised that very question. In [Sideletter J, p. 98](https://animationguild.org/wp-content/uploads/2024/04/Contract-2015-2018.pdf), producers and Local 839 agreed to limit tests to a reasonable amount of relevant work and to review alleged abuses. They left “reasonable” without an hour limit. Visel doesn't say how many hours she spent or whether the studios paid her for them.
+His [account on *Teach Me About the Great Lakes*](https://www.teachmeaboutthegreatlakes.com/120/transcript#:~:text=I%20got%20an%20email%20from%20the%20curator) starts earlier. He'd considered journalism. A University of Detroit Mercy class on what people did with history degrees introduced him to public history. He majored in history, minored in museum studies and tried several internships. One involved Detroit's role in the Underground Railroad. Others involved collections and a registrar's office. We know which placement put him in touch with a future hiring contact. We don't know which internships paid.
 
-The [Guild's weekly scales, p. 1](https://animationguild.org/wp-content/uploads/2015/09/2015-2018-Local-839_WAGES.pdf#page=1) put different prices on two jobs a viewer might call drawing cartoons. From July 31, 2016 through July 29, 2017, the first six months on the weekly schedule carried a minimum of $1,464 a week for a storyboard revisionist and $1,987.60 for production board work. We don't know Visel's own rate, contract coverage or weeks employed.
+A [Detroit Historical Society newsletter, p. 14](https://wwwfiles.detroithistorical.org/sites/default/files/pdfs/newsletters/DHS%202016%20Winter%20newsletter.pdf#page=14) names him as curatorial assistant on a three-person team that completed three traveling exhibitions in 2015. The [2026 Detroit in 1776 event](https://www.detroithistorical.org/events/detroit-1776-quad-anniversary-lecture-series) names him as curator of collections. He says the titles changed more than the work. He researches subjects, chooses objects, writes wall panels and sometimes takes the old panels off the wall himself.
 
-### Amy Tseng
+## Laura Mott
 
-On an animated car chase, what should a rabbit's ears do in the wind? Amy Tseng describes the work of a technical director at Disney. She works with artists and software engineers on problems like that one. The work includes writing code and fixing the software through which a shot passes.
+**Which jobs involved a move?** Mott organized small shows as an undergraduate in Austin. She [interned at the Whitney](https://cranbrookartmuseum.org/2014/10/23/cam-curator-laura-mott-interview-on-slice-ann-arbor/) in her senior year, then returned after graduation to work on the 2002 Biennial. A commercial gallery job in New York and a curatorial studies MA at Bard followed.
 
-As an engineering student at Michigan, she took performance art classes. On a 2016 trip to Hong Kong she met another engineering student whose father had worked at Pixar almost from its beginning. She remembers suddenly being able to imagine herself in the business. The hiring contact she names came years later, with a different company. She graduated in 2018, worked as a software engineer for Nordstrom and met a Disney recruiter at a conference in 2021.
+[Cranbrook's appointment notice](https://cranbrookartmuseum.org/2013/11/21/new-curator-of-contemporary-art-and-design/) explicitly records moves to San Francisco for Mission 17, where she was curator and assistant director, and to Sweden in 2009. She curated exhibitions and taught at the University of Gothenburg's Valand Academy. In November 2013 she started at Cranbrook Art Museum in Bloomfield Hills, Michigan. Its [2022 announcement](https://cranbrookartmuseum.org/2022/04/13/laura-mott-named-chief-curator-of-cranbrook-art-museum/) records a promotion from senior curator to chief curator within the same institution. Her Detroit projects included a series of Nick Cave performances.
 
-The [Michigan alumni magazine profile by Katie Frankhart](https://alumni.umich.edu/michigan-alum/engineering-every-frame/) goes on to describe a course a student could now take, *3D Technical Art and Animation*. Michigan first offered it in fall 2025. Seven years separate her graduation and that first class. To find out what the class did for its students we need to follow its students. Tseng's story already tells us something else the university enabled, a meeting that changed what she thought she might do.
+Those moves are in the record. Who paid for them, what the pay changes were and whether she could have advanced by staying put are open questions.
 
-## I want to illustrate a children's book
+## Jennifer Levasseur
 
-### Deb Pilutti
+**What did a doctorate change?** Growing up in southeast Michigan, Levasseur made repeated visits to the Henry Ford Museum. At Michigan she expected to study business. After trouble in economics and accounting she turned to history. She worked as a historical interpreter at Mount Vernon and interned at the National Portrait Gallery cataloging donated photographs.
 
-Ann Arbor's Deb Pilutti sent postcards to publishers hoping to illustrate a book. An editor at Sterling saw the drawings and asked her to try both the words and the pictures for a story the publisher had in mind. She did the work without a contract. The editor took the words and gave the drawing job to Linda Bleck.
+She finished a history BA at Michigan in 1999 and an American studies MA at George Washington in 2002. [George Mason dates her arrival at the Smithsonian to 2002](https://chss.gmu.edu/alumni/alumni-spotlights/meet-a-chss-graduate?profile_id=1563). Her history PhD came in 2014. In [her account](https://lsa.umich.edu/history/news-events/all-news/alumninews/jennifer-levasseur.html), a museum specialist could work with the objects. She wanted the title and the authority to be the person the public consulted about an artifact. That was why she pursued the PhD.
 
-Pilutti thinks they made the right choice. Look at what the same editors asked her to do later.
+Her [Smithsonian biography](https://profiles.si.edu/display/nLevasseurJ12212004) lists astronaut cameras, chronographs and shuttle material. Her dissertation on astronaut photography became a book. The hard part of an exhibition, she says, is sometimes deciding which fifty words a visitor gets to read. The year she joined the Smithsonian doesn't tell us the year she received the curator title.
 
-| Book | Who wrote it | Who drew it |
-| --- | --- | --- |
-| *The City Kid and the Suburb Kid* (2008) | Deb Pilutti | Linda Bleck |
-| *The Twelve Days of Christmas in Michigan* (2010) | Susan Collins Thoms | Deb Pilutti |
-| *Ten Rules of Being a Superhero* (2014) | Deb Pilutti | Deb Pilutti |
+## Anna Gibson Holloway
 
-The first two books had the same editorial team. The third had a different publisher. Between the second and third, Pilutti was working in graphic design and raising two children with a co-parent. Sometimes a long time passed between submissions. If all we had were the covers, we might say a writer branched out into illustration. She was trying to get the drawing job first.
+**What did the employer want her to know?** In 1990 Jamestown Settlement needed help reading seventeenth-century legal documents and musicians for daily concerts on replica ships. Holloway could read Latin and music. Both appeared on her application despite advice to leave such details off. The seasonal interpreting job paid minimum wage.
 
-[Charlie Barshaw's interview for SCBWI Michigan, first three book questions](https://scbwimithemitten.blogspot.com/2026/06/authorillustrator-spotlight-deb-pilutti.html?m=0) · [Pilutti's book credits](https://debpilutti.com/books.html) · [Agency biography](https://www.andreabrownlit.com/illustrator/deb-pilutti). The amounts paid for the text, samples and final illustrations, and whether the books could support the household, remain unknown.
+She later directed education at The Mariners' Museum in Virginia. In [her National Council on Public History interview](https://ncph.org/history-at-work/ask-a-public-historian-anna-gibson-holloway/) she recalls being surprised when John Hightower asked her to develop the USS *Monitor* Center. Her specialty was sailing ships from an earlier period. Hightower wanted an educator who could interest people outside the established audience for Civil War history.
 
-## I want to fly in space
+The [March 2004 exhibition record](https://catalogs.marinersmuseum.org/object/EX35) calls her education director and acting curator. An [April 2005 biography](https://archimuse.com/mw2005/bios/au_350013179.html) calls her curator. [William & Mary](https://www.wm.edu/as/history/gradprogram/the-phd/phdplacement/phd-listing/) lists an MA in 1997 and a PhD in 2012. The subject of that later dissertation was the ship.
 
-### Nancy Swartz
+## Jack Horner
 
-In 1985 a Detroit preschool teacher at Keith Elementary-Middle School wanted to go up in a space shuttle. Nancy Swartz thought her pupils had given her an unusual qualification for the job. If you can make something intelligible to preschoolers, she argued, you can explain it to anybody.
+**What if the degree never came?** Horner wanted to study dinosaurs. He left university without a degree. His father sold the family gravel business to him and his brother on favorable terms. He drove concrete trucks and tractors for a year and a half and hunted fossils on weekends with a high-school teacher, Bob Makela.
 
-NASA didn't choose her to fly. That October she attended a teachers' conference and watched a launch. She kept taking pictures until she couldn't see the shuttle anymore. She offered to speak to children back home. We know this because a local reporter interviewed someone who didn't get the place. [Mike Andrzejczyk, *Grosse Pointe News*, November 14, 1985, p. 17A](https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1980s/1985/pdf/1985-11-14.pdf#page=17).
+In [his autobiography](https://mtprof.msun.edu/Spr2004/horner.html) Horner describes writing widely, getting three replies and receiving three offers after interviews. He preferred the smaller town. In 1975 he moved with his family to Princeton, New Jersey, for the lowest-paying offer. The natural history museum's entire staff consisted of the director and Horner, the technician. After two years Donald Baird promoted him to research assistant.
 
-Here we have an applicant count. The newspaper printed 1,100. [NASA's history of Teacher in Space](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/) reports **about 11,000 applications** by February 1, 1985, then 114 nominees, 10 finalists, one primary and one backup. We use NASA's figure for its own national selection. The [Council of Chief State School Officers' list in *Education Week*](https://www.edweek.org/education/114-teachers-to-compete-for-chance-to-be-first-private-citizen-in-space/1985/05) names Michigan's two nominees, Derrick Fries and Sharon Newman. Swartz didn't reach the 114. The list doesn't tell us why. Her October conference was separate from the nominees' June workshop.
+In 1982 the [Museum of the Rockies](https://museumoftherockies.org/team/paleontology) recruited him back to Montana. The museum identifies him as its former paleontology curator. He recalls initially being unable to sign his own grant proposals without a doctorate. Director Mick Hager offered to co-sign one. The proposal succeeded and Horner says he could subsequently sign his own. His account gives names and dates for an exception that a list of qualifications would miss.
 
-Applicants were already teachers seeking a flight. These counts say nothing about a child's chances of becoming a career astronaut.
+## Jon Ablett
 
-### Barbara Morgan
+**Who looked after the actual giant squid?** In China Miéville's [*Kraken*](https://www.penguinrandomhouse.com/books/114260/kraken-by-china-mieville/), Billy Harrow brings a tour to see a giant squid at London's Natural History Museum. It has disappeared. The publisher calls Harrow a cephalopod specialist.
 
-Barbara Morgan taught second grade in McCall, Idaho. She got the backup place. She trained with Christa McAuliffe, who died with the rest of the *Challenger* crew in January 1986. Morgan resumed teaching in Idaho that fall. NASA canceled the project in 1990.
+[Jon Ablett's museum profile](https://www.nhm.ac.uk/our-science/people/jon-ablett.html) records a real specimen, 8.62 metres long. The research station that donated it stipulated public display. That left Ablett responsible for working out how to preserve, store and show it. The donor had settled the question of whether it would be shown before the curator worked out how.
 
-In 1998 NASA selected Morgan again, this time as a mission specialist. She flew on *Endeavour* in August 2007. She and Tracy Caldwell used two robotic arms to install a 7,000-pound storage platform. Morgan also took questions from children in three educational events.
+Ablett lists a Cardiff BSc completed in 2002, an assistant curator post at University College London's Grant Museum in 2002–03 and a 2003 research assistant role at the Natural History Museum. He dates his mollusc and cephalopod curatorship there from 2003 and senior post from 2015. This is a British appointment history. The connection to the novel is the job and specimen. We have no claim about a model for the character.
 
-[Selection, return to teaching and cancellation](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/) · [Work actually done on STS-118](https://www.nasa.gov/mission/sts-118/). Counting her 2007 flight as a second seat awarded by the 1985 competition would erase another selection and most of her working life between them.
+## Dana Kopel
 
-## Who else tried?
+**What if you have already curated an exhibition?** [Bard's Hessel Museum of Art](https://ccs.bard.edu/museum/exhibitions/266-abstract-sex) credits Kopel as curator of a thesis exhibition in May 2016. She spent the summer after her curatorial studies master's applying unsuccessfully for museum jobs. In September the New Museum hired her as an editor after three interviews. The job provided health insurance. She thought a year or two inside a museum would help her move into curation.
 
-A useful next interview would be with someone who took the same storyboard tests as Visel, then went on making a living somewhere else. When did the last request for another drawing arrive? Did that person still want the job? Who could afford to try again? The profiles above cannot tell us how many people left or what leaving meant to them.
+She edited wall labels, catalogues and invitations. In 2019 her coworkers elected her to the union bargaining committee. The [union agreement](https://www.2110uaw.org/cbas/New_Museum_CBA_2019-2024.pdf) identifies her as senior editor and publications coordinator. On the next pages it distinguishes [curatorial assistant from assistant curator](museum-work.md#one-building-two-different-assistant-jobs).
 
-[Events by person and source](events.tsv) · [Source records](sources.tsv) · [How a worker disappears from an occupational count](../../history/labor/house-of-labor/README.md#how-a-puddler-dies-a-street-vendor) · [Who gets time to practice?](../../history/patronage/ambition/README.md) · [What did an education deliver?](../README.md)
+Kopel [reports](https://thebaffler.com/salvos/against-artsploitation-kopel) that the museum laid her off in June 2020 and that she subsequently went to work as a union organizer. Her account ends in 2021. Neither the exhibition credit nor employment at a museum establishes that she held a paid curator post there.
+
+## Laura Pasquini
+
+**When did the aim change?** Pasquini entered the University of Maryland, Baltimore County wanting to curate exhibitions. During a junior-year internship she arranged gallery visits and art projects with elementary pupils. She found she wanted to work with the children. After a master's in teaching at the Corcoran she worked there full time. By [UMBC's 2010 profile, p. 42](https://contentdm.ad.umbc.edu/digital/api/collection/UPUB/id/4318/download#page=44), she directed youth and family programs. One workshop used John Singer Sargent paintings to explore sea life.
+
+A placement list could put both Kopel and Pasquini under museum employment. One still wanted a curatorial job when she took the other work. The other had changed her mind.
+
+---
+
+[Job requirements, money and graduate outcomes](museum-work.md) · [Dated events](events.tsv) · [Sources and limits](sources.tsv) · [Why follow one person across jobs?](../../history/labor/house-of-labor/README.md)
+
+These are selected cases from public interviews, a thesis, collection records, appointment notices and labor documents. Seven people held curatorial titles. Two describe pursuing curation and taking different work in the period covered. The cases were chosen for the detail available about particular decisions. They supply no estimate of the proportion of applicants who got in.
