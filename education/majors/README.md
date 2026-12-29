@@ -1,5 +1,7 @@
 # History, Philosophy and English at twelve colleges
 
+Download the [searchable comparison](Three-majors.html) and open it in a browser. Select a college and major, or search across the twelve colleges for a reading, assignment or graduation requirement.
+
 [Degree requirements](majors.tsv) · [Course descriptions and syllabi](courses.tsv) · [Readings](readings.tsv) · [Assignments](tasks.tsv) · [Student accounts](accounts.tsv) · [Senior projects](theses.tsv) · [Coverage](coverage.tsv) · [Other sources](sources.tsv)
 
 [Molly wanted to take English at Oberlin](https://www.oberlin.edu/blogs/first-semester-courses). A seat opened on the last day of add/drop. By then she had decided to stay in Intro to Philosophy. She remembers reading about once a week, writing two papers and discussing Kant and Sartre. The class gave her the prerequisite for another philosophy course. At the time she was considering a psychology major.
