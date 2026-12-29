@@ -1,6 +1,6 @@
 # Solar installation · What do you do for ten hours?
 
-[YouTube catalogue · 28 solar videos and 10 on electrical construction](../youtube.md)
+[28 solar videos](../youtube.md#solar-farms) · [10 on electrical construction](../youtube.md#electrical-construction)
 
 [A first-year electrical apprentice](https://www.reddit.com/r/ibew_apprentices/comments/1j30q97/how_hard_is_electrical_work/) and a partner on a solar farm lifted a 65-pound panel overhead, fastened it in place and picked up the next one. They did that for ten hours. The target was 100 panels per person a day.
 
