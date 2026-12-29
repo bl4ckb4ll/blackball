@@ -1,6 +1,6 @@
 # Dream jobs
 
-[Job guides](#job-guides) · [Drawing for Disney, surfing, underwater welding and WWOOF](#first-person-accounts) · [Compare two jobs](#compare-two-jobs) · [Work on YouTube](youtube.md)
+[Job guides](#job-guides) · [Drawing for Disney, surfing, ship repair and WWOOF](#first-person-accounts) · [Compare two jobs](#compare-two-jobs) · [Work on YouTube](youtube.md)
 
 ## Job guides
 
@@ -14,6 +14,7 @@ Choose a job to read about the work. The links with times jump to the passage on
 | **[Construction electrician](youtube.md#electrical-construction)** | An electrician put the outlet where the drawing said. Then [somebody put up a fence](https://www.youtube.com/watch?v=GwPjkaPAXGQ&t=431s) (7:11). He had to move the outlet to the other side. [Electrical jobs on solar projects](solar/by-role.md#electricians-and-electrical-apprentices) |
 | **[Firefighter](firefighters.md)** | In Norwich, Vermont, Matt knows a call in the middle of the night might be dull. [He’ll get to see Aaron or Cody](https://www.youtube.com/watch?v=WEHYUsGky4o&t=1118s) (18:38). [Station life](firefighters.md#meals-and-sleep) · [Wildland crews](firefighters.md#wildland-crews-and-camp) |
 | **[Scuba instructor](scuba-instructors.md)** | An instructor signals seven kick cycles. Two students keep swimming until she loses sight of them. [The instructor recalls one student’s explanation](https://www.youtube.com/watch?v=ZqIkpqqK4uQ&t=469s) (7:49). [Who gets the next class?](scuba-instructors.md#who-gets-the-next-class) |
+| **[Underwater welding and commercial diving](underwater-welding.md)** | On an Ontario dam job, Kendal Keating spent about three hours in the water on a 10–12-hour shift. In Baltimore, [the diver introduces the two people who stay above water](https://www.youtube.com/watch?v=WuwWD5Vhy8Q&t=221s) (3:41). [Under the pier](underwater-welding.md#under-the-pier) · [On deck](underwater-welding.md#who-gets-the-radio) · [Near Port Huron](underwater-welding.md#cleaning-and-inspection) |
 
 ## First-person accounts
 
@@ -23,7 +24,7 @@ These links go directly to interviews and personal accounts. The WWOOF visit is 
 | --- | --- |
 | **[Draw for Disney](https://www.youtube.com/watch?v=AXJDQAC-a1Q&t=568s)** | Gabby Capili remembers the interruptions at work, printouts and the glare of a fluorescent light in the cubicle (9:28). [Disney’s biography](https://lumiere-a.akamaihd.net/v1/documents/sketchbook_bio_-_gabby_capili_98c57799.pdf#page=1) dates the storyboard apprenticeship to 2019. |
 | **[Surf instructor](https://letsgosurfing.com.au/hello-world/)** | At two in the afternoon a Maroubra instructor finishes lesson three and wants to go surfing. The manager has one more customer, a backpacker with a single day in Sydney. The instructor gets to surf after lesson four. |
-| **[Underwater welding](https://downtoscuba.com/qa-with-a-commercial-diver/)** | Aiden’s job title in Canada was surface supplied diver. Some construction jobs called for welding underwater. Most of his work at the time was inspecting and repairing ships. On a day without a dive he might paint equipment or tie up a tanker. |
+| **[Aiden on ship repair](https://downtoscuba.com/qa-with-a-commercial-diver/)** | Aiden’s job title in Canada was surface supplied diver. Some construction jobs called for welding underwater. Most of his work at the time was inspecting and repairing ships. On a day without a dive he might paint equipment or tie up a tanker. |
 | **[WWOOF on a strawberry farm](https://corvallisadvocate.com/wp-content/uploads/2016/06/CA_June-2_finalweb1.pdf#page=7)** | Laura Corichi liked collecting eggs. She and farmer Alice Fairfield agreed that hoeing and weeding were the hardest part. They had to pull the wild garlic bulbs out by hand. [What the host provides](https://wwoofusa.org/en/how-it-works) |
 
 ## Compare two jobs
@@ -33,6 +34,8 @@ These links go directly to interviews and personal accounts. The WWOOF visit is 
 **How does it fit around another job?** In Holland, Michigan, utility workers can leave for a fire call and [work extra hours later](https://www.youtube.com/watch?v=78NXitOSMvc&t=146s). Sarah’s prospective scuba students wanted weekend lessons. She worked full time and [wanted a day off too](https://www.youtube.com/watch?v=zRChb37Uooo&t=387s).
 
 **What has to happen before five in the morning?** At the park, [the crew challenged what it meant to be ready at five](https://www.youtube.com/watch?v=r0-GRthn8No&t=503s). In Brisbane, [the previous day’s boat crew laid out the gear](https://www.youtube.com/watch?v=iiEnqhqwmA0&t=462s) for the instructor coming in at five.
+
+**Who gets which job on the crew?** On one solar crew, [people compete to do the wiring](solar/README.md#who-gets-to-do-the-wiring). At a Baltimore fuel terminal, a diver felt lucky to [carry the radio](https://www.youtube.com/watch?v=ohr6U-t8DYQ&t=764s) (12:44). He knew what it was like to spend the day emptying 80-pound bags of concrete into the hopper.
 
 ## How did you become a museum curator?
 

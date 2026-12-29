@@ -20,6 +20,8 @@ It is built to make later answers inspectable.
 
 **[Scuba instructors on YouTube](education/dream-jobs/scuba-instructors.md)** · Bryan Stafford has a morning dive and an evening class. In between he needs to get a buoyancy vest off a mannequin at a bike shop. It’s the only one in a customer’s size.
 
+**[Underwater welding](education/dream-jobs/underwater-welding.md)** · On an Ontario dam job Kendal Keating spent about three hours in the water on a 10–12-hour shift. What did he do with the rest of the day?
+
 ## Using Blackball
 
 The basic retrieval path is:
