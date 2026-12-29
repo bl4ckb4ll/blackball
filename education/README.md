@@ -14,6 +14,7 @@ It does not ask only whether education is culturally admirable or whether some g
 - [Scuba instructors on YouTube](dream-jobs/scuba-instructors.md) A pair of students swim out of sight. [What did they think the instructor meant?](dream-jobs/scuba-instructors.md#teaching-underwater) · [Who sets up for the five o’clock shift?](dream-jobs/scuba-instructors.md#boat-crews)
 - [Underwater welding and commercial diving](dream-jobs/underwater-welding.md) A new diver carries tools for 12 hours on a ship repair. Near Port Huron a crew has to scrape a wall clean before they can measure it.
 - [Surf instructors](dream-jobs/surf-instructors.md) Iona Turner’s first job at a surf school was dunking wetsuits. [Which campers became instructors?](dream-jobs/surf-instructors.md#wave-pools-and-returning-students) · [What did two days of lessons pay in Nicaragua?](dream-jobs/surf-instructors.md#making-a-living)
+- [History, Philosophy and English at twelve colleges](majors/README.md) Compare what the same requirement can mean in two classrooms, follow a draft to its final grade or read three Wooster seniors on work.
 - [What would I write?](teaching/liberal-arts/README.md) Read *Genji* at Kenyon and Hamilton, try writing about one event three ways, or find a question of your own in 65 course offerings at 25 colleges.
 - [Find a professor](teaching/professors/README.md) to see their courses, readings and writing assignments together.
 - [Research labs](labs/README.md) · Follow a researcher from a course to a thesis and its data, or compare lab rosters and openings over time.
