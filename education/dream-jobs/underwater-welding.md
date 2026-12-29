@@ -2,6 +2,8 @@
 
 [Dream jobs](README.md) · [Work on YouTube](youtube.md)
 
+Download the [offline guide](Underwater-welding.html) and open it in a browser to search 11 videos by task or place. The two data tables are included. Watching the videos requires a connection.
+
 Kendal Keating was taking shop because he already had enough credits to graduate. His teacher mentioned underwater welding. Keating had been thinking about pharmacy. He’d applied to welding as a backup and [ended up choosing it](https://bruntworkwear.com/blogs/bucket-talk-podcast/kendal-keating).
 
 Years later he was welding steel plates onto an Ontario dam. Once, he says, a bass swam between his face and the work. He lifted his visor and found himself looking at the fish.
