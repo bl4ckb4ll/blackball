@@ -12,6 +12,8 @@ It is built to make later answers inspectable.
 
 **[Solar installation · What do you do for ten hours?](education/dream-jobs/solar/README.md)** · A first-year electrical apprentice and a partner lift panels all day. On another crew people fight over who gets to do the wiring. [Browse 124 job ads](education/dream-jobs/solar/by-role.md). [Solar videos](education/dream-jobs/youtube.md#solar-farms).
 
+**[Firefighters on YouTube](education/dream-jobs/firefighters.md)** · Three utility workers in Holland explain how they make up the time when they leave work for a call. In Colorado a driver races to finish the paperwork before his crew gets a locked car open.
+
 The basic retrieval path is:
 
 **question → candidate claims → evidence → source owner → scope/time → disagreement → answer**
