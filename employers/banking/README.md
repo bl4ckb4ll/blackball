@@ -2,6 +2,8 @@
 
 "Bank" is too coarse to be a useful job category. Each large bank contains separate consumer, commercial, markets, wealth, technology, operations, risk, finance, product, data, and control organizations.
 
+[Bank of America](bank-of-america/) · Teams, entry requirements and evidence of hiring authority as of November 30, 2026.
+
 ## Customer-facing banking failures
 
 [Blackball #246](https://github.com/bl4ckb4ll/blackball/issues/246) tracks what it costs customers to use a bank's website or phone service. Start with [what happens when a customer calls](call-observation.md). A dated firsthand account can establish what the system said, how long the caller waited and whether the job got done. Each entry has a product, channel, period and evidence source.

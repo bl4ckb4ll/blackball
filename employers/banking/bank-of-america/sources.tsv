@@ -1,0 +1,11 @@
+source_id	kind	source_date	observed_date	access	url	evidence_scope
+q3	issuer_filing	2026-09-30	2026-11-30	indexed_primary_extract	https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000481/bac09302026ex991.htm	Q3 segment disclosure
+org	company_org	unknown	2026-11-30	inspected_primary_text	https://careers.bankofamerica.com/en-us/company/organization	Named business and functional teams; not a complete reporting chart
+10k	issuer_filing	2025-12-31	2026-11-30	indexed_primary_extract	https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000157/bac-20251231.htm	Independent risk, audit and reporting lines
+exec	company_leadership	unknown	2026-11-30	indexed_primary_extract	https://newsroom.bankofamerica.com/content/newsroom/executive-bios	Named executive leadership roles; not requisition approvers
+briar	job_detail	2026-11-27	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-detail/26043991/business-solutions-advisor-briarwood-financial-center-ann-arbor-michigan-united-states	Detail and ID; date from Michigan search index
+abf	job_detail	2026-11-12	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-detail/26039291/credit-officer-ii-asset-based-finance-multiple-locations	Detail and ID; date from Detroit search index
+risk-job	job_detail	unknown	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-detail/26030466/compliance-and-operational-risk-manager-application-security-and-technology-risk-oversight-multiple-locations-esomprank-ghpxdtzotv-13	Title, ID, locations, manages people No; not full qualification capture
+mi	job_index	unknown	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-search/united-states/c-detroit-s-michigan	Regional index; radius and fallback require validation
+aa	job_index	unknown	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-search/united-states/q-customer-service-s-michigan	Listing dates and candidate leads; fallback possible
+plano	job_index	unknown	2026-11-30	indexed_primary_extract	https://careers.bankofamerica.com/en-us/job-search/united-states/c-plano-s-texas	Enterprise functions and recruiting division versus career-area fields

@@ -1,0 +1,10 @@
+source_id	kind	source_date	observed_date	access	url	evidence_scope
+q3	issuer_release	2026-11-04	2026-11-30	indexed_primary_extract	https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/	Reportable segments; shared costs and capital allocation discussion
+teams	career_page	unknown	2026-11-30	indexed_primary_extract	https://jobs.uber.com/	Career areas only
+ops	career_page	unknown	2026-11-30	indexed_primary_extract	https://jobs.uber.com/en/teams/operations/	Strategy and Operations roles and work
+seed	repository_dossier	unknown	2026-11-30	inspected_prior_dossier	https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/FAANG/uber/README.md	Prior engineering, Community Operations and entry route evidence; original observation date not asserted
+pr219	repository_snapshot	2026-11-28	2026-11-30	inspected_prior_dossier	https://github.com/bl4ckb4ll/blackball/blob/c60cd69d2f29c3307e2e70ceddf5346dc4a63ab5/employers/data-science/2026-11-28/README.md	PR #219 remains open draft; 848 English IDs reported reconciled; raw replay not run here
+people-job	job_detail	2026-11-25	2026-11-30	inspected_primary_text_removed	https://jobs.uber.com/en/jobs/305406/	Removed listing retains explicit reporting, budget/headcount and requirements
+mobility-job	job_detail	2026-11-25	2026-11-30	inspected_primary_text_removed	https://jobs.uber.com/en/jobs/305118/	Removed listing names US & Canada Mobility Operations
+grocery-job	job_detail	2026-11-23	2026-11-30	inspected_primary_text_removed	https://jobs.uber.com/en/jobs/304925/	Removed listing names US & Canada Merchant Operations Grocery vertical
+finance-job	job_detail	unknown	2026-11-30	indexed_primary_extract_stale	https://www.uber.com/global/en/careers/list/157568/?gh_src=SpaceTalent+job+board	Legacy job ID and work, indexed months earlier; no current status or alias established
