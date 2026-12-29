@@ -62,4 +62,4 @@ That’s one transfer the company chose to write up. Back on the solar farm, the
 
 The [source notes](accounts.tsv) separate workers posting under screen names, reporting, observations and a company interview. These are accounts from different crews. We don’t know how common any particular arrangement is, or who filled the advertised jobs.
 
-[Browse 124 ads by job](by-role.md) · [Compare pay, hours and hiring requirements](job-ads.md) · [Who works with whom](relationships.tsv) · [Museum work](../README.md)
+[Browse 124 ads by job](by-role.md) · [Compare pay, hours and hiring requirements](job-ads.md) · [Who works with whom](relationships.tsv) · [Museum work](../museum-curators.md) · [Dream jobs](../README.md)

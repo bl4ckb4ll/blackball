@@ -6,7 +6,11 @@ It is built to make later answers inspectable.
 
 **[The value of a dollar](history/labor/house-of-labor/README.md)** · In summer an iron puddler in Pennsylvania kept about a dollar less each day because he needed a second helper. He knew what two hours out of the heat would cost, too. Start with his account and [David Montgomery's *The Fall of the House of Labor*](history/labor/house-of-labor/READING.md).
 
-**[How did you become a museum curator?](education/dream-jobs/README.md)** · A Detroit internship supervisor remembered Bill Pringle's work and wrote to tell him about an opening. Tracee Glab lost a full-time museum job and was volunteering in one department while working part-time in another. [Compare their paths with job ads and graduate outcomes](education/dream-jobs/museum-work.md).
+## [Dream jobs](education/dream-jobs/README.md)
+
+[Browse the work by occupation](education/dream-jobs/README.md#job-guides) · [Compare two jobs](education/dream-jobs/README.md#compare-two-jobs) · [Work on YouTube](education/dream-jobs/youtube.md)
+
+**[How did you become a museum curator?](education/dream-jobs/museum-curators.md)** · A Detroit internship supervisor remembered Bill Pringle's work and wrote to tell him about an opening. Tracee Glab lost a full-time museum job and was volunteering in one department while working part-time in another. [Compare their paths with job ads and graduate outcomes](education/dream-jobs/museum-work.md).
 
 **[What does a ride mechanic do all night?](education/dream-jobs/youtube.md#ride-mechanics)** · Richard worked his way along three trains, adjusting every wheel by headlamp. Ryan remembers a weekly grease job that took three mornings to wipe up. [Browse all 575 uploads from Ryan The Ride Mechanic](education/dream-jobs/ryan-the-ride-mechanic/README.md).
 
@@ -15,6 +19,8 @@ It is built to make later answers inspectable.
 **[Firefighters on YouTube](education/dream-jobs/firefighters.md)** · Three utility workers in Holland explain how they make up the time when they leave work for a call. In Colorado a driver races to finish the paperwork before his crew gets a locked car open.
 
 **[Scuba instructors on YouTube](education/dream-jobs/scuba-instructors.md)** · Bryan Stafford has a morning dive and an evening class. In between he needs to get a buoyancy vest off a mannequin at a bike shop. It’s the only one in a customer’s size.
+
+## Using Blackball
 
 The basic retrieval path is:
 

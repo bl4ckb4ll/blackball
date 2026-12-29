@@ -1,5 +1,7 @@
 # Work on YouTube
 
+[Dream jobs](README.md)
+
 [Ride mechanics](#ride-mechanics) · [Opening and closing](#opening-and-closing) · [Breakdowns and shop work](#breakdowns-and-shop-work) · [Calls and delays](#calls-and-delays)
 
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)

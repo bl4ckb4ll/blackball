@@ -44,6 +44,6 @@ The [Registrar General's example](https://stacks.cdc.gov/view/cdc/68418/cdc_6841
 
 ## What did you want to be?
 
-[**How did you become a museum curator?**](../../../education/dream-jobs/README.md) Dana Kopel had already curated an exhibition when she went looking for a museum job. The New Museum hired her to edit. Bard's Hessel Museum lists her as curator. The New Museum union agreement identifies her as senior editor and publications coordinator.
+[**How did you become a museum curator?**](../../../education/dream-jobs/museum-curators.md) Dana Kopel had already curated an exhibition when she went looking for a museum job. The New Museum hired her to edit. Bard's Hessel Museum lists her as curator. The New Museum union agreement identifies her as senior editor and publications coordinator.
 
 [Reading Montgomery across all nine chapters](READING.md) · [Passages and sources](sources.tsv) · [Connections](links.tsv) · [Unverified references](open-references.tsv) · [Who gets an afternoon?](../../patronage/ambition/README.md) · [Voss's account of Harvard](../../../education/chris-voss-expert-performance-and-customer-outcomes.md)

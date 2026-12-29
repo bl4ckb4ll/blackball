@@ -1,5 +1,7 @@
 # Ryan The Ride Mechanic
 
+[Dream jobs](../README.md)
+
 A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks down. [They switch](https://www.youtube.com/watch?v=uzqVbXIeXlw&t=802s), and soon Ryan is pointing out what’s gone wrong with the boosters and brakes.
 
 [Now look at the sign on a closed ride](https://www.youtube.com/watch?v=6FLwy6MuCFg&t=531s). A wrench suggests something broke. Ryan remembers the park putting up those signs when it ran short of ride operators.
