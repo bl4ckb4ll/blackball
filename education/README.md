@@ -7,7 +7,7 @@ It does not ask only whether education is culturally admirable or whether some g
 ## Core notes
 
 - [How did you become a museum curator?](dream-jobs/README.md) Read nine accounts of pursuing museum work, including two people who took other jobs. [What did the program deliver?](dream-jobs/museum-work.md) compares vacancies, pay, tuition and graduate destinations.
-- [Solar installation · What do you do for ten hours?](dream-jobs/solar/README.md) Workers describe months on the same task, who gets the wiring and when they get home. [Compare the job ads](dream-jobs/solar/job-ads.md).
+- [Solar installation · What do you do for ten hours?](dream-jobs/solar/README.md) Workers describe months on the same task, who gets the wiring and when they get home. [Compare the job ads](dream-jobs/solar/job-ads.md). [Browse the YouTube catalogue](dream-jobs/youtube.md).
 - [What would I write?](teaching/liberal-arts/README.md) Read *Genji* at Kenyon and Hamilton, try writing about one event three ways, or find a question of your own in 65 course offerings at 25 colleges.
 - [Find a professor](teaching/professors/README.md) to see their courses, readings and writing assignments together.
 - [Research labs](labs/README.md) · Follow a researcher from a course to a thesis and its data, or compare lab rosters and openings over time.
