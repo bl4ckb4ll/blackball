@@ -95,3 +95,5 @@ A placement list could put both Kopel and Pasquini under museum employment. One 
 [Job requirements, money and graduate outcomes](museum-work.md) · [Dated events](events.tsv) · [Sources and limits](sources.tsv) · [Why follow one person across jobs?](../../history/labor/house-of-labor/README.md)
 
 These are selected cases from public interviews, a thesis, collection records, appointment notices and labor documents. Seven people held curatorial titles. Two describe pursuing curation and taking different work in the period covered. The cases were chosen for the detail available about particular decisions. They supply no estimate of the proportion of applicants who got in.
+
+[Next occupation · Solar installation](solar/README.md)
