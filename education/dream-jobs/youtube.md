@@ -1,12 +1,14 @@
-# Ride mechanics, solar installers and construction electricians on YouTube
+# Work on YouTube
 
 [Ride mechanics](#ride-mechanics) · [Opening and closing](#opening-and-closing) · [Breakdowns and shop work](#breakdowns-and-shop-work)
 
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)
 
+[Firefighters](firefighters.md) · [Six people at South Metro](firefighters.md#inside-south-metro) · [Meals and sleep](firefighters.md#meals-and-sleep) · [On call](firefighters.md#on-call) · [Wildland crews and camp](firefighters.md#wildland-crews-and-camp)
+
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[All 48 videos, titles and channels](youtube-videos.tsv) · [162 timestamps and 6 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[All 77 videos, titles and channels](youtube-videos.tsv) · [262 timestamps and 8 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 
