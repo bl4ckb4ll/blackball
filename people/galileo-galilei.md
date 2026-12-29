@@ -4,6 +4,8 @@ Italian mathematician, natural philosopher, and astronomer whose father directed
 
 ## Why this dossier is here
 
+[Galileo on the docks](galileo-on-the-docks/README.md) follows what oar makers taught him at the Venetian Arsenal. How much of that exchange can we trace to his work on the strength of beams?
+
 Galileo is a strong early-modern case of an education purchased for one profession producing access to another.
 
 His father Vincenzo Galilei wanted him to become a physician. Galileo entered the University of Pisa for medicine, but mathematical teaching and contacts drew him in another direction. His father resisted the change before yielding enough for Galileo to pursue mathematics.
