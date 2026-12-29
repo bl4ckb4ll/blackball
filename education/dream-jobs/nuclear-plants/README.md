@@ -4,6 +4,8 @@
 
 Download the [interactive plant directory](Nuclear-plant-work.html) and open it in a browser. Choose a state and a station to follow owners, operators, departments and contractors. Search for “planner” or “union” across the job records.
 
+[From the Chernobyl interviews to 21 US job records](../nuclear-plant-work.md#from-the-lecture-to-a-job) · [Three men from three plants replace one drain valve](../nuclear-plant-work.md) · [A semester off studying history leads to a refueling job](../nuclear-plant-work.md#the-history-student-at-browns-ferry)
+
 ## A month to install what arrived years earlier
 
 *Newport, Michigan*

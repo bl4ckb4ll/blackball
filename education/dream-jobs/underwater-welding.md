@@ -54,6 +54,8 @@ Working Underwater follows the crew to a fuel terminal in Baltimore. Between the
 
 [Great Lakes Now](https://www.greatlakesnow.org/drop-soo-and-lock-it-episode-1011/) visited Keith Mear’s crew near Port Huron. The crew came to measure a retaining wall. They also describe a regular job for DTE, cleaning out the cooling water intakes at power plants.
 
+At Fermi 2 in Michigan, divers found more work while they were inspecting the surfaces they had come to clean. [Who brought in the extra divers and trained them for a nuclear plant?](nuclear-plant-work.md#beyond-the-plant-payroll)
+
 In [another part of Keating’s interview, starting at 28:06](https://bruntworkwear.com/blogs/bucket-talk-podcast/lincoln-lemieux#:~:text=staring%20at%20the%20same%20blade), he remembers staring at the same propeller blade for an hour and a half. He’d been used to listening to music while he worked in the shop. In the water he could hear himself breathe. Off Khor Fakkan, Pepe describes what he looks forward to about that same assignment.
 
 | Video and source | Where to start |

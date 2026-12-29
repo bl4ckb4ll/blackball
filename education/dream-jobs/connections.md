@@ -20,6 +20,8 @@ Follow the company out of the park. All three of these jobs are in Ohio.
 
 **Where did the crew go between spring and November?** Great Lakes [names the trades it hires](https://www.greatlakesway.com/apprenticeships/), including pile drivers, cement masons and millwrights. Its project list follows the company. Did any of the same pile drivers return? A dispatch slip would give us a start on the next job. A worker could tell us how long the wait was.
 
+At a different nuclear plant on Lake Erie there is a record of people moving between jobs. [A photograph at Fermi 2 identifies the two plants that lent workers to replace a drain valve](nuclear-plant-work.md). [A union call at Cook gives the estimated dates for three millwrights](nuclear-plant-work.md#three-millwrights-for-about-three-weeks).
+
 [Find both rides in Ryan’s catalogue](ryan-the-ride-mechanic/README.md) · [What the mechanics did after closing](youtube.md#opening-and-closing)
 
 ## Who got the two full-time jobs?
