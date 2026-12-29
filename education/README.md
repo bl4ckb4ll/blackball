@@ -6,7 +6,8 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
-- [How did you become a museum curator?](dream-jobs/README.md) Read nine accounts of pursuing museum work, including two people who took other jobs. [What did the program deliver?](dream-jobs/museum-work.md) compares vacancies, pay, tuition and graduate destinations.
+- **[Dream jobs](dream-jobs/README.md)** Find an occupation or [compare what two workers say about the same part of the job](dream-jobs/README.md#compare-two-jobs).
+- [How did you become a museum curator?](dream-jobs/museum-curators.md) Read nine accounts of pursuing museum work, including two people who took other jobs. [What did the program deliver?](dream-jobs/museum-work.md) compares vacancies, pay, tuition and graduate destinations.
 - [Ride mechanics on YouTube](dream-jobs/youtube.md#ride-mechanics) Ryan spent his first two years on go-karts. Once they were running he could go help the coaster mechanics. [Opening and closing](dream-jobs/youtube.md#opening-and-closing) · [Breakdowns and shop work](dream-jobs/youtube.md#breakdowns-and-shop-work) · [Calls and delays](dream-jobs/youtube.md#calls-and-delays) · [Ryan’s full channel by subject](dream-jobs/ryan-the-ride-mechanic/README.md)
 - [Solar installation · What do you do for ten hours?](dream-jobs/solar/README.md) Workers describe months on the same task, who gets the wiring and when they get home. [Compare the job ads](dream-jobs/solar/job-ads.md). [Solar videos](dream-jobs/youtube.md#solar-farms).
 - [Firefighters on YouTube](dream-jobs/firefighters.md) What happens when a call comes in during dinner? [Meet six people in one department](dream-jobs/firefighters.md#inside-south-metro) or [follow a wildland crew through a season](dream-jobs/firefighters.md#wildland-crews-and-camp).

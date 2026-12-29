@@ -1,5 +1,7 @@
 # Scuba instructors on YouTube
 
+[Dream jobs](README.md)
+
 Bryan Stafford has a gap between a morning dive and a six o’clock class. A father and son have bought gear from him. The only buoyancy vest in the right model and size for the son is [on a mannequin at the bike shop](https://www.youtube.com/watch?v=5utGDw40MXE&t=717s).
 
 [Between lessons](#between-lessons) · [Teaching underwater](#teaching-underwater) · [Boat crews](#boat-crews) · [Who gets the next class](#who-gets-the-next-class)

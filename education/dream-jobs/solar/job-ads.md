@@ -2,7 +2,7 @@
 
 [The Green Panel in Byron Center, Michigan](https://www.indeed.com/viewjob?jk=92bc8f15d1ef4281) welcomes beginners at a posted **$18–25 an hour**. The ad describes 40–50 hours a week, supervised wiring and regular lifts of up to 75 pounds. It leaves the beginner's starting rate open. [Green Rack Solar in Pittsburgh](https://greenrack.applytojob.com/apply/DnJ3pPbhbv/Solar-And-Roofing-Installation) goes a step further. It says people with no installation or solar experience start at the low end of **$21–25 an hour**. Training is paid. The company mentions a bonus per panel without giving the amount.
 
-[Life on a solar crew](README.md) · [Browse the ads by job](by-role.md) · [Compare qualifications, hours and pay](postings.tsv) · [Trace who works with whom](relationships.tsv) · [Museum work](../README.md)
+[Life on a solar crew](README.md) · [Browse the ads by job](by-role.md) · [Compare qualifications, hours and pay](postings.tsv) · [Trace who works with whom](relationships.tsv) · [Museum work](../museum-curators.md) · [Dream jobs](../README.md)
 
 These are **124 US job advertisements from 68 advertisers**, reviewed December 29, 2026. The [69 installer and helper ads](by-role.md#installers-and-helpers) include laborers, trainees and people who already run parts of a job. The other 55 cover related work. Some applications have closed and some documents are years old. The collection describes what employers asked for and offered. We do not know who got hired.
 

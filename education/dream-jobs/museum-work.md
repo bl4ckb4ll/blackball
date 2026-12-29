@@ -1,8 +1,8 @@
 # What counts as getting a curator job?
 
-[Read the nine accounts](README.md) · [Compare individual events](events.tsv) · [Check the underlying records](sources.tsv)
+[Dream jobs](README.md) · [Read the nine accounts](museum-curators.md) · [Compare individual events](events.tsv) · [Check the underlying records](sources.tsv)
 
-Bard's Hessel Museum credited [Dana Kopel](README.md#dana-kopel) as curator of a show. The New Museum hired her as an editor. A graduate survey that asked only whether she worked in a museum would miss the question she cared about.
+Bard's Hessel Museum credited [Dana Kopel](museum-curators.md#dana-kopel) as curator of a show. The New Museum hired her as an editor. A graduate survey that asked only whether she worked in a museum would miss the question she cared about.
 
 ## What do the schools count?
 
@@ -31,9 +31,9 @@ The [newer placement page](https://www.washington.edu/museology/careers/career-o
 
 ## What does a student get to do?
 
-[Detroit Mercy](https://chass.udmercy.edu/academics/his/museum-studies) describes an 18-credit minor alongside a relevant major as preparation for entry-level museum and related jobs. [Bill Pringle](README.md#bill-pringle) identifies a class that introduced him to public history and a supervisor who remembered his work. Today's credit requirement doesn't tell us his transcript.
+[Detroit Mercy](https://chass.udmercy.edu/academics/his/museum-studies) describes an 18-credit minor alongside a relevant major as preparation for entry-level museum and related jobs. [Bill Pringle](museum-curators.md#bill-pringle) identifies a class that introduced him to public history and a supervisor who remembered his work. Today's credit requirement doesn't tell us his transcript.
 
-[Bard's Center for Curatorial Studies](https://ccs.bard.edu/school/curriculum?locale=en) describes a two-year MA that includes curating a thesis exhibition or equivalent project and writing a scholarly paper. The [Hessel Museum record](https://ccs.bard.edu/museum/exhibitions/266-abstract-sex) shows a project Kopel actually curated. [Laura Mott](README.md#laura-mott) also studied at Bard. Before enrolling she had already worked on a Whitney Biennial. Comparing these histories is useful for identifying prior experience and work done in school. It cannot isolate the effect of attending.
+[Bard's Center for Curatorial Studies](https://ccs.bard.edu/school/curriculum?locale=en) describes a two-year MA that includes curating a thesis exhibition or equivalent project and writing a scholarly paper. The [Hessel Museum record](https://ccs.bard.edu/museum/exhibitions/266-abstract-sex) shows a project Kopel actually curated. [Laura Mott](museum-curators.md#laura-mott) also studied at Bard. Before enrolling she had already worked on a Whitney Biennial. Comparing these histories is useful for identifying prior experience and work done in school. It cannot isolate the effect of attending.
 
 ### What did Washington quote for a year?
 
@@ -87,4 +87,4 @@ Mott reports moves within her career and later a promotion at the same museum. H
 
 To see whether willingness or ability to relocate affected hiring, start with a particular competition. Find applicants who turned down an interview or offer as well as the person who accepted. Record whether a move was needed, reimbursement, the term of the job, competing offers and any explanation the applicants gave. Do the same for unpaid work and for people who left the field. The current accounts can't rank applicants by what they sacrificed.
 
-[Back to the profiles](README.md) · [Work, pay and decision-making in David Montgomery](../../history/labor/house-of-labor/READING.md)
+[Back to the profiles](museum-curators.md) · [Work, pay and decision-making in David Montgomery](../../history/labor/house-of-labor/READING.md)
