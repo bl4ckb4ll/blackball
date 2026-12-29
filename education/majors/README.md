@@ -45,6 +45,8 @@ At Oberlin, [Meredith Warden](https://www.oberlin.edu/blogs/what-i-read-semester
 
 These are selected [thesis abstracts](https://openworks.wooster.edu/independentstudy/). Two projects crossed departments. They establish that particular students pursued these questions. They cannot establish how often others did so or what the degree taught them.
 
+**Work outside the twelve colleges.** While studying history at the University of Alabama, [Chad Dozier took a semester off and worked a refueling outage](../dream-jobs/nuclear-plant-work.md#the-history-student-at-browns-ferry). His account follows the laboring job into radiation protection. It leaves open how he got that first job.
+
 ## Where a count can mislead
 
 **Rider.** The [2021–22 catalog](https://www.rider.edu/sites/default/files/2023-10/RiderUniversity_2021-22_AcademicCatalog.pdf#page=493) required thesis preparation and a senior thesis. The [June 2022 plan](https://www.rideraaup.net/uploads/2/4/7/9/24793560/institutional_tranformation_plan_summary.pdf#page=5) lists the BA for elimination and retains a minor. The [next catalog](https://www.rider.edu/sites/default/files/2023-10/2022-23_AcademicCatalog_RiderUniversity.pdf#page=443) mentions thesis work but lists only a minor under Degrees Offered. The [national table](../philosophy/curricula/frame.tsv) still records two first-major completions for 2025. It cannot tell us when those students entered or whether they used the teach-out.

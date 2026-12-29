@@ -1,5 +1,7 @@
 # Who answers to whom?
 
+[From the Chernobyl interviews to 21 job descriptions](../nuclear-plant-work.md#from-the-lecture-to-a-job) · [Three plants sent people to work on one valve](../nuclear-plant-work.md)
+
 [Station directory and sources](README.md) · [All 569 relationships](Nuclear-plant-relationships.tsv)
 
 The table below covers the 82 connections investigated in detail, including job progression, union representation and work between firms. The full data add the station, ownership and recruitment links.

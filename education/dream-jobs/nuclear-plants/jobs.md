@@ -1,5 +1,7 @@
 # Jobs by plant
 
+[From the Chernobyl interviews to 21 job descriptions](../nuclear-plant-work.md#from-the-lecture-to-a-job) · [Three plants sent people to work on one valve](../nuclear-plant-work.md)
+
 [Station directory and sources](README.md) · [Job data](Nuclear-plant-jobs.tsv)
 
 Shared jobs appear under each associated plant with the same record ID. Dated and undated examples were reviewed on December 29, 2026. Advertisers may have closed or removed the listings.

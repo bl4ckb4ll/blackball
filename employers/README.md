@@ -44,6 +44,7 @@ Current mapped/seeded employers include:
 - Nintendo of America;
 - Nickelodeon;
 - Georgia-Pacific;
+- [DTE, Indiana Michigan Power and the crews they bring in for nuclear outages](../education/dream-jobs/nuclear-plant-work.md) · [People and work by site](../education/dream-jobs/nuclear-plant-work.tsv)
 - [Quantum Signal AI, Watson Engineering and Heat Treat Equipment](industrial/washtenaw-fabrication-and-welding.md) in Southeast Michigan.
 
 See `catalog.tsv` for the cross-employer index and `entry-gates.tsv` for current explicit access routes.

@@ -18,6 +18,8 @@ It is built to make later answers inspectable.
 
 **[What does a ride mechanic do all night?](education/dream-jobs/youtube.md#ride-mechanics)** · Richard worked his way along three trains, adjusting every wheel by headlamp. Ryan remembers a weekly grease job that took three mornings to wipe up. [Browse all 575 uploads from Ryan The Ride Mechanic](education/dream-jobs/ryan-the-ride-mechanic/README.md).
 
+[From the Chernobyl interviews to a valve job at Fermi 2](education/dream-jobs/nuclear-plant-work.md) · How did three men from three different plants end up working on the same drain valve?
+
 **[Solar installation · What do you do for ten hours?](education/dream-jobs/solar/README.md)** · A first-year electrical apprentice and a partner lift panels all day. On another crew people fight over who gets to do the wiring. [Browse 124 job ads](education/dream-jobs/solar/by-role.md). [Solar videos](education/dream-jobs/youtube.md#solar-farms).
 
 **[Firefighters on YouTube](education/dream-jobs/firefighters.md)** · Three utility workers in Holland explain how they make up the time when they leave work for a call. In Colorado a driver races to finish the paperwork before his crew gets a locked car open.

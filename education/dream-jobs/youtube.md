@@ -4,6 +4,8 @@
 
 [Ride mechanics](#ride-mechanics) · [Opening and closing](#opening-and-closing) · [Breakdowns and shop work](#breakdowns-and-shop-work) · [Calls and delays](#calls-and-delays)
 
+[Nuclear plant work](nuclear-plant-work.md) · [Six passages from MIT’s Chernobyl lecture](chernobyl-unit-4.md#michael-shorts-lecture-with-the-record-alongside) · [What turning one valve took](chernobyl-unit-4.md#the-handwheel) · [Mechanics at Fermi 2](nuclear-plant-work.md#before-a-mechanic-can-start)
+
 [Solar farms](#solar-farms) · [Ground crews](#ground-crews) · [Rooftops](#rooftops) · [Access and delays](#access-and-delays) · [Return trips](#return-trips) · [Electrical construction](#electrical-construction)
 
 [Draw for Disney](draw-for-disney/README.md) · [22 videos and 181 time links in the artists’ guide](draw-for-disney/watch.md) · [Two days painting backgrounds](draw-for-disney/watch.md#painting-backgrounds) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
