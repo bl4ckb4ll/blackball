@@ -56,6 +56,8 @@ That’s one transfer the company chose to write up. Back on the solar farm, the
 
 ---
 
+[Who dug the trenches at the Beta Hillcrest solar substation?](../connections.md#who-poured-the-concrete) The same contractor worked on coaster foundations at Cedar Point.
+
 ### What the ads leave open
 
 [Mortenson’s Solar Laborer I ad in Haskell, Texas](https://www.mortenson.com/careers/solar-group/solar-laborer-i-millers-branch-iii-22307) lists laying out posts, assembling racks, installing panels and supplying other trades. It gives no clue how often a person switches among those jobs. [Solar States](https://www.solar-states.com/careers/) lists both bolting frames together and helping connect the system to the grid. How much of each did the last person they hired do yesterday?

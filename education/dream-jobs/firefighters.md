@@ -1,6 +1,6 @@
 # Firefighters on YouTube
 
-[Dream jobs](README.md)
+[Dream jobs](README.md) · [On call or full time in Holland?](firefighter-hiring.md#two-jobs-in-holland) · [Indiana volunteers](firefighter-hiring.md#how-many-firefighters-in-indiana) · [Indianapolis tests and recruit classes](firefighter-hiring.md#one-list-two-classes)
 
 In Holland, Michigan, three utility workers can leave their jobs to answer a fire call. [Who makes up the hours?](https://www.youtube.com/watch?v=78NXitOSMvc&t=146s) In Norwich, Vermont, Matt explains [why he gets out of bed for a call that might be dull](https://www.youtube.com/watch?v=WEHYUsGky4o&t=1118s). He gets to see Aaron or Cody.
 
