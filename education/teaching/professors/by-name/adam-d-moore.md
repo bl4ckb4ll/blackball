@@ -83,7 +83,7 @@ See also [What can someone keep private?](#work-access) · [What happens after a
 
 ## What PHIL 100 required
 
-<a name="work-term-paper"></a>**Pick an argument and defend a position** · The paper counted for 20% and was due June 1. Moore wanted students to work through an argument and defend their own view. Extra reading might help. A survey of the literature was unnecessary. The week 2 entry says only “Moore” at page 526. It cannot by itself establish that the instructor assigned his own writing. The two privacy articles here appeared after the course.
+<a name="work-term-paper"></a>**Pick an argument and defend a position** · The paper counted for 20% and was due June 1. Moore wanted students to work through an argument and defend their own view. He expected students would probably need additional reading and discouraged a comprehensive survey. The week 2 entry says only “Moore” at page 526. It cannot by itself establish that the instructor assigned his own writing. The two privacy articles here appeared after the course.
 
 > a critical examination of one or more of the arguments presented in the assigned readings
 
@@ -97,7 +97,7 @@ See also [University of Washington-Seattle Campus · Reason at Work: Introductor
 
 See also [Pick an argument and defend a position](#work-term-paper) · [How Moore said he would read the papers](#work-criteria)
 
-<a name="work-criteria"></a>**How Moore said he would read the papers** · A writer had to represent other views accurately, state their own clearly, argue well, finish every part and show insight. Blackball’s question for the week on utilitarianism is whether a good intention can settle the screening case if disclosure changes whom people will marry. Moore’s syllabus leaves the paper topic open within the assigned arguments.
+<a name="work-criteria"></a>**How Moore said he would read the papers** · A writer had to represent other views accurately, state their own clearly, argue well, finish every part and show insight. Blackball’s question for the week on utilitarianism is whether a good intention can settle the screening case if disclosure changes whom people will marry. Item 3 lets the writer choose an issue within the assigned arguments. Moore also promised a separate handout whose instructions remain unverified.
 
 [Adam D. Moore · University of Washington · grading criteria · p. 4 · Scales and Criteria For Grading, items 1–5](<https://courses.washington.edu/phil100/04.pdf#page=4>)
 

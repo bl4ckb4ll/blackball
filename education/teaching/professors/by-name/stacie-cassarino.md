@@ -131,7 +131,7 @@ Use your own story from the fiction unit.
 
 [Final self-reflection](<https://sites.smith.edu/eng125-03-f23/?page_id=461>) · Final project, no date on the sheet · No length given
 
-Return to the opening letter and your earlier goals.
+Return to the opening letter and your earlier goals. Post selected reflections on the class website. In a separate grade proposal, explain what course grade you deserve and why.
 
 - Which writers or exercises changed how you compose and revise? Test that account against what you wrote about yourself at the start. What crossed over between genres? _In the prompt_ — [Joan Didion · Why I Write · Sep 12](#read-smith-writing-2023-didion)
 
@@ -186,7 +186,7 @@ Read the essay twice, mark the draft and send the writer a letter with a copy to
 
 [Nonfiction portfolio](<https://commons.mtholyoke.edu/creativewriting2024/writing/nonfiction-portfolio/>) · Mar 1 at noon · 1–2 pages for the memo
 
-Include the revision, marked draft and three peer responses that helped most. Close the memo by proposing a grade and accounting for the revisions.
+Submit the revised essay, the draft with Cassarino’s comments, three helpful peer responses and a memo ending with a grade proposal. Up to three other pieces are optional. Submit in class on paper or by email and post the revision on the class blog.
 
 - Has your sense of what makes an essay good changed? Which writer most affected your work? Describe what you tried after hearing from your readers and what you still want to solve. _On the schedule · citation left open_ — [Joan Didion · Why I Write · Week 1](#read-holyoke-writing-2024-didion) / [Jo Ann Beard · The Fourth State of Matter · Week 3](#read-holyoke-writing-2024-matter) / [Anne Carson · Short Talks · Week 4](#read-holyoke-writing-2024-carson)
 
@@ -205,7 +205,7 @@ Return to Machado’s story. You may rework an earlier exercise. The syllabus is
 
 [Fiction portfolio](<https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/>) · Apr 4 at 8 pm · 1–2 pages for the memo
 
-Include a revised story. In your memo, explain changes you made in response to criticism and propose a grade.
+Submit a revised story and a memo explaining your changes and proposing a grade. Up to three other pieces are optional. Submit in class on paper or by email and post the revised story on the class blog.
 
 - What surprised you about your preferences as a reader of fiction? How did that discovery affect the story you wrote and the way you revised it? _On the schedule · citation left open_ — [Toni Morrison · Recitatif · Week 7](#read-holyoke-writing-2024-morrison) / [Flannery O’Connor · Good Country People · Week 7](#read-holyoke-writing-2024-oconnor) / [Margaret Atwood · Happy Endings · Week 8](#read-holyoke-writing-2024-atwood)
 
@@ -510,9 +510,9 @@ See also [What a reader of the 2018 book confirms](#work-review) · [American Fo
 
 See also [Half a minute in the pan](#work-omelet) · [A recipe asks something of its reader](#work-pair)
 
-<a name="work-phd"></a>**American Food Culture, the Language of Taste, and the Edible Image in Twentieth-Century Literature** · The dissertation record names Michael North as adviser. The first chapter bears a different title and covers different pages from the first chapter of the 2018 book. Use printed page numbers with the PDF links.
+<a name="work-phd"></a>**American Food Culture, the Language of Taste, and the Edible Image in Twentieth-Century Literature** · Cassarino thanks her adviser Michael North. The approval page names him as committee chair. Chapter one has a different title and pagination from the opening chapter of the 2018 book. The dissertation citations here use printed page numbers.
 
-[Stacie Cassarino · UCLA · eScholarship · catalog · 2014 · English PhD, University of California, Los Angeles, item 4bz2g4cw](<https://escholarship.org/uc/item/4bz2g4cw>)
+[Stacie Cassarino · UCLA · eScholarship · dissertation · 2014 · English PhD, UCLA · approval p. iii and Acknowledgements p. vi](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=8>)
 
 See also [Modernist Food and Art of the Ordinary](#work-contents) · [Babbo and Pratt Institute](#work-origins) · [Avant-Garde Food and Art of the Ordinary](#work-bookchapter)
 
@@ -546,7 +546,7 @@ See also [S\*PeRM\*\*K\*T and Tender Buttons](#work-mullen) · [Vibration Cookin
 
 [Harryette Mullen with Caroline Crumpacker · Academy of American Poets · interview · Licked All Over by the English Language · question about form and revision](<https://poets.org/text/licked-all-over-english-language-harryette-mullen-conversation>)
 
-See also [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor) · [Orange In](#work-orange)
+See also [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor) · [Orange In](#work-orange) · [Which Mullen poems appear in class?](#work-mullen-class)
 
 <a name="work-art"></a>**From cookbooks to art projects** · The fourth chapter, *The Work of Art in the Age of Artful Food*, asks whether artists and chefs can change how people consume food or manage its production. Brantley distinguishes visible changes in what restaurants serve from the harder question of what readers do after closing a book.
 
@@ -663,6 +663,12 @@ See also [Smith College · Borderlands/La Frontera, chapters 1–7](#read-smith-
 [Stacie Cassarino · Smith College · exercise · Fall 2023 · week 3, Tuesday 9/19, Poetry, DUE](<https://sites.smith.edu/fys195-01-f23/?page_id=10>)
 
 See also [Two pieces due on September 12](#work-border-story) · [What does the hand do?](#work-whist)
+
+<a name="work-mullen-class"></a>**Which Mullen poems appear in class?** · Week 11 lists “Black Nikes” among prose poems. Week 13 lists “\[up from slobbery\]” and “\[it’s rank it cranks you up\]”. Read these beside Mullen’s account of how she responded to Stein. The schedule names individual poems. It does not ask the class to reproduce Cassarino’s comparison of Mullen with Smart-Grosvenor.
+
+[Stacie Cassarino · Mount Holyoke College · syllabus · Weeks 11 and 13 · Prose Poems and Experimental Lyrics &amp; Soundscapes](<https://commons.mtholyoke.edu/creativewriting2024/syllabus/>)
+
+See also [S\*PeRM\*\*K\*T and Tender Buttons](#work-mullen) · [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor)
 
 [Back to Stacie Cassarino](#profile)
 

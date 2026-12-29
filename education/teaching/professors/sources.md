@@ -55,3 +55,7 @@ For a new teacher, add a row to [introductions.tsv](introductions.tsv) with the 
 Edit the underlying tables. Review ambiguous identities and repeated courses in [catalog.mjs](catalog.mjs) before rebuilding. From this directory, run `node build.mjs --write` and `node --test test.mjs` with Node 22 or later. The build uses only the standard library and resolves files relative to its own location. Running `node build.mjs` without flags checks the committed pages against the tables. It flags obsolete profiles for review.
 
 The optional [offline reader](reader.cjs) uses the same profiles. With Marked available to Node, run `node reader.cjs /absolute/path/to/Blackball-Professors.html` to make a single searchable file. Opening the original course documents requires a connection.
+
+## Unresolved instructor credit
+
+On December 29, 2026 the [Southern Utah syllabus](https://my.suu.edu/syllabus/202610/PHIL-2050-02/) identified Spring 2026 PHIL 2050-02, CRN 13439 (document `1e2689f8bf9436c8d82e`). The [department listing](https://my.suu.edu/syllabus/departments/FLPH/?page=4) placed section 02 in GC 110 on Mondays, Wednesdays and Fridays from 11 to 11:50. Section 01 met earlier in the same room. Neither source names the instructor. The [registration search](https://bannerxe.suu.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search) returned a term selector. Look for a Spring 2026 section record naming the instructor for CRN 13439 before assigning credit.

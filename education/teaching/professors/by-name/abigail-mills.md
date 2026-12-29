@@ -32,7 +32,7 @@ _No writing prompt recorded here._
 
 ## Measuring distance and assigning credit
 
-<a name="work-bylines"></a>**Abigail Mills, Abigail Holmes Mills and Abigail Holmes** · The CV linked from Georgia Tech’s Abigail Mills profile dates her postdoctoral teaching fellowship in the Carter School of Public Policy to 2024. It identifies her Notre Dame dissertation by title and lists articles under both Holmes and Holmes Mills. The CV lists Philosophy of Science in spring 2026. The syllabus below is for a different term.
+<a name="work-bylines"></a>**Abigail Mills, Abigail Holmes Mills and Abigail Holmes** · The CV linked from Georgia Tech’s Abigail Mills profile dates her postdoctoral teaching fellowship in the Carter School of Public Policy to 2024. It identifies her Notre Dame dissertation by title and lists articles under both Holmes and Holmes Mills. The CV lists Philosophy of Science in spring 2026. The linked syllabus is for a different term.
 
 [Abigail Holmes Mills · Georgia Institute of Technology · CV · p. 1 · Affiliations and Education, Publications, Teaching](<https://spp.gatech.edu/people/personCV/f209fd17-3e5d-5f5b-81ff-7327f68a14dc#page=1>)
 
@@ -46,7 +46,7 @@ See also [How do you test a standard before you have one?](#work-candles) · [Wh
 
 See also [Abigail Mills, Abigail Holmes Mills and Abigail Holmes](#work-bylines) · [Why build different distance ladders?](#work-ladder) · [Four questions for Philosophy of Science](#work-class)
 
-<a name="work-ladder"></a>**Why build different distance ladders?** · The dissertation concentrates on the 50-or-100 debate from roughly the 1960s to 2000. Holmes contrasts Gérard de Vaucouleurs’s use of multiple indicators with Allan Sandage and Gustav Tammann’s emphasis on precision. She locates their disagreement in which measurements and models they trusted. The final case asks how the age of the universe bears on the distance scale.
+<a name="work-ladder"></a>**Why build different distance ladders?** · From roughly the 1960s to 2000, astronomers disputed whether the Hubble constant was closer to 50 or 100. Both sides combined multiple measurements. Gérard de Vaucouleurs spread the risk across indicators. Allan Sandage and Gustav Tammann favored indicators they considered precise. Holmes traces the disagreement to which indicators and models each team trusted. Her last case asks how the age of the universe bears on the distance scale.
 
 [Abigail Lynn Holmes · University of Notre Dame · doctoral dissertation abstract · July 9, 2024 · abstract, opening and chapters 4–5](<https://curate.nd.edu/articles/dataset/Climbing_the_Cosmic_Distance_Ladder/26103637>)
 
@@ -54,7 +54,7 @@ See also [How do you test a standard before you have one?](#work-candles) · [Wh
 
 <a name="work-estimates"></a>**What were 50 and 100 measuring?** · NASA’s 1994 account puts Sandage’s team near 50 and de Vaucouleurs’s near 100 kilometres per second per megaparsec. At a fixed recession speed the lower estimate puts a galaxy twice as far away. These were rival estimates at the time. Blackball supplies this contemporary source as context for the dissertation.
 
-[NASA Science · NASA · contemporary account · October 26, 1994 · paragraphs on the units of the Hubble constant and the two lines of investigation](<https://science.nasa.gov/missions/hubble/hubble-space-telescope-measures-precise-distance-to-the-most-remote-galaxy-yet/>)
+[NASA Hubble Mission Team · Goddard Space Flight Center · NASA · contemporary account · October 26, 1994 · paragraphs on the units of the Hubble constant and the two lines of investigation](<https://science.nasa.gov/missions/hubble/hubble-space-telescope-measures-precise-distance-to-the-most-remote-galaxy-yet/>)
 
 See also [Why build different distance ladders?](#work-ladder) · [Who discovered the expanding universe?](#work-discovery)
 
