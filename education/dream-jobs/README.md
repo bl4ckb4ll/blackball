@@ -20,6 +20,8 @@ Choose a job to read about the work. The links with times jump to the passage on
 
 ## First-person accounts
 
+[Three shifts at Chernobyl Unit 4](chernobyl-unit-4.md) pairs interviews with the operating log and six passages from Michael Short’s MIT lecture. The turbine test passed from one shift to the next as the crew waited for the grid dispatcher.
+
 These links go directly to interviews and personal accounts. The WWOOF visit is an unpaid exchange for meals and lodging.
 
 | Work | Where to start |
