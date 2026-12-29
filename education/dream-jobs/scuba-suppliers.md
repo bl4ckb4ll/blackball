@@ -1,5 +1,7 @@
 # Who supplies a scuba class?
 
+[Dream jobs](README.md) · Download the [searchable guide](Scuba-suppliers.html) and open it in a browser to find people, suppliers and tasks across 74 records.
+
 An instructor in North Carolina is going through his stock list. The order he needs to place for a customer is too small. Follow the people who buy, make, deliver and repair the gear.
 
 [The instructor’s workday](scuba-instructors.md#between-lessons) · [All the connections and sources](scuba-suppliers.tsv)

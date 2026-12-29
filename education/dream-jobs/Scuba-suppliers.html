@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who supplies a scuba class? • Blackball</title>
+<style>
+:root{--ink:#102d38;--deep:#072b3a;--ocean:#0f535f;--water:#0f675f;--linen:#f8f7f1;--dim:#47626b;--fine:#c4d4d1;--accent:#ffbf79;--rust:#9e3b1d;--mono:ui-monospace,Consolas,monospace;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-padding-top:92px}body{margin:0;color:var(--ink);background:var(--linen);font:16px/1.52 var(--sans)}[hidden]{display:none!important}h1,h2,h3,p{margin:0}a{color:var(--water);text-underline-offset:3px}a:hover{color:var(--rust)}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #db7436;outline-offset:3px}
+.frame{width:min(1190px,91%);margin:0 auto}
+header{background:var(--deep);color:#fffdf4;border-top:5px solid var(--accent)}.mast{display:flex;justify-content:space-between;gap:22px;align-items:center;padding:18px 0;border-bottom:1px solid #44606b;font-size:14px}.mark{color:var(--accent);font:700 13px var(--mono);letter-spacing:.12em}.mast a,header .deck a{color:#d0eee6}
+.lead{display:grid;grid-template-columns:1fr min(37%,394px);gap:8%;align-items:center;padding:42px 0 46px}
+.eyebrow,.stamp,.asidehead,.ticketTitle{font:600 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+header .eyebrow{color:#a4d6ce}h1{font:normal clamp(48px,6.1vw,84px)/1.02 var(--serif);letter-spacing:-.045em;margin:12px 0 18px;text-wrap:balance}
+.deck{font:normal 19px/1.5 var(--sans);max-width:615px;color:#deedea}
+.ticket{background:#f7e8c8;color:var(--ink);padding:23px 26px 22px;box-shadow:7px 7px 0 #246267;border-top:4px solid var(--accent);font-size:15px}
+.ticketTitle{display:flex;justify-content:space-between;gap:12px;color:#80361d}.ticket h2{font:400 29px/1.12 var(--serif);margin:12px 0}.ticket .numbers{border-block:1px dashed #a8997f;padding:9px 0;margin:12px 0}
+.numbers div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}.numbers b{font:600 16px/1.5 var(--mono);white-space:nowrap}.ticket p{line-height:1.45}.ticket a{display:inline-block;margin-top:11px;font-weight:650;font-size:14px;color:#0c514d}
+.bar{background:#e0eeea;position:sticky;top:0;z-index:5;border-bottom:1px solid #b8ceca}.tools{display:flex;gap:12px;align-items:center;padding-block:13px}.tools label{flex:1}.tools #count{font:600 13px var(--mono);white-space:nowrap;min-width:118px;text-align:right}
+input,select,button{border:1px solid #8aa9a6;background:white;color:var(--ink);font:500 15px var(--sans);border-radius:4px;padding:9px 12px;min-width:0;max-width:100%}input{width:100%}select,button{cursor:pointer}button{background:var(--ocean);color:white;border-color:var(--ocean)}button:hover{background:var(--deep)}#jump{display:none}
+.layout{display:grid;grid-template-columns:195px minmax(0,1fr);gap:6%;align-items:start}.asidehead{color:var(--rust);margin-bottom:11px}aside{position:sticky;top:92px;margin-top:38px;max-height:calc(100vh - 113px);overflow:auto}nav a{display:flex;align-items:baseline;gap:12px;text-decoration:none;padding:7px 3px;border-top:1px solid var(--fine);font-weight:550;font-size:15px;color:var(--ink)}nav a b{font:500 12px var(--mono);color:var(--dim)}nav a:hover,nav a.now{background:#dfebe4;color:var(--water)}.sectiontitle{max-width:790px;padding:38px 0 25px}.sectiontitle .eyebrow{color:var(--rust)}h2{font:400 clamp(34px,3.4vw,47px)/1.1 var(--serif);letter-spacing:-.035em;text-wrap:balance}.sectiontitle h2{margin:9px 0 14px}.sectiontitle p{font:normal 21px/1.43 var(--serif);max-width:710px;color:var(--ocean)}section+section{border-top:2px solid #19464b;margin-top:17px}
+article{display:grid;grid-template-columns:26% 1fr;gap:4%;padding:24px 0 26px;border-top:1px solid var(--fine);overflow-wrap:anywhere}
+article:target{background:#f9efd2;box-shadow:-9px 0 #e2a052,9px 0 #f9efd2}
+.who{line-height:1.35}.who strong{font-weight:700;color:var(--ocean);font-size:17px}.who span{display:block;font-size:15px;margin-top:4px;color:var(--dim)}
+h3{font:600 22px/1.2 var(--serif);letter-spacing:-.015em;margin-bottom:8px}.what p{font-size:16.5px;max-width:68ch;line-height:1.58}.citations{display:flex;flex-wrap:wrap;gap:4px 19px;margin-top:12px}.citations a{font-size:14px;font-weight:580}.citations a span{font-size:12px}.stamp{color:var(--dim);font-size:11.5px;margin-top:12px;letter-spacing:.045em}.stamp a{color:var(--dim);font-weight:600}footer{padding:30px 0 70px;max-width:790px;border-top:2px solid var(--ocean);color:var(--dim)}footer p{font-size:15px;margin:10px 0 20px}#empty{padding:48px 0;font:28px var(--serif)}.visually{position:absolute;clip:rect(1px,1px,1px,1px);width:1px;height:1px;overflow:hidden}.filtering .sectiontitle p{display:none}.filtering .sectiontitle h2{font-size:30px;margin-bottom:0}.filtering .sectiontitle{padding:25px 0 16px}
+@media(max-width:940px){.layout{display:block}aside{display:none}.lead{gap:5%;grid-template-columns:1fr 39%}#jump{display:block}.tools #count{min-width:0;white-space:normal}.ticket{padding:17px}.ticket h2{font-size:25px}#jump,#kind{max-width:168px}.deck{font-size:17px}}
+@media(max-width:740px){html{scroll-padding-top:120px}.mast{font-size:13px;gap:10px}.mark{font-size:11px;letter-spacing:.07em}.lead{display:block;padding:26px 0 30px}h1{font-size:clamp(44px,9vw,59px);max-width:540px}.ticket{margin-top:22px;box-shadow:4px 4px 0 #246267}.ticket h2{font-size:24px;margin:5px 0}.ticket .numbers{padding:6px 0;margin:8px 0}.tools{display:grid;grid-template-columns:1fr 1fr auto;gap:7px;padding-block:9px}.tools label{grid-column:1 / 3;grid-row:1}.tools #count{grid-row:1;grid-column:3;font-size:12px;white-space:normal;width:80px}.tools select,button{width:100%;font-size:14px;padding:9px 5px}input{font-size:16px;padding:9px}.tools #kind,.tools #jump{max-width:100%}article{grid-template-columns:1fr;gap:12px;padding:19px 0 22px}.who span{display:inline;font-size:14px}.who span:before{content:" / ";color:#638381}.who strong{font-size:15px}.sectiontitle{padding:28px 0 22px}.sectiontitle p{font-size:20px}.eyebrow{font-size:11px}.what p{font-size:16px}.citations a{padding-block:3px}.stamp{font-size:11px}.frame{width:90%}.ticket p{font-size:14px}}
+@media print{.bar,aside,.mast a{display:none}header{color:var(--ink);background:white}.lead{padding:12px 0;gap:3%}.deck,header .eyebrow{color:var(--ink)}h1{font-size:42px}h2{font-size:30px}.ticket{box-shadow:none;border:1px solid var(--fine)}.layout{display:block}article{break-inside:avoid}.sectiontitle{break-after:avoid}.frame{width:100%}.what p{font-size:11pt}.citations a{font-size:10pt}}
+</style>
+</head><body id="top">
+<header><div class="frame">
+<div class="mast"><span class="mark">BLACKBALL &nbsp;/&nbsp; DREAM JOBS</span><a href="https://github.com/bl4ckb4ll/blackball/blob/b68dd296326323e0d1c37c9a8447788278d53769/education/dream-jobs/scuba-instructors.md#between-lessons" target="_blank" rel="noreferrer">Scuba instructors ↗</a></div>
+<div class="lead"><div><div class="eyebrow">Suppliers &amp; working lives &nbsp;·&nbsp; 29 Dec 2026</div>
+<h1>Who supplies a scuba class?</h1>
+<p class="deck">Bryan Stafford has a problem between lessons. A customer’s order is too small for his supplier. <a href="#class">He checks the stock list</a> to see what else he can buy.</p></div>
+<div class="ticket"><div class="ticketTitle"><span>Huish Outdoors</span><span>2021</span></div>
+<h2>Six sets for the rental rack</h2>
+<div class="numbers"><div><span>Dealer guide list</span><b>$5,059.50</b></div><div><span>Rental program</span><b>$3,541.68</b></div></div>
+<p>One supplier’s offer to dealers. Keep the sets in rental for a year and account for them at audit. Stafford’s supplier is unknown.</p>
+<a href="#terms">Read the dealer terms →</a></div>
+</div></div></header>
+<div class="bar"><div class="frame tools">
+<label><span class="visually">Search people, companies, places and work</span><input type="search" id="q" placeholder="Search a person, firm or task" autocomplete="off"></label>
+<select id="jump" aria-label="Go to a section"><option value="">Sections</option><option value="class">The order</option><option value="rite">Dive Rite</option><option value="road">Sales calls</option><option value="terms">Dealer terms</option><option value="suits">Drysuits</option><option value="factory">Factory floor</option><option value="cylinders">Cylinders</option><option value="bench">Regulator repair</option><option value="gas">Gas and testing</option><option value="boats">Boat work</option><option value="pay">Pay and hiring</option></select>
+<select id="kind" aria-label="Filter by source"><option value="">All sources</option><option>Catalog</option><option>Company record</option><option>Dealer terms</option><option>Factory record</option><option>First person</option><option>Job ad</option><option>Product specification</option><option>Project account</option><option>Service records</option><option>Shop terms</option><option>Software</option><option>Staff profile</option><option>Territory list</option><option>Vendor account</option><option>Work form</option><option>Workday</option><option>Worker interview</option></select>
+<button type="button" id="clear">Reset</button><output id="count" aria-live="polite">74 entries</output></div></div>
+<div class="frame layout">
+<aside><div class="asidehead">In this profile</div><nav aria-label="Chapters"><a href="#class"><b>01</b> The order</a><a href="#rite"><b>02</b> Dive Rite</a><a href="#road"><b>03</b> Sales calls</a><a href="#terms"><b>04</b> Dealer terms</a><a href="#suits"><b>05</b> Drysuits</a><a href="#factory"><b>06</b> Factory floor</a><a href="#cylinders"><b>07</b> Cylinders</a><a href="#bench"><b>08</b> Regulator repair</a><a href="#gas"><b>09</b> Gas and testing</a><a href="#boats"><b>10</b> Boat work</a><a href="#pay"><b>11</b> Pay and hiring</a><a href="#notes"><b>–</b> Source notes</a></nav></aside>
+<main id="main"><div id="empty" hidden>No matches. Try a surname or a shorter phrase.</div><section id="class" data-tab="The order"><div class="sectiontitle"><div class="eyebrow">01 &nbsp;/&nbsp; The order &nbsp;·&nbsp; Taylorsville, North Carolina</div><h2>One customer, a minimum order</h2><p>Bryan Stafford has a class at six. A customer needs freediving gear by the end of the week. The instructor has to find enough other things to buy.</p></div><article id="S001" data-kind="Workday">
+<div class="who"><strong>Bryan Stafford</strong><span>Lake Hickory Scuba</span></div>
+<div class="what"><h3>Buying for one customer</h3><p>At 3:06 in the recording Stafford is looking through the stock list. He needs enough other merchandise to meet the supplier’s minimum. The supplier and the dollar threshold are unidentified.</p>
+<div class="citations"><a href="https://www.youtube.com/watch?v=5utGDw40MXE&amp;t=186s" target="_blank" rel="noreferrer">Shop day, 3:06<span aria-hidden="true"> ↗</span></a> <a href="https://github.com/bl4ckb4ll/blackball/blob/b68dd296326323e0d1c37c9a8447788278d53769/education/dream-jobs/scuba-instructors.md#between-lessons" target="_blank" rel="noreferrer">Blackball caption notes<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S001">S001</a> &nbsp;·&nbsp; Workday &nbsp;·&nbsp; 2018</div></div>
+</article><article id="S002" data-kind="Workday">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>Local bicycle shop</span></div>
+<div class="what"><h3>Trading floor space for referrals</h3><p>A bike shop gets a cut of the introductory dives it sells. A father and son have bought gear from Stafford. The only vest in the son’s size and model is on the bike shop’s mannequin, so Stafford takes another one over to swap.</p>
+<div class="citations"><a href="https://www.youtube.com/watch?v=5utGDw40MXE&amp;t=691s" target="_blank" rel="noreferrer">Bike shop, 11:31<span aria-hidden="true"> ↗</span></a> <a href="https://www.youtube.com/watch?v=5utGDw40MXE&amp;t=717s" target="_blank" rel="noreferrer">The vest, 11:57<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S002">S002</a> &nbsp;·&nbsp; Workday &nbsp;·&nbsp; 2018</div></div>
+</article><article id="S003" data-kind="Staff profile">
+<div class="who"><strong>Tim Stafford</strong><span>Bryan Stafford</span></div>
+<div class="what"><h3>Who runs the classes</h3><p>Lake Hickory lists Tim as president and his son Bryan as vice president. Bryan trains instructors, supervises the company’s teaching and runs the video channel. Both teach.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/staff" target="_blank" rel="noreferrer">Staff directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S003">S003</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S004" data-kind="Shop terms">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>Scuba Schools International</span></div>
+<div class="what"><h3>A $250 reason to buy at the shop</h3><p>The $699 open-water course includes digital lessons and the SSI app. Students supply their own mask, snorkel, fins, boots and wetsuit. Buying those five items from the shop waives a $250 rental charge for the other gear. SSI lists Lake Hickory as an instructor training center. The cost of the five items is separate.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/courses/open-water-scuba-diver" target="_blank" rel="noreferrer">Course and exclusions<span aria-hidden="true"> ↗</span></a> <a href="https://www.divessi.com/en/divecenter/lake-hickory-scuba-inc-taylorsville-nc-north-carolina-usa-united-states-809571" target="_blank" rel="noreferrer">SSI directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S004">S004</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; 2027 class listing</div></div>
+</article><article id="S005" data-kind="Software">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>Dive Shop 360</span></div>
+<div class="what"><h3>Software for the counter</h3><p>The shop links to a Dive360 storefront and credits DiveShop360 on its site. The software company offers rental tracking, repair tickets and access to SSI certification records. The public pages reveal which storefront the shop uses. We don’t know which other features the staff uses.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/" target="_blank" rel="noreferrer">Shop footer<span aria-hidden="true"> ↗</span></a> <a href="https://diveshop360.com/features" target="_blank" rel="noreferrer">Rental and repair features<span aria-hidden="true"> ↗</span></a> <a href="https://diveshop360.com/integrations" target="_blank" rel="noreferrer">SSI integration<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S005">S005</a> &nbsp;·&nbsp; Software &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S006" data-kind="Software">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>Smartwaiver</span></div>
+<div class="what"><h3>Who collects the forms</h3><p>The shop sends customers to Smartwaiver for trip and event waivers and its dock agreement. The links identify another supplier, though the shop’s contract terms are unknown.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/" target="_blank" rel="noreferrer">Waiver links<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S006">S006</a> &nbsp;·&nbsp; Software &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S007" data-kind="Vendor account">
+<div class="who"><strong>Summer Halstead and Riley Memmott</strong><span>Dive Shop 360</span></div>
+<div class="what"><h3>Getting a shop’s inventory into the system</h3><p>Halstead managed implementation and Memmott led sales. At a session for shop operators they answered questions about the software. Dealers could import descriptions from brand catalogs and synchronize suggested prices. A separate customer at the event reported that moving her inventory data from EVE took about two weeks.</p>
+<div class="citations"><a href="https://rds.diveshop360.com/speakers" target="_blank" rel="noreferrer">Summit staff list<span aria-hidden="true"> ↗</span></a> <a href="https://diveshop360.com/blog/first-annual-retail-dive-summit-event-highlights" target="_blank" rel="noreferrer">Vendor’s event account<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S007">S007</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; 2024</div></div>
+</article></section><section id="rite" data-tab="Dive Rite"><div class="sectiontitle"><div class="eyebrow">02 &nbsp;/&nbsp; Dive Rite &nbsp;·&nbsp; Ohio, Tennessee and Florida</div><h2>From the dive shop to the supplier</h2><p>Shops in North Carolina and Michigan both list gear from Dive Rite, based in Lake City, Florida. Its staff biographies tell us how a shop manager and an engineer got there.</p></div><article id="S008" data-kind="Catalog">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>Dive Rite</span></div>
+<div class="what"><h3>A strap in the catalog</h3><p>Lake Hickory lists Dive Rite cylinder straps and hose retainers. This establishes a retail listing. The supplier on the 2018 order remains unknown.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/product-groups/dive-rite-brand-gear" target="_blank" rel="noreferrer">Shop catalog<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/contact-dive-rite/" target="_blank" rel="noreferrer">Dive Rite address<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S008">S008</a> &nbsp;·&nbsp; Catalog &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S009" data-kind="Shop terms">
+<div class="who"><strong>Huron Scuba</strong><span>Dive Rite</span></div>
+<div class="what"><h3>A harness in the rental fleet</h3><p>In Ann Arbor, Michigan, Huron Scuba lists Dive Rite TransPacs alongside buoyancy gear from SCUBAPRO, SeaQuest and Halcyon. A customer can try one and apply the rental fee to a similar purchase within seven days of returning it. The page gives no inventory date.</p>
+<div class="citations"><a href="https://huronscuba.com/equipment/rental-gear-and-rates/" target="_blank" rel="noreferrer">Huron rentals<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S009">S009</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S010" data-kind="First person">
+<div class="who"><strong>Lamar Hires</strong><span>Dive Rite</span></div>
+<div class="what"><h3>Walking a mile with cylinders</h3><p>Hires and his diving partners started Dive Rite in 1984 with thirteen tools for cave exploration. In his account of the TransPac, the problem in Iwate, Japan, was getting through dry stretches between flooded ones. The same person had to swim, climb and walk with the cylinders on.</p>
+<div class="citations"><a href="https://diverite.com/about-dive-rite/" target="_blank" rel="noreferrer">Company history<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/birth-of-the-transpac/" target="_blank" rel="noreferrer">Hires on the harness<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/products/backplates-harnesses/transpac-harness/" target="_blank" rel="noreferrer">TransPac design<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S010">S010</a> &nbsp;·&nbsp; First person &nbsp;·&nbsp; 1984 and 1990s</div></div>
+</article><article id="S011" data-kind="Staff profile">
+<div class="who"><strong>Shelby Brown</strong><span>Dive Rite</span></div>
+<div class="what"><h3>International sales</h3><p>Brown learned to dive during a college semester in the Bahamas. Back in Columbus, Ohio, she signed up for more courses. The local shop offered her a job. She taught and managed it for nine years before moving to Florida, where Dive Rite lists her in international sales.</p>
+<div class="citations"><a href="https://diverite.com/staff-view/shelby-brown/" target="_blank" rel="noreferrer">Brown’s biography<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/about-dive-rite/" target="_blank" rel="noreferrer">Staff directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S011">S011</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; From 2014</div></div>
+</article><article id="S012" data-kind="Staff profile">
+<div class="who"><strong>Daniel Vickers</strong><span>Dive Rite</span></div>
+<div class="what"><h3>Purchasing and product engineering</h3><p>Vickers started diving during college. After graduation he worked in production engineering for a Tennessee automotive electronics maker. He and his wife spent three years saving and planning a move to north Florida. A year after the move, Dive Rite hired him to buy and design equipment.</p>
+<div class="citations"><a href="https://diverite.com/staff-view/daniel-vickers/" target="_blank" rel="noreferrer">Vickers’s biography<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/about-dive-rite/" target="_blank" rel="noreferrer">Staff directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S012">S012</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; From 2003</div></div>
+</article><article id="S013" data-kind="Staff profile">
+<div class="who"><strong>Lee Ann Hires</strong><span>Dive Rite</span></div>
+<div class="what"><h3>The student who became chief financial officer</h3><p>Lee Ann met Lamar Hires when he taught her first scuba course. They married within a year. The company lists her as chief financial officer and him as president and CEO. She already owned a different business at age 25. When the couple bought Dive Rite in 1997, she sold hers to work there full time.</p>
+<div class="citations"><a href="https://diverite.com/staff-view/lee-ann-hires/" target="_blank" rel="noreferrer">Lee Ann’s biography<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/about-dive-rite/" target="_blank" rel="noreferrer">Staff directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S013">S013</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; From 1986</div></div>
+</article><article id="S014" data-kind="Staff profile">
+<div class="who"><strong>John McCain</strong><span>Dive Rite</span></div>
+<div class="what"><h3>Domestic sales</h3><p>McCain grew up with two diving parents, started diving in 2005 and began pursuing professional ratings in 2010. Dive Rite assigns him domestic sales and lists instructor qualifications with three organizations. His biography gives no account list or pay formula.</p>
+<div class="citations"><a href="https://diverite.com/staff-view/john-mccain/" target="_blank" rel="noreferrer">McCain’s biography<span aria-hidden="true"> ↗</span></a> <a href="https://diverite.com/about-dive-rite/" target="_blank" rel="noreferrer">Staff directory<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S014">S014</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; From 2005</div></div>
+</article></section><section id="road" data-tab="Sales calls"><div class="sectiontitle"><div class="eyebrow">03 &nbsp;/&nbsp; Sales calls &nbsp;·&nbsp; California and the road</div><h2>Who got the new product job</h2><p>At first Peter Radsliff thought the sequence was simple. He finished college, the phone rang and a manufacturer asked him to interview. Two years passed before he learned who had arranged the call.</p></div><article id="S015" data-kind="First person">
+<div class="who"><strong>Wes Williams</strong><span>Peter Radsliff</span></div>
+<div class="what"><h3>An introduction he never saw</h3><p>Radsliff was managing Bamboo Reef when he finished an industrial arts degree. A friend, Wes Williams, had managed that shop and gone on to run Oceanic as general manager. Williams recommended Radsliff to Oceanic CEO Bob Hollis without telling Radsliff.</p>
+<div class="citations"><a href="https://peterradsliff.substack.com/p/10th-installment-of-my-memoir" target="_blank" rel="noreferrer">Radsliff’s memoir, chapter 8<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S015">S015</a> &nbsp;·&nbsp; First person &nbsp;·&nbsp; 1983, recalled in 2026</div></div>
+</article><article id="S016" data-kind="First person">
+<div class="who"><strong>Peter Radsliff</strong><span>Oceanic</span></div>
+<div class="what"><h3>A company car shared between territories</h3><p>Radsliff wanted product development. Dan Emke had a sales opening. Radsliff recalls earning 2½ times his retail income and covering 26 states. Jennifer Linton finished her own territory and handed him the company Oldsmobile in St. Louis. Shop owners including Evelyn Dudas helped him learn the business.</p>
+<div class="citations"><a href="https://peterradsliff.substack.com/p/10th-installment-of-my-memoir" target="_blank" rel="noreferrer">The first sales trip<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S016">S016</a> &nbsp;·&nbsp; First person &nbsp;·&nbsp; 1980s</div></div>
+</article><article id="S017" data-kind="First person">
+<div class="who"><strong>Dan Emke</strong><span>Peter Radsliff</span></div>
+<div class="what"><h3>Why a position opened</h3><p>A little over a year later Emke wanted to cover Radsliff’s territory as an independent rep. He persuaded Hollis to create a product manager position for Radsliff. In that job Radsliff worked with Patricia McKenney, recruited from BlueWater Wetsuits to build Oceanic’s wetsuit business.</p>
+<div class="citations"><a href="https://peterradsliff.substack.com/p/10th-installment-of-my-memoir" target="_blank" rel="noreferrer">From sales to products<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S017">S017</a> &nbsp;·&nbsp; First person &nbsp;·&nbsp; 1980s</div></div>
+</article><article id="S018" data-kind="Vendor account">
+<div class="who"><strong>Dave Pollock</strong><span>Riptide Sales Group</span></div>
+<div class="what"><h3>Who contracts with the brands</h3><p>Pollock describes working as a commercial diver and instructor, owning stores in Canada and the Caribbean and running Mares North America. His company offers manufacturers a choice between straight commission and a lower commission plus a monthly payment. Individual reps’ earnings are undisclosed.</p>
+<div class="citations"><a href="https://www.riptidescuba.com/packages-1" target="_blank" rel="noreferrer">Pollock on Riptide<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S018">S018</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S019" data-kind="Vendor account">
+<div class="who"><strong>Riptide Sales Group</strong><span>LEFEET</span></div>
+<div class="what"><h3>Selling to dealers</h3><p>Riptide names LEFEET among its clients. Reps visit shops in their territory and the company says it sends monthly campaigns to about 1,100 dealers. Its roster assigns North Carolina to Scott Evans and Michigan to Allison Strako.</p>
+<div class="citations"><a href="https://www.riptidescuba.com/packages-1" target="_blank" rel="noreferrer">Clients and calls<span aria-hidden="true"> ↗</span></a> <a href="https://www.riptidescuba.com/riptide-reps" target="_blank" rel="noreferrer">Territory list<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S019">S019</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S020" data-kind="Catalog">
+<div class="who"><strong>Lake Hickory Scuba</strong><span>LEFEET</span></div>
+<div class="what"><h3>Where the evidence stops</h3><p>Lake Hickory lists LEFEET scooters, batteries and mounting kits. Scott Evans covers the state for a firm that represents the brand. Neither source identifies who took this shop’s order.</p>
+<div class="citations"><a href="https://lakehickoryscuba.com/product-groups/lefeet-underwater-scooters-and-accessories" target="_blank" rel="noreferrer">Shop listings<span aria-hidden="true"> ↗</span></a> <a href="https://www.riptidescuba.com/riptide-reps" target="_blank" rel="noreferrer">Rep roster<span aria-hidden="true"> ↗</span></a> <a href="https://www.riptidescuba.com/packages-1" target="_blank" rel="noreferrer">Agency clients<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S020">S020</a> &nbsp;·&nbsp; Catalog &nbsp;·&nbsp; Undated</div></div>
+</article></section><section id="terms" data-tab="Dealer terms"><div class="sectiontitle"><div class="eyebrow">04 &nbsp;/&nbsp; Dealer terms &nbsp;·&nbsp; Huish Outdoors, 2021</div><h2>Why that brand is in the pool</h2><p>Huish acquired Oceanic and Hollis in 2017. Its 2021 dealer guide tells stores that putting equipment into classes and rentals familiarizes divers with the products the store wants to sell. The guide documents the offer. None of the named shops here has been shown to participate.</p></div><article id="S021" data-kind="Company record">
+<div class="who"><strong>Huish Outdoors</strong><span>Oceanic and Hollis</span></div>
+<div class="what"><h3>Which company set the terms</h3><p>Huish announced its acquisition of the two brands on May 1, 2017. That was decades after Radsliff joined Oceanic.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/press-releases/huish-outdoors-acquires-oceanic-and-hollis/" target="_blank" rel="noreferrer">Acquisition notice<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S021">S021</a> &nbsp;·&nbsp; Company record &nbsp;·&nbsp; 2017</div></div>
+</article><article id="S022" data-kind="Dealer terms">
+<div class="who"><strong>Huish Outdoors</strong><span>US dealers</span></div>
+<div class="what"><h3>The cost of a small order</h3><p>The domestic minimum for finished goods was $100. The schedule assigned a $15 handling charge to orders below that amount. This is an example of the sort of calculation a buyer faces. Stafford’s video predates the guide by three years.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=21" target="_blank" rel="noreferrer">Ordering and shipping, p. 21<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S022">S022</a> &nbsp;·&nbsp; Dealer terms &nbsp;·&nbsp; 2021</div></div>
+</article><article id="S023" data-kind="Dealer terms">
+<div class="who"><strong>Huish Outdoors</strong><span>Rental departments</span></div>
+<div class="what"><h3>Six sets or more</h3><p>The guide priced one specified Oceanic package at $843.25 list and $590.28 for rental, with a six-set minimum. At those printed prices six came to $3,541.68 instead of $5,059.50 list. The $1,517.82 difference is relative to list. The shop’s usual net price could differ.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=10" target="_blank" rel="noreferrer">Rental packages, p. 10<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S023">S023</a> &nbsp;·&nbsp; Dealer terms &nbsp;·&nbsp; 2021</div></div>
+</article><article id="S024" data-kind="Dealer terms">
+<div class="who"><strong>Huish Outdoors</strong><span>Local sales representative</span></div>
+<div class="what"><h3>Who approved the deal</h3><p>The rep had to approve the order. The dealer had to maintain the equipment and keep it in rentals for at least twelve months. For units missing at audit or sold early, the guide called for billing the difference between standard dealer and program prices.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=12" target="_blank" rel="noreferrer">Conditions, p. 12<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S024">S024</a> &nbsp;·&nbsp; Dealer terms &nbsp;·&nbsp; 2021</div></div>
+</article><article id="S025" data-kind="Dealer terms">
+<div class="who"><strong>Huish Outdoors</strong><span>Instructors and divemasters</span></div>
+<div class="what"><h3>A discount tied to influence</h3><p>The Key Person program offered eligible instructors, divemasters and shop staff 20% off list with rep approval. Participants agreed to use the gear for at least a year and supply a testimonial and feedback if asked. Huish explicitly valued what they could sell through conversations in the water, in the shop and online.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=15" target="_blank" rel="noreferrer">Purpose and obligations, p. 15<span aria-hidden="true"> ↗</span></a> <a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=16" target="_blank" rel="noreferrer">Eligibility, p. 16<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S025">S025</a> &nbsp;·&nbsp; Dealer terms &nbsp;·&nbsp; 2021</div></div>
+</article><article id="S026" data-kind="Dealer terms">
+<div class="who"><strong>Huish Outdoors</strong><span>Trade-in customers and dealers</span></div>
+<div class="what"><h3>A photo of the destroyed item</h3><p>A separate program aimed to take used gear off the market. The shop had to send its rep pictures of the destroyed trade-in and its serial number for approval. The document gives no count of items destroyed or their prior condition.</p>
+<div class="citations"><a href="https://www.huishoutdoors.com/wp-content/uploads/2020/12/HuishOutdoors_2021_DealerResourcesGuide.pdf#page=13" target="_blank" rel="noreferrer">Trade-in rules, p. 13<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S026">S026</a> &nbsp;·&nbsp; Dealer terms &nbsp;·&nbsp; 2021</div></div>
+</article></section><section id="suits" data-tab="Drysuits"><div class="sectiontitle"><div class="eyebrow">05 &nbsp;/&nbsp; Drysuits &nbsp;·&nbsp; Essex, Connecticut · Turku, Finland · Brastad, Sweden</div><h2>An instructor’s van became a repair business</h2><p>Divers Cove takes in suits by mail from across the United States. Its technicians can even change the length of the sleeves, legs or torso. Two of the brands the shop services specify valves from the same Swedish company.</p></div><article id="S027" data-kind="Company record">
+<div class="who"><strong>Ed Rosacker</strong><span>Divers Cove</span></div>
+<div class="what"><h3>From a van to three storefronts</h3><p>Rosacker began teaching and selling equipment out of his van in 1981. He moved into his basement, then a storefront. In 1991 he bought Charlie Wolf’s Sea Wolf Divers and moved to Essex Plaza. The business eventually occupied three storefronts.</p>
+<div class="citations"><a href="https://diverscove.com/about-divers-cove.php" target="_blank" rel="noreferrer">Shop history<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S027">S027</a> &nbsp;·&nbsp; Company record &nbsp;·&nbsp; 1981–1991 and after</div></div>
+</article><article id="S028" data-kind="Service records">
+<div class="who"><strong>Divers Cove</strong><span>Ursuit</span></div>
+<div class="what"><h3>Where a leaking suit goes</h3><p>The shop describes tank tests, boot changes, zipper work and seal replacement. It warns customers that volume has lengthened turnaround. It names Ursuit, Waterproof and Fourth Element as brands it repairs officially in the US. Ursuit lists Divers Cove in Essex for diving and service.</p>
+<div class="citations"><a href="https://diverscove.com/diving-equipment-service-repair.php" target="_blank" rel="noreferrer">Repair department<span aria-hidden="true"> ↗</span></a> <a href="https://www.ursuit.com/en/retailers/" target="_blank" rel="noreferrer">Ursuit directory, search for Essex<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S028">S028</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S029" data-kind="Job ad">
+<div class="who"><strong>Divers Cove</strong><span>Suit repair applicants</span></div>
+<div class="what"><h3>The wording of the ad changed</h3><p>An earlier indexed version named a full-time suit repair technician. The version checked on December 29 offered full-time work and training to nondivers without naming the post. Neither version gave a wage. The specific opening may have closed.</p>
+<div class="citations"><a href="https://diverscove.com/divers-cove-specials.php" target="_blank" rel="noreferrer">Shop notice<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S029">S029</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S030" data-kind="Product specification">
+<div class="who"><strong>Waterproof</strong><span>SI TECH and YKK</span></div>
+<div class="what"><h3>What schools asked for</h3><p>Waterproof says schools, instructors and resorts wanted a durable, economical rental suit. Its D70 SC features a metal YKK/BDM rear zipper and SI TECH inlet and outlet valves.</p>
+<div class="citations"><a href="https://waterproof.eu/products/drysuits/d70-sc/" target="_blank" rel="noreferrer">D70 SC specifications<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S030">S030</a> &nbsp;·&nbsp; Product specification &nbsp;·&nbsp; D70 SC</div></div>
+</article><article id="S031" data-kind="Product specification">
+<div class="who"><strong>Ursuit</strong><span>SI TECH and YKK</span></div>
+<div class="what"><h3>The same suppliers on a different suit</h3><p>Ursuit lists SI TECH valves and a YKK BDM metal front zipper on the Response FZ, with alternatives available. These specifications identify component brands. No particular suit is traced through the Essex repair bench.</p>
+<div class="citations"><a href="https://www.ursuit.com/en/products/diving/200201-ursuit-response-fz/" target="_blank" rel="noreferrer">Response FZ specifications<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S031">S031</a> &nbsp;·&nbsp; Product specification &nbsp;·&nbsp; Response FZ</div></div>
+</article><article id="S032" data-kind="Company record">
+<div class="who"><strong>Ursuit</strong><span>Sioen Industries</span></div>
+<div class="what"><h3>The back room in Turku</h3><p>Ursuit started cutting wetsuits to fit customers behind a Turku dive shop in 1964. The company now reports manufacturing in Turku and Valga, Estonia, as part of Sioen Industries.</p>
+<div class="citations"><a href="https://www.ursuit.com/en/ursuit/" target="_blank" rel="noreferrer">Company history<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S032">S032</a> &nbsp;·&nbsp; Company record &nbsp;·&nbsp; From 1964</div></div>
+</article></section><section id="factory" data-tab="Factory floor"><div class="sectiontitle"><div class="eyebrow">06 &nbsp;/&nbsp; Factory floor &nbsp;·&nbsp; Turku, Finland · 2019</div><h2>A seam you can’t unpick</h2><p>Eight people at Ursuit described making an AWS surface survival suit to the Finnish union magazine Tekijä. The plant also makes diving suits. The workers are describing a specific surface suit here. Their division of labor and their estimates belong to that job.</p></div><article id="S033" data-kind="Worker interview">
+<div class="who"><strong>Marja Hallikainen</strong><span>Ursuit</span></div>
+<div class="what"><h3>Patterns</h3><p>Hallikainen updated the patterns on screen for both standard and made-to-measure suits. She changed the pattern before anyone laid out the cloth.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 1 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S033">S033</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S034" data-kind="Worker interview">
+<div class="who"><strong>Marita Järvinen</strong><span>Ursuit</span></div>
+<div class="what"><h3>Fitting pieces onto cloth</h3><p>Järvinen moved the pieces around on screen, preserving the direction of the grain. She had fitted them into more than 80% of the cloth in the layout in front of her. The factory average is unknown.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 2 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S034">S034</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S035" data-kind="Worker interview">
+<div class="who"><strong>Saara Kantonen</strong><span>Ursuit</span></div>
+<div class="what"><h3>The automatic cutter</h3><p>Kantonen positioned the fabric so the cutter would get every piece out whole. She had trained in clothing production and knew the company through her father’s diving. Nine months into the job, she had spent four months at the cutter.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 3 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S035">S035</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S036" data-kind="Worker interview">
+<div class="who"><strong>Nina Ståhlberg</strong><span>Ursuit</span></div>
+<div class="what"><h3>Why the sewing team can’t use pins</h3><p>One operator sewed the whole suit and pressed on the reinforcements. Catch a fold by mistake and the panel had to be replaced. Taking out the stitches would leave holes that leaked. Ståhlberg had been sewing for 33 years and led the team.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 4 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S036">S036</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S037" data-kind="Worker interview">
+<div class="who"><strong>Tarja Lehtinen</strong><span>Ursuit</span></div>
+<div class="what"><h3>The pocket zipper</h3><p>Lehtinen sealed the dry pocket’s zipper with a hot-nozzle taping machine. Faulty pieces went back. The magazine also identifies her as the chief shop steward who tried the finished suit in a lake in December.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 5 and lake test · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S037">S037</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S038" data-kind="Worker interview">
+<div class="who"><strong>Magnus Törnqvist</strong><span>Ursuit</span></div>
+<div class="what"><h3>Recognizing a coworker’s hands</h3><p>Törnqvist said it took about a year to get good at fitting seals. Stretch the collar too far and it wrinkles. After six years he still sometimes had trouble. He could usually tell who fitted a collar by looking at the result.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 6 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S038">S038</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S039" data-kind="Worker interview">
+<div class="who"><strong>Mikael Hovi</strong><span>Ursuit</span></div>
+<div class="what"><h3>Leak testing</h3><p>Hovi inspected the seams for leaks. Air inside the suit made bubbles appear in the soapy water outside wherever air escaped.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 7 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S039">S039</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S040" data-kind="Worker interview">
+<div class="who"><strong>Muhamad Muhamad</strong><span>Ursuit</span></div>
+<div class="what"><h3>Checking the order</h3><p>Muhamad checked the suit against the customer’s order and packed it with gloves, a detachable hood, a hat, instructions and zipper wax. He had done that job for about four years.</p>
+<div class="citations"><a href="https://tekijalehti.fi/2019/01/21/taidonnayte-ursuit-pelastautumispuku-tama-paalla-ei-palele/" target="_blank" rel="noreferrer">Tekijä, worker 8 · Finnish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S040">S040</a> &nbsp;·&nbsp; Worker interview &nbsp;·&nbsp; 2019</div></div>
+</article><article id="S041" data-kind="Staff profile">
+<div class="who"><strong>Jonas Axelsson</strong><span>SI TECH</span></div>
+<div class="what"><h3>From student placement to ownership</h3><p>Founder Stig Insulán supervised Axelsson’s placement. Axelsson worked on prototype tooling and product design, moved into sales and management, joined the board in 2009 and bought the business in 2010 after seven years there. SI TECH’s later job ad places it in Asting Group.</p>
+<div class="citations"><a href="https://www.sitech.se/articles/at-the-rudder.aspx" target="_blank" rel="noreferrer">Company profile from 2014<span aria-hidden="true"> ↗</span></a> <a href="https://www.sitech.se/news/job-vacancy-november-2026.aspx" target="_blank" rel="noreferrer">2026 company description<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S041">S041</a> &nbsp;·&nbsp; Staff profile &nbsp;·&nbsp; 2003–2010</div></div>
+</article><article id="S042" data-kind="Job ad">
+<div class="who"><strong>SI TECH</strong><span>Product developer</span></div>
+<div class="what"><h3>Taking drawings back to the toolmaker</h3><p>The Swedish ad for a full-time day job in Brastad asks the designer to work with mold makers and see how parts behave in injection molding, machining and assembly. The designer revises the work accordingly. Technician experience or an engineering degree can be the starting point. Product development, 3D CAD, Swedish and English are expected. Pay is unspecified.</p>
+<div class="citations"><a href="https://www.sitech.se/news/job-vacancy-november-2026.aspx" target="_blank" rel="noreferrer">Position and duties · Swedish<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S042">S042</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; November 2026</div></div>
+</article></section><section id="cylinders" data-tab="Cylinders"><div class="sectiontitle"><div class="eyebrow">07 &nbsp;/&nbsp; Cylinders &nbsp;·&nbsp; Novi, Michigan · Harrison, Ohio · northern Italy</div><h2>Who made the tank and who sold it?</h2><p>Motor City Scuba lists paired Faber steel cylinders for rent in Novi. Faber describes how it forms steel. Blue Steel names the person who covers Michigan. The shop’s invoice would tell us whether those particular tanks came through him.</p></div><article id="S043" data-kind="Shop terms">
+<div class="who"><strong>Motor City Scuba</strong><span>Faber</span></div>
+<div class="what"><h3>Which cylinders are in the fleet</h3><p>The Novi list includes Faber HP100 and HP133 doubles. It also names SCUBAPRO equipment, Garmin computers and SANTI heated garments. A listing establishes what the shop offers, without identifying the wholesaler.</p>
+<div class="citations"><a href="https://motorcityscuba.com/rental-gear" target="_blank" rel="noreferrer">Motor City rental list<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S043">S043</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S044" data-kind="Vendor account">
+<div class="who"><strong>Blue Steel</strong><span>Faber</span></div>
+<div class="what"><h3>Selling to storefronts</h3><p>Blue Steel identifies itself as a distributor for Italy’s Faber. It and Kaplan Scuba say they serve dealers with physical stores in North America and the Caribbean. Their office and warehouse are in Harrison, Ohio.</p>
+<div class="citations"><a href="https://bluesteelscuba.com/about/" target="_blank" rel="noreferrer">Distribution policy<span aria-hidden="true"> ↗</span></a> <a href="https://bluesteelscuba.com/contact/" target="_blank" rel="noreferrer">Warehouse and territories<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S044">S044</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S045" data-kind="Vendor account">
+<div class="who"><strong>Blue Steel</strong><span>San-O-Sub</span></div>
+<div class="what"><h3>Whose name goes on the valve</h3><p>Blue Steel says San-O-Sub makes valves, manifolds and components to carry Blue Steel’s label. San-O-Sub describes supplying equipment makers, distributors and firms that put complete systems together.</p>
+<div class="citations"><a href="https://bluesteelscuba.com/about/" target="_blank" rel="noreferrer">Private-label components<span aria-hidden="true"> ↗</span></a> <a href="https://www.sanosub.com/diving-solutions/" target="_blank" rel="noreferrer">San-O-Sub’s diving line<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S045">S045</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S046" data-kind="Territory list">
+<div class="who"><strong>Shawn Harrison</strong><span>Blue Steel</span></div>
+<div class="what"><h3>The Michigan territory</h3><p>Blue Steel assigns Michigan and twelve other states to Harrison. A territory list identifies a contact. It cannot establish a sale to Motor City Scuba.</p>
+<div class="citations"><a href="https://bluesteelscuba.com/contact/" target="_blank" rel="noreferrer">Regional representatives<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S046">S046</a> &nbsp;·&nbsp; Territory list &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S047" data-kind="Factory record">
+<div class="who"><strong>Faber</strong><span>Steel cylinder production</span></div>
+<div class="what"><h3>Starting with flat steel</h3><p>Faber identifies cold drawing from plate as its process for a 2023 scuba design. Its general production chart covers repeated forming, heat treatment, machining the neck, hardness and ultrasonic checks, pressure testing and packing. It does not identify the plant or batch behind the Novi cylinders.</p>
+<div class="citations"><a href="https://faber-italy.com/new-lighter-design-for-faber-diving-cylinders/" target="_blank" rel="noreferrer">Diving cylinder design<span aria-hidden="true"> ↗</span></a> <a href="https://faber-italy.com/pdf/20214-T1-production-from-plate.pdf#page=1" target="_blank" rel="noreferrer">Factory process sheet<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S047">S047</a> &nbsp;·&nbsp; Factory record &nbsp;·&nbsp; 2023 and undated</div></div>
+</article><article id="S048" data-kind="Job ad">
+<div class="who"><strong>Faber</strong><span>Machine operator</span></div>
+<div class="what"><h3>Where routine maintenance starts</h3><p>In Castelfranco Veneto, Italy, the turning-machine operator sets up, cleans and performs basic maintenance on the machine, then measures parts. The ad asks for some similar experience, drawing literacy and availability across three shifts. It leaves the product line unspecified.</p>
+<div class="citations"><a href="https://faber-italy.com/recruitment/tornitore-cnc-castelfranco-veneto-tv/" target="_blank" rel="noreferrer">Production operator · Italian<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S048">S048</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S049" data-kind="Job ad">
+<div class="who"><strong>Faber</strong><span>Mechanical maintenance</span></div>
+<div class="what"><h3>Mechanical, hydraulic and pneumatic faults</h3><p>At the same plant a mechanic diagnoses mechanical, hydraulic and pneumatic failures, records the work and coordinates with production. The ad includes junior applicants and asks for some prior experience, technical schooling or equivalent and shift availability.</p>
+<div class="citations"><a href="https://faber-italy.com/recruitment/manutentore-meccanico-castelfranco-veneto-tv/" target="_blank" rel="noreferrer">Plant mechanic · Italian<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S049">S049</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S050" data-kind="Job ad">
+<div class="who"><strong>Faber</strong><span>Maintenance shift lead</span></div>
+<div class="what"><h3>Who decides what gets fixed first</h3><p>In a separate posting, the lead sets the shift’s priorities, manages fault reports in the plant’s production software and helps production analyze failures. Faber asks for industrial maintenance experience and prefers prior coordination work. None of the three postings ties the worker to a particular scuba order.</p>
+<div class="citations"><a href="https://faber-italy.com/recruitment/team-leader-manutenzione-meccanica-civ/" target="_blank" rel="noreferrer">Team lead · Italian<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S050">S050</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article></section><section id="bench" data-tab="Regulator repair"><div class="sectiontitle"><div class="eyebrow">08 &nbsp;/&nbsp; Regulator repair &nbsp;·&nbsp; Michigan and Utah</div><h2>What went in the work bin?</h2><p>A regulator delivers breathing gas from the cylinder. The technician has to return the customer’s particular arrangement of hoses and gauges. At Huron Scuba in Ann Arbor, someone draws it before taking it apart.</p></div><article id="S051" data-kind="Shop terms">
+<div class="who"><strong>Moby’s Dive Shop</strong><span>Cressi</span></div>
+<div class="what"><h3>When class and rental customers need the same gear</h3><p>The Grand Rapids shop counts 24 rental regulators, most made by Cressi, and 32 buoyancy vests. The store warns that a busy class schedule can leave little gear for walk-in rentals.</p>
+<div class="citations"><a href="https://mobysdive.com/scuba-gear-rentals/" target="_blank" rel="noreferrer">Fleet list and availability<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S051">S051</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S052" data-kind="Service records">
+<div class="who"><strong>Huron Scuba</strong><span>Bench technicians</span></div>
+<div class="what"><h3>The 37 steps behind a service bill</h3><p>Start a work order, enter it in the log and assign a bin. Record the initial test, draw the layout and sort the parts. Technicians clean metal ultrasonically and plastics and rubber by hand. At the end they record results, complete warranty paperwork, return the old parts and show the customer the test.</p>
+<div class="citations"><a href="https://huronscuba.com/equipment/service/" target="_blank" rel="noreferrer">Huron’s service checklist<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S052">S052</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S053" data-kind="Service records">
+<div class="who"><strong>Dive Gear Express</strong><span>Pacific Scuba Repair</span></div>
+<div class="what"><h3>Sending out a mixed set</h3><p>The Florida retailer services the brands and models it sells. For a customer with several makes to send together it names a workshop in Riverton, Utah, that handles a wider range. The workshop acknowledges the referral. Neither side reports how many orders it generates.</p>
+<div class="citations"><a href="https://www.divegearexpress.com/faq/question/who-can-service-dgx-gears-brand-regulators-93" target="_blank" rel="noreferrer">Retailer’s referral<span aria-hidden="true"> ↗</span></a> <a href="https://www.pacificscubarepair.com/" target="_blank" rel="noreferrer">Workshop<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S053">S053</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S054" data-kind="Company record">
+<div class="who"><strong>Glynn Palmer</strong><span>Pacific Scuba Repair</span></div>
+<div class="what"><h3>How much work comes in</h3><p>The shop identifies Palmer as founder and reports servicing over 1,500 regulators a year across the business. The figure gives no staffing level, time per unit or individual quota.</p>
+<div class="citations"><a href="https://www.pacificscubarepair.com/about" target="_blank" rel="noreferrer">Shop biography<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S054">S054</a> &nbsp;·&nbsp; Company record &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S055" data-kind="Service records">
+<div class="who"><strong>Pacific Scuba Repair</strong><span>Mail-in customers</span></div>
+<div class="what"><h3>Permission to change a hose</h3><p>The form asks for the deadline and separate decisions on hoses, batteries and the mouthpiece. It gives two weeks if parts are available and a $50 rush charge. The price list gives $90 for the first and second stages together, parts extra unless under warranty. These are bills to the customer.</p>
+<div class="citations"><a href="https://www.pacificscubarepair.com/request-service" target="_blank" rel="noreferrer">Intake form<span aria-hidden="true"> ↗</span></a> <a href="https://www.pacificscubarepair.com/price-list" target="_blank" rel="noreferrer">Price list<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S055">S055</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S056" data-kind="Service records">
+<div class="who"><strong>Pacific Scuba Repair</strong><span>Scuba Instruments</span></div>
+<div class="what"><h3>A record of what changed</h3><p>The shop identifies Scuba Instruments as its test equipment supplier. It records performance on arrival and after rebuilding, keeps a history for each unit and shows a sample report with a flow graph. One pictured job involved a corroded first stage from a contaminated steel cylinder.</p>
+<div class="citations"><a href="https://www.pacificscubarepair.com/services" target="_blank" rel="noreferrer">Bench photos and sample report<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S056">S056</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S057" data-kind="Vendor account">
+<div class="who"><strong>Pacific Scuba Repair</strong><span>An earlier repairer</span></div>
+<div class="what"><h3>Who pays for damage?</h3><p>In the workshop’s account, someone at another shop drilled through a stuck plug and damaged the regulator body. That shop blamed an earlier repairer for overtightening the plug. The page shows the damage and gives only one side of the dispute.</p>
+<div class="citations"><a href="https://www.pacificscubarepair.com/price-list" target="_blank" rel="noreferrer">Workshop account below the prices<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S057">S057</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; Undated</div></div>
+</article></section><section id="gas" data-tab="Gas and testing"><div class="sectiontitle"><div class="eyebrow">09 &nbsp;/&nbsp; Gas and testing &nbsp;·&nbsp; North Carolina, Florida, Oklahoma and Texas</div><h2>The cylinder that came back</h2><p>Two cylinders have returned from pressure testing in Stafford’s workday. He still has inspections, records and fills ahead of him before class. Other shops identify the companies that supply their gases or test samples of their air. Those are different jobs.</p></div><article id="S058" data-kind="Workday">
+<div class="who"><strong>Bryan Stafford</strong><span>An unnamed cylinder tester</span></div>
+<div class="what"><h3>Two cylinders before class</h3><p>At 20:18 in the recording Stafford inspects two returned cylinders. At 20:53 the entries and fills are still to come. The account gives no testing company to attach to this job.</p>
+<div class="citations"><a href="https://www.youtube.com/watch?v=5utGDw40MXE&amp;t=1218s" target="_blank" rel="noreferrer">Inspection<span aria-hidden="true"> ↗</span></a> <a href="https://www.youtube.com/watch?v=5utGDw40MXE&amp;t=1253s" target="_blank" rel="noreferrer">Remaining work<span aria-hidden="true"> ↗</span></a> <a href="https://github.com/bl4ckb4ll/blackball/blob/b68dd296326323e0d1c37c9a8447788278d53769/education/dream-jobs/scuba-instructors.md#between-lessons" target="_blank" rel="noreferrer">Blackball caption notes<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S058">S058</a> &nbsp;·&nbsp; Workday &nbsp;·&nbsp; 2018</div></div>
+</article><article id="S059" data-kind="Shop terms">
+<div class="who"><strong>Huron Scuba</strong><span>Haskel</span></div>
+<div class="what"><h3>Who else uses the filling station?</h3><p>The Ann Arbor shop names its Haskel gas booster. It also fills breathing apparatus cylinders for local businesses. The page leaves those customers unnamed.</p>
+<div class="citations"><a href="https://huronscuba.com/equipment/service/" target="_blank" rel="noreferrer">Cylinder fills<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S059">S059</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S060" data-kind="Shop terms">
+<div class="who"><strong>Flipper’s Diving</strong><span>Airgas of Jacksonville</span></div>
+<div class="what"><h3>An order by text message</h3><p>Customers send a photo of the tanks they have left and specify the order. Staff fill daily, analyze nitrox, label the tanks, set them out for pickup and text payment instructions. Flipper’s names Airgas as supplier and tester of its oxygen and helium.</p>
+<div class="citations"><a href="https://flippersdiving.com/pages/fill-station" target="_blank" rel="noreferrer">Fill station and pickup<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S060">S060</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S061" data-kind="Job ad">
+<div class="who"><strong>Airgas of Jacksonville</strong><span>Plant operator</span></div>
+<div class="what"><h3>Moving cylinders through the plant</h3><p>Airgas listed a full-time industrial filling job involving forklifts, cylinder tracking, quality checks and maintenance of pumps and compressors. Shift flexibility and occasional extra hours appear among requirements. Industrial maintenance experience is preferred. This requisition identifies no particular customer or gas batch.</p>
+<div class="citations"><a href="https://airliquidehr.wd3.myworkdayjobs.com/en-US/AirgasExternalCareer/job/Plant-Operator_R10099578" target="_blank" rel="noreferrer">Indexed job description<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S061">S061</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; R10099578</div></div>
+</article><article id="S062" data-kind="Shop terms">
+<div class="who"><strong>Nautical Adventures Scuba</strong><span>Trace Analytics</span></div>
+<div class="what"><h3>Samples from a lake shop</h3><p>The Cookson, Oklahoma, shop names Trace Analytics as the lab that tests its air several times each summer. Owner Tim Knight also teaches rebreather diving. The shop offers a year’s air fills with a $30 visual inspection.</p>
+<div class="citations"><a href="https://www.nauticaladventuresscuba.com/air--nitrox-fills.html" target="_blank" rel="noreferrer">Shop’s fill offer<span aria-hidden="true"> ↗</span></a> <a href="https://nauticaladventuresscuba.com/courses/ccr-training" target="_blank" rel="noreferrer">Knight’s teaching<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S062">S062</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S063" data-kind="Service records">
+<div class="who"><strong>Trace Analytics</strong><span>Dive shops</span></div>
+<div class="what"><h3>What the lab sends back</h3><p>The Austin lab describes a four-ounce vial returned by mail and a report in one to three working days from receipt. Staff call on a failed result and offer a free retest within 30 days. Its roster names Amy Murillo as quality manager. The records do not identify who handled the Oklahoma samples.</p>
+<div class="citations"><a href="https://www.airchecklab.com/services/breathing-air/dive-compressed-air-testing/" target="_blank" rel="noreferrer">Laboratory service<span aria-hidden="true"> ↗</span></a> <a href="https://www.airchecklab.com/contact/our-team-of-experts/" target="_blank" rel="noreferrer">Lab roster<span aria-hidden="true"> ↗</span></a> <a href="https://www.airchecklab.com/contact/contact-us/" target="_blank" rel="noreferrer">Austin office<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S063">S063</a> &nbsp;·&nbsp; Service records &nbsp;·&nbsp; Undated</div></div>
+</article></section><section id="boats" data-tab="Boat work"><div class="sectiontitle"><div class="eyebrow">10 &nbsp;/&nbsp; Boat work &nbsp;·&nbsp; Marine installations</div><h2>Where the sauna used to be</h2><p>The installation crew had to get a compressor into a space once occupied by a sauna. Two other accounts tell us how parts got to Florida installers and who equipped a research ship.</p></div><article id="S064" data-kind="Project account">
+<div class="who"><strong>Moondog Dive Outfitters</strong><span>Nitrox Solutions and A&amp;R Marine</span></div>
+<div class="what"><h3>Removing a sauna</h3><p>The captain and crew stripped out the sauna. Access was so tight that Nitrox Solutions built the replacement system in sections. A&amp;R Marine made its base and cylinder-bank mounts. Moondog credits all three firms on the project. It leaves the yacht unnamed.</p>
+<div class="citations"><a href="https://moondogdive.com/engineering-furniture/" target="_blank" rel="noreferrer">Installation portfolio, sauna project<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S064">S064</a> &nbsp;·&nbsp; Project account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S065" data-kind="Project account">
+<div class="who"><strong>Andre and crew</strong><span>A&amp;R Marine</span></div>
+<div class="what"><h3>What the fabricator keeps in-house</h3><p>Moondog describes Andre’s crew building compressor enclosures, dive lockers and engine-room furniture. A&amp;R handles design, fabrication, plumbing, electrical work and powder coating in its own shop.</p>
+<div class="citations"><a href="https://moondogdive.com/engineering-fabrication/" target="_blank" rel="noreferrer">Fabrication partnership<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S065">S065</a> &nbsp;·&nbsp; Project account &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S066" data-kind="Vendor account">
+<div class="who"><strong>Brownie’s Third Lung</strong><span>Swagelok</span></div>
+<div class="what"><h3>One numbered bag for each part</h3><p>Brownie’s replaced plumbing on compressors intended for use on land with 25 to 35 stainless components per unit. Swagelok’s Mulberry, Florida, center bagged each part separately and matched the numbers to a packing list. Brownie’s president Robert Carmichael said a missing part could idle an installation for days.</p>
+<div class="citations"><a href="https://northerncal.swagelok.com/blog/brownies-third-lung-breathes-easier-after-installing-swagelok" target="_blank" rel="noreferrer">Swagelok case study<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S066">S066</a> &nbsp;·&nbsp; Vendor account &nbsp;·&nbsp; 2016</div></div>
+</article><article id="S067" data-kind="Project account">
+<div class="who"><strong>LW Americas</strong><span>Fins Attached</span></div>
+<div class="what"><h3>Two compressors aboard Sharkwater</h3><p>Brownie’s Marine Group names LW Americas as installer of two LW 320 MC compressors on the research vessel. Fins Attached’s own specifications list two L&amp;W scuba compressors and a nitrox maker. Only the installer’s side identifies the models. Neither source identifies the fittings vendor.</p>
+<div class="citations"><a href="https://browniesmarinegroup.com/bmg-sharkwater/" target="_blank" rel="noreferrer">Installation announcement<span aria-hidden="true"> ↗</span></a> <a href="https://finsattached.org/wp-content/uploads/Sharkwater-Deck4-1.pdf#page=4" target="_blank" rel="noreferrer">Vessel specifications, p. 4<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S067">S067</a> &nbsp;·&nbsp; Project account &nbsp;·&nbsp; 2017</div></div>
+</article><article id="S068" data-kind="Work form">
+<div class="who"><strong>Moondog Dive Outfitters</strong><span>Onboard crew</span></div>
+<div class="what"><h3>After the installers leave</h3><p>For a compressor without an hour meter, Moondog’s blank log has spaces for start and stop times, accumulated filter time, maintenance remarks, supervisor initials and the last air test. It shows the record expected of the crew. We have no completed log for either vessel.</p>
+<div class="citations"><a href="https://moondogdive.com/wp-content/uploads/2020/10/COMPRESSOR-LOG-Manual-unit-no-hour-meter-1.pdf#page=1" target="_blank" rel="noreferrer">Blank log sheet<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S068">S068</a> &nbsp;·&nbsp; Work form &nbsp;·&nbsp; Undated</div></div>
+</article></section><section id="pay" data-tab="Pay and hiring"><div class="sectiontitle"><div class="eyebrow">11 &nbsp;/&nbsp; Pay and hiring &nbsp;·&nbsp; US job ads and teaching arrangements</div><h2>What the employer priced</h2><p>Pacific Scuba Divers in Sunnyvale quotes pay for two jobs on the same page where it invites instructors to send a résumé. The instructor rate is absent. None of these advertisements tells us what a particular employee took home.</p></div><article id="S069" data-kind="Job ad">
+<div class="who"><strong>Pacific Scuba Divers</strong><span>Part-time shop staff</span></div>
+<div class="what"><h3>$18–$22 an hour</h3><p>In Sunnyvale, California, staff help customers, lay out rentals, clean returns, fill cylinders and keep the shop stocked. The listing mentions repetitive motion and lifting 50 pounds or more. It asks for basic computer skills and allows applicants without a dive certification.</p>
+<div class="citations"><a href="https://pacificscubadivers.com/careers" target="_blank" rel="noreferrer">Shop staff<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S069">S069</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S070" data-kind="Job ad">
+<div class="who"><strong>Pacific Scuba Divers</strong><span>Full-time shop manager</span></div>
+<div class="what"><h3>$25–$35 an hour</h3><p>The same store asks for a certified diver with customer-service experience. The manager directs staff, uses the register, creates classes and tours, sells products and can still be expected to lift 50 pounds or more. The employer lists 40 hours on a flexible schedule.</p>
+<div class="citations"><a href="https://pacificscubadivers.com/careers" target="_blank" rel="noreferrer">Shop manager<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S070">S070</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S071" data-kind="Job ad">
+<div class="who"><strong>Huish Outdoors</strong><span>Junior assembly technician</span></div>
+<div class="what"><h3>$19.50 an hour</h3><p>The Costa Mesa, California, ad called the position entry level and listed one to two years of production or assembly work. Pick parts, assemble regulator stages and hoses, test breathing resistance and leaks, record results on paperwork that travels with the job and help count inventory. It specifies long periods standing, tight spaces and lifting up to 50 pounds. The brand is unspecified.</p>
+<div class="citations"><a href="https://www.indeed.com/viewjob?jk=d5ff254c95cadd20" target="_blank" rel="noreferrer">Expired full-time posting<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S071">S071</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Expired</div></div>
+</article><article id="S072" data-kind="Job ad">
+<div class="who"><strong>Sierra Diving Center</strong><span>Salesperson and instructor</span></div>
+<div class="what"><h3>Store hours and lessons paid separately</h3><p>For the combined job Sierra lists 30–40 hours with weekends, hourly pay plus commission in the store and separate pay for teaching. Duties include stock, getting gear ready for class and learning equipment service. No base rate or commission schedule is published.</p>
+<div class="citations"><a href="https://sierradive.com/job.htm" target="_blank" rel="noreferrer">Combined job description<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S072">S072</a> &nbsp;·&nbsp; Job ad &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S073" data-kind="Shop terms">
+<div class="who"><strong>Pura Vida Divers</strong><span>Independent instructors</span></div>
+<div class="what"><h3>What a former student can earn from the shop</h3><p>The Florida shop offers instructor alumni discounts on charters, rentals and use of its facilities. It offers commission when they help their students buy gear there. The rate and actual earnings are unknown.</p>
+<div class="citations"><a href="https://pro.puravidadivers.com/independent-instructor-program/" target="_blank" rel="noreferrer">Alumni program<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S073">S073</a> &nbsp;·&nbsp; Shop terms &nbsp;·&nbsp; Undated</div></div>
+</article><article id="S074" data-kind="Company record">
+<div class="who"><strong>Kona Honu Divers</strong><span>Instructors</span></div>
+<div class="what"><h3>A different kind of commission</h3><p>This Hawaii operator says its instructors’ commission depends on the number of students taught. That makes class size relevant to pay even before considering any equipment sale. The account gives no individual pay history.</p>
+<div class="citations"><a href="https://konahonudivers.com/articles/dive-industry-jobs/" target="_blank" rel="noreferrer">Employer’s description<span aria-hidden="true"> ↗</span></a></div>
+<div class="stamp"><a title="Link to this entry" href="#S074">S074</a> &nbsp;·&nbsp; Company record &nbsp;·&nbsp; Undated</div></div>
+</article></section><footer id="notes"><h3>Source notes</h3><p>Checked December 29, 2026. The workday passages use Blackball’s notes on the captions of Bryan Stafford’s October 2018 recording. Employers describe their own staffing, products and posted pay. A job ad records an offer and may have expired. First-person accounts give the speaker’s experience. The Finnish interviews and the Swedish and Italian job ads are paraphrased in English.</p><p>Each entry links to the relevant passage or document. Names that appear in the same territory or catalog need an invoice, an order record or a participant’s account before we can attribute a specific sale.</p><a href="#top">Back to the beginning ↑</a></footer></main></div>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'").replace(/\s+/g,' ');
+const rows=all('article'), secs=all('section'), nav=all('nav a'), q=$('#q'), kind=$('#kind');
+const words=rows.map(r=>norm(r.textContent+' '+r.closest('section').querySelector('.eyebrow').textContent+' '+r.closest('section').querySelector('h2').textContent));
+function search(move=true){
+  const terms=norm(q.value).trim().split(' ').filter(Boolean);let n=0;
+  rows.forEach((r,i)=>{r.hidden=Boolean((kind.value&&r.dataset.kind!==kind.value)||!terms.every(t=>words[i].includes(t)));if(!r.hidden)n++});
+  secs.forEach(s=>{s.hidden=!s.querySelector('article:not([hidden])');$('nav a[href="#'+s.id+'"]').hidden=s.hidden;});
+  $('#empty').hidden=n>0;
+  $('#count').textContent=(n===rows.length?n:n+' of '+rows.length)+(n===rows.length?' entries':'');
+  document.body.classList.toggle('filtering',!!(terms.length||kind.value));
+  if(move)$('#main').scrollIntoView({block:'start'});
+}
+function clearFilters(){q.value='';kind.value='';search(false)}
+q.addEventListener('input',()=>search());kind.addEventListener('change',()=>search());
+$('#clear').onclick=()=>{clearFilters();$('#main').scrollIntoView({block:'start'});};
+$('#jump').onchange=e=>{if(!e.target.value)return;const id=e.target.value;clearFilters();location.hash=id;document.getElementById(id).scrollIntoView();e.target.value='';};
+all('header a[href^="#"]').forEach(a=>a.addEventListener('click',clearFilters));
+function mark(){let first=secs.filter(s=>!s.hidden&&s.getBoundingClientRect().top<165).pop()||secs.find(s=>!s.hidden);nav.forEach(a=>a.classList.toggle('now',!!first&&a.hash==='#'+first.id))}
+addEventListener('scroll',mark,{passive:true});mark();
+</script></body></html>
