@@ -2,6 +2,8 @@
 
 [Job guides](#job-guides) · [First-person accounts](#first-person-accounts) · [Compare two jobs](#compare-two-jobs) · [Work on YouTube](youtube.md)
 
+**Start with a photograph.** [Who made the things in a Boston subway restroom?](sullivan-square/README.md) The toilet paper hangs from a chain. Follow the chain to a wire shop, the empty tube to a paperboard mill and a warehouse lease back to Boston.
+
 ## Job guides
 
 Choose a job to read about the work. The links with times jump to the passage on YouTube.
