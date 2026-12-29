@@ -31,6 +31,8 @@ It does not ask only whether education is culturally admirable or whether some g
 
 - [What does Cornell guarantee every robotics or mechatronics graduate?](cornell-robotics-mechatronics/README.md) — the Ithaca Mechanical Engineering M.Eng. and the online eCornell certificate, with archived terms, fair eligibility, employer selection and remedies for each.
 
+- [What did each student build in WCC’s ELE 111?](wcc-ele111-practical-skills-audit.md) Compare the individual instrument exam with the work students did in pairs and the skills a Taylor employer requested.
+- [A theatre degree and a Detroit clothing shop](recruiting-claims/university-of-michigan/orleans-and-winder/README.md) What did the founder credit to her training, and what else did opening the shop take?
 - [College recruiting claims beside local job ads](recruiting-claims/README.md) — WCC welding and mechatronics, Macomb skilled trades, and the advertised wages and entry requirements behind each example.
 
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
