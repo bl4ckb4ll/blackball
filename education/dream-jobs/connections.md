@@ -32,6 +32,8 @@ On the same page as the on-call count, the department [thanks local towing compa
 
 ## Who drives the crew?
 
+[What visitors did each day](wwoof.md) · [Two visitors who also took paying jobs in Hawaii](wwoof.md#where-does-the-cash-come-from)
+
 [WWOOF USA](https://wwoofusa.org/en/how-it-works) describes an exchange of help for meals and lodging without money changing hands. A [host near Hilo](https://wwoofusa.org/en/host/65026) asks for about 20 hours over five days. One morning goes to spraying. The host sets aside at least four hours a week to teach. Visitors get a cottage and cook for themselves with food the farm supplies. We still need a visitor’s account of what it cost to get there and whether they kept paying rent back home.
 
 The same host sometimes rents cottages to **travel nurses**. They use the shared kitchen too. They pay rent and do no farm work. What does a nurse pay for the same room, and how long does a rental run?
