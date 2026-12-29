@@ -12,6 +12,8 @@
 
 [Underwater welding](underwater-welding.md) · [Under the pier](underwater-welding.md#under-the-pier) · [The first assignment](underwater-welding.md#the-first-assignment) · [Who gets the radio](underwater-welding.md#who-gets-the-radio) · [Cleaning and inspection](underwater-welding.md#cleaning-and-inspection)
 
+[Draw for Disney](draw-for-disney/README.md) · [22 more videos on drawing, hiring and production](draw-for-disney/watch.md) · [Four pay notices](draw-for-disney/README.md#what-the-hourly-rate-buys)
+
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
 [105 videos in the work guide](youtube-videos.tsv) · [410 timestamps and 11 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
