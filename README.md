@@ -14,6 +14,8 @@ It is built to make later answers inspectable.
 
 **[Firefighters on YouTube](education/dream-jobs/firefighters.md)** · Three utility workers in Holland explain how they make up the time when they leave work for a call. In Colorado a driver races to finish the paperwork before his crew gets a locked car open.
 
+**[Scuba instructors on YouTube](education/dream-jobs/scuba-instructors.md)** · Bryan Stafford has a morning dive and an evening class. In between he needs to get a buoyancy vest off a mannequin at a bike shop. It’s the only one in a customer’s size.
+
 The basic retrieval path is:
 
 **question → candidate claims → evidence → source owner → scope/time → disagreement → answer**
