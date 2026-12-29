@@ -10,6 +10,8 @@ What if the child came out of a movie wanting to draw the character who made the
 
 [22 videos and 103 time links](watch.md) · [Four job notices](#what-the-hourly-rate-buys) · [60 source records](work.tsv)
 
+Download the [searchable guide](Draw-for-Disney.html) or follow [Gabby Capili from CalArts to Disney](Gabby-Capili-CalArts-and-Disney.html) through 16 videos. Open either file in a browser. The notes work offline. The video links require a connection. [Capili’s 88 passages and 25 related sources](Gabby-Capili-video-index.tsv).
+
 ## The job up the road from SeaWorld
 
 On a day off from another theme park, [Alex Maher](https://zencastr.com/z/LdiWPssL) went to see two Disney artists he’d read about. Neither was there. The marketing department liked his drawings, had no work for him and gave him a phone number. The merchandise people were up the highway near SeaWorld. Maher needed convincing that this was a Disney office.
