@@ -8,6 +8,8 @@ Those three things can coincide, but they are not the same variable.
 
 ## Questions to ask
 
+[Who figured out the mill drive?](mill-drives/README.md) Compare what mill owners said they would purchase with the tests that measured the power a pulley could transmit.
+
 When a source reports rising output per worker, separate at least these mechanisms:
 
 1. **mechanical technology** — tools, engines, machines, power systems;
