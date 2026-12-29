@@ -50,6 +50,8 @@ Compare the [accepted portfolio](https://www.youtube.com/watch?v=1fGJZc3rcKw&t=4
 
 ## When do we see Ralph’s other eye?
 
+[The Illusion of Life](the-illusion-of-life/README.md) follows a joke that got a bigger laugh in a rough pose test than it did after the animator filled in the movements. Try the timing experiment with a bouncing ball.
+
 [Natalie Nourigat](https://d23.com/deeper-meme-ing/) describes a makeup tutorial in *Ralph Breaks the Internet*. Show Ralph head-on and the audience knows immediately how badly he’s doing. Directors Rich Moore and Phil Johnston suggested a profile. Now he can seem competent until he turns to face us. That’s a decision a [story artist can test with a few drawings](https://disneyanimation.com/process/story/).
 
 ## Who redraws the scene?

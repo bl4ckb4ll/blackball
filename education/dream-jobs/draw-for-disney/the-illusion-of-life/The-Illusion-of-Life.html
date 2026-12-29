@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Illusion of Life · Frank Thomas &amp; Ollie Johnston</title>
+<style>
+:root{color-scheme:light;--paper:#f8f5ed;--ink:#192d3c;--soft:#4e605e;--accent:#a23b25;--rule:#c0c5bb;--mono:"Courier New",monospace;--sans:"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:20px/1.56 Georgia,"Times New Roman",serif}
+main{width:min(912px,90vw);margin:auto;padding:30px 0 55px}
+header{border-top:5px solid var(--ink)}
+.overline,.locator,.tag,output,th,.index{font:700 13px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.overline{display:flex;gap:1em;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--rule)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(50px,9vw,94px)/1.02 Georgia,serif;letter-spacing:-.065em;padding:30px 0 8px}
+h1 em{letter-spacing:-.07em}
+.authors{font:normal clamp(18px,2.8vw,26px)/1.3 var(--sans);letter-spacing:-.025em}
+.lead{font-size:clamp(23px,3vw,30px);line-height:1.32;max-width:800px;margin:26px 0 18px;letter-spacing:-.015em}
+.edition,.note,figcaption,.links,.controls,.small{font:16px/1.5 var(--sans);color:var(--soft)}
+nav{display:flex;gap:7px 22px;flex-wrap:wrap;margin-top:25px;border-top:1px solid var(--rule);padding:13px 0}
+nav a{color:var(--ink)}
+section{display:grid;grid-template-columns:145px 1fr;gap:0 30px;padding:36px 0;border-top:1.5px solid var(--ink)}
+section>article{max-width:705px;min-width:0}
+.locator{color:var(--accent);padding-top:5px}
+.locator span{display:block;font:normal 15px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--soft);margin-top:8px}
+h2{font:normal 38px/1.11 Georgia,serif;letter-spacing:-.035em;margin-bottom:17px}
+h3{font:700 20px/1.3 var(--sans);margin:1.2em 0 .4em;letter-spacing:-.02em}
+p+p,figure+p,table+p{margin-top:.84em}
+p strong{font-weight:bold}
+figure{margin:1.25em 0 1.2em}
+.demo{border:1px solid var(--rule);padding:16px 17px 14px;background:#fffdf7}
+.demo svg{width:100%;height:auto;display:block}
+.tools,.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.controls{padding:12px 0 0;justify-content:space-between;border-top:1px solid var(--rule)}
+.tools{margin:8px 0 0}
+button,select{border:1px solid var(--ink);border-radius:3px;color:var(--ink);cursor:pointer;background:#fffdf7;padding:9px 13px;font:600 15px var(--sans);min-height:40px}
+button:hover,select:hover{background:#efece3}
+button.main{background:var(--ink);color:white;min-width:102px}
+button.main:hover{background:#365b73}
+input{flex:1;accent-color:var(--accent);min-width:80px;height:26px;cursor:pointer}
+output{min-width:95px;text-align:right;color:var(--ink)}
+:focus-visible{outline:3px solid #b0582c;outline-offset:3px}
+figcaption{margin-top:12px;font-size:15px}
+table{border-collapse:collapse;font:16px/1.4 var(--sans);width:100%;font-variant-numeric:tabular-nums;margin:18px 0;color:var(--ink)}
+td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--rule)}
+th{border-bottom:1.5px solid var(--ink);font-size:12px}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td:nth-child(2),th:nth-child(2){text-align:right;white-space:nowrap}
+.bar{display:block;width:var(--pct);background:var(--ink);height:11px}
+.chart td:nth-child(3){width:39%;padding-left:16px}
+.chart tr:first-child .bar{background:var(--accent)}
+tfoot td{font-weight:bold;border-bottom:0}
+.pay td:last-child,.pay th:last-child{text-align:right}
+.note{border-left:3px solid var(--accent);padding:0 0 0 16px;margin-top:20px}
+.tag{color:var(--accent)}
+footer{border-top:4px solid var(--ink);padding-top:22px}
+.links{columns:2;column-gap:40px;font-size:15px}
+.links p{break-inside:avoid;margin:0 0 16px}
+.links strong{color:var(--ink)}
+footer h2{font-size:29px}
+@media(max-width:780px){
+main{width:min(92%,660px);padding:16px 0 40px}
+body{font-size:18px}
+section{grid-template-columns:1fr;padding:26px 0}
+.locator{padding:0 0 10px}
+.locator span{display:inline;margin-left:12px}
+h2{font-size:31px}
+.links{columns:1}
+.overline,.index,.locator{font-size:12px}
+}
+@media(max-width:520px){
+main{width:90%}
+h1{font-size:clamp(40px,11.2vw,58px)}
+h2{font-size:29px}
+.overline{font-size:11px;letter-spacing:.035em}
+nav{gap:9px 15px}
+.demo{padding:10px}
+.chart td:nth-child(3){width:23%;padding-left:7px}
+td,th{padding:8px 3px}
+td{font-size:14px}
+th{font-size:11px}
+button,select{font-size:14px;padding:7px 10px}
+.tools{gap:7px}
+output{font-size:12px}
+}
+@media print{
+body{font-size:11.5pt;background:white}main{width:100%;padding:0}
+h1{font-size:50pt}h2{font-size:22pt}h3{font-size:13pt}
+.lead{font-size:16pt}section{display:block;padding:1em 0}
+section>article{max-width:none}
+.locator span{display:inline;margin-left:1em}
+.locator,h2,h3{break-after:avoid}
+nav,.controls,.tools{display:none}
+table,figure,p{break-inside:avoid}
+svg{max-height:5cm}
+.note,.links,.edition,td,figcaption{font-size:10pt}
+*{print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+<div class="overline"><span>Blackball &nbsp;/&nbsp; Draw for Disney</span><span>Book profile &nbsp;·&nbsp; 1981</span></div>
+<h1>The <em>Illusion of Life</em></h1>
+<p class="authors">Disney Animation &nbsp;·&nbsp; Frank Thomas and Ollie Johnston</p>
+<p class="lead">Fred Moore got a big laugh with about eleven drawings. He spent the next several animation tests trying to get it back.</p>
+<p class="edition">Gabby Capili names the book <a href="https://www.youtube.com/watch?v=AXJDQAC-a1Q&amp;t=165s">at 2:45</a> in the animation Q&amp;A. Page references below follow the 1995 edition.</p>
+<nav class="index" aria-label="Sections"><a href="#test">Pose tests</a><a href="#motion">Timing</a><a href="#crew">The crew</a><a href="#footage">The count</a><a href="#pay">Pay</a><a href="#reading">Sources</a></nav>
+</header>
+<section id="test">
+<div class="locator">pp. 230–231<span>Our procedures</span></div>
+<article>
+<h2>What got the laugh</h2>
+<p>Grumpy has just told the other dwarfs that the queen could be right there in the room. Dopey looks around, lifts Happy’s beard and looks under it. Happy clobbers him.</p>
+<p>For a <strong>pose test</strong>, the camera holds each rough drawing long enough to suggest how the action will go. In Moore’s test for <i>Snow White</i>, the jumps between poses made Dopey look wonderfully jumpy. The authors remember the laughter in the screening room. Moore improved the individual poses as he animated the scene. The joke lost its snap. He even went back to the original drawings and filled in the gaps. That was worse.</p>
+<p>The book prints Walt Disney’s review note. Take out the wait before Happy hits him. You can also see why a portfolio of the best individual drawings would be a poor record of Moore’s predicament.</p>
+<p>On the facing page the same cheap test saves a scene. The studio was considering cutting the ice-skating sequence in <i>Bambi</i>. Frank Thomas spent three days and nights putting together enough of a reel to show how the deer and rabbit would react to each other. It stayed. <a href="https://andreasdeja.blogspot.com/2014/07/bambi-and-thumper-on-ice.html">Animator Andreas Deja describes the pitch.</a></p>
+</article>
+</section>
+<section id="motion">
+<div class="locator">pp. 47–70<span>The twelve principles</span></div>
+<article>
+<h2>When a ball decides to jump</h2>
+<p>Thomas and Johnston were two of Disney’s senior animators, the group Walt called his <a href="https://d23.com/get-to-know-nine-old-men/">Nine Old Men</a>. They met at Stanford, joined the studio in the mid-1930s and started this book after retiring in 1978. They set out to teach animation. In the course of interviewing colleagues and going through the studio’s drawings they decided to write a history of how they had learned to do it.</p>
+<p>What they wanted an audience to see was a character making up its mind. On page 51 a beginner gets that effect by mistake. Leave a bouncing ball flattened on the ground a little too long and it looks as if it has gathered itself for a hop.</p>
+<figure>
+<div class="demo">
+<svg viewBox="0 0 560 244" role="img" aria-labelledby="demoTitle demoDesc">
+<title id="demoTitle">Two vertical bounces with different contact times</title>
+<desc id="demoDesc">The left ball stays compressed for one frame. The right ball stays compressed for three. Both have the same flight path and rebound height. The dots show successive heights of the falling ball.</desc>
+<defs>
+<g id="marks" stroke="#97a4a3" fill="none">
+<path d="M-94 207H94M0 48V207" stroke-dasharray="2 5"/>
+<path d="M-94 207H94" stroke="#192d3c" stroke-width="1.6"/>
+<path d="M-82 66h8m-8 35h8m-8 35h8m-8 35h8m-8 35h8"/>
+</g>
+<g id="ball"><circle r="17.5" fill="#c64a2c" stroke="#8d2e19" stroke-width="1.2"/>
+<path d="M-16.9 4.2Q-2 12 16.9 4.2" fill="none" stroke="#fff6dd" stroke-width="3.4"/>
+<path d="M-10 -9Q-7 -12 -3 -12.5" stroke="#fff5d5" stroke-linecap="round" stroke-width="2.5" fill="none"/></g>
+</defs>
+<path d="M280 4v223" stroke="#c0c5bb" stroke-dasharray="4 4"/>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#192d3c">
+<text x="140" y="22">A · 1 frame down</text><text x="420" y="22">B · 3 frames down</text>
+</g>
+<use href="#marks" x="140"/><use href="#marks" x="420"/>
+<g id="points" fill="#859893"></g>
+<ellipse id="shadowA" cx="140" cy="207" rx="20" ry="2.6" fill="#243c46" opacity=".18"/>
+<ellipse id="shadowB" cx="420" cy="207" rx="23" ry="2.6" fill="#243c46" opacity=".30"/>
+<use id="one" href="#ball" transform="translate(140 148) scale(.91 1.1)"/>
+<use id="three" href="#ball" transform="translate(420 195) scale(1.46 .685)"/>
+<g font-family="monospace" font-size="15" fill="#4e605e" text-anchor="middle">
+<text x="140" y="234">42 ms</text><text x="420" y="234">125 ms</text>
+</g>
+</svg>
+<div class="controls">
+<button type="button" class="main" id="play">Play both</button>
+<input type="range" min="0" max="57" value="14" step="1" id="frame" aria-label="Current frame">
+<output id="number" for="frame">Frame 15/58</output>
+</div>
+<div class="tools">
+<button type="button" id="prev" aria-label="Previous frame">−1 frame</button>
+<button type="button" id="next" aria-label="Next frame">+1 frame</button>
+<select id="speed" aria-label="Playback speed"><option value="1">Full speed</option><option value=".25">Quarter speed</option></select>
+</div>
+</div>
+<figcaption>Original timing experiment at 24 frames per second. The dots mark the height of each drawing on the way down. Both balls follow the same arcs. B holds the contact pose two frames longer at each rebound. Play at full speed first, then step through frames 13–16. The timings here are illustrative.</figcaption>
+</figure>
+<p>Now try the reverse. In <a href="https://d23.com/this-day/playful-pluto-is-released-2/"><i>Playful Pluto</i></a> (pp. 100–104), Norm Ferguson wants us to see a thought. The dog sits on flypaper. Watch the pauses after each attempt to get loose. A pause lets us understand that the dog has discovered the result of his last idea. That gives us time to dread his next one.</p>
+<p>On pp. 64–65 they hold the start and finish of a head movement fixed. Put one drawing between those poses and the person seems to have been hit. Put three in and the person seems to have dodged. The interesting change is who acted on whom. I’d take the counts as a pair of acting suggestions. The authors give no audience test establishing that viewers will reliably read either meaning.</p>
+<p>Chapter 3 records the vocabulary that grew out of such work. <i>Timing</i> asks how long a movement takes. <i>Staging</i> asks how the audience will know where to look. <i>Anticipation</i> gives it warning. The twelve principles take up 24 pages of the 576-page edition. The rest of the book lets you see what happened when the artists disagreed or a test failed.</p>
+</article>
+</section>
+<section id="crew">
+<div class="locator">pp. 229, 279–281<span>Assistants and inkers</span></div>
+<article>
+<h2>Who kept the deer still</h2>
+<p>A deer standing almost still in <i>Bambi</i> gave the crew trouble. By the time a pencil line had been copied onto a transparent sheet called a cel, small variations from drawing to drawing made the legs shake. The people in Ink and Paint proposed putting the intermediate positions straight onto the cels. It eliminated one chance to introduce an error. It also gave them a job they sometimes wished they hadn’t volunteered for.</p>
+<p>Page 229 describes the small team the authors preferred. An experienced assistant could correct the animation. A second assistant was learning. A breakdown artist worked out intermediate poses. The inbetweener filled the remaining gaps and might also thread the film viewer, carry a test to the editor or fetch a corrected layout.</p>
+<p>Cleanup artists studied how a scarf moves differently from a wool skirt. They could push a gesture farther as they redrew it. The authors say that for years this skill went uncredited and underpaid. They also explain why the assistant came under pressure. A manager could finally measure output once there were sheets to count. They called it <strong>“pencil mileage.”</strong></p>
+<p class="note"><strong>Whose time paid for learning?</strong> On p. 336 the authors recall studying animals over lunch, on weekends and after hours while keeping up their regular footage. In their example of a class from 4:30 to 6, the studio supplied the first half hour. The artists supplied the hour that followed.</p>
+</article>
+</section>
+<section id="footage">
+<div class="locator">p. 317<span>Production arithmetic</span></div>
+<article>
+<h2>How much drawing goes into a minute?</h2>
+<p>Take the authors’ hypothetical 80-minute feature. At 24 frames per second it has 115,200 frames. Allow four layers of drawing per frame, on average, and there are 460,800 drawing positions. A head can move while the feet stay on a separate sheet. Reusing a sheet is one reason a position on film needn’t correspond to a fresh drawing.</p>
+<p>The authors then count the work along the way, including false starts, corrections and a second trip through the picture on cels. Divide their total by the running time and you get <strong>31,490 drawings and cels per projected minute</strong>.</p>
+<table class="chart" aria-label="Thomas and Johnston's estimated counts for 80 minutes, grouped and sorted by size">
+<thead><tr><th>Work counted</th><th>80 minutes</th><th>Share</th></tr></thead>
+<tbody>
+<tr><td>Inbetweeners</td><td>1,036,800</td><td><span class="bar" style="--pct:100%"></span>41.2%</td></tr>
+<tr><td>Animators</td><td>576,000</td><td><span class="bar" style="--pct:55.556%"></span>22.9%</td></tr>
+<tr><td>Finished cels</td><td>460,800</td><td><span class="bar" style="--pct:44.444%"></span>18.3%</td></tr>
+<tr><td>Assistants</td><td>345,600</td><td><span class="bar" style="--pct:33.333%"></span>13.7%</td></tr>
+<tr><td>All other sketches and layouts</td><td>100,000</td><td><span class="bar" style="--pct:9.645%"></span>4.0%</td></tr>
+</tbody>
+<tfoot><tr><td>Total</td><td>2,519,200</td><td></td></tr></tfoot>
+</table>
+<p class="small">Shares are rounded. The last group uses the table’s 22,000 layouts. The text alongside it gives 22,500. The inbetweeners’ total assumes three passes over 345,600 positions. Neither hours nor wages can be inferred from the shares.</p>
+<p>They budget 90 feet of film per minute and 10 feet per animator per week. That works out to <strong>6⅔ seconds of screen time a week</strong>. Ten animators cover 7,200 feet in 72 weeks. The authors add six weeks for holidays, illness, mistakes and retakes. That’s the animation stage of a larger schedule. None of these numbers is a production log or a present-day quota.</p>
+</article>
+</section>
+<section id="pay">
+<div class="locator">pp. 338, 488–489<span>Two other records</span></div>
+<article>
+<h2>Who got to animate</h2>
+<p>Retta Scott drew the hunting dogs in <i>Bambi</i> so convincingly that the studio gave her the scenes to animate. Eric Larson helped her time the poses. The authors call Scott the first woman at their studio interested in animation. The <a href="https://www.waltdisney.org/blog/disney-artists-holiday-wishes-highlighting-retta-scott">Walt Disney Family Museum</a> documents something more precise. She was the first woman to receive an animator credit on a Disney feature.</p>
+<p>In 1938, the year Scott joined the story department, the studio <a href="https://www.waltdisney.org/blog/common-misconceptions-about-walt-disney">turned down a woman seeking animation training</a> on grounds of sex. Walt announced women’s inclusion in the program in <a href="https://www.waltdisney.org/blog/worth-much-man-cracking-celluloid-ceiling">February 1941</a>. The names in the credits can tell us very little about who wanted the work.</p>
+<h3>What the jobs paid in 1941</h3>
+<p class="small">Outside the book, an <a href="https://tile.loc.gov/storage-services/service/ndnp/mimtptc/batch_mimtptc_alma_ver01/data/sn96077287/00414187523/1941072901/0145.pdf#page=1">Associated Press report of July 29, 1941</a> gives these approximate weekly wages during the Disney strike. Each side supplied figures for different occupations. Amounts are in 1941 dollars.</p>
+<table class="pay" aria-label="Reported Disney wages in 1941 dollars per week">
+<thead><tr><th>Occupation</th><th>Per week</th><th>Reported by</th></tr></thead>
+<tbody>
+<tr><td>Color painter</td><td>$16–20</td><td>Union</td></tr>
+<tr><td>Tracer</td><td>$18–22.50</td><td>Union</td></tr>
+<tr><td>Assistant animator</td><td>$22.50–47.50</td><td>Studio</td></tr>
+<tr><td>Animator</td><td>$75 and up</td><td>Studio</td></tr>
+<tr><td>Supervising animator</td><td>$200–250</td><td>Studio</td></tr>
+</tbody>
+</table>
+<h3>What Blaine Gibson remembered</h3>
+<p>On page 488 Gibson recognizes the feeling of riding a horse after dark, hearing a noise and wanting to whistle. In <i>Sleepy Hollow</i> the rider is scared and the horse can barely stay awake. The authors say this performance made Gibson want to leave effects for character animation. On the facing page they show what Frank Thomas did with Joe Rinaldi’s story sketches.</p>
+<p>In a <a href="https://archive.learcenter.org/wp-content/uploads/2014/10/Disney1.pdf#page=29">2006 conversation at USC</a>, Gibson recalled being Ken Hultgren’s assistant during the 1941 strike. Hultgren wanted him to walk out. Their supervisor, Eric Larson, took it as a betrayal. Gibson went out, later regretted it and still thought the younger artists had a legitimate grievance. After a layoff he got a call to come back and clean up some of Hultgren’s work on <i>Bambi</i>. Hultgren didn’t get his staff job back.</p>
+<p>I’d read those accounts together. The book can show you the exact detail in a film that made somebody want a different job. To find out whose desk he returned to, you need the other interview.</p>
+</article>
+</section>
+<footer id="reading">
+<h2>Reading notes</h2>
+<div class="links">
+<p><strong>Edition.</strong> Abbeville first published <a href="https://books.google.com/books/about/Disney_Animation.html?id=z86YQgAACAAJ"><i>Disney Animation: The Illusion of Life</i></a> in 1981. The <a href="https://books.disney.com/book/the-illusion-of-life/">1995 Disney edition</a> reverses the title. ISBN 9780786860708. <a href="https://prhcomics.com/book/?isbn=9780786860708">Contents and opening excerpt</a>.</p>
+<p><strong>Point of view.</strong> In the preface the authors warn that an artist’s name beside a drawing can mislead. Ideas circulated, and many exploratory drawings were thrown away. See the <a href="https://www.penguinrandomhouse.com/books/727679/illusion-of-life-the-by-frank-thomas/9780786860708/">authors’ interview</a> and <a href="https://www.dix-project.net/document/cartoonist-profiles_1982-06_the-illusion-of-life-a-book-by-frank-thomas-ollie-johnston">Grim Natwick’s 1982 review</a>.</p>
+<p><strong>Another route through the drawings.</strong> On p. 332 Arthur has to look like a squirrel to the other squirrels while we can still tell he’s a boy. Watch for what he does clumsily. On pp. 452–453 try drawing a smile on an anteater. How will the corners of its mouth push up the cheeks far enough to affect its eyes?</p>
+<p><strong>Storyboards.</strong> At <a href="https://www.youtube.com/watch?v=AXJDQAC-a1Q&amp;t=181s">3:01 in the same Q&amp;A</a>, Capili recommends John Canemaker’s <a href="https://www.johncanemaker.com/pages/books/paper.html"><i>Paper Dreams</i></a> for this part of the work.</p>
+</div>
+<div class="overline"><span>Draw for Disney &nbsp;/&nbsp; Reading notes</span><a href="#top">Back to top ↑</a></div>
+</footer>
+</main>
+<script>
+(function(){
+'use strict';
+const byId=id=>document.getElementById(id);
+const frame=byId('frame'), play=byId('play'), speed=byId('speed');
+const finalFrame=Number(frame.max), ground=207, radius=17.5, acceleration=2;
+let animating=false, request=0, start=0, initial=0;
+function pose(index,contact){
+  // Discrete samples of constant downward acceleration. The two trials
+  // use the same rebound velocities and only differ in duration of contact.
+  let t=index-12;
+  if(t<0)return [0.5*acceleration*(144-index*index),1+.12*(index/12)**4];
+  for(const apex of [9,6,3]){
+    if(t<contact)return [0,.68];
+    t-=contact-1;
+    if(t<2*apex)return [.5*acceleration*t*(2*apex-t),1+.12*((apex-t)/9)**4];
+    t-=2*apex;
+  }
+  return [0,t===0?.90:1];
+}
+function position(name,side,x,index,contact){
+ const [height,scale]=pose(index,contact);
+ const bottom=ground-height, center=bottom-radius*scale;
+ byId(name).setAttribute('transform','translate('+x+' '+center+') scale('+(1/scale)+' '+scale+')');
+ byId(side).setAttribute('opacity',String(.09+.21*(1-height/144)));
+ byId(side).setAttribute('rx',String(22-height/16));
+}
+for(const x of [140,420]){
+ for(let t=0;t<=12;t++){
+  let [h,s]=pose(t,1), y=ground-h-radius*s;
+  let dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  dot.setAttribute('cx',x+45);dot.setAttribute('cy',y);dot.setAttribute('r',1.6);
+  byId('points').appendChild(dot);
+ }
+}
+function show(i){
+ i=Math.max(0,Math.min(finalFrame,i));frame.value=i;
+ byId('number').textContent='Frame '+(i+1)+'/58';
+ frame.setAttribute('aria-valuetext','Frame '+(i+1)+' of 58');
+ position('one','shadowA',140,i,1);
+ position('three','shadowB',420,i,3);
+}
+function stop(){
+ cancelAnimationFrame(request);animating=false;play.textContent='Play both';
+}
+function tick(now){
+ const i=initial+Math.floor(Math.max(0,now-start)*.024*Number(speed.value));
+ show(i);
+ if(i>=finalFrame){stop();return;}
+ request=requestAnimationFrame(tick);
+}
+function run(i){
+ initial=i;start=performance.now();animating=true;play.textContent='Pause';
+ show(i);request=requestAnimationFrame(tick);
+}
+let resume=false;
+play.addEventListener('click',()=>{
+ if(animating){stop();resume=true;return;}
+ const next=resume&&+frame.value<finalFrame?+frame.value:0;
+ resume=false;run(next);
+});
+function seek(i){stop();show(i);resume=true}
+frame.addEventListener('input',()=>seek(+frame.value));
+byId('next').addEventListener('click',()=>seek(+frame.value+1));
+byId('prev').addEventListener('click',()=>seek(+frame.value-1));
+speed.addEventListener('change',()=>{if(animating){stop();run(+frame.value)}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&animating){stop();resume=true;}});
+show(+frame.value);
+})();
+</script>
+</body>
+</html>
+
