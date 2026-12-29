@@ -178,6 +178,8 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Source dossiers
 
+- [Who gets to learn the job?](sources/race-treason/evidence.md) compares accounts of access to skilled trades with the [Minneapolis Race Treason Discussion Group’s reading list and 38 scheduled meetings](sources/race-treason/README.md).
+
 - [Nuclear Phynance, *Heard on the trading floor*](sources/nuclear-phynance/heard-on-the-trading-floor/README.md) — 218 posts traced to original forum captures, 33 differences from Eye51 and 29 additional replies known only from listings or feeds. Compare 15 posts from four related threads.
 - [Alexandre Grothendieck — *Récoltes et Semailles*: anguish, vanity, and discovery](sources/alexandre-grothendieck/recoltes-et-semailles/README.md) — original French, Roy Lisker translation, 1986 preface context, exact quotation, competing interpretations, and Blackball evidence ledger.
 - [Jerome Karabel — *The Chosen*](books/jerome-karabel-the-chosen.md) — rights-safe source record for the 2005 history of admission and exclusion at Harvard, Yale, and Princeton, with lawful reading links, late-chapter retrieval targets, and a cross-link to the Ivy/MIT financial-aid antitrust record.
