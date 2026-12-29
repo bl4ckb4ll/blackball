@@ -10,9 +10,11 @@
 
 [Scuba instructors](scuba-instructors.md) · [Teaching underwater](scuba-instructors.md#teaching-underwater) · [Boat crews](scuba-instructors.md#boat-crews) · [Who gets the next class](scuba-instructors.md#who-gets-the-next-class)
 
+[Underwater welding](underwater-welding.md) · [Under the pier](underwater-welding.md#under-the-pier) · [The first assignment](underwater-welding.md#the-first-assignment) · [Who gets the radio](underwater-welding.md#who-gets-the-radio) · [Cleaning and inspection](underwater-welding.md#cleaning-and-inspection)
+
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[94 videos in the work guide](youtube-videos.tsv) · [337 timestamps and 8 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[105 videos in the work guide](youtube-videos.tsv) · [410 timestamps and 11 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 
