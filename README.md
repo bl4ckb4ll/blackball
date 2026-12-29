@@ -8,6 +8,8 @@ It is built to make later answers inspectable.
 
 **[How did you become a museum curator?](education/dream-jobs/README.md)** · A Detroit internship supervisor remembered Bill Pringle's work and wrote to tell him about an opening. Tracee Glab lost a full-time museum job and was volunteering in one department while working part-time in another. [Compare their paths with job ads and graduate outcomes](education/dream-jobs/museum-work.md).
 
+**[Who gets hired to install solar panels?](education/dream-jobs/solar/README.md)** · In one Michigan posting, a construction background is essential and high school completion is preferred. [Browse 124 ads](education/dream-jobs/solar/by-role.md) for the work, pay and experience each employer describes.
+
 The basic retrieval path is:
 
 **question → candidate claims → evidence → source owner → scope/time → disagreement → answer**
