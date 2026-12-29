@@ -4,6 +4,10 @@ Blackball is an LLM-facing RAG bin: a model-independent evidence corpus, claim l
 
 It is built to make later answers inspectable.
 
+**[The value of a dollar](history/labor/house-of-labor/README.md)** · In summer an iron puddler in Pennsylvania kept about a dollar less each day because he needed a second helper. He knew what two hours out of the heat would cost, too. Start with his account and [David Montgomery's *The Fall of the House of Labor*](history/labor/house-of-labor/READING.md).
+
+**[What did you want to be?](education/dream-jobs/README.md)** · A Marine who wanted his own comic strip, a Detroit preschool teacher who applied to fly in space, and an illustrator whose publisher wanted only her words. Follow people through the work they wanted, the work they got and the jobs they held while they tried.
+
 The basic retrieval path is:
 
 **question → candidate claims → evidence → source owner → scope/time → disagreement → answer**

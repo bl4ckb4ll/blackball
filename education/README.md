@@ -6,6 +6,7 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
+- [What did you want to be?](dream-jobs/README.md) Follow a drawing to a publisher, a storyboard test to a studio and a teacher's application to NASA. [The clerk who went to business college after winning the election](../history/labor/house-of-labor/README.md#a-boy-who-wanted-to-get-into-the-mill) gives one reason to put the dates back in.
 - [What would I write?](teaching/liberal-arts/README.md) Read *Genji* at Kenyon and Hamilton, try writing about one event three ways, or find a question of your own in 65 course offerings at 25 colleges.
 - [Find a professor](teaching/professors/README.md) to see their courses, readings and writing assignments together.
 - [Research labs](labs/README.md) · Follow a researcher from a course to a thesis and its data, or compare lab rosters and openings over time.
