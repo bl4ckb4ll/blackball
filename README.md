@@ -14,6 +14,8 @@ It is built to make later answers inspectable.
 
 **[I want to draw for Disney](education/dream-jobs/draw-for-disney/README.md)** · Animation told Alex Maher to leave Disney characters out of his portfolio. Merchandise asked to see them. A manager sent him home with model sheets for Figment. [Watch the artists work](education/dream-jobs/draw-for-disney/watch.md).
 
+**[Who works at a nuclear plant?](education/dream-jobs/nuclear-plants/README.md)** · The first heaters arrived at Fermi 2 in 2022. A crew installed all six in 31 days in 2026. [Where the plants are](education/dream-jobs/nuclear-plants/README.md#where-the-plants-are) · [Who answers to whom](education/dream-jobs/nuclear-plants/organization.md)
+
 **[What does a ride mechanic do all night?](education/dream-jobs/youtube.md#ride-mechanics)** · Richard worked his way along three trains, adjusting every wheel by headlamp. Ryan remembers a weekly grease job that took three mornings to wipe up. [Browse all 575 uploads from Ryan The Ride Mechanic](education/dream-jobs/ryan-the-ride-mechanic/README.md).
 
 **[Solar installation · What do you do for ten hours?](education/dream-jobs/solar/README.md)** · A first-year electrical apprentice and a partner lift panels all day. On another crew people fight over who gets to do the wiring. [Browse 124 job ads](education/dream-jobs/solar/by-role.md). [Solar videos](education/dream-jobs/youtube.md#solar-farms).
