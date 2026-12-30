@@ -60,6 +60,8 @@ A [Michigan Legislative Service Bureau posting](https://council.legislature.mi.g
 
 [Dev Iyer’s case](https://www2.ca3.uscourts.gov/opinarch/061539np.pdf#page=3) shows the converse. For a Philadelphia IRS position advertised in 2000, the selecting official said bar admission sufficed. The appeals court agreed Iyer qualified. The lawyer reviewing applications said he declined to recommend an interview because of Iyer’s law grades. One successful candidate also had weak law grades. He had clerked for a judge and earned A’s and B’s in a tax law program. The court affirmed judgment for the IRS on the discrimination claims. **A published minimum can omit a condition that somebody actually uses.**
 
+[Who gets an interview at 2.99?](law-grades-and-hiring.md) Follow the two IRS recommendations, the New York summer offers and the files a judge asked to see. [What did supervisors say about the work?](grades-and-legal-work.md)
+
 ## Where the money and clients are
 
 In the [Cooley litigation](https://www.govinfo.gov/content/pkg/USCOURTS-miwd-1_11-cv-00831/pdf/USCOURTS-miwd-1_11-cv-00831-0.pdf#page=18), Judge Quist invoked the school’s low rank in deciding what applicants could reasonably believe about its employment figures. The [Sixth Circuit](https://www.opn.ca6.uscourts.gov/opinions.pdf/13a0198p-06.pdf#page=6) affirmed dismissal. Its account of the pleadings includes Danny Wakefield, who passed the Utah bar, couldn’t find legal work and wound up managing telephone book deliveries. The court was judging reliance on advertising. Nobody had asked it to examine Wakefield’s legal work.
