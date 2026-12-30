@@ -18,7 +18,9 @@ Follow the company out of the park. All three of these jobs are in Ohio.
 | [Lincoln Electric, Euclid](https://www.greatlakesway.com/lincoln-electric-wind-turbine-2/) | Build the foundation and erect a 2.5 MW wind turbine at a manufacturing plant. |
 | [Perry nuclear plant](https://www.greatlakesway.com/firstenergy-perry-nuclear-plant/) | Grade the ground, make a streambed and restore a slope along Lake Erie to protect the plant from flooding. |
 
-**Where did the crew go between spring and November?** Great Lakes [names the trades it hires](https://www.greatlakesway.com/apprenticeships/), including pile drivers, cement masons and millwrights. Its project list follows the company. Did any of the same pile drivers return? A dispatch slip would give us a start on the next job. A worker could tell us how long the wait was.
+**Where did the crew go between spring and November?** [Sandusky listed two other Great Lakes contracts that July](great-lakes-construction.md#between-the-two-coasters). The city’s report names no coaster worker on either job. In Cleveland, Great Lakes did describe [sending a pile-driving crew straight from one contract to the next](great-lakes-construction.md#from-one-lakefront-west-contract-to-the-next).
+
+[Follow Doug Bowman and Jim McClaflin to the same stretch of road](great-lakes-construction.md) · [What happens if the next job isn’t ready?](great-lakes-hiring.md#what-people-did-when-work-stopped)
 
 At a different nuclear plant on Lake Erie there is a record of people moving between jobs. [A photograph at Fermi 2 identifies the two plants that lent workers to replace a drain valve](nuclear-plant-work.md). [A union call at Cook gives the estimated dates for three millwrights](nuclear-plant-work.md#three-millwrights-for-about-three-weeks).
 
