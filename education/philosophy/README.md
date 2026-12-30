@@ -18,4 +18,6 @@ The other 340 documents came from supplemental university searches. [Download ch
 
 ## Philosophy majors
 
+[Compare 60 more programs](2026-12-30/README.md) · [Look up 691 reporting units](2026-12-30/coverage.tsv) · [Follow a North Texas BA through 18 syllabi](2026-12-30/north-texas.md)
+
 [Compare 383 additional program outlines with the earlier major rules and see the national gaps](curricula/README.md).
