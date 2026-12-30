@@ -1,8 +1,10 @@
 # Sources and coverage
 
-[Browse the courses](README.md) · [Compare texts](compare.md)
+[Browse the courses](README.md) · [How students learn dialectics](dialectics.md) · [Compare texts](compare.md)
 
-These courses have publicly available syllabi, descriptions or teaching materials. A course enters the collection through an explicit method, a sustained reading of Marx or later Marxists, or a substantial unit on communist movements and governments. A syllabus can tell us what a professor assigned in one course. Establishing whether a student had to take that course would require the degree rules for that student’s program and year.
+These courses have publicly available syllabi, descriptions or teaching materials. A course enters the collection through an explicit method, a sustained reading of Marx or later Marxists, or a substantial unit on communist movements and governments. A syllabus documents what an instructor planned for a class. A lecture or a dated assignment can tell us more about a particular lesson. None tells us how many students completed the work.
+
+We describe a course as an offering unless we can identify a program that requires it. For [Michigan’s Advanced Urban Theory](dialectics.md#who-takes-the-course-and-who-chooses-the-question) both the planning Ph.D. rules and the fall 2026 syllabus identify the program. The essay sheet gives students a choice. A degree requirement, an assigned book and an essay option answer three different questions.
 
 The [Goucher exercise](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm) specified the story and the method. The [UMass Amherst paper](https://people.umass.edu/dbasu/Econ710_SP2019_Syllabus.pdf#page=2) specified the method and let students choose the subject. The [Chicago paper](https://college.uchicago.edu/sites/default/files/documents/signature-courses/Eyferth%20Everyday%20Maoism%20Syllabus_0.pdf#page=2) gave three options and suggested photographs of Mao’s book as an example for one. None of these prompts prescribed a political conclusion.
 
@@ -27,6 +29,10 @@ The headings and the `focus` field describe the selected material. A course on S
 A paper with no fixed bibliography may have no links. A single paper with 15 alternatives can have 15 links. Counts describe the entries here, including repeated meetings, excerpts, optional texts, handouts, film clips and examples. They cannot measure the number of books a student finished.
 
 ## What survives
+
+- [Western Kentucky](courses/wku-phil303-2008.md) supplies lecture notes, a paper assignment and a draft review. Which questions appeared on the final is unknown. [CUNY](courses/cuny-hist72400-2023.md) and [Colorado College](courses/colorado-ph342-2011.md) supply draft syllabi.
+- The [UMass Amherst economics department](courses/umass-econ305-undated.md) posts a syllabus for Economics 305 without a term or instructor. At [Portland State](courses/portland-soc301-2016.md) an undated Sociology 301 essay sheet matches the course and unit. Its questions are indexed separately from the dated calendar entry.
+- [Peking University](courses/pku-30340067-2017.md) names sessions, a required packet and a recommended bibliography. A session topic identifies the subject. The contents of the packet remain unknown. We used indexed copies of the Peking and CUNY documents where direct retrieval was intermittent.
 
 - [Chicago philosophy](courses/chicago-phil26425-2024.md) is a departmental description. It names the book to bring and the work to do before class. A weekly calendar and assessment details are missing.
 - [Yale English](courses/yale-engl300-2009.md) has public lecture transcripts as well as preparation lists. They let a reader distinguish an instructor’s actual interpretation from a plan for a discussion.

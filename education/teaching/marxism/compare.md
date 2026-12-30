@@ -1,6 +1,6 @@
 # What do students do with the same text?
 
-[All courses](README.md) · [Reading entries](readings.tsv) · [Student work](assignments.tsv)
+[All courses](README.md) · [How students learn dialectics](dialectics.md) · [Reading entries](readings.tsv) · [Student work](assignments.tsv)
 
 ## Who constitutes the working class?
 
