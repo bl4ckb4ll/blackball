@@ -119,6 +119,68 @@ for (const [file, contents] of pages) {
   else assert(read('courses/' + file) === contents, 'Stale page ' + file);
 }
 assert.deepEqual(readdirSync(path('courses/')).sort(), [...pages.keys()].sort(), 'Unexpected course pages');
+
+// File by title, keeping separate rows for every appearance, even within a class.
+function sortTitle(title) {
+  return title.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(?:an?|the) /, '');
+}
+const byLetter = new Map(['0', ...'abcdefghijklmnopqrstuvwxyz'].map(key => [key, []]));
+for (const r of readings.values()) {
+  const key = sortTitle(r.title);
+  const entries = byLetter.get(key[0]) || byLetter.get('0');
+  entries.push({ key, r });
+}
+const ranges = ['a-d', 'e-k', 'l-r', 's-z'];
+const navigation = ranges.map(range => '[' + range.toUpperCase().replace('-', '–') +
+  '](' + range + '.md)').join(' · ');
+const indexFiles = new Map();
+const intro = [
+  '# Index of readings and media', '', '[All courses](../README.md) · [Compare reading lists](../compare.md)', '',
+  'Find a title and follow the course link to its place in the reading list. ' +
+  'The date or topic there leads to the source. Initial A, An and The are ignored for sorting. ' +
+  'Each appearance has its own row. Short titles and descriptions follow the course records.', '',
+  '| Titles | Jump to a letter | Entries |', '| --- | --- | ---: |'
+];
+const indexCell = value => clean(value).replace(/([\[\]])/g, '\\$1');
+let indexed = 0;
+for (const range of ranges) {
+  const file = range + '.md';
+  const letters = [...byLetter.keys()].filter(k => byLetter.get(k).length &&
+    ((k === '0' && range === 'a-d') || (k >= range[0] && k <= range[2])));
+  const label = k => k === '0' ? 'Numbers and symbols' : k.toUpperCase();
+  const jump = prefix => letters.map(k => '[' + label(k) + '](' + prefix + '#' +
+    label(k).toLowerCase().replaceAll(' ', '-') + ')').join(' · ');
+  const nav = '[Title index](README.md) · ' + navigation + ' · [Courses](../README.md)';
+  const lines = ['# Reading titles ' + range.toUpperCase().replace('-', '–'), '', nav, '', jump(''), ''];
+  let count = 0;
+  for (const letter of letters) {
+    lines.push('## ' + label(letter), '', '| Title and author | Course and meeting | Status |', '| --- | --- | --- |');
+    const group = byLetter.get(letter);
+    group.sort((a, b) => a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+    for (const { r } of group) {
+      const c = courses.get(r.course);
+      const title = join([indexCell(r.title), indexCell(r.author_or_editor)]);
+      const course = indexCell(join([c.college, c.code || c.title, r.meeting]));
+      lines.push('| ' + title + ' | [' + course + '](../courses/' + c.page + '#' + r.reading +
+        ') | ' + indexCell(r.status) + ' |');
+      count++;
+    }
+    lines.push('', jump('') + ' · ' + nav, '');
+  }
+  indexed += count;
+  intro.push('| [' + range.toUpperCase().replace('-', '–') + '](' + file + ') | ' + jump(file) + ' | ' + count + ' |');
+  indexFiles.set(file, lines.join('\n'));
+}
+assert.equal(indexed, readings.size);
+indexFiles.set('README.md', intro.concat(['', '[All entries as TSV](../readings.tsv)', '']).join('\n'));
+if (write) mkdirSync(path('titles/'), { recursive: true });
+for (const [file, contents] of indexFiles) {
+  if (write) writeFileSync(path('titles/' + file), contents);
+  else assert(read('titles/' + file) === contents, 'Stale title index ' + file);
+}
+assert.deepEqual(readdirSync(path('titles/')).sort(), [...indexFiles.keys()].sort(), 'Unexpected title index files');
+
 const institutions = new Set([...courses.values()].map(c => c.college));
 if (!write) {
   const guide = read('README.md');

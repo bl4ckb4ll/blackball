@@ -1,6 +1,6 @@
 # Reading the same work in different classes
 
-[All courses](README.md) · [Reading entries](readings.tsv) · [Assignments](assignments.tsv)
+[All courses](README.md) · [Title index](titles/README.md) · [Reading entries](readings.tsv) · [Assignments](assignments.tsv)
 
 ## Who did the work?
 
@@ -14,13 +14,17 @@ Try reading a biography of a mathematician twice. First mark every period when t
 
 ## Who assigned the whole book?
 
-In spring 1970, four universities listed Caroline Bird’s *Born Female*. [Cornell](courses/cornell-390-1970.md#cornell-390-1970-r017) suggested three pages on the founding and aims of the National Organization for Women. [Princeton](courses/princeton-boals-1970.md#princeton-boals-1970-r036) included the book in a selective bibliography for April 2.
+In spring 1970, five universities listed Caroline Bird’s *Born Female*. [Cornell](courses/cornell-390-1970.md#cornell-390-1970-r017) suggested three pages on the founding and aims of the National Organization for Women. [Princeton](courses/princeton-boals-1970.md#princeton-boals-1970-r036) included the book in a selective bibliography for April 2.
 
-[Chicago](courses/chicago-laws-1970.md#chicago-laws-1970-r001) assigned the entire book that same week to discuss how girls learned social roles. [Stanford](courses/stanford-degler-1970.md#stanford-degler-1970-r051) assigned it in full for May 26 to examine an analogy between racial and sex discrimination. One book, four appearances, two clear instructions to read it all.
+[Chicago](courses/chicago-laws-1970.md#chicago-laws-1970-r001) assigned the entire book that same week to discuss how girls learned social roles. [Stanford](courses/stanford-degler-1970.md#stanford-degler-1970-r051) assigned it in full for May 26 to examine an analogy between racial and sex discrimination.
+
+[North Carolina](courses/unc-199r-1970.md#unc-199r-1970-r014) split the book across three sections. Chapters 1–4 appear in the section on the United States. [Chapter 6](courses/unc-199r-1970.md#unc-199r-1970-r029) appears under class and caste. [Chapters 8–10](courses/unc-199r-1970.md#unc-199r-1970-r057) turn up in the section on forecasts and proposals. All three entries have the asterisk for required reading.
+
+Follow Helen Hacker’s *Women as a Minority Group* from [North Carolina’s section on class and caste](courses/unc-199r-1970.md#unc-199r-1970-r023) to [Pittsburgh’s week on industrial society](courses/pitt-188-1970.md#pitt-188-1970-r004) and [St. Catherine’s week on the early women’s movement](courses/stcatherine-356.md#stcatherine-356-r024). At [Stanford](courses/stanford-degler-1970.md#stanford-degler-1970-r054) it was a suggestion for the very day the class had to finish Bird.
 
 ## Which part of The Second Sex?
 
-Ten course documents name Beauvoir’s book. Here is what a reader can recover about the passages.
+Fifteen course documents name Beauvoir’s book. Here is what a reader can recover about the passages.
 
 | Course | What the schedule specifies |
 | --- | --- |
@@ -28,6 +32,11 @@ Ten course documents name Beauvoir’s book. Here is what a reader can recover a
 | [Chicago, May 12 and 14](courses/chicago-laws-1970.md#chicago-laws-1970-r015) | Book II, parts IV and V. |
 | [Princeton, February 26 and March 5](courses/princeton-boals-1970.md#princeton-boals-1970-r026) | The bibliography points to the opening history, then to chapters on [childhood and girlhood](courses/princeton-boals-1970.md#princeton-boals-1970-r028) for March 12 and 19. |
 | [Ambedkar University Delhi, weeks 1–3](courses/aud-jurisprudence-2018.md#aud-jurisprudence-2018-r003) | Pages 813–847 in the 2011 Vintage edition translated by Constance Borde and Sheila Malovany Chevallier. |
+| [Pittsburgh, January 26](courses/pitt-188-1970.md#pitt-188-1970-r005) | Selections alongside Virginia Woolf and Engels. |
+| [Massachusetts Amherst, January 28](courses/umass-wost301-1999.md#umass-wost301-1999-r001) | Introduction in the supplemental reader, paired with Shulamith Firestone. |
+| [San Diego, April 3–5](courses/sandiego-pols307-2019.md#sandiego-pols307-2019-r023) | The proposed calendar gives the title alone. |
+| [Midwestern State, September 8](courses/midwestern-pols4543-2021.md#midwestern-pols4543-2021-r005) | An excerpt alongside Friedan’s *The Problem That Has No Name*. |
+| [Point Loma Nazarene, January 26](courses/plnu-pol3030-2026.md#plnu-pol3030-2026-r010) | Introduction, with no pagination. |
 | [Montana State, September 11](courses/montana-phl351-2012.md#ph-a8c62dd5b68f29f24574) | The 2012 draft names the work and year. |
 | [Loyola New Orleans, February 26](courses/loyola-v222-2015.md#ph-b87c6883c96f1e291f89) | Pages 114–123 in the course reader, on a tentative schedule. |
 | [Southern Illinois Edwardsville, August 31](courses/siue346.md#r-6c59402e713458fde41b) | Introduction, pp. 34–42 of the second edition of the *Feminist Theory Reader*. |
@@ -36,6 +45,32 @@ Ten course documents name Beauvoir’s book. Here is what a reader can recover a
 | [William Paterson, February 14](courses/william-paterson-324.md#ph-a4d4478c886574526e73) | Beauvoir alongside Sojourner Truth on an undated outline. |
 
 The introduction appears with two page ranges. To compare how much the classes have in common, check the first and last paragraphs in the copies each class used. The pagination alone cannot settle it.
+
+## Who put the same pages to different uses?
+
+Both [Massachusetts Amherst in 1999](courses/umass-wost301-1999.md#umass-wost301-1999-r021) and [San Diego’s proposed course](courses/sandiego-pols307-2019.md#sandiego-pols307-2019-r030) give pp. 23–31 of the 1990 *Yearning* for bell hooks’s *Postmodern Blackness*. At Amherst, read on to Wahneema Lubiano. In San Diego, look back one entry to Mary Hawkesworth on power.
+
+[Amherst’s 2002 research seminar](courses/umass-wost691b-2002.md#umass-wost691b-2002-r033) names *Yearning* without page numbers. [William Paterson](courses/william-paterson-324.md#ph-716a3fc5ff34fa71310b) lists *Postmodern Blackness* in the anthology *Theorizing Feminisms*. The title index brings all four entries together under [P](titles/l-r.md#p).
+
+## How does an issue cross a border?
+
+[Oberlin](courses/oberlin-gaws220-2008.md#oberlin-gaws220-2008-r002) assigned Chandra Talpade Mohanty’s *Under Western Eyes* in *Third World Women and the Politics of Feminism*, pp. 51–80. [Wellesley](courses/wellesley-econ343-2015.md#wellesley-econ343-2015-r151) suggested the essay in the same anthology. [Amherst](courses/umass-wost301-1999.md#umass-wost301-1999-r031) used *Dangerous Liaisons*. [Lakehead](courses/lakehead-ws4010-fa.md#lakehead-ws4010-fa-r004) required it in week 2 under a shorter subtitle. [Point Loma](courses/plnu-pol3030-2026.md#plnu-pol3030-2026-r038) gives only the short title.
+
+Mohanty returned to the argument in 2003. *“Under Western Eyes” Revisited* is required at [Cambridge](courses/cambridge-soc9-2024.md#cambridge-soc9-2024-r003) and recommended in [Delhi](courses/aud-jurisprudence-2018.md#aud-jurisprudence-2018-r009). Searching for the first three words will find both essays.
+
+Consider the [Oberlin group presentation](courses/oberlin-gaws220-2008.md#student-work) and the [Lakehead paper](courses/lakehead-ws4010-fa.md#student-work). At Oberlin, explain how one issue crosses borders and profile an organization. At Lakehead, hold the issue fixed and compare two or three groups in different regions. Neither assignment specifies Mohanty.
+
+## Did the paper have to leave the classroom?
+
+[Caroline Faria at Florida International](courses/fiu-geo4990-2011.md#student-work) wanted a research paper and an op-ed on the same subject. Students had to show that they sent the op-ed to a publication. The calendar prints November 31, so it cannot tell us the correct deadline. [Irmak Ertör at Boğaziçi](courses/bogazici-ata584-2026.md#student-work) asked students to choose a scholarly journal and follow its submission instructions. She encouraged submission. The paper itself counted for 40%.
+
+A question to try with both syllabi comes from [Görkem Akgöz on factories and factory women](courses/bogazici-ata584-2026.md#bogazici-ata584-2026-r029). How much of a worker’s day would a history of the factory miss if it stopped at the gate? Compare [Point Loma’s geography project](courses/plnu-pol3030-2026.md#student-work), which asks students to investigate an everyday setting. [Leslie Kern’s *Feminist City*](courses/plnu-pol3030-2026.md#plnu-pol3030-2026-r050) occupies three classes before the workshop. The project description leaves the sources open.
+
+## Which account gets checked?
+
+At [Rollins](courses/rollins-swag350-2015.md#student-work), students had to find five published studies, explain how the researchers obtained their evidence and criticize the designs. In a separate group project they conducted a pilot study themselves. At [San Diego](courses/sandiego-pols307-2019.md#student-work), the proposed joint project had students interview a partner from a history class twice and consider how public policy shaped the places their partner had lived.
+
+[Ann Ferguson’s seminar](courses/umass-wost691b-2002.md#umass-wost691b-2002-r067) paired J. Scott on experience with S. Stone-Mediatore on Mohanty for a single class report. Students circulated their own short papers on March 27 and brought written comments on each other’s papers on April 3. By contrast, [Florida’s advanced theory seminar](courses/florida-wst6508-2025.md#student-work) asked each student to choose two weeks and plan the presentations with the instructor.
 
 ## What was on the exam?
 
@@ -92,3 +127,5 @@ At [UC Davis](courses/ucdavis-frs004-2020.md#ucdavis-frs004-2020-r007), the data
 ## Who gets paired with Haraway?
 
 Two courses put Donna Haraway’s cyborg manifesto in week 11. [Bard College Berlin](courses/bard-berlin-sc204-2023.md#bard-berlin-sc204-2023-r042) requires it with Hilary Malatino’s *Biohacking Gender*. [Florida](courses/florida-wst3610-2026.md#florida-wst3610-2026-r017) puts it with Sinclair’s *The Feminised Robot* and Ullmann’s *Gender Bias in Machine Translation Systems*. Berlin gives an edition and pages. Florida’s short title leaves the passage uncertain.
+
+[Point Loma](courses/plnu-pol3030-2026.md#plnu-pol3030-2026-r055) assigns Haraway under the title *A Manifesto for Cyborgs*, chapter 27 of Diana Tietjens Meyers’s reader. This is one reason to check both [C](titles/a-d.md#c) and [M](titles/l-r.md#m) in the index.

@@ -2,9 +2,11 @@
 
 [Browse the classes](README.md) · [Compare readings](compare.md)
 
-The two repositories carry the same course pages, bibliographies, paraphrased assignments and source links. The original syllabi stay with the institutions, instructors or archives. The pages cover selected material where a complete calendar or handout was unavailable. Editorially shortened titles, use of surnames and missing page spans reflect the detail available in the schedules. Eleven title entries mask a sensitive term as `r***` or `R***`. Two entries in the Princeton bibliography mask a racial slur. Source links preserve the original citations.
+The two repositories carry the same course pages, bibliographies, paraphrased assignments and source links. The original syllabi stay with the institutions, instructors or archives. The pages cover selected material where a complete calendar or handout was unavailable. Editorially shortened titles, use of surnames and missing page spans reflect the detail available in the schedules. Fifteen title entries mask a sensitive term as `r***` or `R***`. Two entries in the Princeton bibliography mask a racial slur. Source links preserve the original citations.
 
 ## Following a record
+
+To follow a title across classes, start with the [alphabetical index](titles/README.md). The course link goes straight to the reading entry. Sorting ignores initial English articles, punctuation and accents in the Latin alphabet. The displayed title retains the spelling in the record. Different translations, excerpts, reading dates and anthologies keep their own rows. Names in square brackets can be descriptions of otherwise unidentified materials. An appearance may be a recommendation, a film option or a reference.
 
 Start with the `course` field in [courses.tsv](courses.tsv). It joins [reading entries](readings.tsv) and [student work](assignments.tsv). Use the individual source and locator when the schedule, a packet or a handout gives more detail than the syllabus. A page number in a PDF link counts from the start of the file. A page range in the portion column refers to the reading itself.
 
@@ -19,7 +21,7 @@ The twelve reused course IDs identify the same documents as their original table
 | liberal-arts | 5 | [Bates, Bryn Mawr, Mount Holyoke and two Oberlin classes](https://github.com/bl4ckb4ll/blackball/tree/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/teaching/liberal-arts) |
 | philosophy | 5 | [Loyola, Montana State, Texas, Houston and William Paterson](https://github.com/bl4ckb4ll/blackball/tree/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/philosophy/readings). The collection here adds student work from the syllabi and Houston’s first two units. |
 | supplement | 2 | [Edwardsville and Connecticut](https://github.com/bl4ckb4ll/blackball/tree/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27), the separate revision used by [Blackball’s instructor index](https://github.com/bl4ckb4ll/blackball/blob/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/teaching/professors/catalog.mjs) |
-| primary | 28 | The other documents were indexed from the sources on their course pages. |
+| primary | 43 | The other documents were indexed from the sources on their course pages. |
 
 ### How much of the reading list is visible?
 
@@ -27,6 +29,10 @@ The twelve reused course IDs identify the same documents as their original table
 - [Cambridge](courses/cambridge-soc9-2024.md) covers the feminist economics portion of Global Capitalism. The November lecture is common to all students. The three later meetings belong to an elective module.
 - [Toronto](courses/toronto-mat193-2022.md) and [Baltimore](courses/baltimore-law888-2018.md) describe the assignments in detail. Perusall and TWEN held the titles. The [Houston law seminar](courses/houston-wrs-2025.md) sent students to Canvas for required readings. Only the two optional writing guides have entries here. For these courses the schedule field points to the public course document.
 - [Washington](courses/washington-a533-2020.md) and [Toronto](courses/toronto-mat193-2022.md) carry conflicting dates in a filename or footer. The records use the dates in the headings. Washington’s outline is a draft.
+
+- [Keio](courses/keio-16573-2024.md) publishes nine reference books. Its weekly commentary is about readings supplied on Canvas. The syllabus does not identify those readings by title.
+- [Rollins](courses/rollins-swag350-2015.md) describes a pilot study and an individual proposal separately. Its November and December dates for the final proposal disagree. [Lakehead](courses/lakehead-ws4010-fa.md) gives 2016 in the heading but 2015 in the assessment dates.
+- In the [San Diego proposal](courses/sandiego-pols307-2019.md) the packet proposes spring 2019 while the calendar fits 2018. The joint oral history assignments document a plan. The packet alone cannot establish which students carried it out.
 
 ### Cases where the source matters
 
@@ -39,4 +45,4 @@ The twelve reused course IDs identify the same documents as their original table
 
 The shared directory is `education/teaching/gender-studies` in [Blackball](https://github.com/bl4ckb4ll/blackball) and `gender-studies` in [feminist](https://github.com/isomorphisms/feminist). The mirror is a snapshot. Changes do not propagate automatically.
 
-Edit the four TSVs, preserving stable keys. Run [build.mjs](build.mjs) with Node and `--write` to refresh the individual course pages. Running it without arguments checks the references and compares those pages with the tables. The check also confirms the guide’s counts, course listings and reading links in the guide, comparisons and source notes. Review the wording and source attributions separately. Copy the whole directory to its counterpart. Comparing the two Git directory tree IDs checks every filename and file byte together.
+Edit the four TSVs, preserving stable keys. Run [build.mjs](build.mjs) with Node and `--write` to refresh the individual course pages and the title index. Running it without arguments checks the references and compares both sets of pages with the tables. The check also confirms the guide’s counts, course listings and reading links in the guide, comparisons and source notes. Review the wording and source attributions separately. Copy the whole directory to its counterpart. Comparing the two Git directory tree IDs checks every filename and file byte together.

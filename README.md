@@ -108,7 +108,7 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Education and occupational pathways
 
-- [Feminism and gender studies](education/teaching/gender-studies/README.md) In an MIT assignment, two students appeal their grades. Would you decide both cases the same way? Compare syllabi, reading lists and assignments from 35 institutions, including [how five law courses grade student work](education/teaching/gender-studies/compare.md#what-does-a-law-student-get-graded-on).
+- [Feminism and gender studies](education/teaching/gender-studies/README.md) In an MIT assignment, two students appeal their grades. Would you decide both cases the same way? Compare syllabi, [reading lists by title](education/teaching/gender-studies/titles/README.md) and assignments from 47 institutions, including [how five law courses grade student work](education/teaching/gender-studies/compare.md#what-does-a-law-student-get-graded-on).
 - [What would I write?](education/teaching/liberal-arts/README.md) Give a minor character the first page of your story. Would you let them tell the rest? Explore syllabi and writing assignments from 25 liberal arts colleges.
 - [Find a professor](education/teaching/professors/README.md) to see their courses, readings and writing assignments together.
 - [Research labs](education/labs/README.md) · Who does the work, who gets credit and which positions are still advertised? Compare archived lab directories and recruiting notices with the pages students see now.
