@@ -18,6 +18,10 @@ A prospective law student may enter with ideas about justice, rights, constituti
 
 None of these categories proves that every lawyer performing the work is acting wrongfully. It does mean that **“became a lawyer” is not a sufficient outcome measure**. Ask what the lawyer actually does, for whom, against whom, under what incentives, and what alternatives were financially available.
 
+[Why should a law school care whether holes exist?](what-a-grade-is-worth.md) A metaphysics paper at Oberlin could count for 30% of a course grade. Follow grades into scholarships, interviews and the work of a Wesleyan philosophy graduate who helped defend Canon USA.
+
+[What happens when your classmate gets it wrong?](first-year.md) Read Scott Turow and Richard Kahlenberg alongside students interviewed weeks into law school. Then see who got Turow’s help as a lawyer.
+
 ## Core transition to measure
 
 **justice image → law-school selection and competition → debt / sunk investment → recruiting and labor-market sorting → actual clients and tasks → who ultimately benefits and who bears the cost**
