@@ -6,6 +6,8 @@ Before you pay for a course, try one explanation. Pick a subject you want to lea
 
 [What would I write?](liberal-arts/README.md) At Oberlin, one paper option asks whether holes exist. The next asks for a dialogue that puts the same arguments to work on something the class will never cover.
 
+[Feminism and gender studies](gender-studies/README.md) At Parsons, students build a camera. The next assignment asks them to revise it so the person in front of it can decide whether to take part.
+
 ## Will I spend the period copying?
 
 **A week on the pendulum.** In his [teaching statement, p. 2](https://www2.oberlin.edu/faculty/jcalcut/jacktch.pdf#page=2), Jack Calcut recalls using 14 pages of handouts in a differential equations class. His [teaching archive](https://www2.oberlin.edu/faculty/jcalcut/teaching.htm) identifies UT Austin in 2006. Here are the pages.
