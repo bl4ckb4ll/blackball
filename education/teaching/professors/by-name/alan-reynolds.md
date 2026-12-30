@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Alan Reynolds
 
 Reynolds questions the assumption that people who disagree about the good life will eventually agree on what justice requires.
 
 [pages.uoregon.edu](<https://pages.uoregon.edu/koopman/siap/siap_2014_sched_abstracts.pdf#page=13>)
+
+[Who gets the windfall?](#works-who-gets-the-windfall) · [What made an essay distinctive?](#works-what-made-an-essay-distinctive)
 
 <a name="course-1"></a>
 
@@ -18,7 +20,11 @@ Alan Reynolds
 
 [Course document](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf>)
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[What separated an A from a B?](#work-papers)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 28
 
@@ -50,5 +56,53 @@ _No writing prompt recorded here._
 - <a name="read-ph-ba99e72bff14474b584a"></a>Week 9 Wed · scheduled · Heidegger, **Being and Time**, selections on being-towards-death · [PDF p. 4, layout line 36](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf>)
 - <a name="read-ph-2c6700bd3f44e9e9c35b"></a>Week 10 Mon · scheduled · Nietzsche, **The Gay Science**, The greatest weight, 273–274 · [PDF p. 4, layout line 42](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf>)
 - <a name="read-ph-157973c3bb4c7b62288f"></a>Week 10 Mon · scheduled · Nietzsche, **The Will to Power**, aphorism 1067 · [PDF p. 4, layout line 43](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf>)
+
+[Back to Alan Reynolds](#profile)
+
+<a name="works-who-gets-the-windfall"></a>
+
+## Who gets the windfall?
+
+<a name="work-pizza"></a>**Four friends, four slices** · A restaurant gives four friends a pizza. One slice each seems fair. Now one friend finds $20 on the sidewalk. Does each of the others get $5? Reynolds asks which case better describes a talent you happened to be born with. The gift went to the group. The finder came across the bill alone. Calling both windfalls unearned leaves the question of ownership open.
+
+> we usually let the luck lie where it falls
+
+[Alan Preston Reynolds · University of Oregon · doctoral dissertation · §3.3, pp. 84–85 · The Rational Undecidability of Entitlement](<https://scholarsbank.uoregon.edu/server/api/core/bitstreams/4618767e-0eb9-478e-a00a-9975e4a0b4a7/content#page=96>)
+
+See also [What could reasonable people still disagree about?](#work-disagreement) · [Who owns the proceeds of talent?](#work-talk)
+
+<a name="work-disagreement"></a>**What could reasonable people still disagree about?** · Reynolds was a graduate teaching fellow at Oregon from 2009 to 2015. In *The Perils of Pluralism* he allows for broad agreement on civil and political liberties. Economic liberties pose a harder problem. Even people reasoning under ideal conditions can start from different premises or connect shared concepts differently. Drawing on William James, he asks what new ideals a philosopher might devise when agreement seems out of reach.
+
+[Alan Preston Reynolds · University of Oregon · approval page, abstract and CV · June 2015 · pp. ii, iv–vi](<https://scholarsbank.uoregon.edu/server/api/core/bitstreams/4618767e-0eb9-478e-a00a-9975e4a0b4a7/content#page=4>)
+
+See also [Four friends, four slices](#work-pizza) · [Who owns the proceeds of talent?](#work-talk) · [What separated an A from a B?](#work-papers)
+
+<a name="work-talk"></a>**Who owns the proceeds of talent?** · Reynolds presents Rawls and Nozick as two reasonable antagonists. Should the community share in the returns to natural abilities? Or does each person have full title to those returns? The abstract identifies Reynolds with Oregon. His 2011 class predates this presentation.
+
+> deep and persistent disagreement about justice itself
+
+[Alan Reynolds · Summer Institute in American Philosophy · conference abstract · 2014 · PDF p. 13, opening and Rawls/Nozick discussion](<https://pages.uoregon.edu/koopman/siap/siap_2014_sched_abstracts.pdf#page=13>)
+
+See also [Four friends, four slices](#work-pizza) · [What comes after a divine foundation for politics?](#work-politics)
+
+[Back to Alan Reynolds](#profile)
+
+<a name="works-what-made-an-essay-distinctive"></a>
+
+## What made an essay distinctive?
+
+<a name="work-papers"></a>**What separated an A from a B?** · That is the A standard. The department rubric allows a well-written B essay with no significant errors and nothing distinctive. Reynolds assigns 15% to each of the first two essays and 30% to the final paper. The first two are due at the start of Thursday’s class in weeks 4 and 7. Topics follow separately two weeks before the deadlines. The final date is left open.
+
+> No mistakes, well-written, and distinctive in some way or other.
+
+[Alan Reynolds · University of Oregon · assignment brief · Fall 2011 · pp. 1–2, Course Requirements and Essay evaluation rubric, pp. 3–4, weeks 4, 7 and 10](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf#page=2>)
+
+See also [What comes after a divine foundation for politics?](#work-politics) · [What could reasonable people still disagree about?](#work-disagreement)
+
+<a name="work-politics"></a>**What comes after a divine foundation for politics?** · Reynolds asks how to understand freedom, oppression and resistance once political arrangements lose their ultimate justification. Week 7 moves from Beauvoir to Kafka on the day the second essay is due. Ellison and Fanon follow the next week. Blackball suggests comparing this question with the later dispute over ownership. The calendar gives no topic for that essay.
+
+[Alan Reynolds · University of Oregon · syllabus · Fall 2011 · p. 4, Unit 3, weeks 7–8](<https://pages.uoregon.edu/uophil/files/PHIL_211_Syllabus_201101_Update.pdf#page=4>)
+
+See also [University of Oregon · Ethics of Ambiguity](#read-ph-2b5b1c9ea771c4e41d20) · [University of Oregon · The Trial](#read-ph-bac7154a73fad47431e6) · [University of Oregon · Invisible Man](#read-ph-22a66412f0ec89901e91) · [University of Oregon · The Wretched of the Earth](#read-ph-dbfb2598f18114138c17) · [What separated an A from a B?](#work-papers) · [Who owns the proceeds of talent?](#work-talk)
 
 [Back to Alan Reynolds](#profile)

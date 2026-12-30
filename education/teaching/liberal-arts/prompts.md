@@ -1307,11 +1307,11 @@ Develop an argument about what a screening taught you. What in the film confirme
 
 HIST 379 · [ADR Cremer](../professors/by-name/adr-cremer.md) · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)
 
-The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. Each set of lessons or formal paper counts for 20%. The instructor will comment on emailed drafts but requires paper copies of submissions.
+The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. The five lessons together count for 20%, each of three papers for 20% and attendance and participation for 20%. Cremer accepts one emailed draft per essay for comment, with no review within 24 hours of the deadline. Submit paper copies.
 
 **[Five history lessons](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Sep 14, Oct 12 and 26, Nov 16 and 30 · 1–2 double-spaced pages each
 
-Present one of the five examples in ten minutes or less. Quotations are optional. Cite any passages you use.
+Present one of the five examples in ten minutes or less. Quotations are optional. Cite paraphrases too. Film options include The Three Musketeers for lesson 3 (Oct 26) and Immortals for lesson 4 (Nov 16).
 
 Where in ordinary life have you seen someone making a claim about history? Interpret what you saw in light of the questions that arose in class over the past two weeks.
 

@@ -97,23 +97,23 @@ See also [Could two people examine the evidence for a moral claim?](#work-natura
 
 <a name="work-dialogue"></a>**Why ask for a conversation?** · A polished paper can conceal how a student arrived at an argument. In *Reviving the Philosophical Dialogue with Large Language Models*, Smithson and Zweber consider recording two students talking. That would let them try again and submit a transcript, but who helps when both miss the issue? The authors propose using a language model as the other speaker. DOI 10.5840/teachphil2024424196.
 
-[Robert Smithson and Adam Zweber · Teaching Philosophy · journal article · 47(2), 143–171 (2024) · The Second Flaw: The Gulf between Product and Process, and Student-Student Conversations](<https://libres.uncg.edu/ir/uncw/f/SmithsonR2024.pdf>)
+[Robert Smithson and Adam Zweber · Teaching Philosophy · journal article · 47(2), 143–171 (2024) · The Second Flaw: The Gulf between Product and Process, and Student-Student Conversations](<https://doi.org/10.5840/teachphil2024424196>)
 
 See also [Should Denise challenge her mother?](#work-case) · [Four classmates, four positions, one paper apiece](#work-paper-one) · [From Wilmington to Pittsburgh](#work-positions)
 
 <a name="work-case"></a>**Should Denise challenge her mother?** · A dying woman makes antisemitic remarks in front of a Jewish friend of her daughter. The student argues that the daughter should speak up. ChatGPT defends keeping the peace. Their exchange turns to what makes friendship valuable, from time together to honesty. The authors say one of them set the exercise without naming which one. This example cannot establish what the Pittsburgh class did.
 
-[Robert Smithson and Adam Zweber · Teaching Philosophy · published teaching example · 2024 · The Promise of LLM Dialogues, opening prompt, exchange and commentary near notes 13–14](<https://libres.uncg.edu/ir/uncw/f/SmithsonR2024.pdf>)
+[Robert Smithson and Adam Zweber · Teaching Philosophy · published teaching example · 2024 · The Promise of LLM Dialogues, opening prompt, exchange and commentary near notes 13–14](<https://doi.org/10.5840/teachphil2024424196>)
 
 See also [Why ask for a conversation?](#work-dialogue) · [What did the instructors actually count?](#work-observations) · [Four classmates, four positions, one paper apiece](#work-paper-one)
 
-<a name="work-observations"></a>**What did the instructors actually count?** · Smithson and Zweber report two suspected infractions among more than 500 dialogues and dozens of successfully prosecuted infractions among more than 300 papers. Suspicion and prosecution are different thresholds. These counts alone cannot tell us how much cheating went undetected or which group learned more.
+<a name="work-observations"></a>**What did the instructors actually count?** · Smithson and Zweber report two suspected infractions among 500+ dialogues and dozens of successfully prosecuted infractions among 300+ papers. Suspicion and prosecution are different thresholds. These counts alone cannot tell us how much cheating went undetected or which group learned more.
 
-[Robert Smithson and Adam Zweber · Daily Nous · authors’ account · March 14, 2024 · Cheating?, first paragraph](<https://dailynous.com/2024/03/14/reviving-the-philosophical-dialogue-with-large-language-models-guest-post/>)
+[Robert Smithson and Adam Zweber · Daily Nous · authors’ account · March 14, 2024 · Cheating?, second paragraph](<https://dailynous.com/2024/03/14/reviving-the-philosophical-dialogue-with-large-language-models-guest-post/>)
 
 See also [Should Denise challenge her mother?](#work-case) · [Why ask for a conversation?](#work-dialogue)
 
-<a name="work-paper-one"></a>**Four classmates, four positions, one paper apiece** · Students record a 10–15 minute discussion, transcribe it, draw a handwritten argument map and write individual papers. The map goes to section in week 3. The paper is due at the end of week 4. The syllabus mentions AI for transcription. Classmates supply the opposing arguments. Descartes and Chalmers appear on the schedule for skepticism. The assignment permits syllabus readings without requiring those two texts.
+<a name="work-paper-one"></a>**Four classmates, four positions, one paper apiece** · Students record a 10–15 minute discussion, transcribe it, draw a handwritten argument map and write individual papers. They submit all four items, bringing the map to section in week 3. The paper is due at the end of week 4. The syllabus mentions AI for transcription. Classmates supply the opposing arguments. Descartes and Chalmers appear on the schedule for skepticism. Students may cite only their conversation, lectures and slides, and syllabus readings. Neither of these two texts is compulsory for the paper.
 
 > each member of the group must choose a different position
 
@@ -121,10 +121,16 @@ See also [Should Denise challenge her mother?](#work-case) · [Why ask for a con
 
 See also [University of Pittsburgh-Pittsburgh Campus · Meditation 1](#read-ph-75c6288a919bd4877587) · [University of Pittsburgh-Pittsburgh Campus · Reality+](#read-ph-c7b4ddb230e81fa8fd66) · [Should Denise challenge her mother?](#work-case) · [A second paper with less direction](#work-revision)
 
-<a name="work-revision"></a>**A second paper with less direction** · Students have more choice of topic and format. They bring a draft to section in week 11, revise after feedback and submit by the end of week 12. The final includes questions on the paper. Permission to use software depends on each assignment. The sample alone cannot date a particular section.
+<a name="work-revision"></a>**A second paper with less direction** · Lecture 9 requires the Sinnott-Armstrong and Craig debate on suffering and evil. Lecture 10 requires Donaldson on the will to believe. Students must pass the week 6 midterm (20%) to start subsequent assignments. A passing retake earns 60. For Paper 2 students have more choice of topic and format. They bring a draft to section in week 11, revise after feedback and submit by the end of week 12. The final includes questions on the paper. Permission to use software depends on each assignment. The department lists a matching section separately.
 
-[Adam Zweber · University of Pittsburgh · assignment brief · Assessments · Paper 2 (25%), Final Exam and AI Policy](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
+[Adam Zweber · University of Pittsburgh · assignment brief · pp. 3–4 and 7 · Midterm, Paper 2 (25%), Final Exam, AI Policy and lectures 9–10](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
 
 See also [Four classmates, four positions, one paper apiece](#work-paper-one) · [What is disagreement good for?](#work-teaching)
+
+<a name="work-section"></a>**Which section did Zweber teach?** · Pittsburgh names Zweber for the Monday and Wednesday midday lecture in fall 2025. The sample syllabus gives the same course number, instructor and meeting time. The listing establishes the teaching credit. It leaves open whether every sample assignment was used.
+
+[Department of Philosophy · University of Pittsburgh · section listing · Fall 2025 (Term 2261) · PHIL 0080 Intro to Philosophical Problems (18852)](<https://www.philosophy.pitt.edu/undergraduate/basic-page-441>)
+
+See also [Four classmates, four positions, one paper apiece](#work-paper-one) · [A second paper with less direction](#work-revision)
 
 [Back to Adam Zweber](#profile)
