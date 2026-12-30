@@ -42,7 +42,7 @@ for (const row of [...readings.values(), ...assignments.values()]) {
 for (const l of links) {
   assert.equal(readings.get(l.reading)?.course, l.course, 'Wrong reading ' + l.reading);
   assert.equal(assignments.get(l.assignment)?.course, l.course, 'Wrong assignment ' + l.assignment);
-  assert(['prompt', 'schedule', 'choice', 'week choice', 'example', 'uncertain'].includes(l.basis), l.basis);
+  assert(['prompt', 'reading set', 'schedule', 'choice', 'week choice', 'example', 'uncertain'].includes(l.basis), l.basis);
   const key = [l.assignment, l.reading, l.scope].join('/');
   assert(!pairs.has(key), 'Duplicate link ' + key);
   pairs.add(key);
@@ -52,7 +52,7 @@ const clean = text => text.replaceAll('|', '\\|').replaceAll('*', '\\*');
 const source = (label, url) => '[' + clean(label) + '](<' + url + '>)';
 const join = parts => parts.filter(Boolean).join(' · ');
 const basis = {
-  prompt: 'Named in the task', schedule: 'On the schedule', choice: 'Choice',
+  prompt: 'Named in the task', 'reading set': 'Assigned as a group', schedule: 'On the schedule', choice: 'Choice',
   'week choice': 'Choice of week', example: 'Suggested example', uncertain: 'Uncertain'
 };
 
@@ -89,8 +89,13 @@ function page(c) {
     }
     if (groups.size) lines.push('');
   }
-  lines.push('## Reading list', '', 'The meeting or source label links to the course document.', '',
-    '| Meeting or source | Status | Author and work |', '| --- | --- | --- |');
+  lines.push('## Reading list', '');
+  if (list.length) {
+    lines.push('The meeting or source label links to the course document.', '',
+      '| Meeting or source | Status | Author and work |', '| --- | --- | --- |');
+  } else {
+    lines.push('The public syllabus describes the reading assignments without listing individual titles.');
+  }
   for (const r of list) {
     const label = r.meeting || r.locator || 'Source';
     const details = join([r.edition, r.portion]);
@@ -114,5 +119,25 @@ for (const [file, contents] of pages) {
   else assert(read('courses/' + file) === contents, 'Stale page ' + file);
 }
 assert.deepEqual(readdirSync(path('courses/')).sort(), [...pages.keys()].sort(), 'Unexpected course pages');
-console.log(courses.size, 'courses,', readings.size, 'reading and media entries,',
+const institutions = new Set([...courses.values()].map(c => c.college));
+if (!write) {
+  const guide = read('README.md');
+  for (const file of pages.keys()) assert(guide.includes('](courses/' + file + ')'), 'Unlisted course ' + file);
+  for (const count of [
+    courses.size + ' course documents at ' + institutions.size + ' institutions',
+    readings.size.toLocaleString('en-US') + ' reading and media entries',
+    assignments.size + ' assignment records',
+    links.length + ' links'
+  ]) assert(guide.includes('**' + count + '**'), 'Update README.md to show ' + count);
+  for (const file of ['README.md', 'compare.md', 'sources.md']) {
+    for (const [, course, anchor] of read(file).matchAll(/\]\(courses\/([\w-]+\.md)(?:#([\w-]+))?\)/g)) {
+      const page = pages.get(course);
+      assert(page, file + ' links to missing course ' + course);
+      if (anchor && !['student-work', 'reading-list'].includes(anchor)) {
+        assert(page.includes('<a name="' + anchor + '"></a>'), file + ' has stale reading link ' + anchor);
+      }
+    }
+  }
+}
+console.log(courses.size, 'courses,', institutions.size, 'institutions,', readings.size, 'reading and media entries,',
   assignments.size, 'assignment records,', links.length, 'links');

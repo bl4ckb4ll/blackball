@@ -8,13 +8,21 @@ Those are two of the cases in [MIT’s Homework 10](https://ocw.mit.edu/courses/
 
 ## Courses
 
-Each course page puts the writing, exams and projects beside the reading list. Follow a date or session to the original schedule. The last column links directly to the syllabus or outline.
+Each course page puts the writing, exams and projects beside the reading list. Where a reading list is public, follow a date or session to its source. The last column links directly to the syllabus or outline.
+
+### Spring 1970
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Cornell | [The Evolution of Female Personality: History and Prospects](courses/cornell-390-1970.md) | [Spring 1970](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=5>) |
+| Chicago | [Women, work and family](courses/chicago-laws-1970.md) · descriptive title | [Spring 1970](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=46>) |
+| Princeton | [The Politics of Male-Female Relations](courses/princeton-boals-1970.md) · selective bibliography | [Spring 1970](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=63>) |
+| Stanford | [Race and Sex in America](courses/stanford-degler-1970.md) | [Spring 1970](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=71>) |
 
 ### Women’s studies and feminist theory
 
 | School | Course and reading list | Syllabus |
 | --- | --- | --- |
-| Cornell | [The Evolution of Female Personality: History and Prospects](courses/cornell-390-1970.md) | [Spring 1970](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=5>) |
 | Michigan | [Introduction to Women's Studies](courses/michigan-ws240-2000.md) | [Winter 2000](<https://websites.umich.edu/~womenstd/courses/240/index.htm>) |
 | Wisconsin–Madison | [Feminist Theory: Gender & Society](courses/wisconsin-soc477-2002.md) | [Spring 2002](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf>) |
 | Rutgers | [Philosophical Issues in Feminism](courses/rutgers-347-2008.md) | [Fall 2008](<https://public.websites.umich.edu/imaitra/Teaching/347F08.pdf>) |
@@ -23,6 +31,33 @@ Each course page puts the writing, exams and projects beside the reading list. F
 | Bryn Mawr | [Critical Feminist Studies: Re-engendering Ourselves, Our Institutions, Our World](courses/brynmawr-feminist-2014.md) | [Fall 2014](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>) |
 | Mount Holyoke | [Introduction to Feminist Theory](courses/holyoke-theory-2020.md) | [Fall 2020](<https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily>) |
 | Southern Illinois Edwardsville | [Feminist Theory](courses/siue346.md) | [Fall 2015](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf>) |
+
+### Feminist economics and development
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Göttingen | [Gender and Development](courses/goettingen-gender-development-2014.md) | [Summer 2014](<https://www.uni-goettingen.de/de/document/download/e3551cc5418a4bb0f1ffd3610f779a49.pdf/Gender%20and%20Development%20Syllabus%20SS14.pdf>) |
+| Wellesley | [Feminist Economics](courses/wellesley-econ343-2015.md) | [Fall 2015](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf>) |
+| Cambridge | [Global Capitalism — Feminist and Gender Economics](courses/cambridge-soc9-2024.md) · four meetings | [2023–24](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf>) |
+
+### Mathematics, data and science
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| UC Davis | [Data Feminism](courses/ucdavis-frs004-2020.md) | [Spring 2020](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf>) |
+| Toronto | [Women’s Mathematics](courses/toronto-mat193-2022.md) · titles on Perusall | [Fall 2022](<https://www.math.toronto.edu/smt/syllabus/193F22Syllabus.pdf>) |
+| Bard College Berlin | [Introduction to Feminist Science and Technology Studies](courses/bard-berlin-sc204-2023.md) | [Spring 2023](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf>) |
+| Florida | [Gender, Race, and Science](courses/florida-wst3610-2026.md) | [Spring 2026](<https://wst.ufl.edu/wp-content/uploads/sites/161/WST3610_Spring2026_Ece_Web.pdf>) |
+
+### Law and jurisprudence
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Colorado Boulder | [Gender, Law, and Public Policy Seminar](courses/colorado-ramsey-2004.md) | [Fall 2004](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>) |
+| Ambedkar University Delhi | [Feminist Jurisprudence and Gender Justice](courses/aud-jurisprudence-2018.md) | [Monsoon 2018](<https://aud.delhi.gov.in/feminist-jurisprudence-and-gender-justice>) |
+| Baltimore | [Special Topics in Applied Feminism](courses/baltimore-law888-2018.md) · titles on TWEN | [Spring 2018](<https://www.law.ubalt.edu/faculty/sylspring18/LAW_888.50_GILMAN_JOHNSON_S18.pdf>) |
+| Washington | [Feminist Jurisprudence Seminar](courses/washington-a533-2020.md) | [Winter 2020 draft](<https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=>) |
+| Houston | [Feminist Legal Theory](courses/houston-wrs-2025.md) · required titles on Canvas | [Spring 2025](<https://www.law.uh.edu/assignments/spring2025/25300.pdf>) |
 
 ### Work, political economy and computing
 
@@ -57,19 +92,21 @@ Each course page puts the writing, exams and projects beside the reading list. F
 
 ## What did students actually have to do?
 
+At [Washington](courses/washington-a533-2020.md#student-work) the instructor proposed two pieces of writing. Rewrite a judicial opinion, then explain the reasoning in someone else’s rewrite. Each first draft carried as much weight as its revision. [Compare how five law courses grade student work](compare.md#what-does-a-law-student-get-graded-on).
+
 On March 19, 1970, Cornell students were to compare how two magazines pictured women. The [lecture outline](https://files.eric.ed.gov/fulltext/ED065074.pdf#page=5) pairs *Playboy* with *Vogue*. The [reading list](https://files.eric.ed.gov/fulltext/ED065074.pdf#page=9) pairs it with *McCall’s*. Five days later [Kate Millett was on the program](courses/cornell-390-1970.md#cornell-390-1970-r026) with selections from *Sexual Politics*. The [course report](https://files.eric.ed.gov/fulltext/ED065074.pdf#page=6) describes a journal and papers in a class with no exams.
 
 In 2000, [Michigan gave everyone the same ad](https://websites.umich.edu/~womenstd/courses/240/genderex.htm), for WeddingChannel.com in *Elle*. In 2002, [Wisconsin students chose their own examples](https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=7) and could use rooms or objects as well as ads. A second project asked them to observe people interacting in a familiar place. What could you learn from watching people in a room that you would miss from a photograph of it?
 
-[Which part of *The Second Sex*?](compare.md#which-part-of-the-second-sex) · [Moon Duchin in a topology course](compare.md#who-did-the-work) · [Feminism and programming](compare.md#a-camera-you-can-refuse)
+[Caroline Bird in four courses](compare.md#who-assigned-the-whole-book) · [Counting household work](compare.md#the-work-of-a-household) · [Which part of *The Second Sex*?](compare.md#which-part-of-the-second-sex) · [Moon Duchin in a topology course](compare.md#who-did-the-work) · [Feminism and programming](compare.md#a-camera-you-can-refuse)
 
 ## How to read the records
 
-The collection covers **25 course documents at 21 institutions**. A dated offering, a draft and an undated outline carry different evidence. The course notes flag gaps and discrepancies. A schedule establishes what was planned. Student attendance, completed reading and grades usually remain unknown.
+The collection covers **40 course documents at 35 institutions**. A dated offering, a draft and an undated outline carry different evidence. The course notes flag gaps and discrepancies. A schedule establishes what was planned. Student attendance, completed reading and grades usually remain unknown.
 
-- **915 reading and media entries** include choices, recommendations, screenings, repeated meetings and different portions of a book. Some paired documents share an entry. The count measures entries, not distinct titles or required books.
-- **119 assignment records** include exam formats, paper options and project milestones. Some group several related tasks. Instructions are paraphrased.
-- **117 links** connect assignments to specific entries in the same course. A prompt names the material. A choice offers alternatives. A schedule link supplies context only. Examples and uncertain links are marked separately. A blank link can mean a student chose freely or a handout is missing.
+- **1,631 reading and media entries** include choices, recommendations, legal reference lists, screenings, repeated meetings and different portions of a book. Some paired documents share an entry. The count measures entries, not distinct titles or required books.
+- **204 assignment records** include exam formats, paper options and project milestones. They also cover specified discussion preparation. Some group several related tasks. Instructions are paraphrased.
+- **392 links** connect assignments to specific entries in the same course. A prompt names the material. A reading set covers a group, such as all the required readings for a particular week. A choice offers alternatives. A schedule link supplies context only. Examples and uncertain links are marked separately. A blank link can mean a student chose freely or a handout is missing.
 - **Two further descriptions** of Feminist Theory at [Eastern Michigan](https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf#page=6) appear in [Blackball’s majors table](https://github.com/bl4ckb4ll/blackball/blob/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/majors/courses.tsv) as `e226a` and `e226b`. They give no reading schedules and are outside these counts.
 
 [Sources, coverage and mirror maintenance](sources.md)
