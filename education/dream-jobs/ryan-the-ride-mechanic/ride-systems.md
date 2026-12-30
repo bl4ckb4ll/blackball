@@ -10,7 +10,7 @@
 [Lifts, launches and brakes](#lifts-launches-and-brakes) · 20<br>
 [Coaster designs](#coaster-designs) · 8<br>
 [Water rides, towers and swings](#water-rides-towers-and-swings) · 12<br>
-[Other rides and effects](#other-rides-and-effects) · 1
+[Other rides and effects](#other-rides-and-effects) · 9
 
 Each link marks the start of a passage in the captions. The format below each title distinguishes recollections and examples from skits and speculation about particular rides.
 
@@ -677,7 +677,7 @@ Inspection account · Ryan
 [Can a water ride boat sink](https://www.youtube.com/watch?v=vW6kJdLIIJ4) · 2026-02-02 · 24:56<br>
 Mechanic’s comparison · Ryan
 
-- [11:29](https://www.youtube.com/watch?v=vW6kJdLIIJ4&t=689s) Ryan recalls that the drain valve on a chute boat came off in his hand, exposing any blockage behind it. He offers this as one possible explanation for water collecting in a log shown online.
+- [11:29](https://www.youtube.com/watch?v=vW6kJdLIIJ4&t=689s) Ryan recalls that the drain valve on a chute boat could be removed by hand, exposing any blockage behind it. He offers this as one possible explanation for water collecting in a log shown online.
 
 ### The crew experiments with boat loading
 
@@ -688,6 +688,18 @@ Mechanic’s account · Ryan
 
 ## Other rides and effects
 
+### Who brought the motion theater back?
+
+[Iwerks Turbo theater or turbo ride, how it works](https://www.youtube.com/watch?v=9MCfq-Csxas) · 2025-12-29 · 48:44<br>
+Mechanic’s account · Ryan
+
+- [15:06](https://www.youtube.com/watch?v=9MCfq-Csxas&t=906s) After about half an hour circulating hydraulic fluid, the crew watched all the seat bases move together. A base that stopped partway through the warm-up stood out.
+- [16:04](https://www.youtube.com/watch?v=9MCfq-Csxas&t=964s) Maintenance tagged out the faulty base. The operator’s screen marked the seats that were out of use.
+- [17:24](https://www.youtube.com/watch?v=9MCfq-Csxas&t=1044s) Ryan says the theater closed as parts became scarce. A colleague persuaded the park president to reopen it and asked Iwerks for help.
+- [18:16](https://www.youtube.com/watch?v=9MCfq-Csxas&t=1096s) Iwerks referred the park to people who could still do the work. The colleague brought them in and obtained projector and seat parts from other parks’ idle theaters. Ryan estimates the rebuild took a year.
+- [20:20](https://www.youtube.com/watch?v=9MCfq-Csxas&t=1220s) After repeated turnstile repairs, Ryan proposed an optical counter. The park funded a trial and the crew built and programmed its own unit to avoid the cost of commercial hardware and software.
+- [25:58](https://www.youtube.com/watch?v=9MCfq-Csxas&t=1558s) One worker usually changed the projector lamp in protective gear. After he sealed it in a heavy wooden crate, other staff could transport it.
+
 ### Where the cabins go at night
 
 [Sky ride buckets operation and how it works](https://www.youtube.com/watch?v=XkB9n6bLKIE) · 2025-12-01 · 44:24<br>
@@ -696,5 +708,61 @@ Ride explanation · Ryan
 - [23:58](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=1438s) Ryan describes an advantage of keeping the drive under a station. The maintenance crew can take temperature readings away from the passenger area.
 - [40:39](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=2439s) A side track lets staff push a cabin out of service for repairs or store it for the night. Ryan uses the storage area at Cedar Point as an example.
 - [41:30](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=2490s) In Ryan’s account the cable grips come off each year and go out for service, including nondestructive testing for cracks.
+
+### Replacing bumper cars a few at a time
+
+[How clasic bumpercars work](https://www.youtube.com/watch?v=qNFU4LMeXMk) · 2025-09-12 · 41:26<br>
+Mechanic’s account · Ryan
+
+- [1:50](https://www.youtube.com/watch?v=qNFU4LMeXMk&t=110s) Parts for the old cars had become hard to get. Ryan’s park chose Majestic’s Ninja because a few new cars at a time had to match the old fleet in height, weight and speed.
+- [13:08](https://www.youtube.com/watch?v=qNFU4LMeXMk&t=788s) Ryan recalls paying about $9,000 per car with a quantity discount.
+- [31:03](https://www.youtube.com/watch?v=qNFU4LMeXMk&t=1863s) He remembers the outer tire alone costing about $1,500 to replace.
+- [37:02](https://www.youtube.com/watch?v=qNFU4LMeXMk&t=2222s) Staff sometimes couldn’t separate cars wedged together. Ryan normally sent two mechanics, but one busy night he could spare only one. That mechanic reported the ride back in service in about five minutes.
+
+### A start failure becomes a training call
+
+[How complex is a tea cup ride](https://www.youtube.com/watch?v=Y6QFdlLZ1tU) · 2026-03-09 · 40:08<br>
+Mechanic’s account · Ryan
+
+- [34:14](https://www.youtube.com/watch?v=Y6QFdlLZ1tU&t=2054s) Ryan distinguishes the crew’s visual checks of the spindle under a cup from periodic testing for cracks by an outside firm. He says some parks pay for that test every year.
+- [35:26](https://www.youtube.com/watch?v=Y6QFdlLZ1tU&t=2126s) Ryan asked an operator to demonstrate a failed start. The operator didn’t know the ride required a key. Ryan asked for the supervisor to deal with the gap in training.
+- [37:54](https://www.youtube.com/watch?v=Y6QFdlLZ1tU&t=2274s) While one person ran a small teacup ride, three others investigated a clicking sound with the inspection plate off. An electrician called in to help injured a finger pointing toward the moving gears. Ryan remembers the accident report.
+
+### Where does the show crew want the sensor?
+
+[How Special effects work with rides](https://www.youtube.com/watch?v=JVY2_o0qOqw) · 2026-09-28 · 34:55<br>
+Mechanic’s examples · Ryan
+
+- [19:16](https://www.youtube.com/watch?v=JVY2_o0qOqw&t=1156s) Ryan describes a conflict over where to mount a sensor. Show staff want room to change when an effect fires. The ride crew has to account for the extra hardware near a moving train.
+- [32:22](https://www.youtube.com/watch?v=JVY2_o0qOqw&t=1942s) Ryan contrasts a show worker servicing an effect with a mechanic checking a door on morning rounds. Both may enter areas where show equipment can still start independently of the ride.
+- [33:35](https://www.youtube.com/watch?v=JVY2_o0qOqw&t=2015s) He describes separate lockout arrangements for the effects and designated evacuation routes that keep people out of those areas.
+
+### Stretching the theater screen
+
+[Turbotheater projector screen #shorts](https://www.youtube.com/watch?v=4WiAmrmNdLk) · 2025-12-31 · 0:47<br>
+Installation description · Ryan
+
+- [0:16](https://www.youtube.com/watch?v=4WiAmrmNdLk&t=16s) Ryan describes installers using rope and lacing to shape a single perforated screen. They work from the center vertically, then tension the sides to smooth the surface.
+
+### How a continuous cable gets its splice
+
+[Cable splice on Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=DrHHVijme5o) · 2025-12-04 · 0:46<br>
+Installation description · Ryan
+
+- [0:00](https://www.youtube.com/watch?v=DrHHVijme5o&t=0s) Ryan describes the work of joining two ends of a haul rope into a loop, including opening the ends and interweaving the strands. He doesn’t identify the crew.
+
+### Getting a Sky Ride cabin out of service
+
+[transfer a unit off of Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=kQWjsvvsWmk) · 2025-12-02 · 0:33<br>
+Station work · Ryan
+
+- [0:07](https://www.youtube.com/watch?v=kQWjsvvsWmk&t=7s) Ryan describes staff pushing a cabin onto a transfer track to take it out of circulation for maintenance or storage.
+
+### Who built Cedar Point’s Sky Ride?
+
+[Who built Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=i-NkvecOtWg) · 2025-12-01 · 0:17<br>
+Supplier identification in a Short · Ryan
+
+- [0:00](https://www.youtube.com/watch?v=i-NkvecOtWg&t=0s) Ryan names Switzerland’s Von Roll as the builder of Cedar Point’s Sky Ride. He doesn’t name the company doing the work on it today.
 
 [All work subjects](work.md#listen-by-subject) · [All uploads](README.md)

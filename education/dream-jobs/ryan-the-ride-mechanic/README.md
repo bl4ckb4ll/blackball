@@ -10,7 +10,7 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 [Now look at the sign on a closed ride](https://www.youtube.com/watch?v=6FLwy6MuCFg&t=531s). A wrench suggests something broke. Ryan remembers the park putting up those signs when it ran short of ride operators.
 
-**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 836 timed passages from 209 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
+**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 997 timed passages from 273 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
 
 **[All 575 uploads in date order](uploads.tsv)** · The tables below group the [channel](https://www.youtube.com/@ryantheridemechanic) by subject, newest first within each group. Click a title to play it. Use Find on this page for a park, ride or part. [Coverage by subject](#passages-by-subject) · [Repeated passages](#repeated-passages) · [How we counted](#coverage)
 
@@ -405,21 +405,21 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
-| 2026-09-28 | [How Special effects work with rides](https://www.youtube.com/watch?v=JVY2_o0qOqw) | Video | 34:55 |
-| 2026-03-09 | [How complex is a tea cup ride](https://www.youtube.com/watch?v=Y6QFdlLZ1tU) | Video | 40:08 |
+| 2026-09-28 | [How Special effects work with rides](https://www.youtube.com/watch?v=JVY2_o0qOqw) | Video · [3 notes](ride-systems.md#where-does-the-show-crew-want-the-sensor) | 34:55 |
+| 2026-03-09 | [How complex is a tea cup ride](https://www.youtube.com/watch?v=Y6QFdlLZ1tU) | Video · [3 notes](ride-systems.md#a-start-failure-becomes-a-training-call) | 40:08 |
 | 2026-01-01 | [you can see 3d with this concept #shorts](https://www.youtube.com/watch?v=rmHPfLW5HDU) | Short | 1:05 |
-| 2025-12-31 | [Turbotheater projector screen #shorts](https://www.youtube.com/watch?v=4WiAmrmNdLk) | Short | 0:47 |
+| 2025-12-31 | [Turbotheater projector screen #shorts](https://www.youtube.com/watch?v=4WiAmrmNdLk) | Short · [1 note](ride-systems.md#stretching-the-theater-screen) | 0:47 |
 | 2025-12-30 | [Turbotheater story unfolds #shorts](https://www.youtube.com/watch?v=XQT6qpXZxP8) | Short | 0:36 |
 | 2025-12-29 | [Turbotheater seat base #shorts](https://www.youtube.com/watch?v=asEP-t75mR0) | Short | 0:49 |
 | 2025-12-29 | [Turboride intro #shorts](https://www.youtube.com/watch?v=-fy33v8KXOA) | Short | 0:17 |
-| 2025-12-29 | [Iwerks Turbo theater or turbo ride, how it works](https://www.youtube.com/watch?v=9MCfq-Csxas) | Video | 48:44 |
+| 2025-12-29 | [Iwerks Turbo theater or turbo ride, how it works](https://www.youtube.com/watch?v=9MCfq-Csxas) | Video · [6 notes](ride-systems.md#who-brought-the-motion-theater-back) | 48:44 |
 | 2025-12-05 | [How the grip unlocks onCedar points Sky Ride #shorts](https://www.youtube.com/watch?v=2i_sYDgtLq0) | Short | 0:42 |
-| 2025-12-04 | [Cable splice on Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=DrHHVijme5o) | Short | 0:46 |
+| 2025-12-04 | [Cable splice on Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=DrHHVijme5o) | Short · [1 note](ride-systems.md#how-a-continuous-cable-gets-its-splice) | 0:46 |
 | 2025-12-03 | [Cedar point what holds the cable on the Sky Ride #shorts](https://www.youtube.com/watch?v=5I5Ip2cVcBw) | Short | 0:36 |
-| 2025-12-02 | [transfer a unit off of Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=kQWjsvvsWmk) | Short | 0:33 |
-| 2025-12-01 | [Who built Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=i-NkvecOtWg) | Short | 0:17 |
+| 2025-12-02 | [transfer a unit off of Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=kQWjsvvsWmk) | Short · [1 note](ride-systems.md#getting-a-sky-ride-cabin-out-of-service) | 0:33 |
+| 2025-12-01 | [Who built Cedar points Sky Ride #shorts](https://www.youtube.com/watch?v=i-NkvecOtWg) | Short · [1 note](ride-systems.md#who-built-cedar-points-sky-ride) | 0:17 |
 | 2025-12-01 | [Sky ride buckets operation and how it works](https://www.youtube.com/watch?v=XkB9n6bLKIE) | Video · [3 notes](ride-systems.md#where-the-cabins-go-at-night) | 44:24 |
-| 2025-09-12 | [How clasic bumpercars work](https://www.youtube.com/watch?v=qNFU4LMeXMk) | Video | 41:26 |
+| 2025-09-12 | [How clasic bumpercars work](https://www.youtube.com/watch?v=qNFU4LMeXMk) | Video · [4 notes](ride-systems.md#replacing-bumper-cars-a-few-at-a-time) | 41:26 |
 
 [Back to subjects](#subjects)
 
@@ -428,43 +428,43 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
 | 2026-12-11 | [Fast and Furious Stuck again](https://www.youtube.com/watch?v=ga4wZKHvkMQ) | Video | 12:34 |
-| 2026-09-02 | [Wipeout stuck in an odd way, how did it do that](https://www.youtube.com/watch?v=FTpgPqQz3sc) | Video | 26:16 |
-| 2026-08-03 | [why do roller coasters derail?](https://www.youtube.com/watch?v=vzemj9zQ8Bo) | Video | 40:44 |
-| 2026-06-29 | [Disneyland’s hiding Tiana‘s secret problem?](https://www.youtube.com/watch?v=pk-_DUzOmCk) | Video | 20:25 |
-| 2026-06-05 | [Ryan’s stuck on Sorin over California today](https://www.youtube.com/watch?v=Y4VAGO1gr6s) | Video | 3:16 |
-| 2026-05-29 | [Iron shark roller coaster evacuation](https://www.youtube.com/watch?v=_yGs5Qf4tJw) | Video | 8:33 |
+| 2026-09-02 | [Wipeout stuck in an odd way, how did it do that](https://www.youtube.com/watch?v=FTpgPqQz3sc) | Video · [1 note](calls-and-visits.md#an-empty-train-on-the-second-lift-after-closing) | 26:16 |
+| 2026-08-03 | [why do roller coasters derail?](https://www.youtube.com/watch?v=vzemj9zQ8Bo) | Video · [2 notes](calls-and-visits.md#tracing-a-wheel-mark-to-a-loose-section-of-track) | 40:44 |
+| 2026-06-29 | [Disneyland’s hiding Tiana‘s secret problem?](https://www.youtube.com/watch?v=pk-_DUzOmCk) | Video · [1 note](calls-and-visits.md#cast-members-stop-the-boats) | 20:25 |
+| 2026-06-05 | [Ryan’s stuck on Sorin over California today](https://www.youtube.com/watch?v=Y4VAGO1gr6s) | Video · [2 notes](calls-and-visits.md#two-shoes-hit-the-screen) | 3:16 |
+| 2026-05-29 | [Iron shark roller coaster evacuation](https://www.youtube.com/watch?v=_yGs5Qf4tJw) | Video · [2 notes](calls-and-visits.md#reaching-a-stopped-car-from-outside-the-ride) | 8:33 |
 | 2026-05-04 | [Fires no fun for Big thunder Disneyworld](https://www.youtube.com/watch?v=5-aYS0jd3xU) | Short | 0:14 |
 | 2026-04-22 | [Quantum accelerator valleyed intro #shorts #rollercoaster](https://www.youtube.com/watch?v=QkIERowA25w) | Short | 0:39 |
-| 2026-04-22 | [Quantum Accelerator valleyed](https://www.youtube.com/watch?v=HOn6Ya6MzLU) | Video | 9:54 |
-| 2026-03-23 | [Track switch problems at monsters unchained](https://www.youtube.com/watch?v=cgwjQJF0_Q4) | Video | 32:18 |
-| 2026-02-23 | [Deep dive for log flume ride trouble](https://www.youtube.com/watch?v=ANlHMbZ6Kww) | Video | 37:22 |
+| 2026-04-22 | [Quantum Accelerator valleyed](https://www.youtube.com/watch?v=HOn6Ya6MzLU) | Video · [2 notes](calls-and-visits.md#who-removes-the-sandbags) | 9:54 |
+| 2026-03-23 | [Track switch problems at monsters unchained](https://www.youtube.com/watch?v=cgwjQJF0_Q4) | Video · [1 note](calls-and-visits.md#watching-a-switch-after-a-stop) | 32:18 |
+| 2026-02-23 | [Deep dive for log flume ride trouble](https://www.youtube.com/watch?v=ANlHMbZ6Kww) | Video · [5 notes](calls-and-visits.md#nine-people-for-each-restart) | 37:22 |
 | 2026-02-03 | [What happened to this Disney ride #shorts](https://www.youtube.com/watch?v=Y6US0AbpTRk) | Short | 0:16 |
-| 2026-01-10 | [Disneyland monorail breaks down and goes dark](https://www.youtube.com/watch?v=KQLdQmu5gCQ) | Video | 20:42 |
-| 2025-08-12 | [Cedar point power tower has an issue](https://www.youtube.com/watch?v=Kx-L5F6vYUM) | Video | 17:27 |
-| 2025-07-29 | [Wipeout at Pleasurewood Hills breaks the chain?](https://www.youtube.com/watch?v=01Ym1JZktXQ) | Video | 15:02 |
-| 2025-06-27 | [Ferris wheels of doom](https://www.youtube.com/watch?v=HnBs8G7PXYY) | Video | 31:28 |
-| 2025-06-03 | [What Happened at Disneyland?](https://www.youtube.com/watch?v=CSaOBh-4KJY) | Video | 14:10 |
+| 2026-01-10 | [Disneyland monorail breaks down and goes dark](https://www.youtube.com/watch?v=KQLdQmu5gCQ) | Video · [1 note](calls-and-visits.md#who-directs-the-evacuation-once-fire-and-rescue-arrives) | 20:42 |
+| 2025-08-12 | [Cedar point power tower has an issue](https://www.youtube.com/watch?v=Kx-L5F6vYUM) | Video · [2 notes](calls-and-visits.md#what-cable-inspectors-look-for) | 17:27 |
+| 2025-07-29 | [Wipeout at Pleasurewood Hills breaks the chain?](https://www.youtube.com/watch?v=01Ym1JZktXQ) | Video · [1 note](calls-and-visits.md#inspecting-a-boomerang-lift-chain) | 15:02 |
+| 2025-06-27 | [Ferris wheels of doom](https://www.youtube.com/watch?v=HnBs8G7PXYY) | Video · [3 notes](calls-and-visits.md#the-empty-wheel-and-the-last-passengers) | 31:28 |
+| 2025-06-03 | [What Happened at Disneyland?](https://www.youtube.com/watch?v=CSaOBh-4KJY) | Video · [1 note](calls-and-visits.md#how-crews-used-to-reach-the-alice-maintenance-area) | 14:10 |
 | 2025-05-14 | [What are the chances of this Disney water ride breaking down?](https://www.youtube.com/watch?v=LVhVCb9vhb4) | Short | 0:17 |
-| 2025-03-22 | [Emperor at SeaWorld San Diego gets stuck lets review](https://www.youtube.com/watch?v=cSKL59VNoVQ) | Video | 13:36 |
-| 2025-01-06 | [Wonder woman valleyed at Six Flags Magic Mountain](https://www.youtube.com/watch?v=cqnlSILpb24) | Video | 18:53 |
-| 2024-12-11 | [Joker crunch wrap up vehicles are off the lift](https://www.youtube.com/watch?v=hKhp36-jAFc) | Video | 21:47 |
+| 2025-03-22 | [Emperor at SeaWorld San Diego gets stuck lets review](https://www.youtube.com/watch?v=cSKL59VNoVQ) | Video · [2 notes](calls-and-visits.md#a-train-stops-between-two-sets-of-drive-tires) | 13:36 |
+| 2025-01-06 | [Wonder woman valleyed at Six Flags Magic Mountain](https://www.youtube.com/watch?v=cqnlSILpb24) | Video · [2 notes](calls-and-visits.md#getting-the-equipment-clear-of-the-midway) | 18:53 |
+| 2024-12-11 | [Joker crunch wrap up vehicles are off the lift](https://www.youtube.com/watch?v=hKhp36-jAFc) | Video · [1 note](calls-and-visits.md#a-visitor-watches-maintenance-reach-the-second-car) | 21:47 |
 | 2024-12-08 | [Joker SFGA Epic lift Failure let's break down the breakdown.](https://www.youtube.com/watch?v=6F6Rs2mbqII) | Video | 36:16 |
-| 2024-12-06 | [Roller Coaster Derailed how does it happen?](https://www.youtube.com/watch?v=2MQbQLnfDBU) | Video | 32:12 |
-| 2024-11-20 | [Sol Spin gets Stuck at Knots Berry farm](https://www.youtube.com/watch?v=oTuD9FsXN90) | Video | 36:57 |
-| 2024-11-10 | [What's going on with Ice Blast at Blackpool Pleasure Beach?](https://www.youtube.com/watch?v=Jl5patIN73M) | Video | 21:59 |
-| 2024-10-16 | [Hex breakdown Alton Towers](https://www.youtube.com/watch?v=-cRmTNww-n8) | Video | 27:54 |
+| 2024-12-06 | [Roller Coaster Derailed how does it happen?](https://www.youtube.com/watch?v=2MQbQLnfDBU) | Video · [3 notes](calls-and-visits.md#what-got-lost-when-a-new-mechanic-finished-a-wheel-change) | 32:12 |
+| 2024-11-20 | [Sol Spin gets Stuck at Knots Berry farm](https://www.youtube.com/watch?v=oTuD9FsXN90) | Video · [3 notes](calls-and-visits.md#proving-a-lift-could-reach-the-swings) | 36:57 |
+| 2024-11-10 | [What's going on with Ice Blast at Blackpool Pleasure Beach?](https://www.youtube.com/watch?v=Jl5patIN73M) | Video · [2 notes](calls-and-visits.md#what-work-would-a-crane-contract-save) | 21:59 |
+| 2024-10-16 | [Hex breakdown Alton Towers](https://www.youtube.com/watch?v=-cRmTNww-n8) | Video · [3 notes](calls-and-visits.md#matching-mechanics-to-the-space-they-had-to-work-in) | 27:54 |
 | 2024-07-15 | [When Bounce stopped Bouncing at Oakwood amusement Park](https://www.youtube.com/watch?v=W1edK7-VX_8) | Video | 28:35 |
-| 2024-07-12 | [Lets talk what’s wrong with Disney Worlds Tianas Bayou Adventure](https://www.youtube.com/watch?v=wuOR6hjrSh4) | Video | 58:48 |
+| 2024-07-12 | [Lets talk what’s wrong with Disney Worlds Tianas Bayou Adventure](https://www.youtube.com/watch?v=wuOR6hjrSh4) | Video · [2 notes](calls-and-visits.md#who-decides-whether-a-missing-effect-can-wait) | 58:48 |
 | 2024-07-07 | [Skyline is having some issues in Fiesta Texas](https://www.youtube.com/watch?v=1EZf4TfxKn8) | Short | 0:13 |
-| 2024-06-18 | [How rides can get stuck upside down](https://www.youtube.com/watch?v=-EHsvdsGyV8) | Video | 28:19 |
-| 2024-02-16 | [Why do rollercoasters valley and how do they get recovered](https://www.youtube.com/watch?v=XOu-ezs8vpc) | Video | 55:25 |
-| 2024-02-02 | [Ride fail, hitch fail, chain fail, what failed???](https://www.youtube.com/watch?v=V_oenMRXwVI) | Video | 16:39 |
+| 2024-06-18 | [How rides can get stuck upside down](https://www.youtube.com/watch?v=-EHsvdsGyV8) | Video · [2 notes](calls-and-visits.md#one-worker-above-and-two-below-on-the-hawk) | 28:19 |
+| 2024-02-16 | [Why do rollercoasters valley and how do they get recovered](https://www.youtube.com/watch?v=XOu-ezs8vpc) | Video · [5 notes](calls-and-visits.md#recovering-a-train-between-closing-and-the-next-opening) | 55:25 |
+| 2024-02-02 | [Ride fail, hitch fail, chain fail, what failed???](https://www.youtube.com/watch?v=V_oenMRXwVI) | Video · [1 note](calls-and-visits.md#identifying-a-traveling-ride) | 16:39 |
 | 2024-01-18 | [Machine guns and rollercoaster evacuations. Just another day at the park haha! #rollercoaster](https://www.youtube.com/watch?v=snd13q6wYIA) | Short | 0:16 |
-| 2023-12-29 | [when do we decide to evacuate a ride?](https://www.youtube.com/watch?v=GONK6Q3c200) | Video | 52:56 |
+| 2023-12-29 | [when do we decide to evacuate a ride?](https://www.youtube.com/watch?v=GONK6Q3c200) | Video · [4 notes](calls-and-visits.md#who-controls-the-ride-during-a-breakdown) | 52:56 |
 | 2023-12-15 | [Should it make that sound?](https://www.youtube.com/watch?v=NMj6XfZK6wo) | Video | 52:58 |
 | 2023-09-26 | [Not how an Slc should work](https://www.youtube.com/watch?v=GR1-eIYN_CM) | Short | 0:29 |
 | 2023-08-25 | [Can Lightning Rod at Dollywood be repaired or is it to far gone?](https://www.youtube.com/watch?v=zncbn-cDVDg) | Video · [1 note](work.md#what-a-replacement-drive-would-involve) | 21:31 |
-| 2022-07-24 | [stories of ride evacuations](https://www.youtube.com/watch?v=jwURRFPPvn0) | Video | 16:03 |
+| 2022-07-24 | [stories of ride evacuations](https://www.youtube.com/watch?v=jwURRFPPvn0) | Video · [5 notes](calls-and-visits.md#a-rescue-platform-a-reluctant-passenger-and-a-tool-kit) | 16:03 |
 
 [Back to subjects](#subjects)
 
@@ -473,16 +473,16 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
 | 2026-11-19 | [How did teens break a ride](https://www.youtube.com/watch?v=iKxzZyo7iYE) | Video | 11:15 |
-| 2026-11-09 | [Goliath X2 Arieforce one and distractions](https://www.youtube.com/watch?v=AAmcRFDidOQ) | Video | 15:59 |
+| 2026-11-09 | [Goliath X2 Arieforce one and distractions](https://www.youtube.com/watch?v=AAmcRFDidOQ) | Video · [1 note](calls-and-visits.md#dividing-the-work-on-a-belt-change) | 15:59 |
 | 2026-10-24 | [Goliath update Statement and thoughts](https://www.youtube.com/watch?v=xMOCqiUHhy8) | Video | 7:23 |
-| 2026-10-19 | [Goliath restraint learning and failure part 2](https://www.youtube.com/watch?v=Cpq5Mo1xJl4) | Video | 19:59 |
+| 2026-10-19 | [Goliath restraint learning and failure part 2](https://www.youtube.com/watch?v=Cpq5Mo1xJl4) | Video · [1 note](calls-and-visits.md#what-a-mechanic-could-hear-after-refurbishment) | 19:59 |
 | 2026-10-16 | [Ryan The Ride Mechanic on The Hill](https://www.youtube.com/watch?v=UMj76VZs308) | Video | 4:43 |
 | 2026-10-14 | [Goliath ride accident, speculation, and thoughts](https://www.youtube.com/watch?v=kb7oDUWhSD4) | Video | 20:56 |
 | 2026-08-13 | [Is Castles N Coasters in Arizona safe to ride?](https://www.youtube.com/watch?v=qVrQY8GFy0c) | Video | 19:08 |
-| 2026-08-10 | [Parks Vs regulators F&€$K around and find out](https://www.youtube.com/watch?v=oAwbRU78jMg) | Video | 59:29 |
-| 2026-06-11 | [When thrill rides fail with Ryan the Ride Mechanic on The Hill](https://www.youtube.com/watch?v=OhWhl-uBPXU) | Video | 2:42 |
-| 2026-05-25 | [Roller coaster safety violations](https://www.youtube.com/watch?v=oO_oMHb6Lus) | Video | 44:35 |
-| 2026-03-12 | [Stardust racers still collecting dust](https://www.youtube.com/watch?v=yzubur3lh9M) | Video | 16:55 |
+| 2026-08-10 | [Parks Vs regulators F&€$K around and find out](https://www.youtube.com/watch?v=oAwbRU78jMg) | Video · [7 notes](calls-and-visits.md#three-inspection-lists-and-an-eighth-pin) | 59:29 |
+| 2026-06-11 | [When thrill rides fail with Ryan the Ride Mechanic on The Hill](https://www.youtube.com/watch?v=OhWhl-uBPXU) | Video · [2 notes](calls-and-visits.md#the-extra-crew-on-a-wooden-coaster) | 2:42 |
+| 2026-05-25 | [Roller coaster safety violations](https://www.youtube.com/watch?v=oO_oMHb6Lus) | Video · [8 notes](calls-and-visits.md#what-a-repeat-call-looks-like-on-paper) | 44:35 |
+| 2026-03-12 | [Stardust racers still collecting dust](https://www.youtube.com/watch?v=yzubur3lh9M) | Video · [3 notes](calls-and-visits.md#when-the-builder-stays-at-the-factory) | 16:55 |
 | 2026-02-08 | [A Tsunami Swing broke apart mid air](https://www.youtube.com/watch?v=zROwDwA8Idk) | Video | 18:23 |
 | 2025-12-01 | [Accident on chair Ride #shorts This is not a Von Roll lift , reused title sorry.](https://www.youtube.com/watch?v=CY8Sm7xFKSk) | Short | 1:15 |
 | 2025-11-20 | [Risk assessments keep rides safe #short](https://www.youtube.com/watch?v=6syTn0FJSj8) | Short | 0:23 |
@@ -490,12 +490,12 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2025-11-02 | [inspection of Mamba seat belts at Worlds of Fun #short](https://www.youtube.com/watch?v=haaPf15CoFw) | Short · [1 note](calls-and-visits.md#a-twist-in-the-adjuster) | 1:01 |
 | 2025-11-02 | [what is the MAMBA seat belt #shorts](https://www.youtube.com/watch?v=FtzG9ttS8x0) | Short | 0:28 |
 | 2025-11-02 | [Why is this a thing worlds of fun #short](https://www.youtube.com/watch?v=a5qPRv0Y6JM) | Short | 0:18 |
-| 2025-11-02 | [MAMBA belt comes undone mid ride at worlds of fun](https://www.youtube.com/watch?v=9546IZhFMQ0) | Video | 10:27 |
+| 2025-11-02 | [MAMBA belt comes undone mid ride at worlds of fun](https://www.youtube.com/watch?v=9546IZhFMQ0) | Video · [1 note](calls-and-visits.md#recognising-wear-on-retractable-belts) | 10:27 |
 | 2025-10-09 | [Should Stardust Racers reopened this soon? live Rebroadcast](https://www.youtube.com/watch?v=uTylb3NG38k) | Video | 53:52 |
-| 2025-10-08 | [Did Stardust Racers open too soon?](https://www.youtube.com/watch?v=sS76-HEDrpQ) | Replay | 59:48 |
+| 2025-10-08 | [Did Stardust Racers open too soon?](https://www.youtube.com/watch?v=sS76-HEDrpQ) | Replay · [3 notes](calls-and-visits.md#the-inspectors-return-and-a-seat-leaves-the-park) | 59:48 |
 | 2025-10-01 | [Zipper inadequate ride erection causes serious malfunction](https://www.youtube.com/watch?v=gejFPrIcT1M) | Video | 19:02 |
 | 2025-09-23 | [Stardust Racers accident](https://www.youtube.com/watch?v=DXDKQ71UsEg) | Video | 20:05 |
-| 2025-09-01 | [kid walking on the monorail track at Hershey park](https://www.youtube.com/watch?v=XwEcDgqENPQ) | Video | 12:09 |
+| 2025-09-01 | [kid walking on the monorail track at Hershey park](https://www.youtube.com/watch?v=XwEcDgqENPQ) | Video · [1 note](calls-and-visits.md#visitors-at-the-work-site) | 12:09 |
 | 2025-08-19 | [dragon wagon loses part on the track](https://www.youtube.com/watch?v=tETCTH17KFU) | Video | 13:02 |
 | 2025-08-14 | [Wacky worm gets caught coney beach](https://www.youtube.com/watch?v=Mb5N1XjZjBk) | Short | 0:06 |
 | 2025-08-14 | [Wacky worm gets hooked Coney Beach Pleasure Park in Porthcawl](https://www.youtube.com/watch?v=QdQUWpSPU3E) | Video | 17:06 |
@@ -503,26 +503,26 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2025-08-05 | [One thing could have prevented this](https://www.youtube.com/watch?v=ROa-wD2RF10) | Video | 26:02 |
 | 2025-07-08 | [How did Cyclops hop the track?](https://www.youtube.com/watch?v=Yvia9wVkmHU) | Video | 13:07 |
 | 2025-05-13 | [Waltz ride accident in Edinburgh, Scotland, United Kingdom](https://www.youtube.com/watch?v=6yvUEGXxon4) | Video | 13:13 |
-| 2025-03-10 | [Eejanaika worker killed at Fuji Q Japan](https://www.youtube.com/watch?v=4jQCzRYa3gg) | Video | 18:29 |
-| 2025-02-11 | [Reaction to the next outing train collision!](https://www.youtube.com/watch?v=UjjRPu_Jyqg) | Video | 1:06:25 |
-| 2025-01-24 | [The aftermath of a ride accident strobe warning](https://www.youtube.com/watch?v=xawEGc5JP_U) | Video | 49:32 |
+| 2025-03-10 | [Eejanaika worker killed at Fuji Q Japan](https://www.youtube.com/watch?v=4jQCzRYa3gg) | Video · [2 notes](calls-and-visits.md#a-person-at-the-panel) | 18:29 |
+| 2025-02-11 | [Reaction to the next outing train collision!](https://www.youtube.com/watch?v=UjjRPu_Jyqg) | Video · [3 notes](calls-and-visits.md#fifteen-hours-on-a-bad-day) | 1:06:25 |
+| 2025-01-24 | [The aftermath of a ride accident strobe warning](https://www.youtube.com/watch?v=xawEGc5JP_U) | Video · [3 notes](calls-and-visits.md#what-the-state-checked-before-reopening) | 49:32 |
 | 2025-01-17 | [Do workers risk their life working on rides?](https://www.youtube.com/watch?v=_dQJTwlqA6A) | Video · [3 notes](calls-and-visits.md#pressure-to-keep-the-line-moving) | 18:55 |
-| 2024-12-21 | [Actual accident footage of the Star Flyer Christmas crash in Birmingham city centre](https://www.youtube.com/watch?v=QDM36zPqYkg) | Video | 15:19 |
-| 2024-12-17 | [Star Flyer Christmas accident in Birmingham city centre](https://www.youtube.com/watch?v=qjOrSc9h3iQ) | Video | 28:10 |
-| 2024-11-27 | [Lets Talk Restraint failure at Castles N Coasters on the Desert Storm Rollercoaster](https://www.youtube.com/watch?v=iLUQ0fVSAQM) | Video | 24:41 |
+| 2024-12-21 | [Actual accident footage of the Star Flyer Christmas crash in Birmingham city centre](https://www.youtube.com/watch?v=QDM36zPqYkg) | Video · [1 note](calls-and-visits.md#a-park-specification-for-controls) | 15:19 |
+| 2024-12-17 | [Star Flyer Christmas accident in Birmingham city centre](https://www.youtube.com/watch?v=qjOrSc9h3iQ) | Video · [3 notes](calls-and-visits.md#seasonal-programming-on-a-star-flyer) | 28:10 |
+| 2024-11-27 | [Lets Talk Restraint failure at Castles N Coasters on the Desert Storm Rollercoaster](https://www.youtube.com/watch?v=iLUQ0fVSAQM) | Video · [2 notes](calls-and-visits.md#two-calls-from-the-platform) | 24:41 |
 | 2024-11-18 | [When trains overshoot and swings fall from the air.](https://www.youtube.com/watch?v=p0vQo8E_o3k) | Video | 18:53 |
-| 2024-10-08 | [The Rebel Coaster accident at Melbourne Royal](https://www.youtube.com/watch?v=2Ic0XG5ML7I) | Video | 21:16 |
-| 2024-10-01 | [Banshee train bump part 2 correction](https://www.youtube.com/watch?v=pObiDorU_Yo) | Video | 16:40 |
-| 2024-10-01 | [PART 1: TWO TRAINS BUMP ON THE BANSHEE ROLLER COASTER AT KINGS ISLAND 29 SEPTEMBER 2024](https://www.youtube.com/watch?v=hooxz-jsPBU) | Video | 14:03 |
+| 2024-10-08 | [The Rebel Coaster accident at Melbourne Royal](https://www.youtube.com/watch?v=2Ic0XG5ML7I) | Video · [1 note](calls-and-visits.md#a-question-from-the-safety-department) | 21:16 |
+| 2024-10-01 | [Banshee train bump part 2 correction](https://www.youtube.com/watch?v=pObiDorU_Yo) | Video · [1 note](calls-and-visits.md#when-two-trains-ran-faster-than-three) | 16:40 |
+| 2024-10-01 | [PART 1: TWO TRAINS BUMP ON THE BANSHEE ROLLER COASTER AT KINGS ISLAND 29 SEPTEMBER 2024](https://www.youtube.com/watch?v=hooxz-jsPBU) | Video · [2 notes](calls-and-visits.md#waiting-for-booster-wheels) | 14:03 |
 | 2024-09-24 | [Sky dragon Roller Coaster brake failure Splendid World Fantasy Land](https://www.youtube.com/watch?v=tOq3HuGTIVU) | Video | 12:08 |
 | 2024-09-17 | [Scenic railway derail Margate Dreamland UK](https://www.youtube.com/watch?v=pFQl5h_XA5U) | Video | 20:33 |
 | 2024-08-28 | [Zeus derailed in the station again?](https://www.youtube.com/watch?v=vv-_mS3ow-A) | Video | 23:35 |
-| 2024-06-27 | [SIX FLAGS TEXAS ROARING RAPIDS EVACUATION FIASCO](https://www.youtube.com/watch?v=ovbauGhlEtE) | Video | 38:59 |
-| 2024-03-22 | [Are Traveling rides safe?](https://www.youtube.com/watch?v=1rCj7CPzDsA) | Video | 58:53 |
+| 2024-06-27 | [SIX FLAGS TEXAS ROARING RAPIDS EVACUATION FIASCO](https://www.youtube.com/watch?v=ovbauGhlEtE) | Video · [1 note](calls-and-visits.md#checking-rafts-on-a-closed-day) | 38:59 |
+| 2024-03-22 | [Are Traveling rides safe?](https://www.youtube.com/watch?v=1rCj7CPzDsA) | Video · [4 notes](calls-and-visits.md#what-an-inspector-checks-against-the-manual) | 58:53 |
 | 2023-12-10 | [How come 1 guy is wearing a fall harness #rollercoaster #evacuations](https://www.youtube.com/watch?v=1hEhWslDYV0) | Short | 1:01 |
-| 2023-11-28 | [Tight clearance under a dangerous ride #ridemechanic #dontstandup](https://www.youtube.com/watch?v=5fwDvFFKaCQ) | Short | 0:49 |
-| 2023-11-23 | [Held legally responsible for their actions](https://www.youtube.com/watch?v=Cn-beHeh4Xw) | Video | 56:34 |
-| 2023-08-11 | [Ryan the Ride Mechanics thoughts on the Smiler crash at Alton Towers](https://www.youtube.com/watch?v=zTVPswdgA6k) | Video | 15:54 |
+| 2023-11-28 | [Tight clearance under a dangerous ride #ridemechanic #dontstandup](https://www.youtube.com/watch?v=5fwDvFFKaCQ) | Short · [1 note](calls-and-visits.md#working-underneath-a-moving-ride) | 0:49 |
+| 2023-11-23 | [Held legally responsible for their actions](https://www.youtube.com/watch?v=Cn-beHeh4Xw) | Video · [4 notes](calls-and-visits.md#going-past-the-manager-on-a-disputed-repair) | 56:34 |
+| 2023-08-11 | [Ryan the Ride Mechanics thoughts on the Smiler crash at Alton Towers](https://www.youtube.com/watch?v=zTVPswdgA6k) | Video · [3 notes](calls-and-visits.md#commissioning-the-controls-after-a-rebuild) | 15:54 |
 
 [Back to subjects](#subjects)
 
@@ -532,9 +532,9 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
-| 2026-09-30 | [Lets talk X2 live](https://www.youtube.com/watch?v=ahEJtNbu9iI) | Replay | 1:02:51 |
+| 2026-09-30 | [Lets talk X2 live](https://www.youtube.com/watch?v=ahEJtNbu9iI) | Replay · [5 notes](calls-and-visits.md#why-ryan-leaves-his-former-employer-unnamed) | 1:02:51 |
 | 2026-09-06 | [Major Six Flags Announcement](https://www.youtube.com/watch?v=lEkAnCDGU1c) | Short | 0:44 |
-| 2026-08-31 | [Whats going on with x2 at Magic Mountain](https://www.youtube.com/watch?v=zqCWPx_PYug) | Video | 32:31 |
+| 2026-08-31 | [Whats going on with x2 at Magic Mountain](https://www.youtube.com/watch?v=zqCWPx_PYug) | Video · [1 note](calls-and-visits.md#hiring-another-firm-during-a-coaster-move) | 32:31 |
 | 2026-07-27 | [Fury 325 foundation issues](https://www.youtube.com/watch?v=ytgPwuXevAs) | Video | 23:19 |
 | 2025-09-03 | [Side friction 94 DC money moving](https://www.youtube.com/watch?v=M2vYvPCy7zs) | Short | 0:14 |
 | 2025-06-10 | [Top Thrill 2 opens up back on top](https://www.youtube.com/watch?v=hmwOPnNTYVU) | Video | 16:43 |
@@ -544,8 +544,8 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2025-05-13 | [Speed the ride post visit wrap up Las Vegas](https://www.youtube.com/watch?v=7yL_F1cYRvM) | Short | 0:09 |
 | 2025-05-10 | [Ryan The Ride Mechanic is live! At speed the ride](https://www.youtube.com/watch?v=ZC9a5GYgWT0) | Replay | 24:08 |
 | 2025-05-06 | [cedar point opening day update and recap](https://www.youtube.com/watch?v=sryX8a4g-HU) | Video | 22:18 |
-| 2025-05-04 | [live recast six flags america closing top thrill 2 and more](https://www.youtube.com/watch?v=cmjD_tk423M) | Video | 1:04:01 |
-| 2025-05-03 | [Ryan The Ride Mechanic is live!](https://www.youtube.com/watch?v=8GLqtcqpIzE) | Replay | 1:04:10 |
+| 2025-05-04 | [live recast six flags america closing top thrill 2 and more](https://www.youtube.com/watch?v=cmjD_tk423M) | Video · [4 notes](calls-and-visits.md#what-a-park-looks-for-when-another-park-closes) | 1:04:01 |
+| 2025-05-03 | [Ryan The Ride Mechanic is live!](https://www.youtube.com/watch?v=8GLqtcqpIzE) | Replay · [3 notes](calls-and-visits.md#who-answers-for-a-broken-gearbox) | 1:04:10 |
 | 2025-04-17 | [EPIC Steel Curtain update and thoughts](https://www.youtube.com/watch?v=ZMvoCHL1HKI) | Video | 21:17 |
 | 2025-04-02 | [Hyperia valleyed again 02APR25 #rollback #coldblooded #amusementparkride](https://www.youtube.com/watch?v=EZn1SmoguU4) | Short | 0:14 |
 | 2025-04-01 | [Toxicator is making a lot of noise that people hate at alton towers](https://www.youtube.com/watch?v=-DU60cbeQDY) | Video | 15:44 |
@@ -556,14 +556,14 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2024-07-05 | [Can Hyperia's slow train be fixed? And Talocan repairs](https://www.youtube.com/watch?v=S7sNPgf7Bl8) | Video · [4 notes](calls-and-visits.md#who-signed-for-the-grease) | 38:00 |
 | 2024-07-02 | [Top Thrill 2 and six flags merger update possibly? maybe?](https://www.youtube.com/watch?v=qbUC_LdWNcg) | Video | 9:38 |
 | 2024-06-19 | [Thorpe park valleys hyperia and I have a video to talk about why these things happen.](https://www.youtube.com/watch?v=iBB8fiM6dSY) | Short | 0:20 |
-| 2024-06-14 | [Top Thrills 2 wheel carrier analysis](https://www.youtube.com/watch?v=Ykqs5QsS_iw) | Video | 49:18 |
+| 2024-06-14 | [Top Thrills 2 wheel carrier analysis](https://www.youtube.com/watch?v=Ykqs5QsS_iw) | Video · [4 notes](calls-and-visits.md#who-could-sign-off-a-weld) | 49:18 |
 | 2024-06-07 | [New update and what’s happening on Hyperia at Thorpe park!](https://www.youtube.com/watch?v=jhSDHsdvA1Y) | Video | 24:18 |
 | 2024-05-30 | [New top thrill 2 update and it’s not the usual video you have seen so far!!](https://www.youtube.com/watch?v=uySeUmDuPK4) | Short | 0:16 |
 | 2024-05-30 | [Breaking Top Thrill 2 News!!!! not the normal](https://www.youtube.com/watch?v=4zqbCYtuc9E) | Video | 5:14 |
 | 2024-05-29 | [Hyperia is having some trouble too. Top thills sympathy pains?](https://www.youtube.com/watch?v=YIQyAYP4DUE) | Video | 18:39 |
 | 2024-05-17 | [Top Thrill 2 or TT2 return date and what’s going on with the new ride.](https://www.youtube.com/watch?v=jgBphhS86Js) | Video · [4 notes](work.md#what-came-back-from-the-wheel-shop) | 30:22 |
-| 2023-11-03 | [The New Cedar Flags News](https://www.youtube.com/watch?v=NtqBlIpAheQ) | Video | 27:39 |
-| 2023-08-19 | [My thoughts on Zamperla and Top Thrills Dragster getting a Zamperla makeover](https://www.youtube.com/watch?v=kQ5GQibrmZM) | Replay | 48:05 |
+| 2023-11-03 | [The New Cedar Flags News](https://www.youtube.com/watch?v=NtqBlIpAheQ) | Video · [3 notes](calls-and-visits.md#when-a-television-crew-wants-a-camera-on-the-train) | 27:39 |
+| 2023-08-19 | [My thoughts on Zamperla and Top Thrills Dragster getting a Zamperla makeover](https://www.youtube.com/watch?v=kQ5GQibrmZM) | Replay · [4 notes](calls-and-visits.md#learning-to-read-the-controller-and-finding-a-mislabeled-fault) | 48:05 |
 | 2023-07-30 | [Lightning train views and thoughts of what’s to come from Zamperla](https://www.youtube.com/watch?v=ffte2wcSHLk) | Video | 16:14 |
 | 2023-07-13 | [FURY 325 SUPPORT IS COMING IN HOT! 500 cycles and open right? not quite.](https://www.youtube.com/watch?v=0DnJFIYhbic) | Video | 11:04 |
 | 2023-07-07 | [Carowinds does not say much on their statement about Fury 325](https://www.youtube.com/watch?v=en2ubuz8WfE) | Short | 1:01 |
@@ -752,18 +752,18 @@ Checked December 29, 2026. We matched each of the channel’s [314 videos](https
 
 The playlist listed 576 items. At position 506, [an offline stream](https://www.youtube.com/watch?v=F5SP70DwrE8) had no recording or runtime and appeared in none of the three tabs. That accounts for the gap. This snapshot covers public uploads on Ryan’s channel. It cannot account for deleted, private or unlisted material or appearances on other channels.
 
-We assigned one browsing subject per upload. A title preserves the uploader’s wording, including questions and speculation about incidents. Use the note counts beside the titles to jump to [the original guide](../youtube.md#ride-mechanics) or [the companion guide](work.md). Both paraphrase timed captions, including automatic captions. A link marks the start of a passage, which can span several cues. Skits and examples are labelled. A speaker’s recollection does not establish park policy elsewhere. We haven’t reviewed the footage across the channel.
+We assigned one browsing subject per upload. A title preserves the uploader’s wording, including questions and speculation about incidents. Use the note counts beside the titles to jump to [the original guide](../youtube.md#ride-mechanics) or [the companion guide](work.md). Both paraphrase timed captions, including automatic captions. A link marks the start of a passage, which can span several cues. Skits and examples are labelled. [Ryan describes combining his own experience with accounts from several parks](https://www.youtube.com/watch?v=ahEJtNbu9iI&t=2841s). [He says some of those mechanics still work there](https://www.youtube.com/watch?v=ahEJtNbu9iI&t=2920s) and [asks guests to leave out names](https://www.youtube.com/watch?v=ahEJtNbu9iI&t=2984s). A named employer in a job ad cannot fill in the missing park in a story. We haven’t reviewed the footage across the channel.
 
 ### Caption checks on December 30, 2026
 
-The [check list](caption-checks.tsv) has one row per upload. This pass added 768 passages across 194 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 366 uploads still have no timed notes.
+The [check log](caption-checks.tsv) has one row per upload. This pass added 929 passages across 258 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 302 uploads still have no timed notes.
 
-- **194** · `timed` · New passages in the guide
+- **258** · `timed` · New passages in the guide
 - **15** · `prior` · Passages from the earlier review
-- **132** · `screened` · Caption text checked without selecting a passage. See the reason in the row
-- **8** · `captions-retrieved` · Caption text obtained. No passage selected yet
-- **15** · `no-transcript` · No transcript offered on the watch page at this check
-- **211** · `listing` · Catalogue only. No transcript check yet
+- **188** · `screened` · Caption text checked without selecting a passage. See the reason in the row
+- **10** · `captions-retrieved` · Caption text obtained. No passage selected yet
+- **16** · `no-transcript` · No transcript offered on the watch page at this check
+- **88** · `listing` · Catalogue only. No transcript check yet
 
 The first three rows are the July account, September hiring discussion and November roundtable. The other checks follow the subjects we investigated, with the remaining earlier reviews at the end. A failed retrieval says nothing about whether a caption track exists. Cue counts and final start times describe the text returned, not the completeness or accuracy of a transcript. Neither repeated stories nor Shorts cut from a longer talk constitute independent accounts.
 
@@ -771,7 +771,15 @@ The first three rows are the July account, September hiring discussion and Novem
 
 [The Short about a cable](https://www.youtube.com/watch?v=_r4csTC2w44) ends just before [the longer account gets to the gauge](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2738s). The two tell one story.
 
-The [side-by-side time links](repeated-passages.tsv) pair 93 of 142 Shorts with at least one longer upload in the caption text obtained this time. There are 98 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
+The [side-by-side time links](repeated-passages.tsv) pair 117 of 173 Shorts with at least one longer upload in the caption text obtained this time. There are 125 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
+
+Three streams also have rebroadcasts. The captions overlap across the discussions and the later titles identify them as reruns. Follow the link for the version cited in a note. The clocks can differ and the title of the Speed rebroadcast advertises additional footage.
+
+| Discussion | Live recording | Later upload |
+| --- | --- | --- |
+| Stardust Racers | [Stream](https://www.youtube.com/watch?v=sS76-HEDrpQ) | [Rebroadcast](https://www.youtube.com/watch?v=uTylb3NG38k) |
+| Speed: The Ride | [Stream](https://www.youtube.com/watch?v=ZC9a5GYgWT0) | [Rebroadcast](https://www.youtube.com/watch?v=KyjzK9xjkSY) |
+| Six Flags America and Top Thrill 2 | [Stream](https://www.youtube.com/watch?v=8GLqtcqpIzE) | [Rebroadcast](https://www.youtube.com/watch?v=cmjD_tk423M) |
 
 ### Passages by subject
 
@@ -788,16 +796,16 @@ The [side-by-side time links](repeated-passages.tsv) pair 93 of 142 Shorts with 
 | [Wheels, track and transfers](#wheels-track-and-transfers) | 26 | 8 | 36 | 15 | 3 | 0 |
 | [Lifts, launches and brakes](#lifts-launches-and-brakes) | 47 | 20 | 82 | 24 | 3 | 0 |
 | [Coaster designs](#coaster-designs) | 15 | 9 | 24 | 6 | 0 | 0 |
-| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 13 | 48 | 2 | 0 | 14 |
-| [Other rides and effects](#other-rides-and-effects) | 15 | 1 | 3 | 0 | 0 | 14 |
-| [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) | 38 | 1 | 1 | 0 | 0 | 37 |
-| [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) | 51 | 2 | 4 | 0 | 0 | 49 |
-| [Ride updates and park news](#ride-updates-and-park-news) | 38 | 2 | 8 | 1 | 0 | 35 |
+| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 13 | 48 | 16 | 0 | 0 |
+| [Other rides and effects](#other-rides-and-effects) | 15 | 9 | 23 | 6 | 0 | 0 |
+| [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) | 38 | 27 | 60 | 10 | 1 | 0 |
+| [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) | 51 | 25 | 62 | 26 | 0 | 0 |
+| [Ride updates and park news](#ride-updates-and-park-news) | 38 | 9 | 32 | 1 | 0 | 28 |
 | [Park visits and ride footage](#park-visits-and-ride-footage) | 52 | 21 | 35 | 9 | 0 | 22 |
 | [Sunday safety tips and shop safety](#sunday-safety-tips-and-shop-safety) | 50 | 0 | 0 | 2 | 0 | 48 |
 | [Garage projects, models and tools](#garage-projects-models-and-tools) | 10 | 0 | 0 | 6 | 4 | 0 |
 | [Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) | 33 | 9 | 25 | 20 | 4 | 0 |
-| **All subjects** | 575 | 209 | 836 | 132 | 15 | 219 |
+| **All subjects** | 575 | 273 | 997 | 188 | 16 | 98 |
 
 Each upload has one catalogue subject. A video with notes may cover several other subjects. “No text” includes unsuccessful checks. The [log](caption-checks.tsv) gives the reason for each one.
 

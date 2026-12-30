@@ -28,6 +28,10 @@ Ryan showed applicants [a cardboard box of parts](https://www.youtube.com/watch?
 
 [Ryan counts on half an hour of overlap between shifts](https://www.youtube.com/watch?v=GRfc9xwGioU&t=187s) in one example. A run of calls can eat it up. [A seat hanger repair](https://www.youtube.com/watch?v=IX7hcfzd3UM&t=3132s) took a night crew and part of the day crew’s morning. That was one coach. The train had ten.
 
+Who has the last word? [Ryan says he was qualified to maintain every ride in his park](https://www.youtube.com/watch?v=GONK6Q3c200&t=462s). Moving a train manually with people in it took permission from an operations supervisor who stayed to watch. [Six Flags describes daily checks by both departments](parks.md#six-flags-staffing-housing-and-paid-training). Its filing doesn’t specify the authority to move an occupied train.
+
+[A viewer’s account of a log flume, read by Ryan](https://www.youtube.com/watch?v=ANlHMbZ6Kww&t=968s), puts nine people at a restart. Three went to the lifts, two took care of passengers at the station, three technicians covered the equipment and booth, and one operations supervisor coordinated. [The fault might happen four times in a day or leave them alone](https://www.youtube.com/watch?v=ANlHMbZ6Kww&t=157s).
+
 ## When the park closes
 
 | When | Who gets the work |
@@ -36,6 +40,7 @@ Ryan showed applicants [a cardboard box of parts](https://www.youtube.com/watch?
 | Halloween | [The show crew maintains its sets](https://www.youtube.com/watch?v=Vx_FojhINzw&t=2010s). [Two safety staff and a maintenance supervisor](https://www.youtube.com/watch?v=Vx_FojhINzw&t=2075s) walked the house before opening at Ryan’s park. |
 | The changeover | [The bumper car building became a winter shop](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=491s). Ryan wanted the haunted house floor and walls left up. Maintenance took a children’s coaster train in by forklift. |
 | Overhaul | [The testing firm found the pins covered in grease](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=1123s). Ryan could pay the lab for cleaning or lose a week getting the crate back. |
+| When the state asks for test records | [The report listed seven serial numbers for eight pins](https://www.youtube.com/watch?v=oAwbRU78jMg&t=3246s). [Operations got a call to stop the ride](https://www.youtube.com/watch?v=oAwbRU78jMg&t=3363s). [The winter work orders explained the missing number](https://www.youtube.com/watch?v=oAwbRU78jMg&t=3394s). A mechanic had damaged it during removal. The warehouse had issued a new one. |
 | Reopening | [A late handover cost operations time to train people](https://www.youtube.com/watch?v=tZzcA6L2jnw&t=2052s). A finished ride could still miss opening day. |
 
 These episodes come from different rides and years. The schedules and divisions of work vary even within one company.
@@ -60,9 +65,10 @@ The numbers count uploads with new notes in each section. [The July interview](.
 [Lifts, launches and brakes](ride-systems.md#lifts-launches-and-brakes) · 20<br>
 [Coaster designs](ride-systems.md#coaster-designs) · 8<br>
 [Water rides, towers and swings](ride-systems.md#water-rides-towers-and-swings) · 12<br>
-[Other rides and effects](ride-systems.md#other-rides-and-effects) · 1<br>
-[Incident commentary and follow-ups](calls-and-visits.md#incident-commentary-and-follow-ups) · 2<br>
-[Ride updates and park news](calls-and-visits.md#ride-updates-and-park-news) · 1<br>
+[Other rides and effects](ride-systems.md#other-rides-and-effects) · 9<br>
+[Stops, breakdowns and evacuations](calls-and-visits.md#stops-breakdowns-and-evacuations) · 26<br>
+[Incident commentary and follow-ups](calls-and-visits.md#incident-commentary-and-follow-ups) · 25<br>
+[Ride updates and park news](calls-and-visits.md#ride-updates-and-park-news) · 8<br>
 [Park visits and ride footage](calls-and-visits.md#park-visits-and-ride-footage) · 20<br>
 [Channel news, viewer questions and other uploads](calls-and-visits.md#channel-news-viewer-questions-and-other-uploads) · 6
 

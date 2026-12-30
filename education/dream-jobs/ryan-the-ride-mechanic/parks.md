@@ -35,6 +35,10 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [After the installer leaves](#after-the-installer-leaves)
 - [Reading a gate indicator](#reading-a-gate-indicator)
 - [A tube of grease](#a-tube-of-grease)
+- [California’s Amusement Ride and Tramway Unit](#californias-amusement-ride-and-tramway-unit)
+- [AIMS International and the QSI certificate](#aims-international-and-the-qsi-certificate)
+- [Mack Rides](#mack-rides)
+- [Rockwell Automation](#rockwell-automation)
 - [Fun-Plex](#fun-plex)
 - [U.S. Tsubaki](#us-tsubaki)
 - [Dynamic Attractions](#dynamic-attractions)
@@ -45,6 +49,8 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [Who teaches a venue’s staff to operate the theater?](#who-teaches-a-venues-staff-to-operate-the-theater)
 - [SeaWorld San Diego and United Parks & Resorts](#seaworld-san-diego-and-united-parks--resorts)
 - [Six Flags staffing, housing and paid training](#six-flags-staffing-housing-and-paid-training)
+- [The supplier behind the bumper cars](#the-supplier-behind-the-bumper-cars)
+- [Who handles a rope splice?](#who-handles-a-rope-splice)
 - [Who works on It’s a Small World?](#who-works-on-its-a-small-world)
 - [From the Nebraska midway to Pinckney, Michigan](#from-the-nebraska-midway-to-pinckney-michigan)
 - [Vala’s Pumpkin Patch](#valas-pumpkin-patch)
@@ -305,6 +311,30 @@ The speakers also try to pronounce the name of a Wave Swinger builder. The capti
 
 [An engineer at a different park](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1325s) showed Ryan something more expensive. [Ryan thinks a lead had to sign for each tube](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1419s) and explain why the ride needed it. Which product that park bought is still open.
 
+## California’s Amusement Ride and Tramway Unit
+
+[Ryan’s crew finished the winter with three lists](https://www.youtube.com/watch?v=oAwbRU78jMg&t=595s). One came from the state, one from an inspector reporting to the insurer and one from company engineers. [The state calls a QSI a qualified safety inspector](https://www.dir.ca.gov/dosh/AROffices.htm). The inspector can work for the state or for the ride owner or operator. The state unit reviews the inspection for approval and also audits records.
+
+[Ryan remembers a state review that turned on a missing serial number](https://www.youtube.com/watch?v=oAwbRU78jMg&t=3246s). The crew found the answer in a mechanic’s work order and the warehouse issue record. The [Santa Ana associate safety engineer’s duty statement](https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=28983817&name=DutyStatementASE%28AR%29SantaAna-HRAPVD.pdf) gives inspections and consultation 40% of the job. Other assignments include documenting observations, returning to check corrections and helping train colleagues.
+
+[The state examination bulletin](https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1563) offers three ways to qualify. One starts with six years in the field, including two inspecting rides, plus 80 hours of ride safety education. The others use a professional engineering licence or an engineering degree with two years in the ride field. The bulletin lists which engineering disciplines count.
+
+## AIMS International and the QSI certificate
+
+California also has a [separate certification for qualified safety inspectors](https://dir.ca.gov/Title8/344_10.html). An applicant on the licensed engineer route needs two years in the field, including one inspecting rides. The non-engineer route calls for five years in the field, including two inspecting rides, 80 hours of qualifying training and a written exam. The [state’s provider list](https://dir.ca.gov/dosh/QSI-course-providers.html) includes AIMS International and NAARSO.
+
+[Ryan recalls taking a controls class in Texas](https://www.youtube.com/watch?v=1rCj7CPzDsA&t=106s) after picking up the subject informally. Two [state-listed AIMS courses](https://dir.ca.gov/dosh/QSI-Course-Providers.pdf) illustrate how the subject differs by assignment. [Inspectors](https://app.aimsintl.org/course/explore/1039) compare systems and learn to recognise modifications. The [maintenance course](https://app.aimsintl.org/course/explore/1038) covers relay and ladder logic and planning for the day when hardware or software becomes obsolete. Ryan’s particular class remains unidentified.
+
+## Mack Rides
+
+[Ryan remembers how rarely a builder sent someone out to the park](https://www.youtube.com/watch?v=yzubur3lh9M&t=257s). The captions render the name he discusses as Mac. A likely match, [Mack Rides](https://www.mack-rides.com/our-expertise), offers original parts, technical documentation, maintenance support and training. The company describes its services in general terms.
+
+The [factory apprenticeship descriptions](https://www.mack-rides.com/careers) divide the work further. Industrial mechanics assemble and repair machinery. Cutting machine operators read drawings, programme machine tools and check the dimensions of vehicle parts. Model builders make prototypes and moulds. Construction mechanics weld and laser-cut metal, and vehicle painters prepare and finish surfaces.
+
+## Rockwell Automation
+
+[Ryan remembers a specification for GuardLogix on his installation](https://www.youtube.com/watch?v=QDM36zPqYkg&t=760s). Rockwell’s [three-day course on GuardLogix](https://www.rockwellautomation.com/en-us/support/workforce-development-training/instructor-led/guardlgx-application-dev-trblsht-saf-log104.html) assumes experience. Before taking it, students need knowledge of machine safety standards and credit for one of two programming courses. They learn to create a project and troubleshoot a system that was already in service.
+
 ## Fun-Plex
 
 *Omaha, Nebraska*
@@ -390,6 +420,20 @@ Who inspects a ride before opening? On page 6 Six Flags says **both ride operati
 [The Cedar Point title](https://www.youtube.com/watch?v=DrHHVijme5o) also leads to a route into supervision. Six Flags and [Bowling Green State University](https://www.bgsu.edu/academics/resort-and-attraction-management) offer a management degree with two paid placements, usually the summers after years two and three. Students can work for another employer. Options include park operations, safety, guest services and human resources. Four 11-week terms in the final two years leave room for work during the season.
 
 In [BGSU’s account of summer 2024](https://www.bgsu.edu/content/bgsu/en/news/2024/08/bgsu-students-prepare-for-the-ride-of-a-lifetime-during-summer-co-ops-at-amusement-parks-nationwide.html), Lydia Mackiewicz had operated Rougarou before enrolling in 2023. She returned to Cedar Point as a guest services location supervisor. She credits the leadership training with helping her manage the people at her location.
+
+## The supplier behind the bumper cars
+
+[At 1:50 Ryan explains](https://www.youtube.com/watch?v=qNFU4LMeXMk&t=110s) why his park wanted replacement cars close enough in size and speed to run with the old ones. Majestic lists the [Ninja](https://www.majesticrides.com/ninja.html) and breaks its [lap bar](https://www.majesticrides.com/ninja-lap-bar---parts.html) down into individual orders. H-844 buys the bar alone. H-842 and H-843 are complete brackets for opposite sides. The price Ryan remembers for a car comes from his account.
+
+What happens when an inspector needs a letter on a repair? Under [Requests for Letters](https://www.majesticrides.com/), Majestic asks the customer to speak to service or parts, then send the ride serial number, owner and ride details, photos and a description. Each request gets a review. A letter costs at least $150. If the repair can’t be dealt with by letter, the company says it won’t issue one or charge. Replacing a lost operating manual is a separate job, priced according to how much work it takes to assemble the documents.
+
+## Who handles a rope splice?
+
+Ryan [describes a splice at 0:00](https://www.youtube.com/watch?v=DrHHVijme5o&t=0s) and [moving a cabin off the line at 0:07](https://www.youtube.com/watch?v=kQWjsvvsWmk&t=7s). In a separate [short introduction](https://www.youtube.com/watch?v=i-NkvecOtWg&t=0s) he names Von Roll as the builder of [Cedar Point’s Sky Ride](https://www.sixflags.com/cedarpoint/attractions/sky-ride).
+
+A [Doppelmayr USA announcement](https://liftblog.com/wp-content/uploads/2019/10/press-release-schmitz-101819.pdf) traces the 1996 acquisition of Von Roll through the career of Mark Bee, who moved from Von Roll Tramways to Doppelmayr USA. His successor Katharina Schmitz had worked in automotive and aerospace project management before joining the company.
+
+Doppelmayr’s [service brochure](https://www.doppelmayr.com/wp-content/uploads/2025/07/Brochure_Customer_Support_2024_ENG.pdf) assigns splice work to its specialists in cooperation with rope manufacturers. Certified partner firms can test the rope and measure the splice (p. 26). Its [training program](https://www.doppelmayr.com/wp-content/uploads/2025/07/Brochure_Customer_Training_2024_ENG.pdf) includes a five-day introductory course on the customer’s own installation. New staff study who’s responsible for what, passenger guidance and operating checks. In a separate course the maintenance crew does the work while the instructor watches and intervenes as needed. Both courses suggest groups of five to ten (pp. 44–47). These are supplier offerings. The records don’t say who services Cedar Point’s equipment.
 
 ## Who works on It’s a Small World?
 
