@@ -4,6 +4,8 @@
 
 Ryan showed applicants [a cardboard box of parts](https://www.youtube.com/watch?v=7r1dnE_1tsQ&t=1316s). He wanted to know what each one did and when they’d pick something else. A candidate who knew hydraulics might get [a drawing to explain](https://www.youtube.com/watch?v=8Q_dPIgfufs&t=1336s). When Bo interviewed, [a question about a disc brake](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=4937s) took him straight back to the mountain bike shop where he’d worked in high school.
 
+[Interview and assignments](#from-the-interview-to-a-ride-of-your-own) · [On shift](#who-takes-the-call) · [Off season](#when-the-park-closes) · [All subjects](#listen-by-subject)
+
 ## From the interview to a ride of your own
 
 | What might change your assignment? | Where to listen |
@@ -16,6 +18,26 @@ Ryan showed applicants [a cardboard box of parts](https://www.youtube.com/watch?
 
 [Compare actual job requirements at the parks and their suppliers](parks.md). The timestamps below point to the first caption of a passage, which can run across several lines. They include speakers’ recollections, examples and explicitly marked skits. We use the group where the captions leave the speaker unclear.
 
+## Who takes the call?
+
+[Two operators watch a loaded train, one on each side](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=4051s). Before opening, a single mechanic might run the same ride empty. [Jen knew how to inspect an Arrow Corkscrew](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=942s) when she changed jobs. Three days into the new job, covering for a sick mechanic, she needed someone to show her how this park moved the train so she could get underneath.
+
+[An operator sees a fault number and a stretch of track](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=798s). The maintenance screen can narrow it down to one sensor. Who comes over depends on the shop. [Ryan traces a valve problem across trades](https://www.youtube.com/watch?v=8Q_dPIgfufs&t=2064s). At another shop the mechanic might wait for an electrician. [Universal Orlando advertises the two jobs together](parks.md#universal-orlando-and-disneyland) and spells out who handles the electronics.
+
+[Ryan counts on half an hour of overlap between shifts](https://www.youtube.com/watch?v=GRfc9xwGioU&t=187s) in one example. A run of calls can eat it up. [A seat hanger repair](https://www.youtube.com/watch?v=IX7hcfzd3UM&t=3132s) took a night crew and part of the day crew’s morning. That was one coach. The train had ten.
+
+## When the park closes
+
+| When | Who gets the work |
+| --- | --- |
+| The Tuesday after Labor Day | [Ryan remembers reporting at seven instead of five](https://www.youtube.com/watch?v=4oYt5ohp2rU&t=215s). With no opening checks that day the mechanics were back on one shift. |
+| Halloween | [The show crew maintains its sets](https://www.youtube.com/watch?v=Vx_FojhINzw&t=2010s). [Two safety staff and a maintenance supervisor](https://www.youtube.com/watch?v=Vx_FojhINzw&t=2075s) walked the house before opening at Ryan’s park. |
+| The changeover | [The bumper car building became a winter shop](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=491s). Ryan wanted the haunted house floor and walls left up. Maintenance took a children’s coaster train in by forklift. |
+| Overhaul | [The testing firm found the pins covered in grease](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=1123s). Ryan could pay the lab for cleaning or lose a week getting the crate back. |
+| Reopening | [A late handover cost operations time to train people](https://www.youtube.com/watch?v=tZzcA6L2jnw&t=2052s). A finished ride could still miss opening day. |
+
+These episodes come from different rides and years. The schedules and divisions of work vary even within one company.
+
 ## Listen by subject
 
 [Getting hired](#getting-hired) · 5<br>
@@ -26,8 +48,16 @@ Ryan showed applicants [a cardboard box of parts](https://www.youtube.com/watch?
 [Controls and purchasing](#controls-and-purchasing) · 7<br>
 [Inspections and repairs](#inspections-and-repairs) · 10<br>
 [At the park](#at-the-park) · 2<br>
-[Park operations and seasonal work](#park-operations-and-seasonal-work) · 16<br>
-[Budgets, construction and retirement](#budgets-construction-and-retirement) · 9
+[Park operations and seasonal work](#park-operations-and-seasonal-work) · 18<br>
+[Budgets, construction and retirement](#budgets-construction-and-retirement) · 20<br>
+[Restraints, seats and gates](#restraints-seats-and-gates) · 9<br>
+[Controls, sensors and dispatch](#controls-sensors-and-dispatch) · 1<br>
+[Wheels, track and transfers](#wheels-track-and-transfers) · 1<br>
+[Other rides and effects](#other-rides-and-effects) · 1<br>
+[Incident commentary and follow-ups](#incident-commentary-and-follow-ups) · 2<br>
+[Ride updates and park news](#ride-updates-and-park-news) · 1<br>
+[Park visits and ride footage](#park-visits-and-ride-footage) · 1<br>
+[Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) · 1
 
 ## Getting hired
 
@@ -99,6 +129,7 @@ Mechanic’s account · Ryan
 - [8:06](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=486s) The shop tests for cracks, checks that the bores are round and within tolerance and machines the old urethane off the hub.
 - [8:30](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=510s) Ryan credits a California shop for making the new tread stick to the aluminium. The captions garble its name.
 - [10:48](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=648s) Recoating a train’s wheels together risks having a lot of them wear out together. A backlog at the wheel shop can eat through the park’s stock of spares.
+- [14:35](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=875s) Ryan describes the grease his shop used in wheel bearings. Here the caption gives NB 52. He recalls paying about $100 a tube.
 - [16:16](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=976s) On a shop tour during a job interview Ryan spotted a B&M road wheel. His hosts said it was for Medusa. He asked if he could pick it up.
 - [17:11](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=1031s) Years later the man who hired him told Ryan the delight he took in holding that wheel had decided the interview.
 
@@ -131,6 +162,8 @@ Mechanics’ roundtable · Ryan, Jen and Bo
 - [48:34](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=2914s) Bo could get almost back to the shop before the radio sent him across the park again. A car had stopped just out of position in the station. The operators weren’t allowed to give it the push it needed.
 - [50:36](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3036s) Bo took every call on the ride he inspected that morning. One platform kept reporting a pressure fault. After repeated trips by maintenance, the park let operators reset it.
 - [53:03](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3183s) Jen wants mechanics to hear the operator out. Someone who spends all day listening to the ride may be the first to notice a change in sound.
+- [59:21](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3561s) When a ride wouldn’t dispatch, a mechanic checked the gate indicators below the console. One entrance gate still showed open.
+- [1:00:04](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3604s) A question about Allen-Bradley switches prompts a story about a sensor that looked lined up. It took repeated tries before its indicator registered the position.
 - [1:04:14](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3854s) Bo’s crew filled water dummies for the first run because an empty train on cold wheels could stall. He was writing a program to estimate how many dummies they needed from the temperature. He hadn’t tested it yet.
 - [1:13:10](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=4390s) Bo remembers working 15 or 16 hours some days. He liked the crew and had grown up visiting the park he now helped keep running.
 - [1:18:24](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=4704s) Bo wanted to design coasters. He remembers watching Ryan’s video for prospective mechanics eight to ten times, memorizing parts and deciding to get experience working on them.
@@ -151,6 +184,7 @@ Mechanics’ roundtable · Ryan, Jen and Matt
 - [8:08](https://www.youtube.com/watch?v=jET8sU3KClU&t=488s) Ryan was getting married and wanted better pay than he earned at the auto body shop. He applied to two parks and a bowling alley.
 - [9:38](https://www.youtube.com/watch?v=jET8sU3KClU&t=578s) Ryan figured he’d work on rides for a couple of years. Fourteen years later a family move put him hours from the nearest park.
 - [10:35](https://www.youtube.com/watch?v=jET8sU3KClU&t=635s) Jen runs a one-person shop rebuilding trains. At several parks she also looked after a couple of smaller rides alongside a coaster.
+- [11:05](https://www.youtube.com/watch?v=jET8sU3KClU&t=665s) The mechanics compare pronunciations of Moser. One picked up the name from a person who came to help install a ride. They remember having much the same problem with the name of the Wave Swinger builder.
 - [33:46](https://www.youtube.com/watch?v=jET8sU3KClU&t=2026s) Jen can imagine moving to Universal Orlando’s train shop as she gets older. She’d still get to work on trains and spend less time up in the air.
 - [47:06](https://www.youtube.com/watch?v=jET8sU3KClU&t=2826s) A replacement wheel spun freely before the crew put the train down. After three runs the date sticker was in exactly the same place. The wheel had locked and worn through the urethane.
 - [52:41](https://www.youtube.com/watch?v=jET8sU3KClU&t=3161s) A mechanic remembers taking a putty knife up onto the corkscrews at Halloween. Fog effects left residue and the wheels squealed.
@@ -243,6 +277,7 @@ Mechanic’s account · Ryan
 - [36:14](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2174s) Daily cable checks were visual. Once a week the mechanic climbed and checked the full length by hand.
 - [39:37](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2377s) A weekly overspeed test had to fit in before opening. Maintenance needed the flight crew there too.
 - [42:48](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2568s) An outside testing firm checked tower welds and anchors during the annual inspection.
+- [44:37](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2677s) Ryan attributes a cable pulling free at another park to a worn crimping tool. He uses made-up pressure figures to explain why a deformed sleeve could look right.
 - [45:38](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2738s) Skycoaster sent a gauge. A crimp that looked fine to Ryan’s crew failed the check. They bought a new tool and redid the work.
 - [46:41](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2801s) The flight suits went back for yearly certification. Even a suit that grew mold in storage had to go back.
 - [47:21](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2841s) Most calls were for a winch that wouldn’t lift. Ryan remembers tracing the trouble to the connections on the operator’s hand control.
@@ -457,6 +492,7 @@ Parts and service calls · Ryan
 - [8:36](https://www.youtube.com/watch?v=OPaBy55fXTI&t=516s) Ryan describes a pivot pin that could take 18 weeks to order. A park that hadn’t bought spares might end up borrowing from another owner of the same ride.
 - [10:09](https://www.youtube.com/watch?v=OPaBy55fXTI&t=609s) On an Impulse coaster, the park had to go through the ride builder’s checks before the builder brought in the drive company.
 - [10:52](https://www.youtube.com/watch?v=OPaBy55fXTI&t=652s) The person who designed the drive had left. Ryan recalls being told the park could subcontract the change to him. The drive stayed as it was.
+- [14:31](https://www.youtube.com/watch?v=OPaBy55fXTI&t=871s) Ryan limits his criticism of Larson to one park model Loop he worked on. Among other things, he disliked the drive, controls and inspection work. He distinguishes the travelling rides.
 - [15:27](https://www.youtube.com/watch?v=OPaBy55fXTI&t=927s) Great Coasters International told Ryan’s crew which parts it bought from McMaster-Carr. They saved money by ordering those parts directly.
 - [16:41](https://www.youtube.com/watch?v=OPaBy55fXTI&t=1001s) On a wooden coaster the park looked after the structure. A company inspector came midyear and identified the track sections to replace in winter.
 - [20:24](https://www.youtube.com/watch?v=OPaBy55fXTI&t=1224s) Ryan says he now recognizes components on later Premier rides that his crew first made and fitted at the park.
@@ -713,6 +749,17 @@ Mechanic’s account · Ryan
 - [21:57](https://www.youtube.com/watch?v=yf84VgQPgcs&t=1317s) Ryan describes operators stopping a ride while security deals with people who cut the line and refuse to leave.
 - [26:57](https://www.youtube.com/watch?v=yf84VgQPgcs&t=1617s) Two operators were still watching after a train rounded the bend. When a rider pulled out a phone, the lift stopped for about ten minutes while a supervisor unlocked the fence and went up to collect it.
 
+### What can the operator tell the queue?
+
+[Top 15 mistakes guests make at amusement parks](https://www.youtube.com/watch?v=2tITzsE93Dw) · 2025-06-13 · 29:48<br>
+Visitor advice and staff recollections · Ryan
+
+- [13:31](https://www.youtube.com/watch?v=2tITzsE93Dw&t=811s) The operator posted outside a closed ride has to tell people it’s down. Ryan says the operator may have no idea when it will reopen.
+- [15:45](https://www.youtube.com/watch?v=2tITzsE93Dw&t=945s) Ryan recalls telling visitors exactly what had failed and seeing their confusion. He thinks that helps explain the short announcements about technical trouble.
+- [17:02](https://www.youtube.com/watch?v=2tITzsE93Dw&t=1022s) Operators who recognize a recurring fault may advise people to find another ride. Ryan says they can sometimes distinguish a quick reset from a long delay.
+- [24:46](https://www.youtube.com/watch?v=2tITzsE93Dw&t=1486s) The operator announces which side to exit on. Ryan estimates an extra twenty to thirty seconds before boarding when a passenger goes the wrong way and has to cross back.
+- [27:02](https://www.youtube.com/watch?v=2tITzsE93Dw&t=1622s) Ryan describes an operator climbing the lift stairs to collect a phone spotted after dispatch. Security may be waiting when the train gets back.
+
 ### Who services the claw machine?
 
 [GAMES TO PLAY WHEN HAVING FUN AT THE PARK OR FAIR](https://www.youtube.com/watch?v=VB5jzxGFimE) · 2023-08-18 · 23:07<br>
@@ -720,6 +767,16 @@ Mechanic’s account · Ryan
 
 - [9:43](https://www.youtube.com/watch?v=VB5jzxGFimE&t=583s) In Ryan’s ring toss example, selling four buckets of rings covers the cost of one large prize. He’s estimating what the park pays for stock.
 - [12:21](https://www.youtube.com/watch?v=VB5jzxGFimE&t=741s) Ryan recalls talking to a claw machine technician. Park staff refilled the prizes. An outside company checked the bill acceptors and coin changers.
+
+### Who gets called in on a busy day?
+
+[season passes](https://www.youtube.com/watch?v=KhcV-H_csHM) · 2022-10-28 · 10:12<br>
+Staffing and budget explanation · Ryan
+
+- [2:19](https://www.youtube.com/watch?v=KhcV-H_csHM&t=139s) Ryan takes a Six Flags promotion as his example. Bringing in a passholder’s friend for free gives the park another chance to sell a season pass.
+- [3:34](https://www.youtube.com/watch?v=KhcV-H_csHM&t=214s) He separates spending inside the park from admission and parking. He says the average spent inside helps determine staffing budgets and longer-term investment.
+- [5:49](https://www.youtube.com/watch?v=KhcV-H_csHM&t=349s) Ryan says managers vary the size of the day’s crew with the attendance forecast.
+- [6:18](https://www.youtube.com/watch?v=KhcV-H_csHM&t=378s) In his example the park staffs for 10,000 people and 25,000 show up. Managers start calling in extra help while concession stands sit closed.
 
 ### When school starts, who runs the rides?
 
@@ -880,3 +937,265 @@ Mechanic’s account · Ryan
 - [14:16](https://www.youtube.com/watch?v=lMp7VbUTlc4&t=856s) Ryan’s hypothetical million-dollar removal bid includes insurance and trucking. He expects the contractor to cut the track into pieces for shipping, making it useless for reassembly.
 - [27:33](https://www.youtube.com/watch?v=lMp7VbUTlc4&t=1653s) Ryan asked his maintenance director if he could take home his wife’s favorite ride. The director agreed, then asked about land and three-phase power.
 - [29:53](https://www.youtube.com/watch?v=lMp7VbUTlc4&t=1793s) Ryan couldn’t arrange an insured hauler for roughly four truckloads of parts in the five days he had to get them off the property.
+
+### A chain link at the seminar
+
+[Can another fourth Dimension roller coaster be made](https://www.youtube.com/watch?v=iChh0hQV1n8) · 2026-03-02 · 32:44<br>
+Supplier recollection and design discussion · Ryan
+
+- [1:59](https://www.youtube.com/watch?v=iChh0hQV1n8&t=119s) For parks still running Arrow equipment, Ryan points to S&S for repairs and fabrication. He distinguishes a model still in the catalogue from an order to build one.
+- [9:35](https://www.youtube.com/watch?v=iChh0hQV1n8&t=575s) At an AIMS seminar Ryan stopped at a chain supplier’s stand to ask about an enormous machined link. The exhibitor identified it as a link for X at Magic Mountain. Ryan says the name of the chain maker starts with a T.
+
+### What does it cost to staff a rapids ride?
+
+[It’s not looking good](https://www.youtube.com/watch?v=vmnhHIFMcSw) · 2025-03-14 · 31:30<br>
+Management examples · Ryan
+
+- [1:05](https://www.youtube.com/watch?v=vmnhHIFMcSw&t=65s) Ryan remembers joining a company that went through bankruptcy. He watched parks change hands from inside the workforce. He draws on that experience to discuss a later merger.
+- [10:16](https://www.youtube.com/watch?v=vmnhHIFMcSw&t=616s) In Ryan’s staffing example a small flat ride takes one or two people. A rapids ride takes a dozen once he counts the people loading and unloading, watching the channel and covering remote stops along the course.
+- [11:10](https://www.youtube.com/watch?v=vmnhHIFMcSw&t=670s) Fewer operators bring down the labour bill, but fewer people get through the queue. Ryan asks what a manager would do with an imaginary crew of 18 if guests were already complaining about the wait.
+- [13:12](https://www.youtube.com/watch?v=vmnhHIFMcSw&t=792s) When a builder disappears, questions that once went to the supplier land on the park engineers’ desks. Ryan counts the time those engineers lose on other projects among the costs of keeping a ride.
+
+### Where did the track move?
+
+[Why do woodies last so long?](https://www.youtube.com/watch?v=_jkwobAhOnM) · 2026-11-16 · 28:45<br>
+Mechanic’s account · Ryan
+
+- [3:33](https://www.youtube.com/watch?v=_jkwobAhOnM&t=213s) The annual survey helps decide whether a trouble spot calls for a new stretch of track or repairs to the timber frames underneath. Ryan says a big job usually needs a longer closure than the season allows.
+- [10:11](https://www.youtube.com/watch?v=_jkwobAhOnM&t=611s) Ryan’s park gave a survey crew the original drawings. The crew measured where the timber frames actually stood. Individual timbers could still look sound even after the track had moved.
+- [11:01](https://www.youtube.com/watch?v=_jkwobAhOnM&t=661s) In Ryan’s example a section keeps taking a pounding. The clue is a hundred feet back, where a sideways shift sends the train swaying into the part the crew keeps repairing.
+- [22:55](https://www.youtube.com/watch?v=_jkwobAhOnM&t=1375s) Ryan counts labour as the largest part of the bill. If the park carpenters cannot finish in the time available, the park may bring in temporary hands or a subcontractor.
+- [23:34](https://www.youtube.com/watch?v=_jkwobAhOnM&t=1414s) A park with track steel and lumber on hand may need only a small order for wood and hardware. The price changes again if engineers have to investigate sinking ground before the carpenters can begin.
+
+### Who signs off after an earthquake?
+
+[How do rides survive Hurricanes or earthquakes?](https://www.youtube.com/watch?v=ZhHcZeJofkY) · 2024-11-01 · 27:54<br>
+Supervisor’s account · Ryan
+
+- [13:46](https://www.youtube.com/watch?v=ZhHcZeJofkY&t=826s) Ryan recalls doing the daily, weekly and monthly inspections on each ride before reopening after an earthquake. The outside firm that did nondestructive testing also came in for spot checks.
+- [14:52](https://www.youtube.com/watch?v=ZhHcZeJofkY&t=892s) The wooden coaster stayed down for a couple of days. More than one person signed each inspection. The crew checked with the builders about any further work before opening.
+- [17:18](https://www.youtube.com/watch?v=ZhHcZeJofkY&t=1038s) In another story, water kept running from the grass beside a picnic area. Ryan’s crew called the tradespeople responsible for park utilities. They found a broken main under what looked like intact turf.
+- [20:45](https://www.youtube.com/watch?v=ZhHcZeJofkY&t=1245s) Ordinarily one mechanic inspected a ride alone. After the earthquake Ryan’s park paired people so each could check the other’s work. An unfamiliar sound could keep the ride closed while they investigated.
+- [22:22](https://www.youtube.com/watch?v=ZhHcZeJofkY&t=1342s) The inspections continued for days and weeks. Ryan remembers bringing the testing firm back several times to check individual spots.
+
+### Who takes a coaster apart?
+
+[Will Arieforce One relocate or rot on the spot](https://www.youtube.com/watch?v=4bkXq2ipek4) · 2026-07-06 · 27:26<br>
+Hypothetical relocation · Ryan
+
+- [14:25](https://www.youtube.com/watch?v=4bkXq2ipek4&t=865s) If a buyer moved ArieForce One, Ryan imagines hiring Rocky Mountain Construction to dismantle it and a trucking firm to haul it away. The number of trucks, the season and the delivery window all affect his estimate.
+- [17:22](https://www.youtube.com/watch?v=4bkXq2ipek4&t=1042s) In Ryan’s example the new site lacks the original change in elevation. He imagines the builder comparing the two surveys and working out which pieces could go back to the shop for alteration or remanufacture.
+
+### Leaving room for the lifts
+
+[RMC Wild Moose ride and my thoughts](https://www.youtube.com/watch?v=9rI7XU92_vI) · 2023-08-19 · 21:54<br>
+Wild Moose design review · Ryan
+
+- [11:20](https://www.youtube.com/watch?v=9rI7XU92_vI&t=680s) Looking at the Wild Moose supports, Ryan imagines assembling them on the ground and lifting them into place. He would work across the site with the track crew so lifts could still reach both sides.
+- [19:24](https://www.youtube.com/watch?v=9rI7XU92_vI&t=1164s) Ryan sees an advantage for a small park in the bolted train assemblies. He expects the shop crew could separate them more easily for the annual overhaul.
+
+### The programmer had changed industries
+
+[ride retrofitting breathing new life into rides](https://www.youtube.com/watch?v=g47g8w77woc) · 2022-10-30 · 16:42<br>
+Retrofit examples · Ryan
+
+- [6:54](https://www.youtube.com/watch?v=g47g8w77woc&t=414s) Ryan considered changing the launch on his park’s Intamin Impulse coaster after seeing a different system installed on another ride. His first question was whether the new equipment would fit the fixed gap between track and train.
+- [10:18](https://www.youtube.com/watch?v=g47g8w77woc&t=618s) Changing the launch could mean replacing transformers and the controls too. Ryan explains why it can be difficult to get a smaller software change when the person who wrote the original program has left.
+- [11:55](https://www.youtube.com/watch?v=g47g8w77woc&t=715s) When his park asked for one program change, the builder directed them to a former employee who had left the ride industry. Ryan says the builder offered to arrange for the programmer to work for it again to make the change.
+- [14:22](https://www.youtube.com/watch?v=g47g8w77woc&t=862s) Ryan names Dynamic Attractions and Premier Rides as firms offering track and train work. He describes Vekoma’s after-sales staff helping parks choose new equipment for existing rides.
+- [15:27](https://www.youtube.com/watch?v=g47g8w77woc&t=927s) Ryan distinguishes his own dealings with Vekoma from the ideas and offers of help his crew got from Dynamic. He says he never worked directly with Dynamic.
+
+### What arrives with a new coaster?
+
+[Nebraskas newest longest tallest fastest roller coaster is coming soon](https://www.youtube.com/watch?v=A734jGkqXW8) · 2026-03-06 · 16:31<br>
+Installation comparison · Ryan
+
+- [2:43](https://www.youtube.com/watch?v=A734jGkqXW8&t=163s) Ryan checks the Fun-Plex announcement for Mammoth in Omaha. He describes a park with water slides, go-karts and smaller rides. A viewer asks how long it might take to put the new coaster together.
+- [6:26](https://www.youtube.com/watch?v=A734jGkqXW8&t=386s) Ryan recalls a Gerstlauer spinning coaster installed at his park. The ride stood on a frame of steel beams, which saved the park work on foundations.
+- [13:24](https://www.youtube.com/watch?v=A734jGkqXW8&t=804s) For Mammoth, Ryan’s estimate starts after the site and electrical supply are ready. Even with programming done before delivery, he expects the crew to assemble the frame, fit the train, wire it up, test it and train staff.
+
+### When a spare has to be made
+
+[My thoughts on KingDa Ka being taken out end of 2025](https://www.youtube.com/watch?v=fcMnBezlIks) · 2024-09-26 · 12:30<br>
+Supplier commentary · Ryan
+
+- [2:44](https://www.youtube.com/watch?v=fcMnBezlIks&t=164s) Ryan uses Intamin’s launch coasters to explain a purchasing decision. If the park passes on an expensive spare, a later breakdown could mean waiting months for the builder to source, fabricate or redesign a part.
+- [4:04](https://www.youtube.com/watch?v=fcMnBezlIks&t=244s) In Ryan’s comparison, a conversion package with new trains and a drive could appeal to several parks. Extensive track changes would give each buyer a much bigger rebuilding job.
+
+### What does the price of the ride cover?
+
+[Cost of rides and return on investment](https://www.youtube.com/watch?v=FIoXoxJfSkc) · 2022-07-16 · 4:21<br>
+Project budget example · Ryan
+
+- [0:32](https://www.youtube.com/watch?v=FIoXoxJfSkc&t=32s) Ryan remembers staff using ten years as a rough payback period for major purchases. Accountants worked out the figure for any particular project.
+- [1:05](https://www.youtube.com/watch?v=FIoXoxJfSkc&t=65s) In Ryan’s example the park buys the coaster and trains. It pays separately for foundations and assembly. A representative of the manufacturer directs another company’s installation crew.
+- [2:22](https://www.youtube.com/watch?v=FIoXoxJfSkc&t=142s) A builder might provide connections for the station gates in the ride controls. The park still has to arrange for someone to supply and fit the gates, build the station, install fencing and bring in power.
+
+### How early does a restraint order start?
+
+[When do parks buy capital projects #short](https://www.youtube.com/watch?v=G4WjKyosxGU) · 2025-11-12 · 1:12<br>
+Short excerpt · Ryan
+
+- [0:07](https://www.youtube.com/watch?v=G4WjKyosxGU&t=7s) Ryan uses a proposed change from shoulder restraints to comfort collars to show how a winter job gets funded. A park may have to get the parent company to budget for the work years in advance.
+
+## Restraints, seats and gates
+
+### What the inspector meant by crossing
+
+[Robotic flooring on floorless roller coasters](https://www.youtube.com/watch?v=YZP2HD2RFoI) · 2026-04-20 · 40:11<br>
+Mechanic’s account · Ryan
+
+- [30:45](https://www.youtube.com/watch?v=YZP2HD2RFoI&t=1845s) Ryan worked from a platform under the station to lubricate the movable floor sections and check sensors. A net separated the crew from moving parts during troubleshooting.
+- [32:38](https://www.youtube.com/watch?v=YZP2HD2RFoI&t=1958s) Among all the pneumatic valves under the station it could be hard to tell which one was buzzing. Ryan describes listening to individual valves with a mechanic’s stethoscope.
+- [36:41](https://www.youtube.com/watch?v=YZP2HD2RFoI&t=2201s) A state inspector interrupted the floor’s return before it was level. Ryan thought he was running a test. The inspector stepped across, the floor section dropped and he grabbed the seats.
+- [38:09](https://www.youtube.com/watch?v=YZP2HD2RFoI&t=2289s) Ryan says they wrote down an agreement after the near miss. The inspector would announce tests and the crew would tell him whenever equipment had stopped out of position.
+
+### Why management bought 28 new belts
+
+[How Extra Large restraints help large guests](https://www.youtube.com/watch?v=rpmJWLIArGo) · 2026-01-12 · 37:19<br>
+Mechanic’s account · Ryan
+
+- [12:37](https://www.youtube.com/watch?v=rpmJWLIArGo&t=757s) Ryan estimates two people could reassemble the upper restraints in about four hours. In his example, checking the angles afterward reveals that the extra-large seats got the wrong parts.
+- [31:50](https://www.youtube.com/watch?v=rpmJWLIArGo&t=1910s) Ryan tried every seat on one train and recorded which belts he could fasten. Then he asked Intamin about the differences.
+- [33:36](https://www.youtube.com/watch?v=rpmJWLIArGo&t=2016s) Management questioned the cost of changing all 28 belts but agreed to the experiment. The same seats still gave Ryan trouble.
+- [34:12](https://www.youtube.com/watch?v=rpmJWLIArGo&t=2052s) Engineering had approved a different supplier for those belts. Ryan tried another set from Intamin with the same result. He never established why the fit varied.
+
+### The inspector, the engineer and the boarding platform
+
+[How do ride Envelopes keep you safe](https://www.youtube.com/watch?v=s8ls3NNijXQ) · 2025-01-10 · 35:44<br>
+Mechanic’s account · Ryan
+
+- [13:36](https://www.youtube.com/watch?v=s8ls3NNijXQ&t=816s) Ryan’s crew kept checking a stretch of the floorless coaster where bushes grew close to passing riders.
+- [27:53](https://www.youtube.com/watch?v=s8ls3NNijXQ&t=1673s) A state inspector questioned how a child just tall enough to ride could climb into the seat. Ryan remembers the park raising part of the platform with a concrete pad.
+- [31:14](https://www.youtube.com/watch?v=s8ls3NNijXQ&t=1874s) Ryan’s park was going to build the station floor for a Sky Rocket II. By the time a request for a movable floor surfaced, construction was nearly complete and the design made no provision for it.
+- [32:27](https://www.youtube.com/watch?v=s8ls3NNijXQ&t=1947s) An engineer pointed out that the people waiting and the people on the passing train could both reach out. The crew moved the planned gates back about four feet before drilling into the concrete.
+
+### When a restraint moved during the loading check
+
+[Lets talk restraints](https://www.youtube.com/watch?v=ikrq045k5CM) · 2023-02-18 · 31:32<br>
+Mechanic’s account · Ryan
+
+- [7:14](https://www.youtube.com/watch?v=ikrq045k5CM&t=434s) Ryan describes checking each mechanical restraint in the morning. Wear in the bushings meant he couldn’t count on hearing the same number of clicks at every seat on one design.
+- [22:42](https://www.youtube.com/watch?v=ikrq045k5CM&t=1362s) His crew tested the two cylinders on each restraint of an Intamin ride separately every day. The mechanics were feeling for unexpected movement.
+- [26:47](https://www.youtube.com/watch?v=ikrq045k5CM&t=1607s) Operators felt a restraint move while checking a passenger. When it moved again after a second try they stopped loading, emptied the ride and called maintenance.
+- [27:11](https://www.youtube.com/watch?v=ikrq045k5CM&t=1631s) In the maintenance bay the restraint opened and closed normally with both cylinders operating together. Testing them separately exposed the failed cylinder.
+
+### What the operator can see from the aisle
+
+[Rides can’t tell if your restraint is locked](https://www.youtube.com/watch?v=c9HyPTioziI) · 2024-03-01 · 14:57<br>
+Mechanic’s explanation · Ryan
+
+- [4:04](https://www.youtube.com/watch?v=c9HyPTioziI&t=244s) If passengers can’t get out, the operators decide whether they can resolve the problem or need maintenance.
+- [11:25](https://www.youtube.com/watch?v=c9HyPTioziI&t=685s) Ryan describes parks where operators check the fit and lock themselves, and others where riders move the restraint while the operator watches for play.
+- [11:58](https://www.youtube.com/watch?v=c9HyPTioziI&t=718s) On Disney’s Star Tours, Ryan says staff watch passengers pull the belt tabs. He attributes the arrangement to the narrow aisles and the time between cycles.
+- [13:01](https://www.youtube.com/watch?v=c9HyPTioziI&t=781s) Ryan recalls the display reporting a fastened belt when it was fully retracted and an open one when the buckle was closed. He says the crew saw discrepancies several times a day.
+
+### What the crew no longer has to take apart
+
+[How basic restraints work compressed](https://www.youtube.com/watch?v=Vh3BgJQ2XPg) · 2025-01-15 · 8:59<br>
+Condensed explanation · Ryan
+
+- [6:17](https://www.youtube.com/watch?v=Vh3BgJQ2XPg&t=377s) Ryan says hydraulic restraints save shop time by eliminating some of the work of dismantling mechanical locks, checking individual parts for wear and replacing bushings and catches.
+
+### A latch that closed without a belt
+
+[Seatbelt malfunctions from time to time](https://www.youtube.com/watch?v=tapKoy1yub4) · 2023-11-29 · 1:00<br>
+Short recollection · Ryan
+
+- [0:30](https://www.youtube.com/watch?v=tapKoy1yub4&t=30s) Ryan remembers going out as often as twice an hour to free seat belt latches on a ride with about forty seats. The latches kept closing without a belt despite regular replacement.
+
+### A new seat with a broken insert
+
+[Ride restraints and how they work](https://www.youtube.com/watch?v=az9g7J9sOuk) · 2023-07-27 · 0:56<br>
+Short excerpt · Ryan
+
+- [0:17](https://www.youtube.com/watch?v=az9g7J9sOuk&t=17s) Ryan says a broken insert kept a new coaster seat out of service. He ended up with it as his office chair.
+
+### Looking down a row of restraints
+
+[Problem with train assembly #shorts](https://www.youtube.com/watch?v=8ggbhVwyCug) · 2026-01-13 · 0:20<br>
+Short excerpt · Ryan
+
+- [0:00](https://www.youtube.com/watch?v=8ggbhVwyCug&t=0s) Ryan describes comparing a row of restraints at the same number of clicks. Seeing the larger ones at the same angle as the others alerts him to a possible assembly error.
+
+## Controls, sensors and dispatch
+
+### Did the air pressure drop or did the bulb burn out?
+
+[Ride operator panels are so cool](https://www.youtube.com/watch?v=DGQDlIeLUNw) · 2025-12-08 · 1:13:09<br>
+Mechanic’s account · Ryan
+
+- [13:18](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=798s) In Ryan’s example the operator sees a fault number and the section of track. The maintenance screen can narrow that down to a particular sensor.
+- [28:02](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=1682s) Ryan shows an Allen-Bradley 800T push button. He says the park bought expensive buttons because the crew could usually replace just the electrical contact block underneath.
+- [32:16](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=1936s) Called out for loss of air pressure, Ryan would test the indicator before checking the compressor. Several calls ended with a new bulb.
+- [1:07:31](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=4051s) Most rides at his park needed two operators for dispatch, each watching one side. Before opening, a single mechanic might be assigned to run the empty ride.
+
+## Wheels, track and transfers
+
+### What marks would a bolt leave?
+
+[Millennium force part found](https://www.youtube.com/watch?v=H3v15pbEw8o) · 2026-10-20 · 1:07<br>
+Photo interpretation, unconfirmed · Ryan
+
+- [0:14](https://www.youtube.com/watch?v=H3v15pbEw8o&t=14s) Ryan looks for marks that bolts would have left on a piece in viewers’ photos. He thinks the dents look more like someone used it between a hammer and a pin. He can’t establish where the piece came from.
+
+## Other rides and effects
+
+### Where the cabins go at night
+
+[Sky ride buckets operation and how it works](https://www.youtube.com/watch?v=XkB9n6bLKIE) · 2025-12-01 · 44:24<br>
+Ride explanation · Ryan
+
+- [23:58](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=1438s) Ryan describes an advantage of keeping the drive under a station. The maintenance crew can take temperature readings away from the passenger area.
+- [40:39](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=2439s) A side track lets staff push a cabin out of service for repairs or store it for the night. Ryan uses the storage area at Cedar Point as an example.
+- [41:30](https://www.youtube.com/watch?v=XkB9n6bLKIE&t=2490s) In Ryan’s account the cable grips come off each year and go out for service, including nondestructive testing for cracks.
+
+## Incident commentary and follow-ups
+
+### Pressure to keep the line moving
+
+[Do workers risk their life working on rides?](https://www.youtube.com/watch?v=_dQJTwlqA6A) · 2025-01-17 · 18:55<br>
+Commentary on working conditions · Ryan
+
+- [0:29](https://www.youtube.com/watch?v=_dQJTwlqA6A&t=29s) Ryan sees the pressure to keep a line moving in two places. Operators try to shave time off a dispatch and mechanics can hurry through inspections. He gives no measure of how often this happens.
+- [8:59](https://www.youtube.com/watch?v=_dQJTwlqA6A&t=539s) He lists the jobs he thinks of as servicing a ride, from replacing motors and electrical controls to repairing a conveyor or brake. The work can fall to people outside maintenance.
+- [17:31](https://www.youtube.com/watch?v=_dQJTwlqA6A&t=1051s) Ryan argues for paying an engineer or inspector from outside the park to review the work independently.
+
+### A twist in the adjuster
+
+[inspection of Mamba seat belts at Worlds of Fun #short](https://www.youtube.com/watch?v=haaPf15CoFw) · 2025-11-02 · 1:01<br>
+Short excerpt, general example · Ryan
+
+- [0:22](https://www.youtube.com/watch?v=haaPf15CoFw&t=22s) Ryan describes a recurring call on manually adjusted seat belts. Riders pulled a twist through the adjuster and mechanics had to work the jam out. He speaks generally here.
+
+## Ride updates and park news
+
+### Who signed for the grease?
+
+[Can Hyperia's slow train be fixed? And Talocan repairs](https://www.youtube.com/watch?v=S7sNPgf7Bl8) · 2024-07-05 · 38:00<br>
+Purchasing recollections during a discussion of other parks · Ryan
+
+- [10:22](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=622s) Ryan’s crew asked a bearing manufacturer about filling sealed bearings with grease the park would supply. He remembers a quote six times the regular price. That ended the discussion.
+- [21:03](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1263s) Ryan remembers buying the same expensive grease for the wheels on a B&M, an SLC and a Boomerang. The caption garbles the product name.
+- [22:05](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1325s) On a visit to another park, an engineer showed Ryan a different grease kept under lock and key. He later explained the nickname “gold” by the price.
+- [23:39](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1419s) As Ryan remembers it, that park issued grease against particular rides. For the expensive kind he thinks a lead had to sign for one tube at a time and justify it.
+
+## Park visits and ride footage
+
+### Watching the operators on a day off
+
+[10 things ride mechanics do when visiting other amusement parks](https://www.youtube.com/watch?v=j_obfUSViz0) · 2023-06-22 · 13:39<br>
+Visits and comparisons with his former park · Ryan
+
+- [3:38](https://www.youtube.com/watch?v=j_obfUSViz0&t=218s) Ryan looks at wheel carriers as the train goes by. His previous park painted them grey so a crack would stand out against the paint.
+- [5:31](https://www.youtube.com/watch?v=j_obfUSViz0&t=331s) At that park passengers could walk across the train through any row. The operations staff had one designated crossing, usually in front of the control panel.
+
+## Channel news, viewer questions and other uploads
+
+### Why Ryan sometimes leaves out the name
+
+[Why don't parks make better content for YouTube](https://www.youtube.com/watch?v=D2cFZeo-w0g) · 2024-02-02 · 16:43<br>
+Personal account and skit · Ryan
+
+- [1:07](https://www.youtube.com/watch?v=D2cFZeo-w0g&t=67s) Ryan says he could only make these videos after he left the industry. He still often leaves out the park or the manufacturer because he knows what they’d prefer to keep private.
+- [12:22](https://www.youtube.com/watch?v=D2cFZeo-w0g&t=742s) He knows the Winter Chill Out tour from other people’s videos. He wonders how a shop crew gets its normal work done with so many visitors asking questions.

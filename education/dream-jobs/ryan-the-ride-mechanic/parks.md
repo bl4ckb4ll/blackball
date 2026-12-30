@@ -4,7 +4,40 @@
 
 Ryan had built and wired a stock car. The park put him on [go-karts for two years](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=537s). He got to [help the coaster mechanics](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=579s) once the karts were running. If you took a job at a park, which part of the day would be yours to learn another ride?
 
-[Park jobs](#six-flags) · [Water rides and certification](#holiday-world--splashin-safari) · [Wheel suppliers](#maclan-and-vekoma) · [Controls](#great-coasters-international-and-irvine-ondrey-engineering) · [Supervisors](#six-flags-supervisors) · [The bowling alley](#sun-valley-lanes--games)
+<details>
+<summary>Find a park, supplier or service</summary>
+
+- [Six Flags](#six-flags)
+- [Holiday World & Splashin’ Safari](#holiday-world--splashin-safari)
+- [Cedar Point, Arrow Dynamics and S&S](#cedar-point-arrow-dynamics-and-ss)
+- [Rocky Mountain Construction](#rocky-mountain-construction)
+- [Maclan and Vekoma](#maclan-and-vekoma)
+- [Zamperla](#zamperla)
+- [Intamin](#intamin)
+- [Premier Rides](#premier-rides)
+- [TransWorld](#transworld)
+- [Great Coasters International and Irvine Ondrey Engineering](#great-coasters-international-and-irvine-ondrey-engineering)
+- [Six Flags supervisors](#six-flags-supervisors)
+- [Universal Orlando and Disneyland](#universal-orlando-and-disneyland)
+- [Ride Entertainment and Skycoaster](#ride-entertainment-and-skycoaster)
+- [A mechanic ordering parts](#a-mechanic-ordering-parts)
+- [CPI Amusement](#cpi-amusement)
+- [Belmont Park](#belmont-park)
+- [Sun Valley Lanes & Games](#sun-valley-lanes--games)
+- [Knott’s Berry Farm](#knotts-berry-farm)
+- [Clermont Steel Fabricators and Ace Doran](#clermont-steel-fabricators-and-ace-doran)
+- [Gerstlauer and Six Flags México](#gerstlauer-and-six-flags-méxico)
+- [HUSS and the secondhand cabinet](#huss-and-the-secondhand-cabinet)
+- [Rockwell Automation and Allen-Bradley](#rockwell-automation-and-allen-bradley)
+- [After the installer leaves](#after-the-installer-leaves)
+- [Reading a gate indicator](#reading-a-gate-indicator)
+- [A tube of grease](#a-tube-of-grease)
+- [Fun-Plex](#fun-plex)
+- [U.S. Tsubaki](#us-tsubaki)
+- [Dynamic Attractions](#dynamic-attractions)
+- [Who assembles a coaster?](#who-assembles-a-coaster)
+
+</details>
 
 ## Six Flags
 
@@ -199,6 +232,58 @@ Who would take the call if a park had trouble with one of these rides? The Germa
 [At 6:14 Ryan remembers asking another park for drives from a retired Top Spin](https://www.youtube.com/watch?v=lMp7VbUTlc4&t=374s). A truck arrived with the entire motor control cabinet. The other park didn’t want to risk damaging the drives.
 
 [HUSS lists two Top Spin models](https://www.hussrides.com/en/thrill-rides/). [Huss Parts & Service](https://www.hussrides.com/en/service/) ships spares and sells inspection, rigging and rebuilding work. Its before-and-after photographs show a new control cabinet on a Pirate Ship. The cabinet in Ryan’s story came from within the park chain.
+
+## Rockwell Automation and Allen-Bradley
+
+[At 13:18 Ryan gives an example of two people looking at the same PanelView terminal](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=798s). The operator gets a fault number and a location. A mechanic’s screen might identify the individual sensor.
+
+[Rockwell’s two-day course CCV209-A](https://www.rockwellautomation.com/en-us/support/workforce-development-training/instructor-led/ftalk-view-me-pview-plus-prog-ccv209-a.html) has students back up applications, change displays and diagnose faults on a PanelView Plus 7. Students need basic ControlLogix experience or an earlier course, CCP146. Ryan doesn’t specify that model or say he took this course.
+
+[At 28:02 Ryan explains buying expensive buttons](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=1682s). When one failed, the crew could often keep the button and replace the electrical contacts underneath. Compare [a guarded, illuminated Allen-Bradley 800T](https://www.rockwellautomation.com/en-us/products/details.800T-QAH2GA1.html) with [a replacement contact block in the same family](https://www.rockwellautomation.com/en-us/products/details.800T-XA.html). Those are catalogue examples. We don’t have the park’s order.
+
+## After the installer leaves
+
+[Who taught you to pronounce Moser?](https://www.youtube.com/watch?v=jET8sU3KClU&t=665s) One mechanic picked it up from someone who helped install a ride. [Moser’s Rides](https://moserrides.com/about/) describes the work that follows production in Ostiglia, Italy. Someone has to put the ride up at the park, start it and train the people who will run it.
+
+The speakers also try to pronounce the name of a Wave Swinger builder. The caption garbles it. [ZIERER lists Wave Swingers and offers on-site maintenance](https://www.zierer.com/en/after-sales). Its [electrical department](https://www.zierer.com/en/after-sales/electrical-retrofitting) also rebuilds controls for rides other companies made. Its customer gets a new circuit diagram and can arrange training after commissioning. We couldn’t identify which installation the speakers meant.
+
+[Ryan discusses just one Larson park model Loop](https://www.youtube.com/watch?v=OPaBy55fXTI&t=871s). His crew had to live with its controls and drive. [Larson describes work a park can send back to Plainview, Texas](https://larsonintl.com/services/), from an inspection to repainting the ride. It also says it keeps more than 500 different parts on the shelf in the US.
+
+## Reading a gate indicator
+
+[The train won’t dispatch](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3561s). A mechanic looks under the console. One gate still shows open. [The mention of Allen-Bradley switches](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=3604s) reminds someone else how long a switch can take to register even when it looks right.
+
+[Rockwell Automation’s two-day course](https://www.rockwellautomation.com/en-us/support/workforce-development-training/instructor-led/safety-relays-devices-maint-trblsht-saf-com101.html) puts faults in interlock and non-contact switches on the second day. Students are already expected to read industrial circuit diagrams and maintain equipment. We don’t know the switch model or whether anyone at that park took the course.
+
+## A tube of grease
+
+[When Ryan talks about a wheel he picked up during an interview](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=875s), the caption gives NB 52. [In another account](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1263s) it gives MB 52. [Klüber’s catalogue has a close match](https://www.klueber.com/us/en/products-service/products/isoflex-topas-nb-52/10453/), ISOFLEX TOPAS NB 52, article 004131. That establishes a product to look up. We haven’t found an order from the park.
+
+[An engineer at a different park](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1325s) showed Ryan something more expensive. [Ryan thinks a lead had to sign for each tube](https://www.youtube.com/watch?v=S7sNPgf7Bl8&t=1419s) and explain why the ride needed it. Which product that park bought is still open.
+
+## Fun-Plex
+
+*Omaha, Nebraska*
+
+[Ryan read the park’s announcement of Mammoth](https://www.youtube.com/watch?v=A734jGkqXW8&t=163s) and [estimated the work left after delivery](https://www.youtube.com/watch?v=A734jGkqXW8&t=804s). [Fun-Plex lists the coaster](https://fun-plex.com/explore/ridepark/). What did it ask of a new operator?
+
+The park keeps its [2026 job descriptions](https://fun-plex.com/aboutus/jobs/) online for reference. Ride operators could start at 16. They had initial training and scheduled follow-up sessions, enforced rules, cleaned the work area and sometimes helped in another department. The park says its 2027 terms may change.
+
+## U.S. Tsubaki
+
+[Ryan asked an exhibitor about a large chain link](https://www.youtube.com/watch?v=iChh0hQV1n8&t=575s) and heard it was for X at Magic Mountain. The captions garble the name, but Ryan gives the initial T. U.S. Tsubaki is a likely match. The supplier describes its general service business without identifying a Magic Mountain order.
+
+[Tsubaki’s field engineers](https://www.ustsubaki.com/support/proservice/) estimate chain life and document wear on the sprockets to investigate alignment problems. They also train the customer’s staff. If a park brings them in, ask who works alongside them and who keeps the measurements between visits.
+
+## Dynamic Attractions
+
+[Ryan recalls offers of help with retrofits](https://www.youtube.com/watch?v=g47g8w77woc&t=862s). He [distinguishes getting ideas from dealing with the firm himself](https://www.youtube.com/watch?v=g47g8w77woc&t=927s). The [Dynamic Attractions site](https://dynamicattractions.com/) now directs readers to [Dynamic Entertainment](https://dynamic-grp.com/). Its parts staff source chains, sprockets and machined parts. Service staff replace track and cables and audit maintenance. A larger overhaul can involve the trains, launch and controls.
+
+## Who assembles a coaster?
+
+[Ryan separates the manufacturer’s supervisor from the contractor’s installation crew](https://www.youtube.com/watch?v=FIoXoxJfSkc&t=65s). [Rocky Mountain Construction](https://rockymtnconstruction.com/coaster-services/) says its crews have installed other companies’ coasters too. Its engineers offer structural analysis, acceleration measurements and controls reviews.
+
+[RMC lists ArieForce One at Fun Spot in Georgia](https://rockymtnconstruction.com/roller-coaster/arieforce-one/). [Hiring RMC to dismantle it](https://www.youtube.com/watch?v=4bkXq2ipek4&t=865s) is Ryan’s example of the work a buyer could face. The buyer would also need a hauler and enough trucks for the delivery window.
 
 ---
 
