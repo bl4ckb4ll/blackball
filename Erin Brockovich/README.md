@@ -22,6 +22,8 @@ None of these categories proves that every lawyer performing the work is acting 
 
 [What happens when your classmate gets it wrong?](first-year.md) Read Scott Turow and Richard Kahlenberg alongside students interviewed weeks into law school. Then see who got Turow’s help as a lawyer.
 
+[Who gets an interview at 2.99?](law-grades-and-hiring.md) An IRS employee missed an interview for an attorney job over grades. A student below a firm’s reported cutoff got an offer before he secured a clerkship. [Did the grades predict the work?](grades-and-legal-work.md)
+
 ## Core transition to measure
 
 **justice image → law-school selection and competition → debt / sunk investment → recruiting and labor-market sorting → actual clients and tasks → who ultimately benefits and who bears the cost**
