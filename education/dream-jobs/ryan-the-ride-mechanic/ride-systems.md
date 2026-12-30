@@ -7,7 +7,9 @@
 [Restraints, seats and gates](#restraints-seats-and-gates) · 9<br>
 [Controls, sensors and dispatch](#controls-sensors-and-dispatch) · 16<br>
 [Wheels, track and transfers](#wheels-track-and-transfers) · 7<br>
-[Lifts, launches and brakes](#lifts-launches-and-brakes) · 9<br>
+[Lifts, launches and brakes](#lifts-launches-and-brakes) · 20<br>
+[Coaster designs](#coaster-designs) · 8<br>
+[Water rides, towers and swings](#water-rides-towers-and-swings) · 12<br>
 [Other rides and effects](#other-rides-and-effects) · 1
 
 Each link marks the start of a passage in the captions. The format below each title distinguishes recollections and examples from skits and speculation about particular rides.
@@ -318,13 +320,13 @@ Technical explanation · Ryan
 Mechanic’s account · Ryan
 
 - [14:24](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=864s) The bladders in the brakes Ryan worked on came from an unexpected source. The crew used flat fire hose, which tolerated the heat and took up little space when empty.
-- [21:59](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=1319s) Ryan recalls buying only a few brake fins a year. His crew moved the rear ones forward and put new ones at the back, so the most worn parts came out of service first.
+- [21:59](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=1319s) Ryan remembers replacing only a few brake fins each year. His crew moved the rear ones forward and put new ones at the back, so the thickest fins were always at the rear.
 - [22:24](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=1344s) On a B&M train the crew changed brake plates on the front coaches years before those farther back. Ryan remembers other mechanics wanting to renew a whole set together.
 - [25:04](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=1504s) Cold morning block checks sometimes left the back of the train hanging so far out of the brake run that the crew sent people up to investigate.
 - [25:36](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=1536s) Uneven wear on the brass gave the crew a second reason to study how the brakes gripped. Ryan says they learned how to even out the wear by experiment. The manual identified the adjustment but gave them little more.
 - [52:28](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=3148s) On some Boomerang rides, Ryan says, temperature swings could bring mechanics out two or three times in a day for brake adjustments. He seldom saw that job recur after setup on a B&M.
 - [57:47](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=3467s) After a service bulletin, engineering asked Ryan’s crew to report every brake valve bought outside the ride maker’s supply chain, even when the part number matched. The engineers then checked with the builders.
-- [58:54](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=3534s) Ryan remembers the purchasing terms getting more specific. The park wanted standard parts and required builders to give modified components their own markings, model and serial numbers.
+- [58:54](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=3534s) Ryan remembers the contract terms getting more specific. His side wanted standard parts and asked builders to give modified components their own markings, model and serial numbers.
 
 ### Who watches the panel during a lift check?
 
@@ -337,7 +339,7 @@ Mechanic’s account · Ryan
 - [15:25](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=925s) Ryan recalls having to account for a second train already loaded with passengers before the crew could pause operation, transfer the first train into the work bay and compare its ratchets.
 - [16:20](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=980s) A mechanic new to the ride had used grease meant for heavier components. Ryan says the sluggish ratchet eventually had to come off, which also meant removing brake plates on both sides.
 - [22:19](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=1339s) The removable teeth had a wear limit from the manufacturer. Ryan remembers replacing those inserts every year.
-- [34:03](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=2043s) When Ryan finds a part under a ride, he wants to know where it came from. He tells of a colleague who spent an evening clearing the old springs and pads from an infield so a new find would stand out.
+- [34:03](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=2043s) When Ryan finds a part under a ride, he wants to know where it came from. He tells of a man he spoke with who spent an evening clearing accumulated parts from the infield.
 - [38:48](https://www.youtube.com/watch?v=G8OZ5dDnsj4&t=2328s) On a water ride with several anti-rollback devices along the lift, Ryan remembers how hard it was to check each one. Sometimes a noise or a sign of wear prompted a replacement.
 
 ### Avoiding another trip up the lift
@@ -389,7 +391,7 @@ Mechanic’s account · Ryan
 [Getting a new LSM system online like Bakunawa](https://www.youtube.com/watch?v=8iJ-NHuWOi0) · 2026-12-07 · 37:47<br>
 Commissioning account · Ryan
 
-- [2:04](https://www.youtube.com/watch?v=8iJ-NHuWOi0&t=124s) Ryan compares having stators aligned before track arrives with a launch coaster he helped install. His team received bare track because shifting a section in transit could damage several expensive stators at once.
+- [2:04](https://www.youtube.com/watch?v=8iJ-NHuWOi0&t=124s) Ryan compares having stators aligned before track arrives with a launch coaster he helped install. His team received bare track because moving a section with stators in place risked damaging several expensive units at once.
 - [14:30](https://www.youtube.com/watch?v=8iJ-NHuWOi0&t=870s) In Ryan’s example a programmer in the control room briefly commands a movement while the people at the equipment stand ready to stop it.
 - [15:56](https://www.youtube.com/watch?v=8iJ-NHuWOi0&t=956s) A locking pin gives Ryan an example of what still needs checking after factory tests. The team compares the actual pin position with the signal in the control room to catch wiring mistakes made on site.
 - [32:54](https://www.youtube.com/watch?v=8iJ-NHuWOi0&t=1974s) On a prototype in the US, Ryan’s crew had been asked to put extra weight in every seat. The train kept falling short of the top.
@@ -406,6 +408,283 @@ Mechanic’s account · Ryan
 - [7:07](https://www.youtube.com/watch?v=oZshEbKHLQc&t=427s) He remembers a large blower forcing air across the windings at his park and compares it with a water-cooled system.
 - [33:01](https://www.youtube.com/watch?v=oZshEbKHLQc&t=1981s) Ryan describes starting a difficult service call with the ride builder. Once that team ran out of ideas it brought in the drive maker. Sometimes measurements from the park sufficed and sometimes somebody flew in.
 - [33:34](https://www.youtube.com/watch?v=oZshEbKHLQc&t=2014s) Ryan describes the morning electrical test that goes through the motors along the track and reports readings back to the crew.
+
+### What a hydraulic launch costs to maintain
+
+[Hydraulic Launches vs Magnetic LSM Launches](https://www.youtube.com/watch?v=hNP5PgwOM0E) · 2026-10-26 · 34:02<br>
+Mechanic’s explanation · Ryan
+
+- [10:46](https://www.youtube.com/watch?v=hNP5PgwOM0E&t=646s) Ryan describes launch cables as a recurring expense. He says some high-wear rides go through two changes in a season.
+- [12:55](https://www.youtube.com/watch?v=hNP5PgwOM0E&t=775s) A replacement tank or piston may have to be made to order. Ryan estimates a park could lose as much as a year of operation waiting for a part like that.
+- [13:20](https://www.youtube.com/watch?v=hNP5PgwOM0E&t=800s) Ryan counts the crew’s daily inspection time alongside the costs of hydraulic fluid, nitrogen for the accumulators and replacement cables.
+
+### The interview question about heights
+
+[How cable and vertical lift hills work on rides](https://www.youtube.com/watch?v=1Xbx0Yc_-a8) · 2024-04-12 · 31:16<br>
+Supervisor’s account · Ryan
+
+- [7:36](https://www.youtube.com/watch?v=1Xbx0Yc_-a8&t=456s) Ryan argues that designers should put as many service points as possible near the ground. An awkward climb makes routine work easier to put off.
+- [27:56](https://www.youtube.com/watch?v=1Xbx0Yc_-a8&t=1676s) Ryan used to ask applicants how they felt about heights. When he was the applicant, he remembers having to guess because he had no idea what some of the climbs involved.
+- [28:27](https://www.youtube.com/watch?v=1Xbx0Yc_-a8&t=1707s) Walking the catwalk on top of a lift is one thing. Ryan says a job underneath it can mean descending on a rope to reach a part with no platform nearby.
+
+### How many moving parts does the crew inspect?
+
+[Spiral lifts and how they work](https://www.youtube.com/watch?v=ytKW4XLpF50) · 2026-12-21 · 30:23<br>
+Mechanic’s explanation · Ryan
+
+- [19:56](https://www.youtube.com/watch?v=ytKW4XLpF50&t=1196s) Ryan names Great Coasters International as the builder of the 2023 Zambezi Zinger at Worlds of Fun. He thinks Skyline also worked on the trains.
+- [22:03](https://www.youtube.com/watch?v=ytKW4XLpF50&t=1323s) Ryan describes the inspection work on older spiral lifts with a single motor and a long succession of shafts connecting pairs of wheels. He finds the electric booster wheels on Zambezi Zinger simpler to service.
+- [24:22](https://www.youtube.com/watch?v=ytKW4XLpF50&t=1462s) Wear on the rubber wheels changes the gap between them. Ryan explains where the time goes when a pair needs attention. The mechanic has to get the whole assembly square again after moving it.
+
+### The lift walk and the outside inspector
+
+[Cable lift hills vs Chain lift hills](https://www.youtube.com/watch?v=UtQRtJM8e64) · 2026-09-07 · 28:48<br>
+Mechanic’s account · Ryan
+
+- [15:43](https://www.youtube.com/watch?v=UtQRtJM8e64&t=943s) The walk to the top accounts for only part of a cable inspection. Ryan describes the return to the winch, the other side of the cable and the sections wound onto the drum at either end of the catch car’s travel.
+- [17:42](https://www.youtube.com/watch?v=UtQRtJM8e64&t=1062s) Ryan recalls replacing a Boomerang cable every year. That made it a familiar job compared with changing lift chains.
+- [17:58](https://www.youtube.com/watch?v=UtQRtJM8e64&t=1078s) The chain maker or another qualified inspector came out to judge the wear. Ryan says insurers liked an outside opinion on whether a chain could stay in service another year.
+- [25:19](https://www.youtube.com/watch?v=UtQRtJM8e64&t=1519s) Ryan remembers an interval of about eight to ten years between chain changes at his park. He had few chances to do one himself.
+
+### Finding hot spots in sealed motors
+
+[MAGNETIC LAUNCH SYSTEMS 3: Linear Synchronous Motors and how they work](https://www.youtube.com/watch?v=gMPC4rPGBQs) · 2023-08-04 · 28:06<br>
+Mechanic’s account · Ryan
+
+- [3:07](https://www.youtube.com/watch?v=gMPC4rPGBQs&t=187s) Ryan recalls hearing from people involved in commissioning Superman how long it took to get the vehicle moving after the system first had power.
+- [4:37](https://www.youtube.com/watch?v=gMPC4rPGBQs&t=277s) Some of the odd behaviour Ryan saw in the drive came down to sensors that had moved out of alignment or lost calibration.
+- [8:49](https://www.youtube.com/watch?v=gMPC4rPGBQs&t=529s) While investigating a cooling problem, Ryan photographed the motors along the station with an infrared camera while the ride ran. He could see the pattern of the windings and look for hot spots.
+- [9:27](https://www.youtube.com/watch?v=gMPC4rPGBQs&t=567s) The windings on the units he worked with were sealed in resin. Ryan could check them from outside but had no way to take them apart for a repair.
+
+### Who decides when to slow the train?
+
+[Why do rides need trim brakes](https://www.youtube.com/watch?v=w6SF3sYRVyU) · 2026-06-22 · 27:07<br>
+Mechanic’s account · Ryan
+
+- [4:09](https://www.youtube.com/watch?v=w6SF3sYRVyU&t=249s) Ryan describes mechanics going out in the morning or afternoon to set trim brakes. The setting varied with the ride and the day.
+- [6:14](https://www.youtube.com/watch?v=w6SF3sYRVyU&t=374s) On rides with a switch at the operator’s panel, the time a train took from the lift to the final brakes helped operators decide when to use the trims.
+- [15:22](https://www.youtube.com/watch?v=w6SF3sYRVyU&t=922s) On Ryan’s RMC ride the crew added a cold-weather setting to the lift drive. They used it during morning warm-up when cold and wind left them unsure the train would make it all the way back.
+- [18:13](https://www.youtube.com/watch?v=w6SF3sYRVyU&t=1093s) Ryan distinguishes three assignments he knows of. Maintenance may control the setting, the operator may need a supervisor’s permission or the operator may decide directly.
+- [20:15](https://www.youtube.com/watch?v=w6SF3sYRVyU&t=1215s) Replacing the full-length brass linings and taking the brake assemblies back to the ride could keep someone busy in the shop almost full time, Ryan says.
+
+### Magnetic brake work and park tours
+
+[MAGNETIC LAUNCH SYSTEMS 1: EDDY CURRENT BRAKES and how they work](https://www.youtube.com/watch?v=D-emFTwy0ls) · 2023-07-21 · 22:30<br>
+Mechanic’s account · Ryan
+
+- [10:54](https://www.youtube.com/watch?v=D-emFTwy0ls&t=654s) Ryan remembers sending a crew to the wood shop for a temporary barrier to keep objects out of the gap while they worked on magnetic brakes.
+- [17:58](https://www.youtube.com/watch?v=D-emFTwy0ls&t=1078s) Ryan occasionally gave park tours. While the park was closed he took visitors to the Impulse coaster and borrowed an operator’s aluminium height stick to demonstrate the drag from the brakes.
+
+### What the model shows under a pinch brake
+
+[Ryans mini ride pinch brake](https://www.youtube.com/watch?v=CgdtCQK4j-s) · 2024-09-16 · 15:42<br>
+Workshop demonstration · Ryan
+
+- [8:33](https://www.youtube.com/watch?v=CgdtCQK4j-s&t=513s) Ryan uses the model to show how the load passes through small pegs under the brake. Mechanics look underneath for broken pegs during the daily inspection.
+- [12:03](https://www.youtube.com/watch?v=CgdtCQK4j-s&t=723s) Ryan puts his own demonstration model at nearly $500 and about three months, counting the time he spent measuring and researching materials.
+
+### A question before opening
+
+[Subscriber question LIM noise](https://www.youtube.com/watch?v=FCSgXKh2s9w) · 2023-01-20 · 6:08<br>
+Viewer question · Ryan
+
+- [1:35](https://www.youtube.com/watch?v=FCSgXKh2s9w&t=95s) At first Ryan mistook the sound of a launch for passengers screaming. Hearing it again at six in the morning before the park opened set him asking questions about the motors.
+
+### Hours to move a train a few feet
+
+[Making the lift](https://www.youtube.com/watch?v=DYNBFBGPKsY) · 2022-07-22 · 3:24<br>
+Mechanic’s explanation · Ryan
+
+- [2:20](https://www.youtube.com/watch?v=DYNBFBGPKsY&t=140s) Ryan describes the workload when a train stalls just short of engaging the lift chain. After getting passengers off, it can take hours to move the empty train even a few feet. The crew also has to find and correct the original problem.
+
+### Why the shop keeps replacing the brass
+
+[ride brakes standard linear pinch style](https://www.youtube.com/watch?v=mxPpTvpHXl4) · 2022-07-02 · 3:17<br>
+Mechanic’s explanation · Ryan
+
+- [0:23](https://www.youtube.com/watch?v=mxPpTvpHXl4&t=23s) Ryan contrasts the hardened steel fin on the train with the more frequently renewed lining on the track brake.
+- [1:03](https://www.youtube.com/watch?v=mxPpTvpHXl4&t=63s) Ryan thinks McMaster-Carr sells the brass stock he remembers from brake work. He recalls the sharp slivers the lining shed as it wore.
+- [1:51](https://www.youtube.com/watch?v=mxPpTvpHXl4&t=111s) Ryan describes the trade-off in an enclosed station. A fibre lining kept stops quieter but cost more and wore faster.
+- [2:31](https://www.youtube.com/watch?v=mxPpTvpHXl4&t=151s) The shop could order brass from a metal supplier and machine it to size. Ryan says composite pads were trickier because of the bond between the pad and the liner.
+
+## Coaster designs
+
+### What became of Tidal Wave?
+
+[How does a weight drop shuttle coaster works STROBE WARNING](https://www.youtube.com/watch?v=HjXpFBpwqS0) · 2024-03-29 · 1:11:50<br>
+Recollections and a technician’s account · Ryan
+
+- [11:07](https://www.youtube.com/watch?v=HjXpFBpwqS0&t=667s) Ryan says the crew that dismantled Tidal Wave at Great America brought much of it to his park. He thinks management wanted spares for another Schwarzkopf coaster. He doesn’t know the terms.
+- [23:48](https://www.youtube.com/watch?v=HjXpFBpwqS0&t=1428s) A technician told Ryan the job that made him most uneasy was adjusting guide wheels in a confined space to keep the counterweight centered.
+- [1:04:25](https://www.youtube.com/watch?v=HjXpFBpwqS0&t=3865s) Ryan passes on the technician’s story of a call to help after a train hit the bumper at the end of the track. He never learned what caused it.
+
+### When the operators called before the train stopped short
+
+[How does a basic Boomerang Rollercoaster work?](https://www.youtube.com/watch?v=nQHeKutoo0M) · 2023-11-10 · 1:05:32<br>
+Mechanic’s account · Ryan
+
+- [54:08](https://www.youtube.com/watch?v=nQHeKutoo0M&t=3248s) Experienced operators could see when a train was getting close to stopping short. Ryan says they called maintenance for a brake adjustment before it happened.
+- [58:49](https://www.youtube.com/watch?v=nQHeKutoo0M&t=3529s) His park inspected the first lift cable during the season and changed it every year regardless of condition. He heard that an early failure before his time had prompted the policy.
+- [1:01:57](https://www.youtube.com/watch?v=nQHeKutoo0M&t=3717s) On several occasions the crew recovered the train, got the passengers off and changed a hydraulic accumulator. Ryan says even annual replacement didn’t eliminate failures between overhauls.
+
+### Getting close enough to inspect the catch wagon
+
+[How the Vekoma invertigo works](https://www.youtube.com/watch?v=-jTFZd_ODE4) · 2026-09-21 · 49:07<br>
+Mechanic’s comparison · Ryan
+
+- [40:27](https://www.youtube.com/watch?v=-jTFZd_ODE4&t=2427s) Ryan reckons working from the lift baskets on Invertigo would often take two mechanics. He’s estimating the staffing.
+- [40:59](https://www.youtube.com/watch?v=-jTFZd_ODE4&t=2459s) On a conventional Boomerang Ryan’s crew could bring the device that catches the train down to where they could see it for inspection.
+- [41:41](https://www.youtube.com/watch?v=-jTFZd_ODE4&t=2501s) Ryan describes the extra work he expects on Invertigo. Moving the train out of the way would let the crew inspect the catch wagon in the station and check the lift chain tensioner and lubrication system.
+
+### The cost of getting up to the brakes every day
+
+[B&M Invert Vs Vekoma SLC comparison.](https://www.youtube.com/watch?v=eKjqdcbnIL4) · 2024-11-15 · 48:46<br>
+Mechanic’s comparison · Ryan
+
+- [25:51](https://www.youtube.com/watch?v=eKjqdcbnIL4&t=1551s) On morning inspections Ryan used an Allen wrench as a gauge to check the gap between an upstop wheel and the rail. On the B&M ride he compares it with, spring loading eliminated that measurement.
+- [37:48](https://www.youtube.com/watch?v=eKjqdcbnIL4&t=2268s) An outside firm adjusted the track on the suspended coaster Ryan looked after. The accelerometer registered a difference he could barely feel. He doubted the work was worth the price.
+- [45:57](https://www.youtube.com/watch?v=eKjqdcbnIL4&t=2757s) Ryan weighs the daily cost of getting a mechanic up to the brakes with a lift against the price of B&M parts. In his experience, the costlier parts came with shorter inspections.
+
+### How the line gets back together after the lockers
+
+[How Does F L Y work at Phantasialand](https://www.youtube.com/watch?v=D-cItkwU2k0) · 2026-03-16 · 48:07<br>
+Visitor’s account of station work · Ryan
+
+- [10:17](https://www.youtube.com/watch?v=D-cItkwU2k0&t=617s) At F.L.Y. Ryan saw staff issue wristbands for free lockers, check riders at a metal detector and send anyone still carrying things back to the lockers.
+- [10:48](https://www.youtube.com/watch?v=D-cItkwU2k0&t=648s) The wristband colors let staff put several groups through the locker room at once and sort them back into roughly their original order before boarding.
+
+### An engineer points to the next likely crack
+
+[How a Giant Inverted Boomerang works](https://www.youtube.com/watch?v=0sKwPepzaxI) · 2026-11-30 · 44:29<br>
+Refurbishment visit · Ryan
+
+- [8:46](https://www.youtube.com/watch?v=0sKwPepzaxI&t=526s) Ryan says mechanics have to climb both towers to inspect the pulleys at the top.
+- [10:38](https://www.youtube.com/watch?v=0sKwPepzaxI&t=638s) An engineer showed Ryan around a Giant Inverted Boomerang during refurbishment and pointed out where the crew had welded reinforcing plates to a cracked train frame.
+- [11:12](https://www.youtube.com/watch?v=0sKwPepzaxI&t=672s) The engineer identified a joint where the calculations suggested the next crack would appear. Ryan says he never checked back.
+
+### How another Schwarzkopf reached Ryan’s park
+
+[How the Bullet coaster works](https://www.youtube.com/watch?v=lj4OA-xX3II) · 2025-09-29 · 25:51<br>
+Mechanic’s comparison · Ryan
+
+- [3:45](https://www.youtube.com/watch?v=lj4OA-xX3II&t=225s) Ryan recognizes the drive arrangement from a Schwarzkopf coaster he worked on with a curved lift.
+- [24:10](https://www.youtube.com/watch?v=lj4OA-xX3II&t=1450s) He remembers a different Schwarzkopf going to Premier for changes to its loops before his park put it up. He still found it rough.
+
+### A weekday with the coaster’s nose off
+
+[sky rocket 2 no cowl](https://www.youtube.com/watch?v=O-zWwSNe6I8) · 2022-07-20 · 3:53<br>
+Mechanic’s account · Ryan
+
+- [0:28](https://www.youtube.com/watch?v=O-zWwSNe6I8&t=28s) The nose of a newly installed Sky Rocket II train started cracking around the emblem. The crew removed it for repair. Ryan thinks they added a stiffener.
+- [1:25](https://www.youtube.com/watch?v=O-zWwSNe6I8&t=85s) The park was closed that weekday. Ryan asked a mechanic for a test ride without the nose. They checked the infield and cycled the ride a couple of times before he got on.
+
+## Water rides, towers and swings
+
+### Who had to right the rapids boat?
+
+[How does a rapids ride work?](https://www.youtube.com/watch?v=8Nbwkjmqrcg) · 2023-10-20 · 1:23:54<br>
+Mechanic’s account · Ryan
+
+- [25:54](https://www.youtube.com/watch?v=8Nbwkjmqrcg&t=1554s) Ryan couldn’t restart the lift during morning startup. Nine boats backed up to the bend where the current kept rocking the last two.
+- [26:58](https://www.youtube.com/watch?v=8Nbwkjmqrcg&t=1618s) A lead who came to help noticed one boat riding up on the other. Before they could hit the emergency stop, the upper boat rolled over.
+- [28:07](https://www.youtube.com/watch?v=8Nbwkjmqrcg&t=1687s) Ryan’s shift was ending. The night crew spent the rest of the night getting the heavy round boat upright without convenient lifting points.
+- [37:23](https://www.youtube.com/watch?v=8Nbwkjmqrcg&t=2243s) Each year the crew took boats apart and sent worn rings back to the manufacturer to have the rubber renewed.
+- [38:51](https://www.youtube.com/watch?v=8Nbwkjmqrcg&t=2331s) With no service road near the pumps, even routine removal would have meant bringing in a large crane. Ryan says the park decided to leave them in place until they failed.
+
+### A Freefall mechanic remembers two calls
+
+[How does a Freefall ride work?](https://www.youtube.com/watch?v=yFfE79Xc0Ao) · 2024-05-31 · 1:13:32<br>
+Secondhand account · Ryan
+
+- [1:08:35](https://www.youtube.com/watch?v=yFfE79Xc0Ao&t=4115s) A mechanic told Ryan his crew climbed up to a cab hanging upside down with passengers aboard and had to tell them recovery would take time.
+- [1:10:11](https://www.youtube.com/watch?v=yFfE79Xc0Ao&t=4211s) On a different call the cab stopped in the drop position. The crew went up intending to haul it back to the transfer and secure it before unloading.
+- [1:10:48](https://www.youtube.com/watch?v=yFfE79Xc0Ao&t=4248s) In the story Ryan heard, the controls worker below asked by radio whether everyone on the tower was clear. The cab dropped with passengers aboard despite the lead mechanic’s objections.
+
+### Who set the swing carousel’s cycle time?
+
+[How A Wave Swinger Works & flying swings Waldameer accident](https://www.youtube.com/watch?v=dXMm3Nsfwf4) · 2024-08-23 · 1:07:54<br>
+Mechanic’s account · Ryan
+
+- [23:02](https://www.youtube.com/watch?v=dXMm3Nsfwf4&t=1382s) Twice while Ryan worked there, his crew replaced all the chains on a swing carousel. They sourced the specified chain themselves with approval from engineering.
+- [25:36](https://www.youtube.com/watch?v=dXMm3Nsfwf4&t=1536s) When some chains approached the wear limit the crew ordered enough for all the swings. They checked the lengths on a few seats, then cut chains in batches while mechanics fitted them and changed hanger bushings.
+- [42:53](https://www.youtube.com/watch?v=dXMm3Nsfwf4&t=2573s) Operations supervisors chose cycle lengths for the flat rides. Maintenance set the timers and checked the actual run times. The timer on the operator’s panel had no effect.
+- [51:10](https://www.youtube.com/watch?v=dXMm3Nsfwf4&t=3070s) A state inspector thought riders might mistake the slow descent for a stop and get out early. Ryan remembers spending three or four hours adjusting the ride after the inspector asked for a faster descent.
+
+### What the supplier stayed to teach on StarFlyer
+
+[The ups and downs of a star flyer by Funtime rides](https://www.youtube.com/watch?v=DwtYAPDWNmA) · 2025-04-25 · 57:20<br>
+Mechanic’s account · Ryan
+
+- [16:01](https://www.youtube.com/watch?v=DwtYAPDWNmA&t=961s) When Allen-Bradley questioned whether the buckle could lock itself empty, mechanics reproduced the problem for photos and video. Ryan says the park had to buy the whole unit to replace a worn head.
+- [17:16](https://www.youtube.com/watch?v=DwtYAPDWNmA&t=1036s) Funtime staff stayed on site to train the crew, watch the new ride and report problems. When Ryan asked about other installations they told him his company had requested those particular switches.
+- [32:44](https://www.youtube.com/watch?v=DwtYAPDWNmA&t=1964s) During commissioning Ryan learned that checking the brakes meant checking clearance on both sides of the fixed calipers every day.
+- [54:09](https://www.youtube.com/watch?v=DwtYAPDWNmA&t=3249s) An engineer showed Ryan how to program a ride cycle. With the ride closed to the public and the state inspection still ahead, the crew watched test runs and went back to the controls to refine the cycle.
+
+### Who checked the Frisbee restraints?
+
+[How a HUSS Frisbee ride works](https://www.youtube.com/watch?v=cXgWxi9xKo0) · 2024-11-22 · 57:20<br>
+Mechanic’s account · Ryan
+
+- [22:52](https://www.youtube.com/watch?v=cXgWxi9xKo0&t=1372s) Inspectors required the park to qualify each ride cycle before operations could select it. Ryan says the park qualified only one.
+- [44:11](https://www.youtube.com/watch?v=cXgWxi9xKo0&t=2651s) The crew prepared an area at the ride every three years so an outside testing firm could X-ray all the restraint bars in place for corrosion hidden by padding.
+- [45:12](https://www.youtube.com/watch?v=cXgWxi9xKo0&t=2712s) Only HUSS or its representative could check the ratchets for wear. Park staff took the restraints down to the shop where the representative spent a couple of days inspecting them.
+- [52:37](https://www.youtube.com/watch?v=cXgWxi9xKo0&t=3157s) A supervisor was teaching Ryan when they noticed the gondola tracing a figure eight. They got out the installation drawings and checked the spacing and alignment of the drive tires.
+
+### How the park decided against a Top Spin repair
+
+[How a HUSS Top Spin works](https://www.youtube.com/watch?v=Zz6z8dNw-Qo) · 2024-07-26 · 48:03<br>
+Mechanic’s account · Ryan
+
+- [12:46](https://www.youtube.com/watch?v=Zz6z8dNw-Qo&t=766s) Every day the crew used a test fixture to put a load on the closed restraints and check for movement from hydraulic leakage.
+- [42:12](https://www.youtube.com/watch?v=Zz6z8dNw-Qo&t=2532s) Management was already weighing a drive upgrade nearly as expensive as the original ride when a mechanic called Ryan down to see it shudder. They kept it closed.
+- [43:40](https://www.youtube.com/watch?v=Zz6z8dNw-Qo&t=2620s) Ryan’s crew went over their troubleshooting with a vibration analysis firm and issued a purchase order. The contractors fitted sensors and the park ran cycles for them.
+- [44:42](https://www.youtube.com/watch?v=Zz6z8dNw-Qo&t=2682s) The bearing work was beyond what the park crew wanted to undertake. Getting a crane in, paying an outside firm and losing operating time all weighed against repair. The park later removed the ride.
+
+### An operator spots a crack in the inertia ring
+
+[How a Ring of fire or Larson loop works](https://www.youtube.com/watch?v=wCYIAhYTUlU) · 2025-03-28 · 46:36<br>
+Mechanic’s account · Ryan
+
+- [12:10](https://www.youtube.com/watch?v=wCYIAhYTUlU&t=730s) The ride came with nylon wheels. With Larson’s approval the park bought urethane replacements from Larson and fitted them to quiet a ride that made conversation difficult even in the queue.
+- [23:47](https://www.youtube.com/watch?v=wCYIAhYTUlU&t=1427s) Ryan explains why a mechanic might take a small portable compressor on rounds. The ride’s own air supply could be locked out during the tire inspection.
+- [38:58](https://www.youtube.com/watch?v=wCYIAhYTUlU&t=2338s) An operator reported a crack in the inertia ring. Ryan recalls seeing oil from the crack all the way down the drive surface, just as the early warning system was supposed to work.
+
+### How the park makes time to service air compressors
+
+[How does an S&S tower ride work?](https://www.youtube.com/watch?v=iPa36oUwj9Y) · 2026-06-01 · 45:18<br>
+Maintenance comparison · Ryan
+
+- [6:54](https://www.youtube.com/watch?v=iPa36oUwj9Y&t=414s) Ryan describes parks buying several smaller compressors and alternating which ones run each day. This spreads the hours across the machines and leaves some free for servicing.
+
+### Dispatching one side while the other loads
+
+[INTAMIN Sky Jump / How does Falcons Fury and Ikaros work?](https://www.youtube.com/watch?v=x3zEgzWAsxU) · 2026-01-05 · 38:52<br>
+Ride operations comparison · Ryan
+
+- [7:13](https://www.youtube.com/watch?v=x3zEgzWAsxU&t=433s) Ryan explains how the split tower changes station work. If one group of eight takes longer to board, staff can still dispatch the other side. He doubts this can quite match a full 32-seat load on the earlier model.
+
+### Two people to inspect the drop tower
+
+[The mechanics of how a drop tower works.](https://www.youtube.com/watch?v=jHvs56C5ZUE) · 2023-10-06 · 33:59<br>
+Inspection account · Ryan
+
+- [30:35](https://www.youtube.com/watch?v=jHvs56C5ZUE&t=1835s) Ryan distinguishes annual cable replacement from the crew’s daily search for damage. A single damaged cable could mean replacing all three on the affected gondola.
+- [31:57](https://www.youtube.com/watch?v=jHvs56C5ZUE&t=1917s) Ryan describes a two-person morning inspection. One mechanic rides up in a work basket, checks the track on the way and climbs to the drives, pulleys and brakes at the top.
+- [33:34](https://www.youtube.com/watch?v=jHvs56C5ZUE&t=2014s) After each inspection the pair move the basket to the next gondola and repeat the job around the tower.
+
+### What removing the boat drain could reveal
+
+[Can a water ride boat sink](https://www.youtube.com/watch?v=vW6kJdLIIJ4) · 2026-02-02 · 24:56<br>
+Mechanic’s comparison · Ryan
+
+- [11:29](https://www.youtube.com/watch?v=vW6kJdLIIJ4&t=689s) Ryan recalls that the drain valve on a chute boat came off in his hand, exposing any blockage behind it. He offers this as one possible explanation for water collecting in a log shown online.
+
+### The crew experiments with boat loading
+
+[The art of water ride splash](https://www.youtube.com/watch?v=mF8ob0zlyPE) · 2022-07-02 · 3:53<br>
+Mechanic’s account · Ryan
+
+- [1:41](https://www.youtube.com/watch?v=mF8ob0zlyPE&t=101s) Ryan and other maintenance workers spent spare time testing an Intamin chute ride to see why the splash varied. With the water level fixed, a heavier load up front made a much larger wave.
 
 ## Other rides and effects
 

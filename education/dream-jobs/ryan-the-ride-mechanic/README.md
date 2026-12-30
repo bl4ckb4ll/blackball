@@ -10,7 +10,7 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 [Now look at the sign on a closed ride](https://www.youtube.com/watch?v=6FLwy6MuCFg&t=531s). A wrench suggests something broke. Ryan remembers the park putting up those signs when it ran short of ride operators.
 
-**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 719 timed passages from 159 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
+**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 836 timed passages from 209 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
 
 **[All 575 uploads in date order](uploads.tsv)** · The tables below group the [channel](https://www.youtube.com/@ryantheridemechanic) by subject, newest first within each group. Click a title to play it. Use Find on this page for a park, ride or part. [Coverage by subject](#passages-by-subject) · [Repeated passages](#repeated-passages) · [How we counted](#coverage)
 
@@ -293,16 +293,16 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
-| 2026-12-21 | [Spiral lifts and how they work](https://www.youtube.com/watch?v=ytKW4XLpF50) | Video | 30:23 |
+| 2026-12-21 | [Spiral lifts and how they work](https://www.youtube.com/watch?v=ytKW4XLpF50) | Video · [3 notes](ride-systems.md#how-many-moving-parts-does-the-crew-inspect) | 30:23 |
 | 2026-12-07 | [Getting a new LSM system online like Bakunawa](https://www.youtube.com/watch?v=8iJ-NHuWOi0) | Video · [7 notes](ride-systems.md#a-test-train-in-america-and-drive-engineers-in-germany) | 37:47 |
 | 2026-12-06 | [How a Giant Inverted Boomerang Works Intro](https://www.youtube.com/watch?v=SBEtvBlTjaY) | Short | 0:20 |
 | 2026-12-06 | [How Giant inverted boomerang catch wagons hold a train](https://www.youtube.com/watch?v=aJ2YUYY0UC4) | Short | 1:15 |
 | 2026-12-06 | [Why giant inverted boomerangs use vertical lifts](https://www.youtube.com/watch?v=3-XBgHfAW7E) | Short | 0:32 |
 | 2026-12-06 | [Why roller coaster catch wagons are so complex](https://www.youtube.com/watch?v=mq_LmCIQsYU) | Short | 0:28 |
-| 2026-10-26 | [Hydraulic Launches vs Magnetic LSM Launches](https://www.youtube.com/watch?v=hNP5PgwOM0E) | Video | 34:02 |
-| 2026-09-07 | [Cable lift hills vs Chain lift hills](https://www.youtube.com/watch?v=UtQRtJM8e64) | Video | 28:48 |
+| 2026-10-26 | [Hydraulic Launches vs Magnetic LSM Launches](https://www.youtube.com/watch?v=hNP5PgwOM0E) | Video · [3 notes](ride-systems.md#what-a-hydraulic-launch-costs-to-maintain) | 34:02 |
+| 2026-09-07 | [Cable lift hills vs Chain lift hills](https://www.youtube.com/watch?v=UtQRtJM8e64) | Video · [4 notes](ride-systems.md#the-lift-walk-and-the-outside-inspector) | 28:48 |
 | 2026-08-17 | [How Karnan's lift secret works](https://www.youtube.com/watch?v=tbcbwlS3Uuc) | Video | 30:33 |
-| 2026-06-22 | [Why do rides need trim brakes](https://www.youtube.com/watch?v=w6SF3sYRVyU) | Video | 27:07 |
+| 2026-06-22 | [Why do rides need trim brakes](https://www.youtube.com/watch?v=w6SF3sYRVyU) | Video · [5 notes](ride-systems.md#who-decides-when-to-slow-the-train) | 27:07 |
 | 2026-04-27 | [Ride drives and what they do to your ride](https://www.youtube.com/watch?v=9pSJQH6W85M) | Video · [5 notes](ride-systems.md#avoiding-another-trip-up-the-lift) | 55:53 |
 | 2026-01-28 | [Taron silent launch with stator sounds #shorts](https://www.youtube.com/watch?v=TFQb4Jc6B6M) | Short | 0:25 |
 | 2026-01-19 | [The normal state of a ride brake #shorts](https://www.youtube.com/watch?v=usS5phnQ5Y8) | Short | 0:25 |
@@ -310,14 +310,14 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2025-03-07 | [Lift hill chain engagement on a dive coaster #howadivecoasterworks](https://www.youtube.com/watch?v=JrKbPKEPUqQ) | Short | 0:35 |
 | 2025-01-28 | [Magnetic brakes Compressed](https://www.youtube.com/watch?v=8oC8g2dlJ74) | Video | 7:58 |
 | 2024-12-07 | [The INTAMIN holding brake on the back tower and how it works.](https://www.youtube.com/watch?v=dl7DQYSNCQ0) | Short | 0:22 |
-| 2024-09-16 | [Ryans mini ride pinch brake](https://www.youtube.com/watch?v=CgdtCQK4j-s) | Video | 15:42 |
+| 2024-09-16 | [Ryans mini ride pinch brake](https://www.youtube.com/watch?v=CgdtCQK4j-s) | Video · [2 notes](ride-systems.md#what-the-model-shows-under-a-pinch-brake) | 15:42 |
 | 2024-09-14 | [Mini inverted brake? #amusementparklife #shorts #ride #brake](https://www.youtube.com/watch?v=-YqS8C83Llg) | Short | 0:27 |
 | 2024-09-14 | [The mini ride brake works with air pressure #shorts #brake #rides](https://www.youtube.com/watch?v=CmgQZ0Z1W9Q) | Short | 0:27 |
 | 2024-09-14 | [Building cool roller coaster small brakes #shorts #rollercoaster](https://www.youtube.com/watch?v=LTMQAf6UBJE) | Short | 0:48 |
 | 2024-09-13 | [The problem with INTAMIN holding brakes](https://www.youtube.com/watch?v=in6EJjZ0pwA) | Video · [4 notes](ride-systems.md#who-can-change-a-holding-brake-setting) | 48:03 |
 | 2024-05-24 | [Rollercoaster ride brakes and how they work](https://www.youtube.com/watch?v=xkSgoJq4NIE) | Video · [8 notes](ride-systems.md#budgeting-brake-parts-across-a-train) | 1:02:16 |
 | 2024-04-19 | [How rollercoaster anti-rollbacks (ARB) work to keep you safe](https://www.youtube.com/watch?v=G8OZ5dDnsj4) | Video · [8 notes](ride-systems.md#who-watches-the-panel-during-a-lift-check) | 58:56 |
-| 2024-04-12 | [How cable and vertical lift hills work on rides](https://www.youtube.com/watch?v=1Xbx0Yc_-a8) | Video | 31:16 |
+| 2024-04-12 | [How cable and vertical lift hills work on rides](https://www.youtube.com/watch?v=1Xbx0Yc_-a8) | Video · [3 notes](ride-systems.md#the-interview-question-about-heights) | 31:16 |
 | 2024-04-05 | [How Do Chain Lift hills Work On Rides](https://www.youtube.com/watch?v=JpBl77WSeBY) | Video · [7 notes](ride-systems.md#lift-chain-inspections-and-the-cost-of-an-extension) | 50:55 |
 | 2024-04-02 | [Weight drop shuttle loop BOB pusher launch hook up how it works](https://www.youtube.com/watch?v=N9Dxo8GNdEc) | Short | 0:23 |
 | 2024-01-30 | [Let’s talk about how hydraulic launch rides work](https://www.youtube.com/watch?v=oFVGE7NHZhA) | Short | 0:09 |
@@ -326,19 +326,19 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2023-09-24 | [Monster lift lug or pusher dog in action](https://www.youtube.com/watch?v=lSZZgNKiYhI) | Video | 0:23 |
 | 2023-09-21 | [Weight drop shuttle loop coaster](https://www.youtube.com/watch?v=_SFA5L6qQpA) | Short | 0:09 |
 | 2023-09-20 | [Flywheel or weight drop shuttle loop?](https://www.youtube.com/watch?v=U9K_lbUFQA8) | Short | 0:19 |
-| 2023-08-04 | [MAGNETIC LAUNCH SYSTEMS 3: Linear Synchronous Motors and how they work](https://www.youtube.com/watch?v=gMPC4rPGBQs) | Video | 28:06 |
+| 2023-08-04 | [MAGNETIC LAUNCH SYSTEMS 3: Linear Synchronous Motors and how they work](https://www.youtube.com/watch?v=gMPC4rPGBQs) | Video · [4 notes](ride-systems.md#finding-hot-spots-in-sealed-motors) | 28:06 |
 | 2023-08-01 | [Vertical lift chain lug can also be called Many other things. #monster #adventureland](https://www.youtube.com/watch?v=r_enkLC1TWA) | Short | 0:04 |
 | 2023-07-28 | [MAGNETIC LAUNCH SYSTEMS 2: Linear Inductive Motors and how they work](https://www.youtube.com/watch?v=oZshEbKHLQc) | Video · [4 notes](ride-systems.md#when-the-drive-maker-joins-the-call) | 34:20 |
 | 2023-07-25 | [How magnetic brakes function on rides like rollercoasters.](https://www.youtube.com/watch?v=cS4MBYn5Z5k) | Short | 0:31 |
-| 2023-07-21 | [MAGNETIC LAUNCH SYSTEMS 1: EDDY CURRENT BRAKES and how they work](https://www.youtube.com/watch?v=D-emFTwy0ls) | Video | 22:30 |
+| 2023-07-21 | [MAGNETIC LAUNCH SYSTEMS 1: EDDY CURRENT BRAKES and how they work](https://www.youtube.com/watch?v=D-emFTwy0ls) | Video · [2 notes](ride-systems.md#magnetic-brake-work-and-park-tours) | 22:30 |
 | 2023-07-11 | [What LIM launch rides sound like from the maintenance control room. #impulsecoaster](https://www.youtube.com/watch?v=rMHro97Sh38) | Short | 0:16 |
 | 2023-07-08 | [Want to hear something cool? Linear induction noise part 2](https://www.youtube.com/watch?v=5rZUVxBCMNY) | Video | 4:17 |
 | 2023-06-19 | [Hydraulic launch components on rollercoasters like top thrills](https://www.youtube.com/watch?v=mcGvY3t8TYQ) | Short | 0:13 |
 | 2023-06-19 | [Hydraulic launch coasters linear transducer](https://www.youtube.com/watch?v=B5bXha_fAsQ) | Video | 5:20 |
 | 2023-02-22 | [Brass brakes on rollercoasters](https://www.youtube.com/watch?v=zmBIxldVqDA) | Short | 0:16 |
-| 2023-01-20 | [Subscriber question LIM noise](https://www.youtube.com/watch?v=FCSgXKh2s9w) | Video | 6:08 |
-| 2022-07-22 | [Making the lift](https://www.youtube.com/watch?v=DYNBFBGPKsY) | Video | 3:24 |
-| 2022-07-02 | [ride brakes standard linear pinch style](https://www.youtube.com/watch?v=mxPpTvpHXl4) | Video | 3:17 |
+| 2023-01-20 | [Subscriber question LIM noise](https://www.youtube.com/watch?v=FCSgXKh2s9w) | Video · [1 note](ride-systems.md#a-question-before-opening) | 6:08 |
+| 2022-07-22 | [Making the lift](https://www.youtube.com/watch?v=DYNBFBGPKsY) | Video · [1 note](ride-systems.md#hours-to-move-a-train-a-few-feet) | 3:24 |
+| 2022-07-02 | [ride brakes standard linear pinch style](https://www.youtube.com/watch?v=mxPpTvpHXl4) | Video · [4 notes](ride-systems.md#why-the-shop-keeps-replacing-the-brass) | 3:17 |
 | 2019-06-24 | [Suspended impulse LIM coaster slow motion launch](https://www.youtube.com/watch?v=Vwsv5b1tymE) | Short | 0:09 |
 
 [Back to subjects](#subjects)
@@ -348,20 +348,20 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
 | 2026-12-14 | [How does Fast and the Furious coaster Drift?](https://www.youtube.com/watch?v=boQEAo7kCcg) | Video | 37:39 |
-| 2026-11-30 | [How a Giant Inverted Boomerang works](https://www.youtube.com/watch?v=0sKwPepzaxI) | Video | 44:29 |
-| 2026-09-21 | [How the Vekoma invertigo works](https://www.youtube.com/watch?v=-jTFZd_ODE4) | Video | 49:07 |
-| 2026-03-16 | [How Does F L Y work at Phantasialand](https://www.youtube.com/watch?v=D-cItkwU2k0) | Video | 48:07 |
+| 2026-11-30 | [How a Giant Inverted Boomerang works](https://www.youtube.com/watch?v=0sKwPepzaxI) | Video · [3 notes](ride-systems.md#an-engineer-points-to-the-next-likely-crack) | 44:29 |
+| 2026-09-21 | [How the Vekoma invertigo works](https://www.youtube.com/watch?v=-jTFZd_ODE4) | Video · [3 notes](ride-systems.md#getting-close-enough-to-inspect-the-catch-wagon) | 49:07 |
+| 2026-03-16 | [How Does F L Y work at Phantasialand](https://www.youtube.com/watch?v=D-cItkwU2k0) | Video · [2 notes](ride-systems.md#how-the-line-gets-back-together-after-the-lockers) | 48:07 |
 | 2026-02-09 | [How spinning coasters work](https://www.youtube.com/watch?v=VLXpmzmXDeg) | Video · [3 notes](work.md#a-coach-he-could-turn-with-one-finger) | 38:13 |
 | 2025-11-25 | [Vekomas my jam #short](https://www.youtube.com/watch?v=0SwQcHzrVNE) | Short | 0:31 |
-| 2025-09-29 | [How the Bullet coaster works](https://www.youtube.com/watch?v=lj4OA-xX3II) | Video | 25:51 |
+| 2025-09-29 | [How the Bullet coaster works](https://www.youtube.com/watch?v=lj4OA-xX3II) | Video · [2 notes](ride-systems.md#how-another-schwarzkopf-reached-ryans-park) | 25:51 |
 | 2025-08-22 | [How does Stardust racers race](https://www.youtube.com/watch?v=FqBXCNJ5tmU) | Video | 25:23 |
 | 2025-02-28 | [How does a B&m Dive coaster Wrath of Rakshasa work?](https://www.youtube.com/watch?v=BzRsBTBFWjE) | Video | 33:25 |
 | 2024-11-22 | [manufactured by Anton Schwarzkopf the BOB outside of the shuttle loop rollercoaster.](https://www.youtube.com/watch?v=c8KMThn5QSs) | Short | 0:57 |
-| 2024-11-15 | [B&M Invert Vs Vekoma SLC comparison.](https://www.youtube.com/watch?v=eKjqdcbnIL4) | Video | 48:46 |
+| 2024-11-15 | [B&M Invert Vs Vekoma SLC comparison.](https://www.youtube.com/watch?v=eKjqdcbnIL4) | Video · [3 notes](ride-systems.md#the-cost-of-getting-up-to-the-brakes-every-day) | 48:46 |
 | 2024-09-27 | [First US tilt roller coaster How Will sirens curse work](https://www.youtube.com/watch?v=pOO2mhZg-qk) | Video | 45:13 |
-| 2024-03-29 | [How does a weight drop shuttle coaster works STROBE WARNING](https://www.youtube.com/watch?v=HjXpFBpwqS0) | Video | 1:11:50 |
-| 2023-11-10 | [How does a basic Boomerang Rollercoaster work?](https://www.youtube.com/watch?v=nQHeKutoo0M) | Video | 1:05:32 |
-| 2022-07-20 | [sky rocket 2 no cowl](https://www.youtube.com/watch?v=O-zWwSNe6I8) | Video | 3:53 |
+| 2024-03-29 | [How does a weight drop shuttle coaster works STROBE WARNING](https://www.youtube.com/watch?v=HjXpFBpwqS0) | Video · [3 notes](ride-systems.md#what-became-of-tidal-wave) | 1:11:50 |
+| 2023-11-10 | [How does a basic Boomerang Rollercoaster work?](https://www.youtube.com/watch?v=nQHeKutoo0M) | Video · [3 notes](ride-systems.md#when-the-operators-called-before-the-train-stopped-short) | 1:05:32 |
+| 2022-07-20 | [sky rocket 2 no cowl](https://www.youtube.com/watch?v=O-zWwSNe6I8) | Video · [2 notes](ride-systems.md#a-weekday-with-the-coasters-nose-off) | 3:53 |
 
 [Back to subjects](#subjects)
 
@@ -369,17 +369,17 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
-| 2026-06-01 | [How does an S&S tower ride work?](https://www.youtube.com/watch?v=iPa36oUwj9Y) | Video | 45:18 |
+| 2026-06-01 | [How does an S&S tower ride work?](https://www.youtube.com/watch?v=iPa36oUwj9Y) | Video · [1 note](ride-systems.md#how-the-park-makes-time-to-service-air-compressors) | 45:18 |
 | 2026-02-05 | [Getting water out of a ride boat #shorts](https://www.youtube.com/watch?v=eZVWNlaB-BU) | Short | 0:44 |
 | 2026-02-03 | [How can a water ride boat fill with water #shorts](https://www.youtube.com/watch?v=fSexXbp_zBo) | Short | 0:59 |
-| 2026-02-02 | [Can a water ride boat sink](https://www.youtube.com/watch?v=vW6kJdLIIJ4) | Video | 24:56 |
+| 2026-02-02 | [Can a water ride boat sink](https://www.youtube.com/watch?v=vW6kJdLIIJ4) | Video · [1 note](ride-systems.md#what-removing-the-boat-drain-could-reveal) | 24:56 |
 | 2026-01-08 | [Ikaros, Falcon's Fury INTAMIN and cables #shorts](https://www.youtube.com/watch?v=gohzIZemNYE) | Short | 0:45 |
 | 2026-01-07 | [Ikaros, Falcon's Fury Keeping a drop ride square #shorts](https://www.youtube.com/watch?v=e8ERaXE5at8) | Short | 0:46 |
 | 2026-01-07 | [Ikaros, Falcon's Fury Drop noise explained #short](https://www.youtube.com/watch?v=AfgizV8TeBY) | Short | 0:47 |
 | 2026-01-06 | [Ikaros, Falcon's Fury go from load to Jump #shorts](https://www.youtube.com/watch?v=fj2XNPD-e5Y) | Short | 0:30 |
 | 2026-01-05 | [Ikaros, Falcon's Fury Pressurizing jump cylinders #short](https://www.youtube.com/watch?v=sRvFTQU7IN8) | Short | 0:14 |
 | 2026-01-05 | [Ikaros, Falcon's Fury video Intro #short](https://www.youtube.com/watch?v=49dljdKajqI) | Short | 0:20 |
-| 2026-01-05 | [INTAMIN Sky Jump / How does Falcons Fury and Ikaros work?](https://www.youtube.com/watch?v=x3zEgzWAsxU) | Video | 38:52 |
+| 2026-01-05 | [INTAMIN Sky Jump / How does Falcons Fury and Ikaros work?](https://www.youtube.com/watch?v=x3zEgzWAsxU) | Video · [1 note](ride-systems.md#dispatching-one-side-while-the-other-loads) | 38:52 |
 | 2025-12-27 | [Ikaros is more like a roller coaster #shorts](https://www.youtube.com/watch?v=JgSwrH1NqaM) | Short | 0:30 |
 | 2025-12-18 | [Skycoaster Over speed clutch #short](https://www.youtube.com/watch?v=kIypUYTuDSE) | Short | 1:01 |
 | 2025-12-17 | [Skycoaster Service bulletin cramps not pinching the cable #short](https://www.youtube.com/watch?v=_r4csTC2w44) | Short | 0:58 |
@@ -388,16 +388,16 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2025-12-16 | [when skycoaster first started as skyfun1 shorts](https://www.youtube.com/watch?v=bIYgLpj6IfA) | Short | 0:26 |
 | 2025-12-15 | [skycoaster 3 ring release system function #short](https://www.youtube.com/watch?v=sbtP9xThrtM) | Short | 0:36 |
 | 2025-12-15 | [Fly through the air on the Skycoaster](https://www.youtube.com/watch?v=Pg4-Td3O35U) | Video · [14 notes](work.md#who-checks-the-flight-suits) | 52:32 |
-| 2025-04-25 | [The ups and downs of a star flyer by Funtime rides](https://www.youtube.com/watch?v=DwtYAPDWNmA) | Video | 57:20 |
-| 2025-03-28 | [How a Ring of fire or Larson loop works](https://www.youtube.com/watch?v=wCYIAhYTUlU) | Video | 46:36 |
-| 2024-11-22 | [How a HUSS Frisbee ride works](https://www.youtube.com/watch?v=cXgWxi9xKo0) | Video | 57:20 |
-| 2024-08-23 | [How A Wave Swinger Works & flying swings Waldameer accident](https://www.youtube.com/watch?v=dXMm3Nsfwf4) | Video | 1:07:54 |
-| 2024-07-26 | [How a HUSS Top Spin works](https://www.youtube.com/watch?v=Zz6z8dNw-Qo) | Video | 48:03 |
-| 2024-05-31 | [How does a Freefall ride work?](https://www.youtube.com/watch?v=yFfE79Xc0Ao) | Video | 1:13:32 |
-| 2023-10-20 | [How does a rapids ride work?](https://www.youtube.com/watch?v=8Nbwkjmqrcg) | Video | 1:23:54 |
-| 2023-10-06 | [The mechanics of how a drop tower works.](https://www.youtube.com/watch?v=jHvs56C5ZUE) | Video | 33:59 |
+| 2025-04-25 | [The ups and downs of a star flyer by Funtime rides](https://www.youtube.com/watch?v=DwtYAPDWNmA) | Video · [4 notes](ride-systems.md#what-the-supplier-stayed-to-teach-on-starflyer) | 57:20 |
+| 2025-03-28 | [How a Ring of fire or Larson loop works](https://www.youtube.com/watch?v=wCYIAhYTUlU) | Video · [3 notes](ride-systems.md#an-operator-spots-a-crack-in-the-inertia-ring) | 46:36 |
+| 2024-11-22 | [How a HUSS Frisbee ride works](https://www.youtube.com/watch?v=cXgWxi9xKo0) | Video · [4 notes](ride-systems.md#who-checked-the-frisbee-restraints) | 57:20 |
+| 2024-08-23 | [How A Wave Swinger Works & flying swings Waldameer accident](https://www.youtube.com/watch?v=dXMm3Nsfwf4) | Video · [4 notes](ride-systems.md#who-set-the-swing-carousels-cycle-time) | 1:07:54 |
+| 2024-07-26 | [How a HUSS Top Spin works](https://www.youtube.com/watch?v=Zz6z8dNw-Qo) | Video · [4 notes](ride-systems.md#how-the-park-decided-against-a-top-spin-repair) | 48:03 |
+| 2024-05-31 | [How does a Freefall ride work?](https://www.youtube.com/watch?v=yFfE79Xc0Ao) | Video · [3 notes](ride-systems.md#a-freefall-mechanic-remembers-two-calls) | 1:13:32 |
+| 2023-10-20 | [How does a rapids ride work?](https://www.youtube.com/watch?v=8Nbwkjmqrcg) | Video · [5 notes](ride-systems.md#who-had-to-right-the-rapids-boat) | 1:23:54 |
+| 2023-10-06 | [The mechanics of how a drop tower works.](https://www.youtube.com/watch?v=jHvs56C5ZUE) | Video · [3 notes](ride-systems.md#two-people-to-inspect-the-drop-tower) | 33:59 |
 | 2023-07-20 | [The art of splash on a water ride](https://www.youtube.com/watch?v=g43AcjbbEDQ) | Short | 0:14 |
-| 2022-07-02 | [The art of water ride splash](https://www.youtube.com/watch?v=mF8ob0zlyPE) | Video | 3:53 |
+| 2022-07-02 | [The art of water ride splash](https://www.youtube.com/watch?v=mF8ob0zlyPE) | Video · [1 note](ride-systems.md#the-crew-experiments-with-boat-loading) | 3:53 |
 
 [Back to subjects](#subjects)
 
@@ -579,51 +579,51 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | --- | --- | --- | ---: |
 | 2026-07-20 | [Is Holiday World worth a visit?](https://www.youtube.com/watch?v=pvU7GZe2Wxk) | Video · [3 notes](work.md#what-clicked-at-the-thunderbird-station) | 28:27 |
 | 2026-07-12 | [Rides at Holiday world are working great today](https://www.youtube.com/watch?v=0_D5gHOn1Dw) | Short | 0:12 |
-| 2026-07-03 | [SON and FREND visit Silver Dollar city](https://www.youtube.com/watch?v=_CuYT0F5v8M) | Video | 30:46 |
-| 2026-06-15 | [Ryan just Bit\*%HING about Disneyland](https://www.youtube.com/watch?v=02ags5AYLtw) | Video | 32:35 |
-| 2026-05-18 | [What happens in Vegas goes on YouTube](https://www.youtube.com/watch?v=sB9zgrYoUWs) | Video | 19:22 |
+| 2026-07-03 | [SON and FREND visit Silver Dollar city](https://www.youtube.com/watch?v=_CuYT0F5v8M) | Video · [2 notes](calls-and-visits.md#what-the-queue-is-asked-to-do) | 30:46 |
+| 2026-06-15 | [Ryan just Bit\*%HING about Disneyland](https://www.youtube.com/watch?v=02ags5AYLtw) | Video · [1 note](calls-and-visits.md#who-restarted-peter-pan) | 32:35 |
+| 2026-05-18 | [What happens in Vegas goes on YouTube](https://www.youtube.com/watch?v=sB9zgrYoUWs) | Video · [1 note](calls-and-visits.md#waiting-for-the-first-train-in-las-vegas) | 19:22 |
 | 2026-04-25 | [I defied death and went on fair rides](https://www.youtube.com/watch?v=NIbYbuZL0-8) | Video | 10:19 |
-| 2026-04-13 | [Mall of America, its harder than it looks!](https://www.youtube.com/watch?v=pmIzcrjpGu0) | Video | 31:51 |
+| 2026-04-13 | [Mall of America, its harder than it looks!](https://www.youtube.com/watch?v=pmIzcrjpGu0) | Video · [3 notes](calls-and-visits.md#one-operator-two-cars) | 31:51 |
 | 2026-01-27 | [WAtching Talocan for the first time was crazy #shorts](https://www.youtube.com/watch?v=thz1bpiC8xc) | Short | 1:56 |
 | 2026-01-26 | [Seeing FLY for the first time #shorts](https://www.youtube.com/watch?v=zvuQfu_iju8) | Short | 0:41 |
 | 2026-01-26 | [Phantasialand Park Vist](https://www.youtube.com/watch?v=k9gnadOViOs) | Video | 39:51 |
 | 2025-10-16 | [S.O.N.'s review of phantom fall fest without me](https://www.youtube.com/watch?v=Zj3oBhRaeNE) | Video | 19:51 |
-| 2025-10-06 | [Epic return visit to Valas pumpkin patch](https://www.youtube.com/watch?v=Y0q2rE2EuVY) | Video | 20:09 |
-| 2025-09-19 | [Biggest fastest coaster in Nebraska and I road it!!!](https://www.youtube.com/watch?v=TLwTFEaltCI) | Video | 45:24 |
-| 2025-09-06 | [I went to the Nebraska State fair, some of you have seen this (Wink)](https://www.youtube.com/watch?v=HC2midQ8Stw) | Video | 35:50 |
+| 2025-10-06 | [Epic return visit to Valas pumpkin patch](https://www.youtube.com/watch?v=Y0q2rE2EuVY) | Video · [1 note](calls-and-visits.md#ten-months-sitting-still) | 20:09 |
+| 2025-09-19 | [Biggest fastest coaster in Nebraska and I road it!!!](https://www.youtube.com/watch?v=TLwTFEaltCI) | Video · [1 note](calls-and-visits.md#a-small-motor-and-a-growing-list-of-controls) | 45:24 |
+| 2025-09-06 | [I went to the Nebraska State fair, some of you have seen this (Wink)](https://www.youtube.com/watch?v=HC2midQ8Stw) | Video · [2 notes](calls-and-visits.md#looking-for-signs-of-rushed-assembly) | 35:50 |
 | 2025-08-12 | [10 day Trip report final thoughts](https://www.youtube.com/watch?v=HcUHPaw9hec) | Video | 35:13 |
 | 2025-08-08 | [Canadas Wonderland and Great America review in one video!!](https://www.youtube.com/watch?v=3B7dctfTKWI) | Video | 32:00 |
-| 2025-08-01 | [Ryan The Ride Mechanics first time to Dorney Park](https://www.youtube.com/watch?v=XczGjUeRPHI) | Video | 25:35 |
-| 2025-07-25 | [My return to Hershey Park](https://www.youtube.com/watch?v=_u0liYcqudU) | Video | 30:58 |
-| 2025-07-18 | [My review of my first trip to Knoebels](https://www.youtube.com/watch?v=DvmNegrQJf8) | Video | 20:05 |
-| 2025-07-11 | [My honest review of Cedar Point for my first time visit](https://www.youtube.com/watch?v=jYUqnRj5OsA) | Video | 28:32 |
+| 2025-08-01 | [Ryan The Ride Mechanics first time to Dorney Park](https://www.youtube.com/watch?v=XczGjUeRPHI) | Video · [1 note](calls-and-visits.md#who-was-open-early-at-dorney-park) | 25:35 |
+| 2025-07-25 | [My return to Hershey Park](https://www.youtube.com/watch?v=_u0liYcqudU) | Video · [1 note](calls-and-visits.md#room-to-lift-a-motor) | 30:58 |
+| 2025-07-18 | [My review of my first trip to Knoebels](https://www.youtube.com/watch?v=DvmNegrQJf8) | Video · [2 notes](calls-and-visits.md#moving-the-boats-by-hand-at-the-controls) | 20:05 |
+| 2025-07-11 | [My honest review of Cedar Point for my first time visit](https://www.youtube.com/watch?v=jYUqnRj5OsA) | Video · [2 notes](calls-and-visits.md#how-operations-described-a-wheel-problem) | 28:32 |
 | 2025-06-28 | [Love these ramba zamba’s!!! At canada’s Wonderland](https://www.youtube.com/watch?v=eG6WnSRkTzM) | Short | 0:12 |
 | 2025-06-26 | [It does feel like Iron Menace stops on top](https://www.youtube.com/watch?v=YZ_GTY1cM9g) | Short | 0:14 |
 | 2025-06-23 | [11hr drive and time to start the vacation!](https://www.youtube.com/watch?v=24XdiqQ86PQ) | Short | 0:28 |
-| 2025-05-30 | [Disneyland 2025 Vlog with ride breakdowns and nerd shots.](https://www.youtube.com/watch?v=D6PIRUpRyG4) | Video | 1:25:09 |
+| 2025-05-30 | [Disneyland 2025 Vlog with ride breakdowns and nerd shots.](https://www.youtube.com/watch?v=D6PIRUpRyG4) | Video · [3 notes](calls-and-visits.md#several-crews-on-one-boat-ride) | 1:25:09 |
 | 2025-05-25 | [Adventureland quick trip report and fast nerd shots](https://www.youtube.com/watch?v=DQGfQBchYYU) | Video | 9:02 |
-| 2025-05-23 | [California adventure 2025 trip VLOG and nerd shots ride mechanic style](https://www.youtube.com/watch?v=ypRZJ4yOKpk) | Video | 56:03 |
+| 2025-05-23 | [California adventure 2025 trip VLOG and nerd shots ride mechanic style](https://www.youtube.com/watch?v=ypRZJ4yOKpk) | Video · [1 note](calls-and-visits.md#where-the-wheels-take-the-surface-off) | 56:03 |
 | 2025-05-14 | [Snowwhite reverse pov dark ride Disneyland](https://www.youtube.com/watch?v=A_paNo1VJF0) | Short | 2:04 |
 | 2025-05-14 | [Alice in wonderland](https://www.youtube.com/watch?v=yZUSSJIZu9E) | Short | 0:16 |
 | 2024-12-29 | [Circus Circus Adventuredome trip report my camera is taken away, plus nerd shots Copyright free](https://www.youtube.com/watch?v=GYGYb--pjsE) | Video | 27:40 |
 | 2024-12-24 | [Review 2024 Zoolightful holiday lights at the Henry Doorly Zoo and Aquarium in Omaha Nebraska](https://www.youtube.com/watch?v=VsdHWUA3nwk) | Video | 6:33 |
-| 2024-12-02 | [Disneys California Adventure trip report October 2024 nerd shots and more](https://www.youtube.com/watch?v=Q5q3uL8vWY4) | Video | 15:54 |
-| 2024-11-25 | [Disneyland trip report October 2024 nerd shots and more](https://www.youtube.com/watch?v=fmLdpunW43c) | Video | 34:10 |
+| 2024-12-02 | [Disneys California Adventure trip report October 2024 nerd shots and more](https://www.youtube.com/watch?v=Q5q3uL8vWY4) | Video · [1 note](calls-and-visits.md#who-clears-the-street) | 15:54 |
+| 2024-11-25 | [Disneyland trip report October 2024 nerd shots and more](https://www.youtube.com/watch?v=fmLdpunW43c) | Video · [2 notes](calls-and-visits.md#the-footage-ryan-has-trouble-finding) | 34:10 |
 | 2024-11-22 | [Jesus Christ waiting to get into six flags magic mountain.](https://www.youtube.com/watch?v=0AdwPYlBHfs) | Short | 0:12 |
-| 2024-11-21 | [Magic Mountain trip report visit October 2024 nerd shots and more](https://www.youtube.com/watch?v=UbbXPZjMd2o) | Video | 42:56 |
+| 2024-11-21 | [Magic Mountain trip report visit October 2024 nerd shots and more](https://www.youtube.com/watch?v=UbbXPZjMd2o) | Video · [3 notes](calls-and-visits.md#talking-to-the-mechanic-while-the-ride-cycles) | 42:56 |
 | 2024-11-11 | [Universal Studios Hollywood Trip Report October 2024 nerd shots and more](https://www.youtube.com/watch?v=0hAN5mC4ceQ) | Video | 28:45 |
 | 2024-11-04 | [Knotts Scary Farm trip report October 2024 nerd shots and more](https://www.youtube.com/watch?v=qV0hulsRjkY) | Video | 8:24 |
 | 2024-10-28 | [Universal bathroom break! #amusementparklife #amusementparkride #themeparkrides #universal](https://www.youtube.com/watch?v=yEaNiqv6EQE) | Short | 0:06 |
 | 2024-10-26 | [More cell battery all day at an amusement park #amusementparklife #batterylife](https://www.youtube.com/watch?v=5I9uSVXdc0Y) | Short | 0:15 |
 | 2024-10-23 | [valas pumpkin patch 2024](https://www.youtube.com/watch?v=EqkyA5dhk2I) | Video | 29:38 |
 | 2024-08-30 | [What ride am I about to get on? #shorts #amusementpark](https://www.youtube.com/watch?v=dWFGM5o7I6U) | Short | 0:15 |
-| 2024-08-30 | [Elitch Gardens report and TV show filming](https://www.youtube.com/watch?v=5gS83JViSqQ) | Video | 1:00:44 |
-| 2024-07-02 | [NOT QUITE A VLOG OR NERD SHOTS BUT THRES WORLD OF FUN](https://www.youtube.com/watch?v=moU6ePiJ57M) | Video | 40:44 |
+| 2024-08-30 | [Elitch Gardens report and TV show filming](https://www.youtube.com/watch?v=5gS83JViSqQ) | Video · [1 note](calls-and-visits.md#a-familiar-label-on-an-unfamiliar-ride) | 1:00:44 |
+| 2024-07-02 | [NOT QUITE A VLOG OR NERD SHOTS BUT THRES WORLD OF FUN](https://www.youtube.com/watch?v=moU6ePiJ57M) | Video · [1 note](calls-and-visits.md#a-door-beside-the-filters) | 40:44 |
 | 2023-10-02 | [disney world trip report](https://www.youtube.com/watch?v=B5OHNHEm9LQ) | Video | 34:38 |
 | 2023-09-18 | [Intamin drop tower nerd shots](https://www.youtube.com/watch?v=GTfaC9A0UhE) | Short | 1:01 |
 | 2023-08-10 | [X flight nerd shots Six Flags Great America 05AUG23](https://www.youtube.com/watch?v=gVWKy4RhFAA) | Video | 3:35 |
 | 2023-08-10 | [Max Force nerd shots Six Flags Great America 05AUG23](https://www.youtube.com/watch?v=U4frjeb9thg) | Video | 1:50 |
-| 2023-08-09 | [vacation review six flags Great America 05AUG23](https://www.youtube.com/watch?v=QEUNc_odZEk) | Video | 39:53 |
+| 2023-08-09 | [vacation review six flags Great America 05AUG23](https://www.youtube.com/watch?v=QEUNc_odZEk) | Video · [1 note](calls-and-visits.md#after-the-launch-on-maxx-force) | 39:53 |
 | 2023-08-09 | [drop tower nerd shots](https://www.youtube.com/watch?v=LPWuK5XIR9A) | Video | 1:32 |
 | 2023-08-05 | [At Six flags great America today](https://www.youtube.com/watch?v=g_4jpzlaH8c) | Video | 1:09 |
 | 2023-06-22 | [10 things ride mechanics do when visiting other amusement parks](https://www.youtube.com/watch?v=j_obfUSViz0) | Video · [2 notes](calls-and-visits.md#watching-the-operators-on-a-day-off) | 13:39 |
@@ -756,14 +756,14 @@ We assigned one browsing subject per upload. A title preserves the uploader’s 
 
 ### Caption checks on December 30, 2026
 
-The [check list](caption-checks.tsv) has one row per upload. This pass added 651 passages across 144 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 416 uploads still have no timed notes.
+The [check list](caption-checks.tsv) has one row per upload. This pass added 768 passages across 194 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 366 uploads still have no timed notes.
 
-- **144** · `timed` · New passages in the guide
+- **194** · `timed` · New passages in the guide
 - **15** · `prior` · Passages from the earlier review
-- **88** · `screened` · Caption text checked without selecting a passage. See the reason in the row
-- **26** · `captions-retrieved` · Caption text obtained. No passage selected yet
-- **8** · `no-transcript` · No transcript offered on the watch page at this check
-- **294** · `listing` · Catalogue only. No transcript check yet
+- **132** · `screened` · Caption text checked without selecting a passage. See the reason in the row
+- **8** · `captions-retrieved` · Caption text obtained. No passage selected yet
+- **15** · `no-transcript` · No transcript offered on the watch page at this check
+- **211** · `listing` · Catalogue only. No transcript check yet
 
 The first three rows are the July account, September hiring discussion and November roundtable. The other checks follow the subjects we investigated, with the remaining earlier reviews at the end. A failed retrieval says nothing about whether a caption track exists. Cue counts and final start times describe the text returned, not the completeness or accuracy of a transcript. Neither repeated stories nor Shorts cut from a longer talk constitute independent accounts.
 
@@ -771,7 +771,7 @@ The first three rows are the July account, September hiring discussion and Novem
 
 [The Short about a cable](https://www.youtube.com/watch?v=_r4csTC2w44) ends just before [the longer account gets to the gauge](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2738s). The two tell one story.
 
-The [side-by-side time links](repeated-passages.tsv) pair 70 of 118 Shorts with at least one longer upload in the caption text obtained this time. There are 75 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
+The [side-by-side time links](repeated-passages.tsv) pair 93 of 142 Shorts with at least one longer upload in the caption text obtained this time. There are 98 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
 
 ### Passages by subject
 
@@ -786,18 +786,18 @@ The [side-by-side time links](repeated-passages.tsv) pair 70 of 118 Shorts with 
 | [Restraints, seats and gates](#restraints-seats-and-gates) | 17 | 9 | 24 | 8 | 0 | 0 |
 | [Controls, sensors and dispatch](#controls-sensors-and-dispatch) | 29 | 17 | 55 | 12 | 0 | 0 |
 | [Wheels, track and transfers](#wheels-track-and-transfers) | 26 | 8 | 36 | 15 | 3 | 0 |
-| [Lifts, launches and brakes](#lifts-launches-and-brakes) | 47 | 9 | 50 | 1 | 0 | 37 |
-| [Coaster designs](#coaster-designs) | 15 | 1 | 3 | 0 | 0 | 14 |
-| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 1 | 14 | 1 | 0 | 27 |
+| [Lifts, launches and brakes](#lifts-launches-and-brakes) | 47 | 20 | 82 | 24 | 3 | 0 |
+| [Coaster designs](#coaster-designs) | 15 | 9 | 24 | 6 | 0 | 0 |
+| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 13 | 48 | 2 | 0 | 14 |
 | [Other rides and effects](#other-rides-and-effects) | 15 | 1 | 3 | 0 | 0 | 14 |
 | [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) | 38 | 1 | 1 | 0 | 0 | 37 |
 | [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) | 51 | 2 | 4 | 0 | 0 | 49 |
 | [Ride updates and park news](#ride-updates-and-park-news) | 38 | 2 | 8 | 1 | 0 | 35 |
-| [Park visits and ride footage](#park-visits-and-ride-footage) | 52 | 2 | 5 | 1 | 0 | 49 |
+| [Park visits and ride footage](#park-visits-and-ride-footage) | 52 | 21 | 35 | 9 | 0 | 22 |
 | [Sunday safety tips and shop safety](#sunday-safety-tips-and-shop-safety) | 50 | 0 | 0 | 2 | 0 | 48 |
-| [Garage projects, models and tools](#garage-projects-models-and-tools) | 10 | 0 | 0 | 0 | 0 | 10 |
+| [Garage projects, models and tools](#garage-projects-models-and-tools) | 10 | 0 | 0 | 6 | 4 | 0 |
 | [Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) | 33 | 9 | 25 | 20 | 4 | 0 |
-| **All subjects** | 575 | 159 | 719 | 88 | 8 | 320 |
+| **All subjects** | 575 | 209 | 836 | 132 | 15 | 219 |
 
 Each upload has one catalogue subject. A video with notes may cover several other subjects. “No text” includes unsuccessful checks. The [log](caption-checks.tsv) gives the reason for each one.
 

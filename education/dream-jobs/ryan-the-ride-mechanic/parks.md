@@ -39,6 +39,15 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [U.S. Tsubaki](#us-tsubaki)
 - [Dynamic Attractions](#dynamic-attractions)
 - [Who assembles a coaster?](#who-assembles-a-coaster)
+- [Phantasialand in Brühl](#phantasialand-in-brühl)
+- [Alton Towers and Blackpool](#alton-towers-and-blackpool)
+- [Seasonal work at Waldameer](#seasonal-work-at-waldameer)
+- [Who teaches a venue’s staff to operate the theater?](#who-teaches-a-venues-staff-to-operate-the-theater)
+- [SeaWorld San Diego and United Parks & Resorts](#seaworld-san-diego-and-united-parks--resorts)
+- [Six Flags staffing, housing and paid training](#six-flags-staffing-housing-and-paid-training)
+- [Who works on It’s a Small World?](#who-works-on-its-a-small-world)
+- [From the Nebraska midway to Pinckney, Michigan](#from-the-nebraska-midway-to-pinckney-michigan)
+- [Vala’s Pumpkin Patch](#valas-pumpkin-patch)
 - [Vekoma’s factory and warehouse jobs](#vekomas-factory-and-warehouse-jobs)
 - [Six Flags Magic Mountain and S&S](#six-flags-magic-mountain-and-ss)
 - [Uremet and Track Lube Plus](#uremet-and-track-lube-plus)
@@ -47,6 +56,8 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [AIMS International and Palm Springs Aerial Tramway](#aims-international-and-palm-springs-aerial-tramway)
 - [Intamin and the winter parts order](#intamin-and-the-winter-parts-order)
 - [SEW-EURODRIVE](#sew-eurodrive)
+- [Skyline Attractions and Great Coasters International](#skyline-attractions-and-great-coasters-international)
+- [McMaster-Carr](#mcmaster-carr)
 
 </details>
 
@@ -318,6 +329,95 @@ The park keeps its [2026 job descriptions](https://fun-plex.com/aboutus/jobs/) o
 
 [RMC lists ArieForce One at Fun Spot in Georgia](https://rockymtnconstruction.com/roller-coaster/arieforce-one/). [Hiring RMC to dismantle it](https://www.youtube.com/watch?v=4bkXq2ipek4&t=865s) is Ryan’s example of the work a buyer could face. The buyer would also need a hauler and enough trucks for the delivery window.
 
+## Phantasialand in Brühl
+
+[Ryan’s title about F.L.Y.](https://www.youtube.com/watch?v=D-cItkwU2k0) led to [Phantasialand](https://www.phantasialand.de/en/theme-park/one-of-a-kind-attractions/f-l-y/) and three ways into the maintenance department. The ads cover the park without naming a particular ride.
+
+| Job | What the park asks for and what you’d do |
+| --- | --- |
+| [Mechatronics apprentice](https://www.unsere-welt-ist-phantastisch.de/jobs/11736/ausbildung-mechatroniker-%28mwdk.a.%29) | The August 1, 2027 intake requires age 18 or older, at least a *Mittlere Reife* school qualification, German and English. Join the daily mechanical and electrical rounds, learn to find faults, assist with annual overhauls and record test results. |
+| [Industrial mechanic](https://www.unsere-welt-ist-phantastisch.de/jobs/11753/industriemechaniker-%28mwdk.a.%29) | The park accepts trade training or comparable experience such as operating machinery. It also asks for maintenance experience. Diagnose faults, do the annual overhaul and help with the annual TÜV inspection. The [federal employment agency listing](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205135970-S) describes full-time work with shifts, nights and weekends. |
+| [Water systems maintenance](https://www.unsere-welt-ist-phantastisch.de/jobs/11770/mitarbeiter-%28mwdk.a.%29-wassertechnik--parkinstandhaltung) | Repair pumps, pipes and filters, record levels and meter readings, start up equipment for the season and work alongside outside service crews. The park values experience in water systems or plumbing. |
+
+## Alton Towers and Blackpool
+
+The titles about [Hex at Alton Towers](https://www.youtube.com/watch?v=-cRmTNww-n8) and [Ice Blast at Blackpool](https://www.youtube.com/watch?v=Jl5patIN73M) lead to two employers. These records concern staffing across the parks. They don’t establish who answered either call.
+
+[Alton Towers](https://www.altontowers.com/about-alton-towers/ride-safety/) counts **eight hours of work** to prepare one large coaster for opening every morning. That figure combines the crew’s labor. Separately, the park reports about 1,800 hours of independent inspection across its rides each year.
+
+How long before someone gets the controls? The [school planning pack](https://www.altontowers.com/media/qmpodsvb/planning-pack.pdf#page=3) says operators first work as ride hosts, then train for 100 hours under supervision. Engineers train on each ride and the park continues assessing their work.
+
+In 2023 [Merlin announced](https://www.merlinentertainments.biz/newsroom/news-releases/2023/merlin-launches-engineering-academy/) a first group of twelve apprentices for its [three-year engineering program](https://www.merlinentertainments.biz/about-us/our-people/engineering-academy). It named Alton Towers, Thorpe Park and the London Eye as places to get practical experience. Twelve was the total for the program.
+
+Blackpool’s [permanent electrical maintenance engineer](https://www.blackpoolpleasurebeach.com/career/electrical-maintenance-engineer-2/) checks equipment before use, responds to breakdowns and works on upgrades. The park asks for a Level 3 electrical engineering qualification or equivalent. The rota covers weekends and can extend beyond park hours. Jobs can take the engineer into confined spaces and up high.
+
+## Seasonal work at Waldameer
+
+[Ryan’s title about the swings](https://www.youtube.com/watch?v=dXMm3Nsfwf4) names Waldameer. In a [June 2026 interview with park president Steve Gorman](https://mbausa.org/issues-innovations-waldameer-water-world/), the Manufacturer & Business Association reports **25 year-round employees** and an average of **650 part-time workers in season**. About 56% of seasonal staff return. Gorman describes scheduling both students who want all the hours they can get and people with another job who can work weekends.
+
+[Waldameer’s 2026 wage table](https://waldameer.com/about/summer-jobs/) puts the base for general staff aged 18 and over at $15.50 an hour. Returning from 2025 adds 25 cents an hour. Another dollar per hour depends on meeting requirements at the end of the season. The table gives no separate mechanic rate. Applicants apply online and interview at the park office.
+
+## Who teaches a venue’s staff to operate the theater?
+
+[Ryan’s title names Iwerks](https://www.youtube.com/watch?v=9MCfq-Csxas). The [company history](https://www.simex-iwerks.com/our-history) dates Iwerks’ first Turbo Tour installation in Jakarta to 1989 and the sale to SimEx to 2002. [SimEx-Iwerks](https://www.simex-iwerks.com/our-cinematic-products) offers to train a venue’s staff in operation and maintenance. It also sells service and maintenance agreements.
+
+In the [Wildlife Conservation Society account](https://www.simex-iwerks.com/wildlife-conservation-society-case-study) the supplier describes designing and installing a 50-seat theater at New York Aquarium. A second followed two years later. Its work with the aquarium and zoo included training in operations and sales. At [Enchanted Kingdom in the Philippines](https://www.simex-iwerks.com/enchanted-kingdom-case-study), the supplier designed the flying theater so staff can take one bay out for maintenance while keeping others open. These are the supplier’s examples.
+
+## SeaWorld San Diego and United Parks & Resorts
+
+[The Emperor title](https://www.youtube.com/watch?v=cSKL59VNoVQ) leads to [SeaWorld San Diego’s jobs page](https://seaworld.com/san-diego/jobs/). The park puts the full-time electrician and electrical supervisor in General Services. Entertainment lists full-time lighting and effects technicians at two levels and seasonal hourly crew jobs. Those listings don’t identify anyone who worked on Emperor.
+
+[United Parks & Resorts’ 2025 annual report](https://www.sec.gov/Archives/edgar/data/1564902/000119312526197856/prks-2025_annual_report.pdf) describes the division of labor across the company. Page references follow the printed Form 10-K.
+
+- **Before a new ride opens** (p. 11), the manufacturer, park technical and operations staff, local authorities and independent inspectors and engineers review the work from design through installation. The company checks whether staff have trained and whether operating and maintenance procedures are in writing.
+- **Once it opens** (p. 11), employees, suppliers and inspectors share the work. Maintenance staff inspect the ride each day before guests use it. The company trains staff internally and cites industry certification for maintenance leaders. A shared system records requests, schedules, job progress and spending on parts and materials.
+- **Staffing** (p. 14). At December 31, 2025, the company counted about 3,300 full-time employees and 12,900 part-time and seasonal employees combined across all occupations. It hired additional staff at peak.
+- **Collective bargaining** (pp. 14 and 31). Two groups covering about 115 workers voted to unionize in 2025. The company reported that no employees were yet covered by a collective bargaining agreement. These figures give no breakdown by park or trade.
+
+## Six Flags staffing, housing and paid training
+
+[Ryan’s Magic Mountain title](https://www.youtube.com/watch?v=cqnlSILpb24) leads to [Six Flags’ 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1999001/000199900126000048/fun-20251231.htm). The filing describes the whole company. Its staffing counts cover different periods.
+
+| When | What Six Flags counted |
+| --- | --- |
+| December 31, 2025 | About 4,225 full-time workers, down about 15% in a year. Separately, about 1,950 employees had union representation. Six Flags says some labor agreements include seasonal workers. |
+| Across 2025 | About 91,000 seasonal and part-time workers. This counts people employed during the year, so it can’t tell us how many worked together on a summer day. |
+
+On pages 6–7, Six Flags describes recruiting year-round in the US and abroad, adjusting hiring dates and seasonal wages, and training new employees for the particular hazards of their jobs. Some seasonal workers stay in company dormitories at eight properties, including Cedar Point and Kings Island. The company also rents dormitory space at times.
+
+Who inspects a ride before opening? On page 6 Six Flags says **both ride operations and maintenance** do it every day. The insurer also checks parks periodically. State or county inspectors or hired firms reporting to the state inspect them too. Six Flags describes a separate outside review of maintenance and operations against its own standards.
+
+[The Cedar Point title](https://www.youtube.com/watch?v=DrHHVijme5o) also leads to a route into supervision. Six Flags and [Bowling Green State University](https://www.bgsu.edu/academics/resort-and-attraction-management) offer a management degree with two paid placements, usually the summers after years two and three. Students can work for another employer. Options include park operations, safety, guest services and human resources. Four 11-week terms in the final two years leave room for work during the season.
+
+In [BGSU’s account of summer 2024](https://www.bgsu.edu/content/bgsu/en/news/2024/08/bgsu-students-prepare-for-the-ride-of-a-lifetime-during-summer-co-ops-at-amusement-parks-nationwide.html), Lydia Mackiewicz had operated Rougarou before enrolling in 2023. She returned to Cedar Point as a guest services location supervisor. She credits the leadership training with helping her manage the people at her location.
+
+## Who works on It’s a Small World?
+
+[Ryan spots the track leading to a dry dock](https://www.youtube.com/watch?v=D6PIRUpRyG4&t=3060s). He describes [separate crews for the boats, animated figures, sound and lights](https://www.youtube.com/watch?v=D6PIRUpRyG4&t=3127s).
+
+The [Disneyland ad for a sound mechanic](https://www.disneycareers.com/en/job/anaheim/electronic-technician-sound-mechanic-full-time/391/98498340704) names this very ride. The job includes repairing electrical and electronic assemblies on It’s a Small World, lighting on a parade and preventive work on Pixar Pier. Someone has to work out what parts to order, buy them from approved vendors and learn the Maximo work order system. The duties overlap several of Ryan’s categories.
+
+The September 2026 posting gives a union pay range of **$36.92–$46.45 an hour**. It lists two years of experience as a preference. Compare [the mechanical job in Anaheim](#universal-orlando-and-disneyland).
+
+## From the Nebraska midway to Pinckney, Michigan
+
+[At the Nebraska State Fair, Ryan names Wade](https://www.youtube.com/watch?v=HC2midQ8Stw&t=786s). [The fair names Wade Shows](https://www.statefair.org/carnival/) as the carnival operator. Two US Department of Labor job orders take us back to Pinckney and out on the road again.
+
+| Season | Workers requested | Hourly range on the order | Occupational classification |
+| --- | ---: | ---: | --- |
+| [January 15 to November 14, 2026](https://seasonaljobs.dol.gov/jobs/H-400-25305-354077) | 157 | $10.43–$16.58 | Fast food and counter workers |
+| [January 15 to November 14, 2027](https://seasonaljobs.dol.gov/jobs/H-400-26290-307239) | 172 | $10.32–$17.00 | Amusement and recreation attendants |
+
+Read the duties on both orders. Workers put rides up, run them and take them down. They may also help people board, clean, look for wear, oil parts and make minor repairs. A search by occupational code alone could miss the first order.
+
+Both specify 40 hours a week, no prior experience and multiple worksites. The employer asks for availability throughout the season. The counts are requests. We don’t know how many people took the jobs, the rate at a particular stop or who worked the Nebraska fair when Ryan visited in 2025.
+
+## Vala’s Pumpkin Patch
+
+[Ryan wonders what it takes to start everything up](https://www.youtube.com/watch?v=Y0q2rE2EuVY&t=916s) for the roughly 60 days he reckons the farm opens. [Vala’s in Gretna, Nebraska](https://valaspumpkinpatch.com/join-our-team/) says it hires more than 1,000 seasonal part-time workers across the farm from August through November. The farm asks applicants for 20 hours of availability. It doesn’t promise that many hours on the schedule.
+
+How many of those openings would let you drive the train? [The job descriptions on pages 1 and 2](https://valaspumpkinpatch.com/content/uploads/2024/06/Job-Descriptions-Overview-1.pdf) say returning staff leave few openings for train engineers. Applicants have to be 18 and train on the job. The crew handles boarding and guards the crossing too. Other ride operators train on the equipment, help maintain it and flag problems for management.
+
 ## Vekoma’s factory and warehouse jobs
 
 *Vlodrop, Netherlands*
@@ -344,7 +444,7 @@ If you want to supervise track work, ask how employees get into [Coaster School]
 
 ## Uremet and Track Lube Plus
 
-[Ryan remembers the smell more clearly than the name](https://www.youtube.com/watch?v=Of3w4Gx0aXY&t=1119s). [Uremet lists Track Lube Plus](https://www.uremet.com/carnival-products/) in liquid and paste forms. [The product history](https://www.tracklubeplus.com/use-1) traces it to a wheel scrubbing problem on a coaster in 2003. [The brand identifies Amusement Lubrications Specialties as the producer](https://www.tracklubeplus.com/about/).
+[Ryan remembers the smell more clearly than the name](https://www.youtube.com/watch?v=Of3w4Gx0aXY&t=1119s). [Uremet lists Track Lube Plus](https://www.uremet.com/carnival-products/) in liquid and paste forms. [The product history](https://www.tracklubeplus.com/use-1) traces it to a wheel scrubbing problem on a coaster in 2003. The brand identifies Amusement Lubrications Specialties as the producer.
 
 ## Who inspects the bearing?
 
@@ -370,8 +470,18 @@ If you want to supervise track work, ask how employees get into [Coaster School]
 
 [Ryan recalls bringing in SEW for a repair the crew had never done](https://www.youtube.com/watch?v=9pSJQH6W85M&t=1821s). The company describes two jobs with very different demands.
 
-- In [Lyman, South Carolina](https://www.seweurodrive.com/career/job_advertisement/lyman/assembly_shop_-_service_dept_receivinginventory_-_sc.html), a first-shift worker receives returned units, restocks inventory and then learns basic repairs. The shop rotates staff through jobs in the service department. Normal hours run from 7 am to 3.30 pm on weekdays.
+- In [Lyman, South Carolina](https://www.seweurodrive.com/career/job_advertisement/lyman/assembly_shop_-_service_dept_receivinginventory_-_sc.html), a first-shift worker receives returned units, restocks inventory and then learns basic repairs. The shop rotates staff through jobs in the service department. Normal hours run from 7 am to 3:30 pm on weekdays.
 - In [Bridgeport, New Jersey](https://www.seweurodrive.com/career/job_advertisement/bridgeport/engineering_-_field_service_technician_1st_shift_-_bridgeport_nj.html), field technicians troubleshoot by phone and on site, write warranty reports and teach customers. The ad asks for an associate degree in electronics or equivalent and three years of industrial drive experience. Despite the first-shift label, trips can mean extended stays away from home and occasional weekend work.
+
+## Skyline Attractions and Great Coasters International
+
+[Ryan is unsure how much of the train design came from Skyline](https://www.youtube.com/watch?v=ytKW4XLpF50&t=1196s). [Skyline’s project record](https://skylineattractions.com/portfolio/zambezi-zinger/) names Great Coasters International as its client at Worlds of Fun. Skyline designed the layout of Zambezi Zinger, engineered the foundations and structure and adapted the Infinity Flyer train for the spiral lift.
+
+[Skyline’s internship account](https://skylineattractions.com/internships/) describes students and recent graduates preparing drawings, assembling coaster trains and helping test prototypes. It lists past work across projects and says openings depend on need.
+
+## McMaster-Carr
+
+[Ryan thinks McMaster-Carr sells the brass he remembers](https://www.youtube.com/watch?v=mxPpTvpHXl4&t=63s). The [naval brass catalogue](https://www.mcmaster.com/products/naval-brass) lists 464 and 485 brass. That leaves the park’s actual alloy and purchase history open. On the distribution side, [McMaster-Carr’s careers page](https://www.mcmaster.com/careers/) describes hands-on orientation for new roles and ergonomic coaching in the warehouse.
 
 ---
 

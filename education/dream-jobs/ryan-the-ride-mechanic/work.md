@@ -57,11 +57,13 @@ The numbers count uploads with new notes in each section. [The July interview](.
 [Restraints, seats and gates](ride-systems.md#restraints-seats-and-gates) · 9<br>
 [Controls, sensors and dispatch](ride-systems.md#controls-sensors-and-dispatch) · 16<br>
 [Wheels, track and transfers](ride-systems.md#wheels-track-and-transfers) · 7<br>
-[Lifts, launches and brakes](ride-systems.md#lifts-launches-and-brakes) · 9<br>
+[Lifts, launches and brakes](ride-systems.md#lifts-launches-and-brakes) · 20<br>
+[Coaster designs](ride-systems.md#coaster-designs) · 8<br>
+[Water rides, towers and swings](ride-systems.md#water-rides-towers-and-swings) · 12<br>
 [Other rides and effects](ride-systems.md#other-rides-and-effects) · 1<br>
 [Incident commentary and follow-ups](calls-and-visits.md#incident-commentary-and-follow-ups) · 2<br>
 [Ride updates and park news](calls-and-visits.md#ride-updates-and-park-news) · 1<br>
-[Park visits and ride footage](calls-and-visits.md#park-visits-and-ride-footage) · 1<br>
+[Park visits and ride footage](calls-and-visits.md#park-visits-and-ride-footage) · 20<br>
 [Channel news, viewer questions and other uploads](calls-and-visits.md#channel-news-viewer-questions-and-other-uploads) · 6
 
 ## Getting hired
