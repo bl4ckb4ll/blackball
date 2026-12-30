@@ -28,7 +28,10 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [Clermont Steel Fabricators and Ace Doran](#clermont-steel-fabricators-and-ace-doran)
 - [Gerstlauer and Six Flags México](#gerstlauer-and-six-flags-méxico)
 - [HUSS and the secondhand cabinet](#huss-and-the-secondhand-cabinet)
+- [Who put the padding on the restraints?](#who-put-the-padding-on-the-restraints)
+- [Maintenance at the ride factory](#maintenance-at-the-ride-factory)
 - [Rockwell Automation and Allen-Bradley](#rockwell-automation-and-allen-bradley)
+- [Funtime and the traveling installation crew](#funtime-and-the-traveling-installation-crew)
 - [After the installer leaves](#after-the-installer-leaves)
 - [Reading a gate indicator](#reading-a-gate-indicator)
 - [A tube of grease](#a-tube-of-grease)
@@ -36,6 +39,14 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [U.S. Tsubaki](#us-tsubaki)
 - [Dynamic Attractions](#dynamic-attractions)
 - [Who assembles a coaster?](#who-assembles-a-coaster)
+- [Vekoma’s factory and warehouse jobs](#vekomas-factory-and-warehouse-jobs)
+- [Six Flags Magic Mountain and S&S](#six-flags-magic-mountain-and-ss)
+- [Uremet and Track Lube Plus](#uremet-and-track-lube-plus)
+- [Who inspects the bearing?](#who-inspects-the-bearing)
+- [Intamin and Knott’s Berry Farm](#intamin-and-knotts-berry-farm)
+- [AIMS International and Palm Springs Aerial Tramway](#aims-international-and-palm-springs-aerial-tramway)
+- [Intamin and the winter parts order](#intamin-and-the-winter-parts-order)
+- [SEW-EURODRIVE](#sew-eurodrive)
 
 </details>
 
@@ -233,6 +244,18 @@ Who would take the call if a park had trouble with one of these rides? The Germa
 
 [HUSS lists two Top Spin models](https://www.hussrides.com/en/thrill-rides/). [Huss Parts & Service](https://www.hussrides.com/en/service/) ships spares and sells inspection, rigging and rebuilding work. Its before-and-after photographs show a new control cabinet on a Pirate Ship. The cabinet in Ryan’s story came from within the park chain.
 
+## Who put the padding on the restraints?
+
+[Ryan’s crew sent the original restraints to Ralph Alberts](https://www.youtube.com/watch?v=VrkoWvu49tM&t=1203s) to have the padding renewed. [When the ride builder questioned the seats](https://www.youtube.com/watch?v=VrkoWvu49tM&t=1226s), Ryan went back to the supplier. He recalls being told they were made to Intamin’s design. [The Short](https://www.youtube.com/watch?v=kryCgx7oeuw) cuts off before that conversation.
+
+[Ralph S. Alberts Co.](https://www.rsalberts.com/our-capabilities/custom-molding/recreation/) lists foam restraints, lap bars, seats, padding and flume boat bumpers. It makes small batches. The company page identifies the kind of work the shop takes on. We have no drawing for those particular seats.
+
+One department over, [a December 11, 2026 fiberglass production ad](https://www.rsalberts.com/job/fiberglass-production/) in Montoursville, Pennsylvania, offers **$15–$20 an hour**. People on that shift start at 6 a.m. and finish at 2:30 p.m. on weekdays, with overtime as needed. They use grinders, sanders, spray guns and vacuum infusion equipment. The ad calls for a respirator and a clean shave. It doesn’t specify which products or customers the new hire would work on.
+
+## Maintenance at the ride factory
+
+[Ryan remembers looking after a few small Chance rides](https://www.youtube.com/watch?v=NI9cWH7RBvA&t=378s). At the builder’s end, [Chance Rides advertises a first-shift maintenance technician in Wichita](https://chancerides.com/careers/maintenance-technician/) at **$24–$28 an hour**. That person keeps the building and machinery going. The work includes plumbing and electrical repairs. The technician brings basic hand and power tools and safety footwear.
+
 ## Rockwell Automation and Allen-Bradley
 
 [At 13:18 Ryan gives an example of two people looking at the same PanelView terminal](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=798s). The operator gets a fault number and a location. A mechanic’s screen might identify the individual sensor.
@@ -240,6 +263,16 @@ Who would take the call if a park had trouble with one of these rides? The Germa
 [Rockwell’s two-day course CCV209-A](https://www.rockwellautomation.com/en-us/support/workforce-development-training/instructor-led/ftalk-view-me-pview-plus-prog-ccv209-a.html) has students back up applications, change displays and diagnose faults on a PanelView Plus 7. Students need basic ControlLogix experience or an earlier course, CCP146. Ryan doesn’t specify that model or say he took this course.
 
 [At 28:02 Ryan explains buying expensive buttons](https://www.youtube.com/watch?v=DGQDlIeLUNw&t=1682s). When one failed, the crew could often keep the button and replace the electrical contacts underneath. Compare [a guarded, illuminated Allen-Bradley 800T](https://www.rockwellautomation.com/en-us/products/details.800T-QAH2GA1.html) with [a replacement contact block in the same family](https://www.rockwellautomation.com/en-us/products/details.800T-XA.html). Those are catalogue examples. We don’t have the park’s order.
+
+## Funtime and the traveling installation crew
+
+[At 21:04 Ryan recalls a StarFlyer operator reporting a screen full of question marks](https://www.youtube.com/watch?v=lJj5XevPDuo&t=1264s). After the passengers were off, [the park’s own crew reloaded the program](https://www.youtube.com/watch?v=lJj5XevPDuo&t=1337s).
+
+[Ride Entertainment lists Funtime as the maker of StarFlyer](https://rideentertainment.com/funtime/). Its [ride description](https://rideentertainment.com/tower-rides-starflyer/) mentions electronic monitoring of the seat straps. Its [financial partnership offer](https://rideentertainment.com/financial-partners-process/) includes working with the manufacturer to train park operators and mechanics after installation. We don’t know who installed Ryan’s ride or trained his crew.
+
+What does Ride Entertainment pay someone who travels from park to park? Its [jobs page](https://rideentertainment.com/job-opportunities/) links to a [Ride Manufacturing Incorporated installation technician description](https://rideentertainment.com/wp-content/uploads/2024/03/Installation-Technician-02.2023.pdf) with February 2023 in the filename. It lists **$28–$35 an hour** full time, overtime, paid training, tools, travel expenses and a daily allowance. Check the rate against any new offer.
+
+The crew puts up rides, takes them down for relocation and carries out preventive maintenance. The employer wants a high school diploma or GED, mechanical, rigging or construction skills and experience or certification on lifts. It expects workers to complete OSHA 30 construction training. The job can take you more than fifty feet above ground in all weather, with long days, nights and weekends. You travel to each assignment without moving house.
 
 ## After the installer leaves
 
@@ -284,6 +317,61 @@ The park keeps its [2026 job descriptions](https://fun-plex.com/aboutus/jobs/) o
 [Ryan separates the manufacturer’s supervisor from the contractor’s installation crew](https://www.youtube.com/watch?v=FIoXoxJfSkc&t=65s). [Rocky Mountain Construction](https://rockymtnconstruction.com/coaster-services/) says its crews have installed other companies’ coasters too. Its engineers offer structural analysis, acceleration measurements and controls reviews.
 
 [RMC lists ArieForce One at Fun Spot in Georgia](https://rockymtnconstruction.com/roller-coaster/arieforce-one/). [Hiring RMC to dismantle it](https://www.youtube.com/watch?v=4bkXq2ipek4&t=865s) is Ryan’s example of the work a buyer could face. The buyer would also need a hauler and enough trucks for the delivery window.
+
+## Vekoma’s factory and warehouse jobs
+
+*Vlodrop, Netherlands*
+
+[Ryan recalls how workers checked a curve](https://www.youtube.com/watch?v=oe0Dvy4FIyA&t=915s) on early Arrow and Vekoma track. They checked measurements against drawings and laid the sections together on the shop floor. [Vekoma now describes using lasers to check the jigs that position the cross ties](https://www.vekoma.com/production). It concentrates train assembly in the Netherlands and also makes track in Eastern Europe and China.
+
+[Vekoma listed five 40-hour jobs in Vlodrop](https://www.careersatvekoma.com/vacancies) when checked December 30, 2026.
+
+| Job | What you would do | What the employer asks for |
+| --- | --- | --- |
+| [Warehouse assistant](https://solliciterenbijvekoma.nl/o/warehouse-assistant-8?lang=en) | Count goods against packing slips, look for damage, rotate stock, pick orders and load containers. | Inventory system experience, familiarity with air and sea freight, a forklift or reach truck licence and a certificate of good conduct. |
+| [Fitter](https://solliciterenbijvekoma.nl/o/fitter?lang=en) | Prepare steel, run the tube benders and check dimensions. | Steelworking experience and drawing skills. The shop offers to teach tube bending. |
+| [Production planner](https://solliciterenbijvekoma.nl/o/productie-planner?lang=en) | Schedule the work with purchasing, installation and logistics. Check capacity and materials, then flag delays. | Bachelor’s level education or equivalent, Dutch and English. |
+| [Welding coordinator](https://solliciterenbijvekoma.nl/o/responsible-welding-coordinator-3) | Advise designers, check procedures and visit suppliers. Longer visits average three to five days. | A welding technologist or welding engineer qualification, completed or in progress. The ad is in Dutch. |
+| [Service maintenance coordinator](https://solliciterenbijvekoma.nl/o/service-maintenance-coordinator?lang=en) | Use field reports to plan maintenance and spares, review manuals and train customers and staff. | Experience in maintenance, service, reliability or asset management and occasional travel abroad. |
+
+If you want to supervise track work, ask how employees get into [Coaster School](https://www.careersatvekoma.com/training-developing). Trainees learn to read drawings, recognise steel properties and inspect work. The company runs a separate academy for engineers.
+
+## Six Flags Magic Mountain and S&S
+
+[Ryan describes a test rig for trying quieter lift parts on X2](https://www.youtube.com/watch?v=oMY4BmfXAmY&t=1552s). [Magic Mountain president Brian Oerding announced the ride’s retirement](https://www.sixflags.com/blog/retiring-x2-magic-mountain) and thanked the people who ran and maintained it. The account of the test rig comes from Ryan.
+
+[Ryan also points to S&S](https://www.youtube.com/watch?v=iChh0hQV1n8&t=119s). [S&S lists a fourth-dimension coaster](https://www.s-s.com/coaster-pages/4th-dimension-coaster) that uses extra rails to control seat rotation. Its [field technicians](https://www.s-s.com/services) offer fault diagnosis at a distance as well as site visits, annual inspections and valve calibration.
+
+## Uremet and Track Lube Plus
+
+[Ryan remembers the smell more clearly than the name](https://www.youtube.com/watch?v=Of3w4Gx0aXY&t=1119s). [Uremet lists Track Lube Plus](https://www.uremet.com/carnival-products/) in liquid and paste forms. [The product history](https://www.tracklubeplus.com/use-1) traces it to a wheel scrubbing problem on a coaster in 2003. [The brand identifies Amusement Lubrications Specialties as the producer](https://www.tracklubeplus.com/about/).
+
+## Who inspects the bearing?
+
+[Ryan searched old emails for part numbers](https://www.youtube.com/watch?v=pjnFUurg1kc&t=764s). He spells out R O T H E. One possible match is [thyssenkrupp rothe erde](https://www.thyssenkrupp-rotheerde.com/en/service/bearing-inspection-and-maintenance). Its inspectors assess wear and analyse lubricant on bearings of different makes. They report which work needs doing now and what can wait. The supplier at the park Ryan called remains unidentified.
+
+## Intamin and Knott’s Berry Farm
+
+[Intamin’s project record](https://www.intamin.com/project/xcelerator/) places Xcelerator at [Knott’s Berry Farm](https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-). [Ryan heard about a visit by Intamin technicians from a friend there](https://www.youtube.com/watch?v=D4Dgk3w3dqw&t=104s). The two organisations identify the project. The account of the tests comes from the friend.
+
+## AIMS International and Palm Springs Aerial Tramway
+
+[Ryan remembers taking a wire rope inspection class](https://www.youtube.com/watch?v=EEOG-ar_xPg&t=354s). For an example of what a beginner learns, [AIMS](https://app.aimsintl.org/course/explore/1133) has students compare fasteners and judge the condition of cables and slings from pictures. Its [lesson plan](https://app.aimsintl.org/system/files/courses/1133/lesson_plan.pdf) gives the objectives. Ryan’s particular class remains unidentified.
+
+[Ryan uses the Palm Springs tramway to explain specialised rope work](https://www.youtube.com/watch?v=EEOG-ar_xPg&t=2661s). The operator’s shutdown notices show how work on different ropes lands on the calendar. [In September 2021](https://pstramway.com/wp-content/uploads/2021/08/2021-Annual-Maintenance-Closure.pdf) the plan included shifting a track rope to even out wear, replacing pendant ropes and carrying out annual tests. [In March 2026](https://www.pstramway.com/wp-content/uploads/2026/03/2026.03.03-Tramway-to-Close-March-24-for-Scheduled-Maintenance.pdf) the maintenance team had another assignment. The new rope had stretched since October, so the operator scheduled a closure to shorten the counter haul rope.
+
+## Intamin and the winter parts order
+
+[Ryan’s engineers asked which replacement valves the crew had bought outside the ride builder’s supply chain](https://www.youtube.com/watch?v=xkSgoJq4NIE&t=3467s). On the supplier side, [Intamin described its Maryland warehouse in June 2025](https://www.intamin.com/2025/06/16/intamin-ltd-usa-new-services-with-expansion/). Seven full-time staff in Glen Burnie covered sales, projects, parts and technical support. The warehouse combines orders from European factories for seasonal parks and ships in January, ahead of spring opening. Parks that run all year can place quarterly orders.
+
+[A drive and controls retrofit](https://www.youtube.com/watch?v=in6EJjZ0pwA&t=2105s) also creates work at the factory. In an [Intamin posting for Schaan, Liechtenstein](https://www.intamin.com/wp-content/uploads/2022/01/Refurbishment-Project-Assistant.pdf), a refurbishment project assistant compares prices, checks progress at suppliers’ premises and helps arrange transport. The ad accepts demonstrated electromechanical knowledge as an alternative to an engineering degree. It lists English, some travel and nationality requirements.
+
+## SEW-EURODRIVE
+
+[Ryan recalls bringing in SEW for a repair the crew had never done](https://www.youtube.com/watch?v=9pSJQH6W85M&t=1821s). The company describes two jobs with very different demands.
+
+- In [Lyman, South Carolina](https://www.seweurodrive.com/career/job_advertisement/lyman/assembly_shop_-_service_dept_receivinginventory_-_sc.html), a first-shift worker receives returned units, restocks inventory and then learns basic repairs. The shop rotates staff through jobs in the service department. Normal hours run from 7 am to 3.30 pm on weekdays.
+- In [Bridgeport, New Jersey](https://www.seweurodrive.com/career/job_advertisement/bridgeport/engineering_-_field_service_technician_1st_shift_-_bridgeport_nj.html), field technicians troubleshoot by phone and on site, write warranty reports and teach customers. The ad asks for an associate degree in electronics or equivalent and three years of industrial drive experience. Despite the first-shift label, trips can mean extended stays away from home and occasional weekend work.
 
 ---
 
