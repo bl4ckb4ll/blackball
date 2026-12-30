@@ -10,7 +10,7 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 [Now look at the sign on a closed ride](https://www.youtube.com/watch?v=6FLwy6MuCFg&t=531s). A wrench suggests something broke. Ryan remembers the park putting up those signs when it ran short of ride operators.
 
-**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 997 timed passages from 273 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
+**[Listen to the mechanics](../youtube.md#ride-mechanics)** · 1,017 timed passages from 288 uploads across [both guides](work.md). Follow [the shift change](../youtube.md#opening-and-closing), [a breakdown that kept four mechanics until 2 a.m.](../youtube.md#breakdowns-and-shop-work) or [a repair call that was supposed to take ten minutes](../youtube.md#calls-and-delays).
 
 **[All 575 uploads in date order](uploads.tsv)** · The tables below group the [channel](https://www.youtube.com/@ryantheridemechanic) by subject, newest first within each group. Click a title to play it. Use Find on this page for a park, ride or part. [Coverage by subject](#passages-by-subject) · [Repeated passages](#repeated-passages) · [How we counted](#coverage)
 
@@ -535,41 +535,41 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2026-09-30 | [Lets talk X2 live](https://www.youtube.com/watch?v=ahEJtNbu9iI) | Replay · [5 notes](calls-and-visits.md#why-ryan-leaves-his-former-employer-unnamed) | 1:02:51 |
 | 2026-09-06 | [Major Six Flags Announcement](https://www.youtube.com/watch?v=lEkAnCDGU1c) | Short | 0:44 |
 | 2026-08-31 | [Whats going on with x2 at Magic Mountain](https://www.youtube.com/watch?v=zqCWPx_PYug) | Video · [1 note](calls-and-visits.md#hiring-another-firm-during-a-coaster-move) | 32:31 |
-| 2026-07-27 | [Fury 325 foundation issues](https://www.youtube.com/watch?v=ytgPwuXevAs) | Video | 23:19 |
+| 2026-07-27 | [Fury 325 foundation issues](https://www.youtube.com/watch?v=ytgPwuXevAs) | Video · [1 note](calls-and-visits.md#what-carowinds-reported-about-a-foundation) | 23:19 |
 | 2025-09-03 | [Side friction 94 DC money moving](https://www.youtube.com/watch?v=M2vYvPCy7zs) | Short | 0:14 |
-| 2025-06-10 | [Top Thrill 2 opens up back on top](https://www.youtube.com/watch?v=hmwOPnNTYVU) | Video | 16:43 |
+| 2025-06-10 | [Top Thrill 2 opens up back on top](https://www.youtube.com/watch?v=hmwOPnNTYVU) | Video · [3 notes](calls-and-visits.md#new-rides-during-the-first-few-months) | 16:43 |
 | 2025-06-09 | [One over the top so far top thrill 2 am testing](https://www.youtube.com/watch?v=ClqZ21ayi6U) | Short | 0:27 |
-| 2025-06-08 | [Top Thrill 2 will it stay down?](https://www.youtube.com/watch?v=Pa2cYhmyrv8) | Video | 21:29 |
+| 2025-06-08 | [Top Thrill 2 will it stay down?](https://www.youtube.com/watch?v=Pa2cYhmyrv8) | Video · [1 note](calls-and-visits.md#borrowing-a-seat-back-from-a-train-in-the-shop) | 21:29 |
 | 2025-05-27 | [RIP Speed The Ride Live Rebroadcast plus added nerd shots!](https://www.youtube.com/watch?v=KyjzK9xjkSY) | Video | 26:21 |
 | 2025-05-13 | [Speed the ride post visit wrap up Las Vegas](https://www.youtube.com/watch?v=7yL_F1cYRvM) | Short | 0:09 |
 | 2025-05-10 | [Ryan The Ride Mechanic is live! At speed the ride](https://www.youtube.com/watch?v=ZC9a5GYgWT0) | Replay | 24:08 |
 | 2025-05-06 | [cedar point opening day update and recap](https://www.youtube.com/watch?v=sryX8a4g-HU) | Video | 22:18 |
 | 2025-05-04 | [live recast six flags america closing top thrill 2 and more](https://www.youtube.com/watch?v=cmjD_tk423M) | Video · [4 notes](calls-and-visits.md#what-a-park-looks-for-when-another-park-closes) | 1:04:01 |
 | 2025-05-03 | [Ryan The Ride Mechanic is live!](https://www.youtube.com/watch?v=8GLqtcqpIzE) | Replay · [3 notes](calls-and-visits.md#who-answers-for-a-broken-gearbox) | 1:04:10 |
-| 2025-04-17 | [EPIC Steel Curtain update and thoughts](https://www.youtube.com/watch?v=ZMvoCHL1HKI) | Video | 21:17 |
+| 2025-04-17 | [EPIC Steel Curtain update and thoughts](https://www.youtube.com/watch?v=ZMvoCHL1HKI) | Video · [1 note](calls-and-visits.md#who-would-test-steel-curtain) | 21:17 |
 | 2025-04-02 | [Hyperia valleyed again 02APR25 #rollback #coldblooded #amusementparkride](https://www.youtube.com/watch?v=EZn1SmoguU4) | Short | 0:14 |
-| 2025-04-01 | [Toxicator is making a lot of noise that people hate at alton towers](https://www.youtube.com/watch?v=-DU60cbeQDY) | Video | 15:44 |
-| 2025-03-31 | [Thorpe park issues with Hyperia and Colossus](https://www.youtube.com/watch?v=6kvqL11pCAw) | Video | 24:01 |
+| 2025-04-01 | [Toxicator is making a lot of noise that people hate at alton towers](https://www.youtube.com/watch?v=-DU60cbeQDY) | Video · [1 note](calls-and-visits.md#who-gets-the-call-for-a-spare-on-a-new-ride) | 15:44 |
+| 2025-03-31 | [Thorpe park issues with Hyperia and Colossus](https://www.youtube.com/watch?v=6kvqL11pCAw) | Video · [2 notes](calls-and-visits.md#doing-visible-repairs-while-the-park-is-open) | 24:01 |
 | 2025-02-23 | [Top Thrill 2 welding found during winter chill out](https://www.youtube.com/watch?v=nfNS9c3XrQI) | Video | 20:59 |
 | 2024-10-03 | [what’s happening on Hyperia at Thorpe park!](https://www.youtube.com/watch?v=wN7ccQtTJmU) | Video | 16:05 |
-| 2024-09-06 | [TT2: recap, examine, and predict.](https://www.youtube.com/watch?v=jIqJSR3BUMA) | Video | 32:00 |
+| 2024-09-06 | [TT2: recap, examine, and predict.](https://www.youtube.com/watch?v=jIqJSR3BUMA) | Video · [1 note](calls-and-visits.md#scanning-a-wooden-coaster-for-a-model) | 32:00 |
 | 2024-07-05 | [Can Hyperia's slow train be fixed? And Talocan repairs](https://www.youtube.com/watch?v=S7sNPgf7Bl8) | Video · [4 notes](calls-and-visits.md#who-signed-for-the-grease) | 38:00 |
 | 2024-07-02 | [Top Thrill 2 and six flags merger update possibly? maybe?](https://www.youtube.com/watch?v=qbUC_LdWNcg) | Video | 9:38 |
 | 2024-06-19 | [Thorpe park valleys hyperia and I have a video to talk about why these things happen.](https://www.youtube.com/watch?v=iBB8fiM6dSY) | Short | 0:20 |
 | 2024-06-14 | [Top Thrills 2 wheel carrier analysis](https://www.youtube.com/watch?v=Ykqs5QsS_iw) | Video · [4 notes](calls-and-visits.md#who-could-sign-off-a-weld) | 49:18 |
-| 2024-06-07 | [New update and what’s happening on Hyperia at Thorpe park!](https://www.youtube.com/watch?v=jhSDHsdvA1Y) | Video | 24:18 |
+| 2024-06-07 | [New update and what’s happening on Hyperia at Thorpe park!](https://www.youtube.com/watch?v=jhSDHsdvA1Y) | Video · [2 notes](calls-and-visits.md#keeping-a-spare-compressor-on-hand) | 24:18 |
 | 2024-05-30 | [New top thrill 2 update and it’s not the usual video you have seen so far!!](https://www.youtube.com/watch?v=uySeUmDuPK4) | Short | 0:16 |
 | 2024-05-30 | [Breaking Top Thrill 2 News!!!! not the normal](https://www.youtube.com/watch?v=4zqbCYtuc9E) | Video | 5:14 |
-| 2024-05-29 | [Hyperia is having some trouble too. Top thills sympathy pains?](https://www.youtube.com/watch?v=YIQyAYP4DUE) | Video | 18:39 |
+| 2024-05-29 | [Hyperia is having some trouble too. Top thills sympathy pains?](https://www.youtube.com/watch?v=YIQyAYP4DUE) | Video · [1 note](calls-and-visits.md#a-lift-motor-fails-overnight) | 18:39 |
 | 2024-05-17 | [Top Thrill 2 or TT2 return date and what’s going on with the new ride.](https://www.youtube.com/watch?v=jgBphhS86Js) | Video · [4 notes](work.md#what-came-back-from-the-wheel-shop) | 30:22 |
 | 2023-11-03 | [The New Cedar Flags News](https://www.youtube.com/watch?v=NtqBlIpAheQ) | Video · [3 notes](calls-and-visits.md#when-a-television-crew-wants-a-camera-on-the-train) | 27:39 |
 | 2023-08-19 | [My thoughts on Zamperla and Top Thrills Dragster getting a Zamperla makeover](https://www.youtube.com/watch?v=kQ5GQibrmZM) | Replay · [4 notes](calls-and-visits.md#learning-to-read-the-controller-and-finding-a-mislabeled-fault) | 48:05 |
-| 2023-07-30 | [Lightning train views and thoughts of what’s to come from Zamperla](https://www.youtube.com/watch?v=ffte2wcSHLk) | Video | 16:14 |
-| 2023-07-13 | [FURY 325 SUPPORT IS COMING IN HOT! 500 cycles and open right? not quite.](https://www.youtube.com/watch?v=0DnJFIYhbic) | Video | 11:04 |
-| 2023-07-07 | [Carowinds does not say much on their statement about Fury 325](https://www.youtube.com/watch?v=en2ubuz8WfE) | Short | 1:01 |
+| 2023-07-30 | [Lightning train views and thoughts of what’s to come from Zamperla](https://www.youtube.com/watch?v=ffte2wcSHLk) | Video · [1 note](calls-and-visits.md#what-a-different-wheel-carrier-does-to-the-inspection-schedule) | 16:14 |
+| 2023-07-13 | [FURY 325 SUPPORT IS COMING IN HOT! 500 cycles and open right? not quite.](https://www.youtube.com/watch?v=0DnJFIYhbic) | Video · [2 notes](calls-and-visits.md#when-testing-ends-on-a-friday) | 11:04 |
+| 2023-07-07 | [Carowinds does not say much on their statement about Fury 325](https://www.youtube.com/watch?v=en2ubuz8WfE) | Short · [1 note](calls-and-visits.md#the-parks-plan-to-check-a-replacement-support) | 1:01 |
 | 2023-07-01 | [Support beam cracked Fury 325 Carowinds When Will It Reopen?](https://www.youtube.com/watch?v=-E2_dSd1q7o) | Video | 11:54 |
-| 2023-06-29 | [Top thrills dragster track has brake fins already mounted. Odd #realignmentneeded](https://www.youtube.com/watch?v=g7bVJ-HuNWw) | Short | 0:35 |
-| 2022-10-30 | [Top thrills new for 2024 click bait](https://www.youtube.com/watch?v=DLhEUDR7i2M) | Video | 21:15 |
+| 2023-06-29 | [Top thrills dragster track has brake fins already mounted. Odd #realignmentneeded](https://www.youtube.com/watch?v=g7bVJ-HuNWw) | Short · [1 note](calls-and-visits.md#why-mounting-a-stator-early-matters) | 0:35 |
+| 2022-10-30 | [Top thrills new for 2024 click bait](https://www.youtube.com/watch?v=DLhEUDR7i2M) | Video · [1 note](calls-and-visits.md#where-a-defective-coach-went-for-repair) | 21:15 |
 
 [Back to subjects](#subjects)
 
@@ -675,7 +675,7 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 | 2024-09-04 | [Things you don’t do at work. #shorts #pants #shoes #belt](https://www.youtube.com/watch?v=p_BCVYjC65I) | Short | 0:15 |
 | 2024-09-01 | [Ryan’s Quick Sunday Safety tips; 13 Vice tips #shorts](https://www.youtube.com/watch?v=KgbMVMV_aoo) | Short | 0:27 |
 | 2024-08-25 | [Ryan’s Quick Sunday Safety tips: 8 Chemical lock up #shorts](https://www.youtube.com/watch?v=dD7D5TZsXMQ) | Short | 0:25 |
-| 2024-08-25 | [Ryan’s Quick Sunday Safety tips; 11 Ryan’s G Gloves #shorts](https://www.youtube.com/watch?v=_pEjWt_-wB0) | Short | 0:43 |
+| 2024-08-25 | [Ryan’s Quick Sunday Safety tips; 11 Ryan’s G Gloves #shorts](https://www.youtube.com/watch?v=_pEjWt_-wB0) | Short · [1 note](calls-and-visits.md#what-the-g-on-ryans-glove-means) | 0:43 |
 | 2024-08-25 | [Ryan’s Quick Sunday Safety tips; 10 Working with magnets #shorts](https://www.youtube.com/watch?v=WXYa4CUDkoY) | Short | 0:34 |
 | 2024-08-25 | [Ryan’s Quick Sunday Safety tips; 12 Engine off before service #shorts](https://www.youtube.com/watch?v=Bsk7VQHSbGQ) | Short | 0:22 |
 | 2024-08-25 | [Ryan’s Quick Sunday Safety tips; 7 Ear plugs #shorts](https://www.youtube.com/watch?v=0cDsZDBH-k4) | Short | 0:28 |
@@ -756,22 +756,22 @@ We assigned one browsing subject per upload. A title preserves the uploader’s 
 
 ### Caption checks on December 30, 2026
 
-The [check log](caption-checks.tsv) has one row per upload. This pass added 929 passages across 258 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 302 uploads still have no timed notes.
+We checked all 559 uploads that had no passages on December 29. We obtained captions for 532, selected passages from 272 and recorded a reason for passing over each of the other 260. On 27 watch pages, the expanded description had no transcript control. Those pages could change.
 
-- **258** · `timed` · New passages in the guide
+The [check log](caption-checks.tsv) has one row per upload. This pass added 949 passages across 273 uploads, including more of [the July account](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=653s) already in the guide. The other 15 previously excerpted uploads retain their earlier checks. 287 uploads still have no timed notes.
+
+- **273** · `timed` · New passages in the guide
 - **15** · `prior` · Passages from the earlier review
-- **188** · `screened` · Caption text checked without selecting a passage. See the reason in the row
-- **10** · `captions-retrieved` · Caption text obtained. No passage selected yet
-- **16** · `no-transcript` · No transcript offered on the watch page at this check
-- **88** · `listing` · Catalogue only. No transcript check yet
+- **260** · `screened` · Caption text checked without selecting a passage. See the reason in the row
+- **27** · `no-transcript` · No transcript offered on the watch page at this check
 
-The first three rows are the July account, September hiring discussion and November roundtable. The other checks follow the subjects we investigated, with the remaining earlier reviews at the end. A failed retrieval says nothing about whether a caption track exists. Cue counts and final start times describe the text returned, not the completeness or accuracy of a transcript. Neither repeated stories nor Shorts cut from a longer talk constitute independent accounts.
+The first three rows are [the July account](../youtube.md#ride-mechanics), [the September hiring discussion](work.md#what-can-you-do-with-this-bearing) and [the November roundtable](work.md#who-gets-the-third-train). The other checks follow the subjects we investigated, with the remaining earlier reviews at the end. Including the July account, the 533 transcripts obtained this time contained 72,334 timed cues. Cue counts and final start times describe the text returned, not the completeness or accuracy of a transcript. Neither repeated stories nor Shorts cut from a longer talk constitute independent accounts.
 
 ### Repeated passages
 
 [The Short about a cable](https://www.youtube.com/watch?v=_r4csTC2w44) ends just before [the longer account gets to the gauge](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=2738s). The two tell one story.
 
-The [side-by-side time links](repeated-passages.tsv) pair 117 of 173 Shorts with at least one longer upload in the caption text obtained this time. There are 125 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
+The [side-by-side time links](repeated-passages.tsv) pair 119 of 236 Shorts with at least one longer upload in the caption text obtained this time. There are 127 pairs. Each row locates the longest identical run of at least 30 consecutive words for that pair. We lowercased the text, removed apostrophes and compared runs of English letters and digits, ignoring punctuation and cue boundaries. Each link goes to the cue containing the first matched word. The word counts measure caption overlap. A repeated introduction can match too, and automatic caption errors or editing can hide a repeat. The links help compare accounts. They don’t establish which recording came first.
 
 Three streams also have rebroadcasts. The captions overlap across the discussions and the later titles identify them as reruns. Follow the link for the version cited in a note. The clocks can differ and the title of the Speed rebroadcast advertises additional footage.
 
@@ -783,31 +783,31 @@ Three streams also have rebroadcasts. The captions overlap across the discussion
 
 ### Passages by subject
 
-| Subject | Uploads | With notes | Passages | Screened, no notes | No text | Awaiting review |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Getting hired and learning the job](#getting-hired-and-learning-the-job) | 11 | 8 | 79 | 3 | 0 | 0 |
-| [Mechanics in conversation](#mechanics-in-conversation) | 7 | 6 | 62 | 1 | 0 | 0 |
-| [Opening, closing and ride calls](#opening-closing-and-ride-calls) | 17 | 17 | 83 | 0 | 0 | 0 |
-| [Inspections, parts and repairs](#inspections-parts-and-repairs) | 26 | 23 | 95 | 3 | 0 | 0 |
-| [Park operations and seasonal work](#park-operations-and-seasonal-work) | 24 | 20 | 77 | 4 | 0 | 0 |
-| [Budgets, construction and retirement](#budgets-construction-and-retirement) | 40 | 23 | 95 | 16 | 1 | 0 |
-| [Restraints, seats and gates](#restraints-seats-and-gates) | 17 | 9 | 24 | 8 | 0 | 0 |
-| [Controls, sensors and dispatch](#controls-sensors-and-dispatch) | 29 | 17 | 55 | 12 | 0 | 0 |
-| [Wheels, track and transfers](#wheels-track-and-transfers) | 26 | 8 | 36 | 15 | 3 | 0 |
-| [Lifts, launches and brakes](#lifts-launches-and-brakes) | 47 | 20 | 82 | 24 | 3 | 0 |
-| [Coaster designs](#coaster-designs) | 15 | 9 | 24 | 6 | 0 | 0 |
-| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 13 | 48 | 16 | 0 | 0 |
-| [Other rides and effects](#other-rides-and-effects) | 15 | 9 | 23 | 6 | 0 | 0 |
-| [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) | 38 | 27 | 60 | 10 | 1 | 0 |
-| [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) | 51 | 25 | 62 | 26 | 0 | 0 |
-| [Ride updates and park news](#ride-updates-and-park-news) | 38 | 9 | 32 | 1 | 0 | 28 |
-| [Park visits and ride footage](#park-visits-and-ride-footage) | 52 | 21 | 35 | 9 | 0 | 22 |
-| [Sunday safety tips and shop safety](#sunday-safety-tips-and-shop-safety) | 50 | 0 | 0 | 2 | 0 | 48 |
-| [Garage projects, models and tools](#garage-projects-models-and-tools) | 10 | 0 | 0 | 6 | 4 | 0 |
-| [Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) | 33 | 9 | 25 | 20 | 4 | 0 |
-| **All subjects** | 575 | 273 | 997 | 188 | 16 | 98 |
+| Subject | Uploads | With notes | Passages | Screened, no notes | No text |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Getting hired and learning the job](#getting-hired-and-learning-the-job) | 11 | 8 | 79 | 3 | 0 |
+| [Mechanics in conversation](#mechanics-in-conversation) | 7 | 6 | 62 | 1 | 0 |
+| [Opening, closing and ride calls](#opening-closing-and-ride-calls) | 17 | 17 | 83 | 0 | 0 |
+| [Inspections, parts and repairs](#inspections-parts-and-repairs) | 26 | 23 | 95 | 3 | 0 |
+| [Park operations and seasonal work](#park-operations-and-seasonal-work) | 24 | 20 | 77 | 4 | 0 |
+| [Budgets, construction and retirement](#budgets-construction-and-retirement) | 40 | 23 | 95 | 16 | 1 |
+| [Restraints, seats and gates](#restraints-seats-and-gates) | 17 | 9 | 24 | 8 | 0 |
+| [Controls, sensors and dispatch](#controls-sensors-and-dispatch) | 29 | 17 | 55 | 12 | 0 |
+| [Wheels, track and transfers](#wheels-track-and-transfers) | 26 | 8 | 36 | 15 | 3 |
+| [Lifts, launches and brakes](#lifts-launches-and-brakes) | 47 | 20 | 82 | 24 | 3 |
+| [Coaster designs](#coaster-designs) | 15 | 9 | 24 | 6 | 0 |
+| [Water rides, towers and swings](#water-rides-towers-and-swings) | 29 | 13 | 48 | 16 | 0 |
+| [Other rides and effects](#other-rides-and-effects) | 15 | 9 | 23 | 6 | 0 |
+| [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) | 38 | 27 | 60 | 10 | 1 |
+| [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) | 51 | 25 | 62 | 26 | 0 |
+| [Ride updates and park news](#ride-updates-and-park-news) | 38 | 23 | 51 | 14 | 1 |
+| [Park visits and ride footage](#park-visits-and-ride-footage) | 52 | 21 | 35 | 22 | 9 |
+| [Sunday safety tips and shop safety](#sunday-safety-tips-and-shop-safety) | 50 | 1 | 1 | 48 | 1 |
+| [Garage projects, models and tools](#garage-projects-models-and-tools) | 10 | 0 | 0 | 6 | 4 |
+| [Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) | 33 | 9 | 25 | 20 | 4 |
+| **All subjects** | 575 | 288 | 1017 | 260 | 27 |
 
-Each upload has one catalogue subject. A video with notes may cover several other subjects. “No text” includes unsuccessful checks. The [log](caption-checks.tsv) gives the reason for each one.
+Each upload has one catalogue subject. A video with notes may cover several other subjects. “No text” means the expanded description offered no transcript. The [log](caption-checks.tsv) gives the reason for each one.
 
 The [data](uploads.tsv) give the upload position, tab and tab position at collection. Positions change as the channel grows. Use `youtube_id` to join to the [selected videos](../youtube-videos.tsv) and [timed notes](../youtube-moments.tsv). A zero in `caption_notes` means the guide has no timed note for that upload. It says nothing about whether captions exist.
 

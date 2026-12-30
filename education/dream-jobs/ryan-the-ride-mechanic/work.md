@@ -68,8 +68,9 @@ The numbers count uploads with new notes in each section. [The July interview](.
 [Other rides and effects](ride-systems.md#other-rides-and-effects) · 9<br>
 [Stops, breakdowns and evacuations](calls-and-visits.md#stops-breakdowns-and-evacuations) · 26<br>
 [Incident commentary and follow-ups](calls-and-visits.md#incident-commentary-and-follow-ups) · 25<br>
-[Ride updates and park news](calls-and-visits.md#ride-updates-and-park-news) · 8<br>
+[Ride updates and park news](calls-and-visits.md#ride-updates-and-park-news) · 22<br>
 [Park visits and ride footage](calls-and-visits.md#park-visits-and-ride-footage) · 20<br>
+[Sunday safety tips and shop safety](calls-and-visits.md#sunday-safety-tips-and-shop-safety) · 1<br>
 [Channel news, viewer questions and other uploads](calls-and-visits.md#channel-news-viewer-questions-and-other-uploads) · 6
 
 ## Getting hired

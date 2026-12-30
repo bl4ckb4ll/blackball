@@ -22,13 +22,13 @@
 
 Choose a video to start at the beginning or a time to jump in. **Captions** mark when someone starts talking about the task. **Chapters** mark a section the uploader named. A dash in the data means we couldn’t establish that detail.
 
-[389 videos in the main catalogue](youtube-videos.tsv) · [1471 timestamps and 15 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
+[404 videos in the main catalogue](youtube-videos.tsv) · [1,491 timestamps and 15 whole-video notes](youtube-moments.tsv) · [Solar crew accounts](solar/README.md) · [Solar job ads](solar/by-role.md)
 
 ## Ride mechanics
 
 **[Getting hired and learning the rides](ryan-the-ride-mechanic/work.md)** · [Three mechanics compare assignments](ryan-the-ride-mechanic/work.md#who-gets-the-third-train) · [Winter overhauls and Halloween](ryan-the-ride-mechanic/work.md#winter-overhauls-and-halloween) · [Parks and suppliers](ryan-the-ride-mechanic/parks.md)
 
-In [the September hiring discussion](https://www.youtube.com/watch?v=8Q_dPIgfufs&t=1258s), Ryan has a bearing and a tube of grease for an applicant. In [the November roundtable](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=4937s), Bo remembers getting a question about a brake he knew from the bike shop. The tables here and in [the companion guide](ryan-the-ride-mechanic/work.md) link 997 passages in 273 uploads.
+In [the September hiring discussion](https://www.youtube.com/watch?v=8Q_dPIgfufs&t=1258s), Ryan has a bearing and a tube of grease for an applicant. In [the November roundtable](https://www.youtube.com/watch?v=4sQlU3oHF-s&t=4937s), Bo remembers getting a question about a brake he knew from the bike shop. The tables here and in [the companion guide](ryan-the-ride-mechanic/work.md) link 1,017 passages in 288 uploads.
 
 [Ryan The Ride Mechanic · All 575 uploads by subject](ryan-the-ride-mechanic/README.md) · [Chronological list](ryan-the-ride-mechanic/uploads.tsv)
 
@@ -148,7 +148,7 @@ Ryan tells two stories about how a mechanic gets a reputation. Other mechanics w
 
 Checked December 29, 2026. The left column uses short descriptions. The [video list](youtube-videos.tsv) preserves the titles and channels as indexed. YouTube can localize titles and dates. Dates use UTC where available and the listing date otherwise. Places refer to what the source identifies. POV means the camera is presented as the worker’s point of view.
 
-The notes come from public video descriptions, chapter lists and transcripts, including automatic captions. English summaries of French, German and Spanish videos are ours. The links point to starts, so a remark may continue across several captions. The 273 selections from Ryan’s channel include interviews, examples, demonstrations and skits. The [companion guide](ryan-the-ride-mechanic/work.md) labels the formats. We used the group for remarks where the captions leave the speaker unclear. [Caption checks](ryan-the-ride-mechanic/caption-checks.tsv) distinguish listings from transcripts and timed notes.
+The notes come from public video descriptions, chapter lists and transcripts, including automatic captions. English summaries of French, German and Spanish videos are ours. The links point to starts, so a remark may continue across several captions. The 288 selections from Ryan’s channel include interviews, examples, demonstrations and skits. The [companion guide](ryan-the-ride-mechanic/work.md) labels the formats. We used the group for remarks where the captions leave the speaker unclear. [Caption checks](ryan-the-ride-mechanic/caption-checks.tsv) distinguish listings from transcripts and timed notes.
 
 Playback stalled during spot checks of the solar and electrical videos. Across the catalogue we haven’t verified the pictures, cuts or pace of work. A running time measures the video alone.
 

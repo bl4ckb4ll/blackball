@@ -4,6 +4,8 @@
 
 Ryan had built and wired a stock car. The park put him on [go-karts for two years](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=537s). He got to [help the coaster mechanics](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=579s) once the karts were running. If you took a job at a park, which part of the day would be yours to learn another ride?
 
+The [source table](parks.tsv) traces 115 records to specific caption passages. For 38 others, a title gave us the name of a park, ride or firm to investigate. Each row identifies the separate source for the job, product or relationship.
+
 <details>
 <summary>Find a park, supplier or service</summary>
 
@@ -39,6 +41,12 @@ Ryan had built and wired a stock car. The park put him on [go-karts for two year
 - [AIMS International and the QSI certificate](#aims-international-and-the-qsi-certificate)
 - [Mack Rides](#mack-rides)
 - [Rockwell Automation](#rockwell-automation)
+- [The jobs at the park that closes](#the-jobs-at-the-park-that-closes)
+- [Different trades at Cedar Point](#different-trades-at-cedar-point)
+- [Carowinds and the records behind a repair](#carowinds-and-the-records-behind-a-repair)
+- [Who trains the operators’ trainers?](#who-trains-the-operators-trainers)
+- [From ride host to operator at Thorpe Park](#from-ride-host-to-operator-at-thorpe-park)
+- [Steel Curtain at Kennywood](#steel-curtain-at-kennywood)
 - [Fun-Plex](#fun-plex)
 - [U.S. Tsubaki](#us-tsubaki)
 - [Dynamic Attractions](#dynamic-attractions)
@@ -334,6 +342,46 @@ The [factory apprenticeship descriptions](https://www.mack-rides.com/careers) di
 ## Rockwell Automation
 
 [Ryan remembers a specification for GuardLogix on his installation](https://www.youtube.com/watch?v=QDM36zPqYkg&t=760s). Rockwell’s [three-day course on GuardLogix](https://www.rockwellautomation.com/en-us/support/workforce-development-training/instructor-led/guardlgx-application-dev-trblsht-saf-log104.html) assumes experience. Before taking it, students need knowledge of machine safety standards and credit for one of two programming courses. They learn to create a project and troubleshoot a system that was already in service.
+
+## The jobs at the park that closes
+
+[At 8:27 in the rebroadcast](https://www.youtube.com/watch?v=cmjD_tk423M&t=507s), Ryan says his crew looked for equipment they could use when another park announced a closure. [Six Flags’ May 2025 announcement](https://www.sec.gov/Archives/edgar/data/1999001/000119312525110131/d943322dex991.htm) gives a figure for the workers on the other end of such a decision. Six Flags America in Bowie employed about **70 full-time workers**. The company promised severance and other benefits to eligible workers. It didn’t say how many people qualified or how many seasonal jobs would go. The [2025 annual report](https://www.sec.gov/Archives/edgar/data/1999001/000199900126000048/fun-20251231.htm) confirms the property closed after the season.
+
+## Different trades at Cedar Point
+
+[The opening-day title](https://www.youtube.com/watch?v=sryX8a4g-HU) leads to several ways of sorting jobs in Sandusky.
+
+- [Electrical controls technician](https://jobs.sixflags.com/en/job/sandusky/electrical-controls-technician/42509/102596954512) pays $42.40 an hour year-round. Cedar Point requires the technician to join the electrical union and lists a driver’s license. It prefers three to five years of industrial controls experience. The technician calibrates equipment, reads schematics and controller logic, and diagnoses faults in relays, motors and drives.
+- A [January 30, 2027 maintenance hiring event](https://jobs.sixflags.com/en/job/sandusky/maintenance-hiring-event-hiring-ride-maintenance-landscaping-animation-technicians-carpenters-and-m/42509/104595268928) lists ride maintenance, carpentry, plumbing, the engine house and water quality. Cedar Point advertises possible same-day hiring and onboarding for people already hired. Seasonal or full-time status depends on the position.
+- A separate [2019 NLRB docket](https://www.nlrb.gov/case/08-RC-247325) describes a proposed unit of ride mechanics that included seasonal, regular part-time and full-time workers. It lists 50 employees, the Indiana Kentucky Ohio Regional Council of Carpenters as petitioner and Laborers’ Local 480 as intervenor. The listing alone can’t tell us which union, if any, represents those mechanics today.
+
+## Carowinds and the records behind a repair
+
+[At 1:35 Ryan reads a statement about a foundation](https://www.youtube.com/watch?v=ytgPwuXevAs&t=95s). [At 0:28 in a different upload](https://www.youtube.com/watch?v=en2ubuz8WfE&t=28s) he summarizes plans for a replacement column. The following records describe jobs and paperwork. They don’t identify who performed either repair.
+
+A [senior ride mechanic opening in Charlotte](https://jobs.sixflags.com/en/job/charlotte/mechanic-senior-ride-maintenance/42509/104643250176) asks for seven years of mechanical maintenance, including four working on rides. The mechanic listens as well as looks on rounds, tests repairs, takes part in annual overhauls and reports ride status in writing and in person. Depending on experience, the mechanic may weld or run a lathe or mill. The job calls for availability on nights, weekends and holidays.
+
+[Carowinds’ 2027 return application](https://jobs.sixflags.com/en/job/charlotte/carowinds-returning-team-members-for-2027-season/42509/103426799808) asks seasonal staff to use their old accounts so the park can match their employment history. The job, department, experience and previous service all figure in rehire pay.
+
+The [North Carolina Department of Labor](https://www.labor.nc.gov/safety-and-health/amusement-device/non-destructive-testing) lists what an owner supplies for a repair involving welding or structural changes, including the welder’s certification, a written repair procedure and a testing company’s confirmation of checks before and after repair. Reports must give the signature and certification level of whoever ran the test and whoever interpreted the result.
+
+## Who trains the operators’ trainers?
+
+[The Six Flags announcement title](https://www.youtube.com/watch?v=lEkAnCDGU1c) prompted a check of [Six Flags’ own list of outside firms](https://www.sixflags.com/blog/ride-safety-at-six-flags). It names International Ride Training for operator instruction and evaluation.
+
+The [iROC program](https://ridetraining.com/iroc-program/) licenses instructors who train the park’s own trainers. Both can teach and test operators at the ride and in the classroom. Operators sit a written exam and demonstrate their skills at the ride. An [operator’s certificate](https://ridetraining.com/certifications/) lasts one year and an instructor’s lasts two. The supplier describes two unannounced audits a year, typically sampling twelve ride locations. A failed audit triggers another visit. These are program terms. They give no park’s audit results.
+
+## From ride host to operator at Thorpe Park
+
+[Ryan’s title about Hyperia and Colossus](https://www.youtube.com/watch?v=6kvqL11pCAw) led to two earlier park records. They describe staffing across the park without establishing who worked on either ride.
+
+[In 2019 Nicola Gridelli](https://www.thorpepark.com/blog/introducing-nicola-gridelli/) told Thorpe Park she had started as a host at 16 in 2016 and become an operator on Derren Brown’s Ghost Train at 18. By the 2018 season she had reached Type 1, the classification for large coasters. Her morning started with a briefing. At the ride she did checks and paperwork, got a manager’s signature and ran a test cycle.
+
+The park’s [earlier safety guide](https://www.thorpepark.com/media/5epbkspw/tpr-health-and-safety-booklet.pdf) describes hundreds of hours of supervision for operators, refresher courses and separate leadership training for managers. Engineers train on each ride and undergo continuing assessment. Their checks on restraints, brakes and emergency equipment precede the handover to operations. The park counts at least eight hours of labor to prepare one large coaster for opening and describes a separate annual inspection by an independent body.
+
+## Steel Curtain at Kennywood
+
+[At 1:35 Ryan plays part of a press event](https://www.youtube.com/watch?v=ZMvoCHL1HKI&t=95s) about testing with outside experts. [Kennywood’s May 8, 2025 announcement](https://www.kennywood.com/content/dam/knw/media-center/2025-releases/May%208%2C%202025%20-%20Kennywood%E2%80%99s%20Record%20Setting%20Steel%20Curtain%20Roller%20Coaster%20Roars%20Back%20May%2024.pdf) names S&S Worldwide, the manufacturer, and says outside engineers also worked on the yearlong modification that began in 2024. They added three columns and more bracing. The park leaves the outside engineers unnamed.
 
 ## Fun-Plex
 

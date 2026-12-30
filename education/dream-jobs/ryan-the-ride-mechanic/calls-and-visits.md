@@ -6,8 +6,9 @@
 
 [Stops, breakdowns and evacuations](#stops-breakdowns-and-evacuations) · 26<br>
 [Incident commentary and follow-ups](#incident-commentary-and-follow-ups) · 25<br>
-[Ride updates and park news](#ride-updates-and-park-news) · 8<br>
+[Ride updates and park news](#ride-updates-and-park-news) · 22<br>
 [Park visits and ride footage](#park-visits-and-ride-footage) · 20<br>
+[Sunday safety tips and shop safety](#sunday-safety-tips-and-shop-safety) · 1<br>
 [Channel news, viewer questions and other uploads](#channel-news-viewer-questions-and-other-uploads) · 6
 
 Each link marks the start of a passage in the captions. The format below each title distinguishes recollections and examples from skits and speculation about particular rides.
@@ -512,6 +513,13 @@ Mechanic’s comparison · Ryan
 
 - [22:57](https://www.youtube.com/watch?v=zqCWPx_PYug&t=1377s) Ryan remembers his park moving a different coaster after a series of injuries. A firm they hired redesigned parts of it before installation at the next park. He is unsure where it went.
 
+### Scanning a wooden coaster for a model
+
+[TT2: recap, examine, and predict.](https://www.youtube.com/watch?v=jIqJSR3BUMA) · 2024-09-06 · 32:00<br>
+Mechanic’s comparison · Ryan
+
+- [18:21](https://www.youtube.com/watch?v=jIqJSR3BUMA&t=1101s) Ryan recalls a laser survey of his park’s wooden coaster before an RMC conversion. It took a long time but produced something close to a full digital model. He doesn’t know whether the work at Top Thrill 2 was the same.
+
 ### When a television crew wants a camera on the train
 
 [The New Cedar Flags News](https://www.youtube.com/watch?v=NtqBlIpAheQ) · 2023-11-03 · 27:39<br>
@@ -520,6 +528,102 @@ Mechanic’s account · Ryan
 - [23:21](https://www.youtube.com/watch?v=NtqBlIpAheQ&t=1401s) Ryan says maintenance had to sign off on camera mounts when television crews filmed on the coasters.
 - [23:53](https://www.youtube.com/watch?v=NtqBlIpAheQ&t=1433s) A wooden coaster came back with an apparently empty camera stand. Before anyone had to search the infield, the crew found the camera in the car’s floor pan.
 - [25:37](https://www.youtube.com/watch?v=NtqBlIpAheQ&t=1537s) Ryan recalls escorting a camera operator to a position under an Impulse coaster and staying with him while the crew sent the train.
+
+### Keeping a spare compressor on hand
+
+[New update and what’s happening on Hyperia at Thorpe park!](https://www.youtube.com/watch?v=jhSDHsdvA1Y) · 2024-06-07 · 24:18<br>
+Mechanic’s comparison · Ryan
+
+- [3:46](https://www.youtube.com/watch?v=jhSDHsdvA1Y&t=226s) Ryan’s park kept several backup compressors, from small units for a single ride to diesel machines for larger systems. He recalls brand-new compressors failing within days.
+- [15:15](https://www.youtube.com/watch?v=jhSDHsdvA1Y&t=915s) Ryan remembers how much stair climbing it took to replace the chain liner while overhauling a lift hill.
+
+### Doing visible repairs while the park is open
+
+[Thorpe park issues with Hyperia and Colossus](https://www.youtube.com/watch?v=6kvqL11pCAw) · 2025-03-31 · 24:01<br>
+Mechanic’s comparison · Ryan
+
+- [15:10](https://www.youtube.com/watch?v=6kvqL11pCAw&t=910s) Ryan has seen a second bolt fail soon after someone replaced the first one in a pair. That experience explains why he would want both replaced together.
+- [15:47](https://www.youtube.com/watch?v=6kvqL11pCAw&t=947s) Ryan recalls disliking repairs in view of visitors filming them. For a conspicuous job he says he would ask management to keep the ride closed and let the crew work after hours.
+
+### What Carowinds reported about a foundation
+
+[Fury 325 foundation issues](https://www.youtube.com/watch?v=ytgPwuXevAs) · 2026-07-27 · 23:19<br>
+Park statement read by Ryan · Ryan
+
+- [1:35](https://www.youtube.com/watch?v=ytgPwuXevAs&t=95s) Ryan reads a statement from Carowinds. The park says a routine inspection on July 7 revealed a foundation problem. It took the ride out of service, notified regulators and began repairs that day.
+
+### Borrowing a seat back from a train in the shop
+
+[Top Thrill 2 will it stay down?](https://www.youtube.com/watch?v=Pa2cYhmyrv8) · 2025-06-08 · 21:29<br>
+Mechanic’s comparison · Ryan
+
+- [4:26](https://www.youtube.com/watch?v=Pa2cYhmyrv8&t=266s) Ryan recalls having no spare seat backs in inventory. If two trains were in service he could borrow from a third under overhaul. Trains painted in different colors made the swap obvious.
+
+### Who would test Steel Curtain?
+
+[EPIC Steel Curtain update and thoughts](https://www.youtube.com/watch?v=ZMvoCHL1HKI) · 2025-04-17 · 21:17<br>
+Press event excerpt and commentary · Ryan
+
+- [1:35](https://www.youtube.com/watch?v=ZMvoCHL1HKI&t=95s) In a press event recording Ryan plays and discusses, the park says its own staff and outside experts will conduct several rounds of testing. The excerpt does not name the outside firm.
+
+### Where a defective coach went for repair
+
+[Top thrills new for 2024 click bait](https://www.youtube.com/watch?v=DLhEUDR7i2M) · 2022-10-30 · 21:15<br>
+Mechanic’s comparison · Ryan
+
+- [4:20](https://www.youtube.com/watch?v=DLhEUDR7i2M&t=260s) Ryan remembers a new train for the Impulse coaster arriving from Italy. The park had to send one coach back there for repair.
+
+### A lift motor fails overnight
+
+[Hyperia is having some trouble too. Top thills sympathy pains?](https://www.youtube.com/watch?v=YIQyAYP4DUE) · 2024-05-29 · 18:39<br>
+Mechanic’s comparison · Ryan
+
+- [6:40](https://www.youtube.com/watch?v=YIQyAYP4DUE&t=400s) Ryan recalls a fault in the lift drive of a floorless coaster he worked on. The motor overheated overnight while the ride and cooling fans were off. He doubts this explains Hyperia’s stoppage.
+
+### New rides during the first few months
+
+[Top Thrill 2 opens up back on top](https://www.youtube.com/watch?v=hmwOPnNTYVU) · 2025-06-10 · 16:43<br>
+Mechanic’s examples and an unverified post · Ryan
+
+- [10:38](https://www.youtube.com/watch?v=hmwOPnNTYVU&t=638s) On an RMC coaster Ryan helped assemble, the restraints failed on opening day. He remembers other RMC rides in the same system having to close too.
+- [11:21](https://www.youtube.com/watch?v=hmwOPnNTYVU&t=681s) Having assembled a Premier ride, Ryan recognizes the problem of bolt patterns failing to line up. He says the first four or five months in service can be especially difficult for maintenance.
+- [13:32](https://www.youtube.com/watch?v=hmwOPnNTYVU&t=812s) Ryan reads a post alleging a dispute with management over inspections and intervention by union representatives. He expressly says he cannot verify whether the writer is a park mechanic.
+
+### What a different wheel carrier does to the inspection schedule
+
+[Lightning train views and thoughts of what’s to come from Zamperla](https://www.youtube.com/watch?v=ffte2wcSHLk) · 2023-07-30 · 16:14<br>
+Mechanic’s comparison · Ryan
+
+- [1:56](https://www.youtube.com/watch?v=ffte2wcSHLk&t=116s) Ryan recalls buying components machined from solid stock. In his experience an outside visual inspection still came due each year even when more expensive testing came at longer intervals.
+
+### Who gets the call for a spare on a new ride?
+
+[Toxicator is making a lot of noise that people hate at alton towers](https://www.youtube.com/watch?v=-DU60cbeQDY) · 2025-04-01 · 15:44<br>
+Parts procurement · Ryan
+
+- [10:05](https://www.youtube.com/watch?v=-DU60cbeQDY&t=605s) Ryan describes a gap between the spares delivered with a new ride and the park’s own orders arriving. An early failure can mean an emergency call to the factory for overnight delivery or a courier from a nearby supplier.
+
+### When testing ends on a Friday
+
+[FURY 325 SUPPORT IS COMING IN HOT! 500 cycles and open right? not quite.](https://www.youtube.com/watch?v=0DnJFIYhbic) · 2023-07-13 · 11:04<br>
+Mechanic’s comparison · Ryan
+
+- [7:44](https://www.youtube.com/watch?v=0DnJFIYhbic&t=464s) Ryan describes calling the crew back after running loaded trains on new track to check the flange bolts for movement and retighten them.
+- [9:48](https://www.youtube.com/watch?v=0DnJFIYhbic&t=588s) At his former park, Ryan says, finishing work on a Friday night could mean waiting until Monday for a state inspector. He doesn’t know what Carowinds arranged.
+
+### The park’s plan to check a replacement support
+
+[Carowinds does not say much on their statement about Fury 325](https://www.youtube.com/watch?v=en2ubuz8WfE) · 2023-07-07 · 1:01<br>
+Park statement summarized by Ryan · Ryan
+
+- [0:28](https://www.youtube.com/watch?v=en2ubuz8WfE&t=28s) Ryan summarizes a plan to replace a column, run 500 cycles with vibration analysis and have B&M inspect again. The statement describes work still to come.
+
+### Why mounting a stator early matters
+
+[Top thrills dragster track has brake fins already mounted. Odd #realignmentneeded](https://www.youtube.com/watch?v=g7bVJ-HuNWw) · 2023-06-29 · 0:35<br>
+Footage commentary · Ryan
+
+- [0:09](https://www.youtube.com/watch?v=g7bVJ-HuNWw&t=9s) Ryan says a stator already mounted on a track section could need realignment or suffer damage during installation. He puts its cost at $14,000 without citing an invoice.
 
 ## Park visits and ride footage
 
@@ -674,6 +778,15 @@ Visits and comparisons with his former park · Ryan
 
 - [3:38](https://www.youtube.com/watch?v=j_obfUSViz0&t=218s) Ryan looks at wheel carriers as the train goes by. His previous park painted them grey so a crack would stand out against the paint.
 - [5:31](https://www.youtube.com/watch?v=j_obfUSViz0&t=331s) At that park passengers could walk across the train through any row. The operations staff had one designated crossing, usually in front of the control panel.
+
+## Sunday safety tips and shop safety
+
+### What the G on Ryan’s glove means
+
+[Ryan’s Quick Sunday Safety tips; 11 Ryan’s G Gloves #shorts](https://www.youtube.com/watch?v=_pEjWt_-wB0) · 2024-08-25 · 0:43<br>
+Personal shop routine, location unspecified · Ryan
+
+- [0:08](https://www.youtube.com/watch?v=_pEjWt_-wB0&t=8s) Ryan marks one pair of gloves for grease. He uses a different pair when painting so oil and silicone from earlier work don’t end up on a clean surface.
 
 ## Channel news, viewer questions and other uploads
 
