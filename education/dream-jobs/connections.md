@@ -10,7 +10,9 @@ Ryan The Ride Mechanic wondered [how long Top Thrill 2 would be down](https://ww
 
 In November 2024 the company started [another coaster at the same park](https://www.greatlakesway.com/cedar-point-sirens-curse/). Its account of *Siren’s Curse* lists 904 piles. Ryan’s catalogue has [a 22-second entry](https://www.youtube.com/watch?v=qrrjO5hf8F0) on the track tipping back into position.
 
-Follow the company out of the park. All three of these jobs are in Ohio.
+For the same ride, [Cedar Point names Vekoma as the manufacturer](https://www.sixflags.com/cedarpoint/attractions/sirens-curse) and [Maclan identifies the job its shop got](https://maclan.com/news/). It supplied the train wheels. Follow the work into [the machine shop in Lakeland, Florida](ryan-the-ride-mechanic/parks.md#maclan-and-vekoma).
+
+Follow the construction company out of the park. All three of these jobs are in Ohio.
 
 | Site | Work Great Lakes lists |
 | --- | --- |

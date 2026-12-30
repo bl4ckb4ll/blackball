@@ -1,0 +1,205 @@
+# Who hires ride mechanics and who supplies the shop?
+
+[Ryan’s channel index](README.md) · [Listen to the mechanics](../youtube.md#ride-mechanics) · [Job ads, supplier records and source locations](parks.tsv)
+
+Ryan had built and wired a stock car. The park put him on [go-karts for two years](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=537s). He got to [help the coaster mechanics](https://www.youtube.com/watch?v=cWP1s8yCIlY&t=579s) once the karts were running. If you took a job at a park, which part of the day would be yours to learn another ride?
+
+[Park jobs](#six-flags) · [Water rides and certification](#holiday-world--splashin-safari) · [Wheel suppliers](#maclan-and-vekoma) · [Controls](#great-coasters-international-and-irvine-ondrey-engineering) · [Supervisors](#six-flags-supervisors) · [The bowling alley](#sun-valley-lanes--games)
+
+## Six Flags
+
+[Ryan identifies one park as a Six Flags park at the time](https://www.youtube.com/watch?v=apnt__21Udg&t=467s). [He describes asking central purchasing to locate spare wheels at another park](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=2166s). The jobs below are two ways into maintenance at the same chain.
+
+| Two ads checked December 30, 2026 | What you bring | What you do |
+| --- | --- | --- |
+| [Vallejo, California · 39027](https://jobs.sixflags.com/job/vallejo/seasonal-entry-level-ride-mechanic-22-00-hr/42509/104402217856) · **$22/hour, seasonal** | The entry-level ad lists 0–1 years of related experience, a driver’s license and proficiency in at least two trades. Automotive work and small-engine repair both count. The park supplies tools. | Work under supervision. Inspect rides, report defects to management or engineering, clean up and update records daily. The list includes winterizing rides and stations. |
+| [Sandusky, Ohio · 35894](https://jobs.sixflags.com/job/sandusky/full-time-maintenance-ride-mechanic/42509/104041267712) · **$35/hour, full-time year-round** | High school diploma or GED, experience in electronics, electrical and mechanical work, your own hand tools. You must join the Laborers Union. | Use machine shop equipment, replace wheels and bearings, change oil, keep inventory and log the day’s inspections and repairs. |
+
+Both jobs can include nights, weekends and holidays. Vallejo promises hours but gives neither the number nor the season dates. Winter duties alone tell you little about how many paychecks to expect.
+
+## Holiday World & Splashin’ Safari
+
+*Santa Claus, Indiana*
+
+[Listen to Ryan describe the noise at Thunderbird](https://www.youtube.com/watch?v=pvU7GZe2Wxk&t=1090s) as a visitor. Who might get called over to that coaster?
+
+The [water park mechanic](https://jobs.holidayworld.com/water-park-maintenance) works full time on rides, pumps, piping and controls. The ad includes basic PLC programming and closing work orders. It prefers at least three years in industrial maintenance. You might also work on Thunderbird, a coaster in the dry park. The park offers pay increases for certification and cross-training. It gives no amounts or schedule for moving between departments.
+
+The [maintenance compliance technician](https://jobs.holidayworld.com/maintenance-compliance) screens incoming work orders, arranges parts, tracks critical spares and designs and evaluates training. This person still troubleshoots controls. The ad lists three to five years in industrial maintenance and a preference for AIMS or NAARSO credentials. It leaves the level open.
+
+**What counts toward certification?** With a documented diploma or GED, [AIMS Level I maintenance](https://www.aimsintl.org/maintenance-certifications/) takes at least 12 months in amusement maintenance and an exam. Coursework starts with renewal, 40 approved hours every two years. [NAARSO Level I inspection](https://naarso.com/wp-content/uploads/2025/11/NAARSO-Certification-Program-Rules-2025.pdf#page=2) calls for two years of ride inspection employment in the last three and 16 approved training hours within two years, among other requirements. Ask who at the park will verify your inspection time.
+
+In [the park’s 2019 account of work on The Voyage](https://holidayworld.com/2019/10/26/maintenance-on-track/), technicians who rode the wooden coasters each morning knew where the rough spots were. About 40 feet needed work. Eight overlapping layers of wood brought the replacement total to over 600 feet. Workers fixed the rails to the handrail to keep them in order. As the telehandler lifted each section, another worker guided it past trees and fencing.
+
+## Cedar Point, Arrow Dynamics and S&S
+
+[Richard worked nights in summer](https://www.youtube.com/watch?v=6_bN-meouuM&t=187s) and spent the winter rebuilding Iron Dragon in the shop. [Cedar Point dates that suspended coaster to 1987](https://www.sixflags.com/cedarpoint/attractions/iron-dragon) and names Arrow Dynamics as the builder.
+
+Who still has the drawings? [S&S acquired some of Arrow’s assets in 2002](https://www.s-s.com/services). It keeps drawings and stocks selected parts. A park can bring the crew in or book time at the Utah shop for work including weld inspections, electrical upgrades and restraint changes. Richard’s account leaves the supplier for his rebuild unknown.
+
+## Rocky Mountain Construction
+
+[Ryan describes one conversion](https://www.youtube.com/watch?v=RdrrA2vaixw&t=1380s) where RMC supplied trains, track and cross ties. His employer chose to supply controls, brakes, air and the lift drive. [Designs from another park](https://www.youtube.com/watch?v=RdrrA2vaixw&t=1443s) let them stock the same bearings, motors and valves.
+
+[Ryan’s crew needed a crane](https://www.youtube.com/watch?v=tZzcA6L2jnw&t=768s) after an RMC conversion left them lifting coaches about 45 feet from the nearest path. [RMC offers to take in its own trains](https://rockymtnconstruction.com/coaster-services/) at Hayden, Idaho, when the park lacks staff or time for off-season work. A different crew assignment on a wooden coaster involves checking the foundations, examining one support frame after another, tightening bolts and handing the park a photo report.
+
+## Maclan and Vekoma
+
+[The Great Lakes Construction Co. lists 904 piles for the site](../connections.md#who-poured-the-concrete). Across from Iron Dragon stands [Siren’s Curse, built by Vekoma](https://www.sixflags.com/cedarpoint/attractions/sirens-curse). [Maclan supplied the train wheels](https://maclan.com/news/). In Lakeland, Florida, [its machinists turn and mill new hubs](https://maclan.com/new-roller-coaster-wheels-cnc-hub-manufacturing/) and check them with a coordinate measuring machine.
+
+[At 56:36 in the roundtable](https://www.youtube.com/watch?v=6_bN-meouuM&t=3396s), one park sends out even yesterday’s new wheel at rebuild. Another mechanic remembers wheels lasting five or six years. [Ryan recalls waiting about three months to get a wheel back](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=2094s), then two more for the urethane to cure. He describes how [Six Flags central purchasing could look for spares at another park](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=2166s). The mechanics leave the relining shop unnamed. [Maclan’s account of relining](https://maclan.com/relining-worn-out-roller-coaster-wheels/) shows what a shop can do with a used wheel. Workers inspect the worn tread, strip it, apply fresh urethane, measure dimensions and concentricity, and document the final inspection. A separate hub inspection is available on request.
+
+In 2022 [Vekoma rented warehouse space at Maclan](https://amusementtoday.com/issues/2022/202211ii/assets/downloads/AT-NOV-II-2022i.pdf#page=77). Vekoma paid for the retrofit and developed the shipping software. Maclan employees picked and shipped the parts.
+
+### Vekoma’s installation crew
+
+[Ryan’s story about a Vekoma ride](https://www.youtube.com/watch?v=rt5ZnVl2JTY&t=728s) starts with a supervisor’s decision to buy thicker brake linings. [On opening day](https://www.youtube.com/watch?v=rt5ZnVl2JTY&t=798s) the park crew was machining them back down. Who does the work when the ride first arrives?
+
+[Sonny Bouten](https://www.careersatvekoma.com/our-people/sonny-bouten) interned at Vekoma while training as a coded welder in Belgium. As a fitter he made saddles, joined and welded track and travelled to build and maintain rides. In the company’s interview he was training in-house to supervise track work.
+
+[Vekoma estimates how many installers the park should hire locally](https://www.vekoma.com/testing-commissioning). Its engineers direct the crew and check mechanical and electrical assembly against drawings. After testing, the customer receives operating instruction and maintenance manuals. [Park engineers and operators can request further training on their ride](https://www.vekoma.com/parts-services).
+
+## Zamperla
+
+[Operators on Crazy Bus recognized a vibration](https://www.youtube.com/watch?v=3jP3acSqfxA&t=2402s). [Four mechanics tested until about 2 a.m.](https://www.youtube.com/watch?v=3jP3acSqfxA&t=2477s) What information would the manufacturer want on a call? [Zamperla asks for the product, serial number and any error codes](https://www.zamperla.com/zcare). Its technicians offer remote help and site visits.
+
+For a separate project, [Zamperla bulletin 2016 CB01](https://api.zamperla.com/resource/16630#page=1) distinguished two drives on Crazy Bus and related rides. The version and serial number determined which kit to order. The bulletin assigned daily checks and weekly chain lubrication. It doesn’t establish what caused the vibration Ryan remembers.
+
+At Cedar Point, [Zamperla reused part of the old track for Top Thrill 2](https://www.zamperla.com/news/lightning-launch-at-cedar-point). Repeated launches heated the wheels, a constraint on the choice of polyurethane.
+
+## Intamin
+
+[Ryan remembers the removable section of rail on an Intamin impulse coaster](https://www.youtube.com/watch?v=tZzcA6L2jnw&t=702s). The company also lists [Falcon’s Fury at Busch Gardens](https://www.intamin.com/project/falcons-fury/) and [Ikaros at Gröna Lund](https://www.intamin.com/project/ikaros/) as Sky Jump projects. A [separate 2021 ad in Schaan](https://www.intamin.com/wp-content/uploads/2021/02/Site-Commissioning-Engineer-Schaan.pdf#page=1) shows what a site and commissioning engineer did for the company. Alongside supervising installation, the engineer coordinated subcontractors, bought materials and managed costs, change orders and warranties. Intamin wanted a mechanical engineering degree and long trips, mainly to Greater China.
+
+## Premier Rides
+
+[Ryan cut his estimate for a Sky Rocket II overhaul from nine weeks to seven](https://www.youtube.com/watch?v=B_1dht6L8Sg&t=2926s) with extra parts. By week three, operations was asking for the ride back. The model name tells you little about the spare capacity. [Premier lists one train for Hype and two for Zombie Ride](https://premier-rides.com/products/), both Sky Rocket II coasters.
+
+[Ryan remembers proposing relays for a station gate](https://www.youtube.com/watch?v=YjJ7i8dddqA&t=437s). The controls installer had room to program it instead. [Premier offers controls upgrades on older rides](https://premier-rides.com/services/). Its [electrical engineer posting in St. Petersburg](https://premier-rides.com/careers/electrical-engineer/) calls for design review, writing maintenance procedures and travel in the US and abroad. The ad asks for an engineering degree and prior experience both in amusement parks and in electrical work on rides. It doesn’t tell us who programmed Ryan’s gate.
+
+## TransWorld
+
+[Ryan heard from people who attended the Halloween trade show](https://www.youtube.com/watch?v=Vx_FojhINzw&t=184s) about comparing props and discussing prices later. [TransWorld invites buyers](https://www.haashow.com/buyer/buyer-home/) to compare and order on the floor. The [2026 exhibitor list](https://www.haashow.com/buyer/exhibitor-list/) puts The Scarefactory at four booths and The Zombie Factory Costumes at 2918.
+
+## Great Coasters International and Irvine Ondrey Engineering
+
+[At 20:58 Ryan sets an interview problem](https://www.youtube.com/watch?v=8Q_dPIgfufs&t=1258s). Could the applicant pack a bearing by hand with just a tube of grease? Ryan says it came from a Millennium Flyer. [Great Coasters International builds that train](https://greatcoasters.com/trains/) out of linked single-axle cars. The bearing maker remains unknown.
+
+[Ryan’s crew took GCI trains apart early in winter](https://www.youtube.com/watch?v=tZzcA6L2jnw&t=513s) because they expected to find cracks. [GCI offers complete train rebuilds](https://greatcoasters.com/repairs-and-maintenance/). Its winter crews also document track condition, replace lumber and tighten hardware, even on wooden coasters another company built. We don’t know whether Ryan’s park hired them.
+
+Who writes the program? [Anne Irvine recalls getting a call from GCI at 2:33](https://www.youtube.com/watch?v=smxddjsA4-U&t=153s). GCI wanted the new controls firm to take on [Gold Striker at California’s Great America](https://greatcoasters.com/coasters/gold-striker/) and [White Lightning at Fun Spot America in Orlando](https://greatcoasters.com/coasters/white-lightning/). GCI dates both openings to 2013. The account of the commission comes from Irvine.
+
+[At 19:07](https://www.youtube.com/watch?v=smxddjsA4-U&t=1147s) the builder has already worked out motor sizes and brake counts. The controls firm places the sensors. [Irvine Ondrey Engineering](https://www.irvineondrey.com/) supplies cabinets, operator panels, software, field wiring diagrams and manuals. [At 43:18](https://www.youtube.com/watch?v=smxddjsA4-U&t=2598s) a programmer asks the park mechanics to speak up about the controls while he’s still there. They’ll be moving trains in and out of service long after he leaves.
+
+[Irvine studied marketing](https://www.irvineondrey.com/) at Eastern Michigan University and interned with Brian Ondrey. Ondrey worked at Kennywood in college and learned automation in his first engineering job. [Brian Pastor came through live shows](https://www.youtube.com/watch?v=smxddjsA4-U&t=450s) in Las Vegas, then spent [a year and a half in touch with the firm](https://www.youtube.com/watch?v=smxddjsA4-U&t=561s), including job shadowing, before they hired him in 2016. The [hiring announcement in Amusement Today](https://amusementtoday.com/backissues/AT-November-II-2016-LoRes.pdf#page=83) names the job, senior PLC programmer. In Las Vegas he had helped overhaul the automation for *KÀ* at the MGM Grand.
+
+[GCI invites inquiries](https://greatcoasters.com/great-jobs/) from fabricators, field crews and engineers. Its [advice about civil and mechanical engineering](https://greatcoasters.com/faqs/) answers a question about coaster design. The careers page lists no specific opening.
+
+## Six Flags supervisors
+
+[At 5:05 Jen remembers telling her father she wanted to work at Magic Mountain](https://www.youtube.com/watch?v=jET8sU3KClU&t=305s). She’d studied interior design. The park hired her as a mechanic.
+
+The [Valencia supervisor ad](https://jobs.sixflags.com/job/valencia/maintenance-supervisor-rides-mechanical-salary-95-000-120-000-yr/42509/99855285584) in the Magic Mountain and Hurricane Harbor listings offers **$95,000–$120,000 a year**. The supervisor assigns shifts, handles discipline, tracks training certificates and budgets both daily work and major overhauls. The employer asks for prior maintenance management experience.
+
+At California’s Great America, a [ride maintenance foreperson](https://jobs.sixflags.com/job/santa-clara/foreperson-ride-maintenance/42509/104617978976) reports to the ride maintenance manager and still helps with repairs. The foreperson sets maintenance schedules, orders parts, selects contractors and inspects their work. The job includes training, evaluating employees and recommending dismissal. The ad offers **$44.29–$57 an hour** year-round. It covers the park’s rides without assigning anyone to Gold Striker.
+
+## Universal Orlando and Disneyland
+
+[Jen would consider Universal Orlando’s train shop](https://www.youtube.com/watch?v=jET8sU3KClU&t=2026s) to spend more time on the ground as she gets older. [Ryan says he never worked for Universal](https://www.youtube.com/watch?v=7r1dnE_1tsQ&t=2096s) and [mentions Disney’s union pay](https://www.youtube.com/watch?v=7r1dnE_1tsQ&t=2151s). What could an industrial mechanic bring to either park?
+
+| Employer record | Experience and duties |
+| --- | --- |
+| [Universal Orlando · Ride mechanic 669292](https://jobs.universalparks.com/job/24224143/ride-mechanic-orlando-fl/) | The resort counts industrial as well as park experience. It asks for three to five years or equivalent preparation. Qualify at the assigned attractions, teach newcomers the local maintenance and recovery work, file follow-up orders and enter labor in Maximo. This posting covers the resort. |
+| [Universal Orlando · Two trades 669293](https://jobs.universalparks.com/job/24224144/technical-services-ride-and-show-opportunities-mechanic-and-industrial-electronics-electrical-orlando-fl/) | A separate listing advertises starting rates of **$30 an hour**. Electrical technicians maintain controls, sensors and motors. Mechanics take equipment apart for annual inspections, check testing requirements and log parts used. |
+| [Disneyland Resort · Outside machinist 1365253BR](https://www.disneycareers.com/en/job/anaheim/maintenance-mechanic-outside-machinist-non-automotive-full-time/391/98250264688) | Anaheim requires two years or more as a maintenance mechanic in industrial production. Mechanics overhaul and check rides and vehicles, usually at night, with availability for any shift and holidays. The September 2026 ad gives a union scale of **$41.63–$50.68 an hour**. |
+
+The ads leave the individual starting rate and annual hours open. They can’t establish which park pays best.
+
+[At 5:54 Ryan describes reading control logic without authority to change it](https://www.youtube.com/watch?v=7r1dnE_1tsQ&t=354s). Compare [the $38-an-hour Six Flags controls job in Vallejo](https://jobs.sixflags.com/job/vallejo/ride-controls-technician-38-00-hr/42509/104405386976). It explicitly includes programming and changing controller logic, troubleshooting drives and helping mechanics. The technician brings hand tools. The ad gives conflicting figures for years of programming and motor controls experience.
+
+## Ride Entertainment and Skycoaster
+
+[At 30:26](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=1826s) Ryan’s mechanics inspect towers, cables and the lift. A certified member of operations checks the flight suits. [At 31:13](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=1873s) he remembers a park employee going away every year for training and returning to supervise the crew’s training.
+
+[Ride Entertainment](https://rideentertainment.com/history/) says its Skycoaster team travels to certify operators annually. It lists F3 Amusements and Skycoaster separately from its sales and installation companies. [Ryan remembers buying parts](https://www.youtube.com/watch?v=Pg4-Td3O35U&t=173s) but is unsure of the financial terms. Neither account establishes the park’s contract.
+
+Two older bulletins show how the job was divided. [Bulletin 3](https://adips.co.uk/technical-bulletins-library-dir/skycoaster_skycoaster_ride-file_420.pdf#page=2) let the site controller train the crew once Sky Fun 1 had trained the controller. [Bulletin 10](https://adips.co.uk/technical-bulletins-library-dir/skycoaster_skycoaster_ride-file_420.pdf#page=10) described a one-year card, usually renewed through a safety seminar and written test. Both copies carry a January 1997 revision date.
+
+## A mechanic ordering parts
+
+When a local supply house couldn’t find the seals, [Ryan asked B&M for a quote on a new valve assembly](https://www.youtube.com/watch?v=OPaBy55fXTI&t=204s). The reply specified [another 105 mm of tubing and the mounting holes](https://www.youtube.com/watch?v=OPaBy55fXTI&t=245s). [Bolliger & Mabillard](https://www.bolliger-mabillard.com/about) describes long-term support in a sentence. Ryan supplies an example of the work behind it.
+
+[Great Coasters International told the crew where it bought some of the parts](https://www.youtube.com/watch?v=OPaBy55fXTI&t=927s). Ryan says they saved money ordering directly from McMaster-Carr. On [the distributor’s side of the call](https://www.mcmaster.com/careers/), Jerad in Customer Solutions describes finding products and sorting out delivery problems.
+
+### The name on the wheel
+
+[Ryan names a California shop](https://www.youtube.com/watch?v=e6DP3sQYfTM&t=510s) and describes how well the tread stuck to the hub. The automatic captions spell the name several ways. **Uremet is a possible match.** It has a [Garden Grove address](https://www.uremet.com/contact/) and [retreads customers’ hubs, tracking wheels by serial number](https://www.uremet.com/wheel-conditioning/). We don’t know who did this particular order.
+
+[Uremet says its representatives visit customers at least once a year](https://www.uremet.com/services/). They meet purchasing, engineering and maintenance staff to review price and performance. The company also teaches wheel inspection, including how to assess the tread, bearings and seals.
+
+## CPI Amusement
+
+[The park shop can work on several boats at once after Labor Day](https://www.youtube.com/watch?v=4oYt5ohp2rU&t=556s). [Ryan introduces CPI’s demonstration of changing a bladder](https://www.youtube.com/watch?v=vLN0wgcAx8c&t=16s) with a qualification. The work is harder when the collar is still on the boat.
+
+[CPI Amusement is a division of Cryogenic Plastics](https://amusement.cpitx.com/about). The Kyle, Texas plant designs, fabricates, welds and finishes the collars. Its [repair line](https://amusement.cpitx.com/products/collars) also takes other makers’ collars. The shop distinguishes ordinary wear from a spot where the collar repeatedly catches on the ride.
+
+## Belmont Park
+
+[Jen describes running a one-person train shop](https://www.youtube.com/watch?v=jET8sU3KClU&t=635s). Near the end of the same conversation [she invites people to Belmont Park in San Diego](https://www.youtube.com/watch?v=jET8sU3KClU&t=4791s) and calls the Giant Dipper her coaster.
+
+[Belmont Park’s history](https://www.belmontpark.com/history) names the San Diego Coaster Company as the business formed to restore and operate the ride. It reopened in August 1990 with a new six-car train. A second was ready the next spring. The history doesn’t tell us which trains Jen rebuilt or who signed her paychecks.
+
+[The park offers on-the-job training for ride operators](https://www.belmontpark.com/careers). Its maintenance and groundskeeping description leaves a question for a prospective mechanic. Who gets to learn train work when one person runs the shop?
+
+## Sun Valley Lanes & Games
+
+*Lincoln, Nebraska*
+
+Ryan [applied to a bowling alley and two parks](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=357s) while he was doing auto body work. All three called him back. At Sun Valley, a [part-time pinspotter technician](https://www.sunvalleylanes.com/careers) can start at 18 with a high school diploma or equivalent. Mechanical experience helps. The schedule includes nights, weekends and possibly holidays.
+
+You oil lanes, clear jams, log stops in the TCS computer program and help the chief technician with scheduled maintenance. [Owner John Losito](https://www.sunvalleylanes.com/contact-us) shows [how the centre times a call](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=2832s). On a [call for a stray pin behind the wall](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=5078s), the mechanic retrieves it while a floor worker keeps people from bowling. Ask who covers the floor on your shift.
+
+### QubicaAMF, Creative Works and LaserBlast
+
+The [maintenance lead](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=460s) covers the building and the attractions. One assistant specialises in pinspotters. Losito describes [refurbished AMF machines](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=532s) with frames dating to the 1960s. [QubicaAMF lists spares by machine family](https://eshop.qubicaamf.com/webapp/wcs/stores/servlet/en/qubicab2bstoreus/pinspotter-parts). For one example, the [8230 catalogue](https://eshop.qubicaamf.com/webapp/wcs/stores/servlet/en/qubicab2bstoreus/pinspotter-parts/8230) separates the sweep, distributor and pin elevator. Check the model at your own lane first.
+
+[Two suppliers worked on the laser tag attraction](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=6042s). [Creative Works](https://thewoweffect.com/we-brought-our-new-lucky-putt-attraction-and-laser-tag-to-sun-valley-lanes/) installed the themed arena and also put in Lucky Putt mini golf. Losito names [LaserBlast](https://laserblast.com/reviews/) as the vest supplier. It [offers maintenance support](https://laserblast.com/about-us/). At Sun Valley the crew [changes some parts and sends other repairs out](https://www.youtube.com/watch?v=8z_i9PBEa1E&t=6096s).
+
+## Knott’s Berry Farm
+
+[At 28:50 Ryan repeats a suggestion he’s heard about GhostRider](https://www.youtube.com/watch?v=XrumLStGSog&t=1730s). Change the queue and put in lockers so the crew spends less time waiting for people to put bags away. When was that?
+
+[Knott’s dates single-use locker rentals](https://www.sixflags.com/knotts/code-of-conduct) at GhostRider, HangTime and Silver Bullet to September 8, 2025, before the video’s November upload. [GhostRider’s own page](https://www.sixflags.com/knotts/attractions/ghostrider) tells riders to leave loose belongings with someone staying behind or in a locker. They can’t leave them on the platform. Neither source says how many more passengers the crew could load in an hour or who maintains those lockers.
+
+## Clermont Steel Fabricators and Ace Doran
+
+[At 9:01 Ryan thinks a viewer’s photograph shows track from Clermont Steel](https://www.youtube.com/watch?v=ZRVDayDSxGM&t=541s). Who fitted the boxes and wiring before the truck arrived? He suspects a subcontractor.
+
+[The hauler’s parent company](https://www.youtube.com/watch?v=GtbAcz7mjgM) identifies Clermont in Batavia, Ohio, as a fabricator for Bolliger & Mabillard and a customer of Ace Doran. [Clermont County](https://www.youtube.com/watch?v=yD_lYp5PkcU) names three Kings Island coasters made locally, Orion, Banshee and Diamondback. Those are the publishers’ video descriptions. Neither identifies the electricians in this case.
+
+[At 11:29 Ryan describes a job he knows firsthand](https://www.youtube.com/watch?v=ZRVDayDSxGM&t=689s). On his park’s Sky Rocket II, his crew bolted the equipment to the track. The electricians ran conduit and connected the wires.
+
+## Gerstlauer and Six Flags México
+
+[Ryan worked on Big Spin](https://www.youtube.com/watch?v=bCMko2CmpcE&t=2702s). He says it became The Joker in Mexico. At [46:48](https://www.youtube.com/watch?v=bCMko2CmpcE&t=2808s) he remembers the new station letting passengers board moving cars. [Six Flags México](https://www.sixflags.com/mexico/attractions/the-joker) lists The Joker in Pueblo Francés. [Gerstlauer’s Spinning Coaster catalogue](https://www.gerstlauer-rides.de/en/products/roller-coasters/spinning-coaster) describes how the cars line up and lock against rotation. The relocation and the change in loading come from Ryan.
+
+Who would take the call if a park had trouble with one of these rides? The German manufacturer’s [job ads](https://www.gerstlauer-rides.de/karriere/vollzeit) describe several trades at Münsterhausen and on the road. The company gives no rate of pay in these ads or assignments to a particular park.
+
+| Job or training in Germany | What the employer describes |
+| --- | --- |
+| [Metalworking apprentice](https://www.gerstlauer-rides.de/karriere/ausbildung/metallbauer-in/) | Make vehicles, track and supports. Learn to cut, bend and weld steel, assemble structures at the shop or the customer’s site and repair existing work. |
+| [Pipe welder](https://www.gerstlauer-rides.de/fileadmin/Daten/Dokumente/Karriere_Dokumente/STELLENANZEIGE-SCHWEISSER3.pdf) | Work from drawings, finish and check the welds. The ad accepts metalworking experience in place of trade training. Workers can take time off for overtime or receive extra pay. |
+| [Mechanical components buyer](https://www.gerstlauer-rides.de/fileadmin/Daten/Dokumente/Karriere_Dokumente/STELLENANZEIGE_Technischer-Einkaeufer.pdf) | Check specifications with designers, find suppliers, negotiate prices and delivery terms and follow up on deadlines. |
+| [Assembler](https://www.gerstlauer-rides.de/fileadmin/Daten/Dokumente/Karriere_Dokumente/STELLENANZEIGE_Montagemitarbeiter.pdf) | Check safety devices, correct and document defects. Possible assignments abroad include installation, commissioning and repairs. The ad offers 30 vacation days a year. |
+| [Automation engineer](https://www.gerstlauer-rides.de/fileadmin/Daten/Dokumente/Karriere_Dokumente/STELLENANZEIGE_Automatisierungsingenieur.pdf) | Program controls at the factory, lead commissioning at the park and train its staff. The company expects about a quarter of the job to involve travel. |
+| [Mechanical after-sales staff](https://www.gerstlauer-rides.de/fileadmin/Daten/Dokumente/Karriere_Dokumente/STELLENANZEIGE_Aftersales_01.pdf) | Investigate complaints with designers, contact suppliers, quote prices for parts and plan service calls. Both this job and automation can be full- or part-time. |
+
+## HUSS and the secondhand cabinet
+
+[At 6:14 Ryan remembers asking another park for drives from a retired Top Spin](https://www.youtube.com/watch?v=lMp7VbUTlc4&t=374s). A truck arrived with the entire motor control cabinet. The other park didn’t want to risk damaging the drives.
+
+[HUSS lists two Top Spin models](https://www.hussrides.com/en/thrill-rides/). [Huss Parts & Service](https://www.hussrides.com/en/service/) ships spares and sells inspection, rigging and rebuilding work. Its before-and-after photographs show a new control cabinet on a Pirate Ship. The cabinet in Ryan’s story came from within the park chain.
+
+---
+
+The [source table](parks.tsv) links each record to a starting point in the catalogue. A time identifies a caption passage. A title supplied a name to follow. A company record can establish a job or a service without proving who worked on a particular ride. The advertised jobs describe their own requirements and pay. They do not identify a speaker’s particular workplace, assignment or employment terms.
