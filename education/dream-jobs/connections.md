@@ -26,7 +26,7 @@ At a different nuclear plant on Lake Erie there is a record of people moving bet
 
 ## Who got the two full-time jobs?
 
-Holland, Michigan, had [eight of thirty paid-on-call positions unfilled](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=95) at the end of 2025. On a different page the city describes [two full-time hires after retirements](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=93). One came from the on-call crew and the other from another department.
+Holland, Michigan, [reported 22 of 30 paid-on-call positions filled](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=95) at the end of 2025. On a different page the city describes [two full-time hires after retirements](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=93). One came from the on-call crew and the other from another department. [Compare two August rosters](firefighter-cohorts.md#who-stayed-on-call-from-one-august-to-the-next). Evan Howe moved onto a shift. Jon Lundstrom, who worked as a photographer while on call, was already on shift a year earlier.
 
 [Follow the utility workers to the fire station](firefighter-hiring.md#two-jobs-in-holland) or [see who got into two Indianapolis recruit classes](firefighter-hiring.md#one-list-two-classes). A diesel technician turns up among the former occupations.
 

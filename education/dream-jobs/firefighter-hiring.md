@@ -1,6 +1,6 @@
 # Can you make a living at the fire station?
 
-[Dream jobs](README.md) · [Firefighters on shift](firefighters.md) · [Holland](#two-jobs-in-holland) · [Indiana](#how-many-firefighters-in-indiana) · [Indianapolis tests and hiring](#one-list-two-classes) · [More connections](connections.md)
+[Dream jobs](README.md) · [Firefighters on shift](firefighters.md) · [Holland](#two-jobs-in-holland) · [Follow the hires](firefighter-cohorts.md) · [Indiana](#how-many-firefighters-in-indiana) · [Indianapolis tests and hiring](#one-list-two-classes) · [More connections](connections.md)
 
 ## Two jobs in Holland
 
@@ -8,19 +8,21 @@ At the [Holland Board of Public Works](https://www.youtube.com/watch?v=78NXitOSM
 
 Holland’s 2025 public safety report has two entries worth reading together.
 
-- [New Paid on Call Members, p. 28](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=95). The city ended 2025 with 22 of 30 positions filled. A December hire was due to go to the county academy in 2026.
+- [New Paid on Call Members, p. 28](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=95). Training staff counted 22 of 30 positions filled at year end. The [budget section](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=72) uses 21 authorized positions. The city leaves the difference unexplained. A December hire was due to go to the county academy in 2026.
 - [New Full Time Staff Training, p. 26](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=93). Retirements opened two full-time jobs. One went to an on-call member, one to a firefighter from elsewhere. The report leaves both hires unnamed in this passage. How many people applied?
 
-**How long before a full-time job?** The city tells us when two men moved onto the full-time roster, though it doesn’t say what else they did for money. Their dates come from retirement notices.
+**How long before a full-time job?** These two men stayed long enough for the city to write retirement notices. Neither notice tells us how many colleagues wanted a full-time post.
 
 | Firefighter | Joined on call | Went full time | Made lieutenant |
 | --- | --- | --- | --- |
 | [Andy Stokes](https://www.cityofholland.com/DocumentCenter/View/9014/2024-Public-Safety-Annual-Report#page=80) | January 1997 | July 1998 | May 2004 |
 | [Dan DeVisser](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=75) | August 2001 | April 2006 | April 2019 |
 
-A retirement notice is a good place to find somebody who stayed. What happened to the rest of each entering group?
+We couldn’t recover everyone who joined in 1997 or 2001. We could [follow all 30 names on the 2005 attendance sheet](firefighter-cohorts.md#who-served-alongside-dan-devisser), including DeVisser. Years later, [Stokes appears on two departments’ lists](firefighter-departments.md#park-township-michigan).
 
-In January 2025, the city [honored Evan Howe](https://www.cityofholland.com/m/newsflash/Archive/Item/910?arcId=1857), who joined in September 2020. He’d earned his firefighting and EMT credentials, was studying fire science and still wanted full-time work there. The report doesn’t tell us whether he got that opening.
+In January 2025, the city [honored Evan Howe](https://www.cityofholland.com/m/newsflash/Archive/Item/910?arcId=1857), who joined in September 2020. He’d earned his firefighting and EMT credentials, was studying fire science and still wanted full-time work there. By [August 1, 2025](https://www.cityofholland.com/DocumentCenter/View/9164/2025-Public-Safety-Annual-Report#page=74) he was on A shift at Kollen Park. The city gives no date for his appointment or direct link to either retirement.
+
+[Follow the nine names Holland marked new in 2020](firefighter-cohorts.md#the-names-in-red). Two already appeared on a 2019 chart. Of the other seven, two were on full-time shifts in August 2025, one was on call and four had no match. Compare [six people Kentwood hired on the same day](firefighter-departments.md#kentwood-michigan). Four lost their jobs together when the city closed the on-call program.
 
 The Board of Public Works turns up again. Holland’s [full-time firefighter of the year, Angela Lound](https://www.cityofholland.com/DocumentCenter/View/9014/2024-Public-Safety-Annual-Report#page=81), had worked there. The city also lists a chemical engineering degree, a master’s in kinesiology and work as a reserve police officer. It doesn’t say which of those experiences mattered when she got hired.
 
@@ -54,6 +56,8 @@ The department reports **1,489 applicants** in that round. It drew twice from th
 | [Class 91, January 5, 2026](https://nextdoor.com/agency-post/in/indianapolis/indianapolis-fire-department/the-indianapolis-fire-departments-91st-recruit-class-took-the-oath-to-serve-today-monday-january-5-2026-449456916/) | 66 | 12 | 10 |
 
 That’s **128 recruit starts out of 1,489 applicants (8.6%)** across these classes. Class 91 also included one Wayne Township recruit, excluded here. The department described a 28-week academy followed by probationary service. These announcements count starts. They don’t say how many applicants passed every test, how many recruits finished probation or how many applicants took jobs elsewhere.
+
+[What happened after the oath?](firefighter-indianapolis.md) Assuming 128 distinct starters leaves 1,361 applicants without a start in these two classes. In the preceding class the department recorded 65 starts, 64 badges and 64 shift assignments. Its records also show why a recruit might turn up in two classes.
 
 The department reports that 39 recruits had family ties across the two classes. To compare selection rates we’d need the same information for applicants. A recruit could appear in both of the last two columns.
 
