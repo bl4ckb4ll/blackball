@@ -12,6 +12,8 @@ The calendar lists readings for weeks 2–14. Week 1 is a sign-up meeting. Week 
 
 ## Student work
 
+<a name="florida-wst6508-2025-a01"></a>
+
 **Jan 14 sign-up · Two presentations** · [Reading presentations, p. 2 and calendar p. 3](<https://wst.ufl.edu/wp-content/uploads/sites/161/hshaikh_WST6508_onlinesyllabus.pdf#page=2>)
 
 Choose two weeks of readings. Meet twice with the instructor in the preceding week to plan. Lead at least 90 minutes of class with others. The presentations carry 100 points.
@@ -32,17 +34,23 @@ Each choice covers a week’s set. The syllabus does not identify the presenters
 - Choice of week · Week 13 · Apr 15 — [Plantation Futures](#florida-wst6508-2025-r014)
 - Choice of week · Week 14 · Apr 22 — [Strategic Anti-Essentialism: Decolonizing Decolonization](#florida-wst6508-2025-r015)
 
+<a name="florida-wst6508-2025-a02"></a>
+
 **Weekly** · [Graded course activities, p. 2](<https://wst.ufl.edu/wp-content/uploads/sites/161/hshaikh_WST6508_onlinesyllabus.pdf#page=2>)
 
 Define the week’s keywords in a page. Try applying a theoretical framework in an experiment. Each keyword response and experiment earns up to 10 points.
 
 The public document gives no individual experiment protocols.
 
+<a name="florida-wst6508-2025-a03"></a>
+
 **Mar 14** · [Week 9, p. 4](<https://wst.ufl.edu/wp-content/uploads/sites/161/hshaikh_WST6508_onlinesyllabus.pdf#page=4>)
 
 Turn in the annotated bibliography for the final paper.
 
 The calendar does not prescribe a title.
+
+<a name="florida-wst6508-2025-a04"></a>
 
 **Final paper** · [Graded course activities, p. 2](<https://wst.ufl.edu/wp-content/uploads/sites/161/hshaikh_WST6508_onlinesyllabus.pdf#page=2>)
 

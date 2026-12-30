@@ -12,6 +12,8 @@ The note on [PDF p. 28](https://files.eric.ed.gov/fulltext/ED065074.pdf#page=28)
 
 ## Student work
 
+<a name="stcatherine-356-a01"></a>
+
 **Throughout term** · [Female Studies I, PDF p. 76, Opening note](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=76>)
 
 Read Flexner as preparation for lectures and discussion.
@@ -20,6 +22,8 @@ Two weeks also specify particular chapters.
 
 - Named in the task — [Century of Struggle](#stcatherine-356-r001)
 
+<a name="stcatherine-356-a02"></a>
+
 **Week 1 and later selections** · [Female Studies I, PDF p. 76, Week 1](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=76>)
 
 Identify the position each author assigns to women and how the author defends it. Examine the evidence and rhetoric in historical context. Assess any remedies the author offers.
@@ -27,6 +31,8 @@ Identify the position each author assigns to women and how the author defends it
 The instructor introduces these questions under the European readings and asks students to carry them forward.
 
 - Assigned as a group · Opening selections — [Treatise on Education of Daughters](#stcatherine-356-r002), [Legacy to His Daughters](#stcatherine-356-r003), [Pamela](#stcatherine-356-r004), [Emilie](#stcatherine-356-r005), [Vindication](#stcatherine-356-r006)
+
+<a name="stcatherine-356-a03"></a>
 
 **Week 3** · [Female Studies I, PDF p. 76, Week 3](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=76>)
 
@@ -37,6 +43,8 @@ Graebner identifies the first four readings as travel accounts and points to the
 - Assigned as a group · Travel accounts — [An Englishwoman in America](#stcatherine-356-r013), [Society in America](#stcatherine-356-r014), [Democracy in America](#stcatherine-356-r015), [Domestic Manners](#stcatherine-356-r016)
 - Assigned as a group · Comparison material — [Sentimental Years](#stcatherine-356-r017), [Cavalier and Yankee](#stcatherine-356-r018), [Cult of True Womanhood](#stcatherine-356-r019)
 
+<a name="stcatherine-356-a04"></a>
+
 **Week 5** · [Female Studies I, PDF p. 77, Week 5](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=77>)
 
 Choose a biography of a leading feminist written before 1955. Examine what motivated nineteenth-century activists and how historians’ accounts of them have changed.
@@ -45,11 +53,15 @@ The biography is an open choice. The instructor also lists Flexner and Riegel.
 
 - Assigned as a group · Alongside the chosen biography — [Century of Struggle](#stcatherine-356-r025), [American Feminists](#stcatherine-356-r026)
 
+<a name="stcatherine-356-a05"></a>
+
 **Week 8** · [Female Studies I, PDF p. 77, Week 8](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=77>)
 
 Choose two volumes of personal writing from the reserve list. Write papers examining each author’s expectations, assumptions and obligations. The instructor will put the papers on reserve for discussion.
 
 The list omits famous women and most feminists. The revision gives no individual titles for this assignment.
+
+<a name="stcatherine-356-a06"></a>
 
 **Week 9** · [Female Studies I, PDF p. 77, Week 9](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=77>)
 

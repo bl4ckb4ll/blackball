@@ -12,13 +12,19 @@ American Philosophical Association copy of the SIUE syllabus. Despite a five-wee
 
 ## Student work
 
+<a name="t-a6bbda821cd536a2349e"></a>
+
 **PDF p. 6, Position Paper and p. 9, Unit 6** · [Source](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=6>)
 
 Choose a position, support it with course texts and address at least one objection. Submit a full draft by Dec 7, peer review by Dec 9 and the finished paper by Dec 11.
 
+<a name="t-51c7628b85e38d5df1b5"></a>
+
 **PDF p. 6, Reflective Journal Entries** · [Source](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=6>)
 
 Write four 1–2 page journal entries. Apply a course concept or text to a class discussion, reading, event, media example or personal experience. Revise an unsuccessful entry to earn credit.
+
+<a name="t-8f655d0fb116372bb16f"></a>
 
 **PDF p. 6, instructions above the schedule** · [Source](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=6>)
 

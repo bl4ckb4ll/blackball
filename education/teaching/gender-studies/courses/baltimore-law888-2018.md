@@ -12,11 +12,15 @@ The [calendar on p. 4](https://www.law.ubalt.edu/faculty/sylspring18/LAW_888.50_
 
 ## Student work
 
+<a name="baltimore-law888-2018-a01"></a>
+
 **Friday before each class · 4 pm** · [Class assignments, pp. 1–2](<https://www.law.ubalt.edu/faculty/sylspring18/LAW_888.50_GILMAN_JOHNSON_S18.pdf#page=2>)
 
 Write a three to five page reflection answering the instructor’s discussion questions. Submit through TWEN even if you will miss the meeting.
 
 The questions and readings vary by teacher. The public calendar gives the topics only.
+
+<a name="baltimore-law888-2018-a02"></a>
 
 **Throughout term** · [Attendance and grades, pp. 1–2](<https://www.law.ubalt.edu/faculty/sylspring18/LAW_888.50_GILMAN_JOHNSON_S18.pdf#page=1>)
 

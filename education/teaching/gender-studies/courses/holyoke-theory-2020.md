@@ -12,17 +12,23 @@ Selected schedule entries and writing tasks. The course document appears under a
 
 ## Student work
 
+<a name="holyoke-theory-2020-guide"></a>
+
 **Throughout module, Oct 14 listed** · [Course Requirements · Feminist Field Guide](<https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily>)
 
 Feminist field guide · No length given · Students can complete missing entries and revise earlier ones before submitting the guide. What concepts would you want at hand when you return to these theories? Identify the central terms of different schools of thought, define them and explain why they matter.
 
 - On the schedule — [The Second Sex](#holyoke-theory-2020-beauvoir), [A Vindication of the Rights of Woman](#holyoke-theory-2020-wollstonecraft), [Wages Against Housework](#holyoke-theory-2020-federici), [Get to Work](#holyoke-theory-2020-hirshman)
 
+<a name="holyoke-theory-2020-action"></a>
+
 **Oct 12 at 11:59 pm** · [Course Requirements · Feminism in Action Project](<https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily>)
 
 Feminism in action · No length given · Design and carry out a political action. Keep a record of it. Report what you did. What would another student at Mount Holyoke need to know to do it too? Write a guide that student could use.
 
 - On the schedule — [A Killjoy Survival Kit and A Killjoy Manifesto](#holyoke-theory-2020-ahmed)
+
+<a name="holyoke-theory-2020-revision"></a>
 
 **Optional, no date given** · [Extra Credit · item 2](<https://www.academia.edu/44903695/Feminist_Political_Ideologies_Syllabus_Daily>)
 

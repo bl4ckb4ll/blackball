@@ -12,17 +12,23 @@ Term follows the archive directory. Section IV gives the dated readings, followe
 
 ## Student work
 
+<a name="umass-wost301-1999-a01"></a>
+
 **Throughout term** · [V. Course requirements](<https://www.umass.edu/wost/syllabi/spring99/wost301.htm>)
 
 Attend and take part in small-group and full-class discussions. Write short responses to reading questions and take occasional quizzes (33%).
 
 Questions and quizzes address the assigned texts.
 
+<a name="umass-wost301-1999-a02"></a>
+
 **Oral presentations · May 6 on calendar** · [IV–V. Calendar and oral presentation](<https://www.umass.edu/wost/syllabi/spring99/wost301.htm>)
 
 Lead a 20–25 minute presentation on one scheduled essay. Research its context and prepare a one or two page handout with an outline and five or six questions. Lead the resulting discussion (33%).
 
 Choose the essay. Further research can use reserve material or other sources.
+
+<a name="umass-wost301-1999-a03"></a>
 
 **1999-05-20 · 4:30 pm** · [V. Final paper](<https://www.umass.edu/wost/syllabi/spring99/wost301.htm>)
 

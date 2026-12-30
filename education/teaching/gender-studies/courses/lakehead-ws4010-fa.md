@@ -12,11 +12,15 @@ The heading reads FA 2016. Pages 3–4 date deadlines to 2015. Month and day fol
 
 ## Student work
 
+<a name="lakehead-ws4010-fa-a01"></a>
+
 **Throughout term** · [Course readings p. 1, rubric p. 2](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=2>)
 
 Read before Tuesday, start discussions and engage classmates’ arguments. Participation counts for 30%. Missing at least half the meetings means failing this component.
 
 The A rubric distinguishes students who initiate discussion from those who rely on the instructor to set the agenda.
+
+<a name="lakehead-ws4010-fa-a02"></a>
 
 **Sign up for one week** · [Transnational reflection, pp. 2–3](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=3>)
 
@@ -35,11 +39,15 @@ Select a week as a unit. The signup sheet is separate.
 - Choice of week · Week 10 · November 17 and 19 — [Children of War](#lakehead-ws4010-fa-r038), [Abuse of Power: Sexual Exploitation of Refugee Women and Girls](#lakehead-ws4010-fa-r039), [Building Cultures of Peace: Four Cornerstones](#lakehead-ws4010-fa-r040), [Do Muslim Women Really Need Saving?](#lakehead-ws4010-fa-r041), [Attacks on Women in Black Activism in Serbia](#lakehead-ws4010-fa-r042), [ISIS Enshrines a Theology of R\*\*\*](#lakehead-ws4010-fa-r043), [Q&A: Probing Islamic State’s Sex Atrocities with the United Nations](#lakehead-ws4010-fa-r044)
 - Choice of week · Week 11 · November 24 and 26 — [Janice, Marvelyn, and Michelle: USA](#lakehead-ws4010-fa-r045), [Mantombi Nyawo: South Africa](#lakehead-ws4010-fa-r046), [Thembi: South Africa](#lakehead-ws4010-fa-r047), [Mama’s Club: Uganda](#lakehead-ws4010-fa-r048), [Tatiana and Dina: Russia and Ukraine](#lakehead-ws4010-fa-r049)
 
+<a name="lakehead-ws4010-fa-a03"></a>
+
 **October 6, 2015** · [Research project, p. 4](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=4>)
 
 Propose an international activism research question. Identify your assumptions and useful passages from the course. Exchange feedback on proposals in groups and submit both the proposal and feedback sheets (10%).
 
 The student selects the relevant texts.
+
+<a name="lakehead-ws4010-fa-a04"></a>
 
 **By October 22, 2015** · [Network presentation, pp. 3–4](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=3>)
 
@@ -47,11 +55,15 @@ Give a 20-minute presentation on a transnational feminist network no classmate h
 
 Requires further research on the obstacles.
 
+<a name="lakehead-ws4010-fa-a05"></a>
+
 **November 26, 2015** · [Research project, p. 4](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=4>)
 
 Compare two or three groups in different regions working on one issue. Use the proposal feedback to analyze the causes they confront and relate them to your own position. Write 7–9 pages excluding title page and bibliography (25%).
 
 Use at least five scholarly readings. Two may come from different course weeks.
+
+<a name="lakehead-ws4010-fa-a06"></a>
 
 **Final week** · [Participation, pp. 2 and 5](<https://www.lakeheadu.ca/sites/default/files/uploads/65/Course%20outline%204010%20Transnational%20JR%20copy%20%281%29.pdf#page=5>)
 

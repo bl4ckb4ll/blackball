@@ -12,6 +12,8 @@ The seminar appears under Selected Topics in Social Theory and History. The sche
 
 ## Student work
 
+<a name="bogazici-ata584-2026-a01"></a>
+
 **One week chosen by each student** · [Evaluation item 1, p. 1](<https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/ata_584-history_and_politics_of_women_and_gender_syllabus-irmak_ertor5.pdf#page=1>)
 
 Attend regularly, contribute to discussion and present one week’s readings to the class. Together these count for 30%.
@@ -30,15 +32,21 @@ The links identify the unmarked texts for each week. Separate media, in-class ex
 - Choice of week · Week 11 — [Forces of Reproduction: Notes for a Counter-Hegemonic Anthropocene](#bogazici-ata584-2026-r037), [Why Feminist Political Ecology Matters](#bogazici-ata584-2026-r038), [Feminist Degrowth and Ecosocial Transition](#bogazici-ata584-2026-r039), [Imagined Landscapes for Contested Politics of Land Reform, Peasant Struggles and Women in Rural Turkey](#bogazici-ata584-2026-r040)
 - Choice of week · Week 12 — [No Andropause for Gay Men? The Body, Aging and Sexuality in Turkey](#bogazici-ata584-2026-r044), [The New Alternative Masculinities and the Overcoming of Gender Violence](#bogazici-ata584-2026-r045), [Feminizm ve Erkeklik Çalışmaları İttifakına Dair](#bogazici-ata584-2026-r046), [Canavarlaştırılan Kent Sokakları](#bogazici-ata584-2026-r047)
 
+<a name="bogazici-ata584-2026-a02"></a>
+
 **One day before each selected class** · [Evaluation item 2, p. 1](<https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/ata_584-history_and_politics_of_women_and_gender_syllabus-irmak_ertor5.pdf#page=1>)
 
 Submit three responses of about two pages each on readings from weeks of your choice (15%).
 
 The instructor sets the timing relative to the selected class. No specific titles are mandated.
 
+<a name="bogazici-ata584-2026-a03"></a>
+
 **Mid-April 2026** · [Evaluation item 4, p. 1](<https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/ata_584-history_and_politics_of_women_and_gender_syllabus-irmak_ertor5.pdf#page=1>)
 
 Supply either a structured outline or a draft of the research paper (15%).
+
+<a name="bogazici-ata584-2026-a04"></a>
 
 **End of term** · [Evaluation item 3, p. 1](<https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/ata_584-history_and_politics_of_women_and_gender_syllabus-irmak_ertor5.pdf#page=1>)
 

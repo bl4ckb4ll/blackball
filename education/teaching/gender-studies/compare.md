@@ -1,6 +1,6 @@
 # Reading the same work in different classes
 
-[All courses](README.md) · [Title index](titles/README.md) · [Reading entries](readings.tsv) · [Assignments](assignments.tsv)
+[All courses](README.md) · [Browse assignments](assignments.md) · [Title index](titles/README.md) · [Reading entries](readings.tsv) · [Assignments](assignments.tsv)
 
 ## Who did the work?
 
@@ -24,7 +24,7 @@ Follow Helen Hacker’s *Women as a Minority Group* from [North Carolina’s sec
 
 ## Which part of The Second Sex?
 
-Fifteen course documents name Beauvoir’s book. Here is what a reader can recover about the passages.
+Seventeen course documents name Beauvoir’s book. Here is what a reader can recover about the passages.
 
 | Course | What the schedule specifies |
 | --- | --- |
@@ -42,6 +42,8 @@ Fifteen course documents name Beauvoir’s book. Here is what a reader can recov
 | [Southern Illinois Edwardsville, August 31](courses/siue346.md#r-6c59402e713458fde41b) | Introduction, pp. 34–42 of the second edition of the *Feminist Theory Reader*. |
 | [Connecticut, weeks 2 and 3](courses/ne-cu1107.md#r-666271bde67c95b21e4a) | The introduction, then a continuation alongside Nancy Bauer on self-objectification. |
 | [Mount Holyoke, August 24](courses/holyoke-theory-2020.md#holyoke-theory-2020-beauvoir) | Introduction, pp. 23–39. The same meeting includes bell hooks. |
+| [Harvard, week 2](courses/harvard-fictions.md#harvard-fictions-r006) | Excerpts beside Plath’s *The Bell Jar* and *Daddy*, plus Judith Butler’s essay on Beauvoir. |
+| [John Cabot, further study](courses/jcu-engdr333-2026.md#jcu-engdr333-2026-r014) | The list mentions excerpts but gives no pages or dates. |
 | [William Paterson, February 14](courses/william-paterson-324.md#ph-a4d4478c886574526e73) | Beauvoir alongside Sojourner Truth on an undated outline. |
 
 The introduction appears with two page ranges. To compare how much the classes have in common, check the first and last paragraphs in the copies each class used. The pagination alone cannot settle it.
@@ -96,6 +98,43 @@ In Delhi, [Erika Rackley on writing judgments](courses/aud-jurisprudence-2018.md
 
 Washington’s [opening page](https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=#page=1) suggests that the commentary could serve as a writing sample for an employer. We have the proposed use. Whether an employer saw a paper or acted on a grade remains unknown.
 
+## Who is the user?
+
+Shaowen Bardzell’s 2010 paper on feminist human-computer interaction appears in three computing classes. What would a student have to do with it?
+
+- [Toronto](courses/toronto-csc300-2023.md#toronto-csc300-2023-a01) gives the tutorial a traveler. Sasha Costanza-Chock describes traveling as a nonbinary, trans, femme-presenting person. Students discuss what feminist design principles could do about the difficulties in that account. The schedule puts [Bardzell after class](courses/toronto-csc300-2023.md#toronto-csc300-2023-r006). The tutorial gives no citation requirement.
+- [Stanford](courses/stanford-cs347-2026.md#stanford-cs347-2026-a01) asks whose experience a designer assumes when imagining a genderless user. What difference would that assumption make to sensing, tracking or social interaction? Students owe a separate critical commentary of three or four paragraphs on each paper by noon.
+- [Edinburgh](courses/edinburgh-hci-2026.md#edinburgh-hci-2026-r003) lists Bardzell as additional reading. The [lecture](courses/edinburgh-hci-2026.md#edinburgh-hci-2026-a02) draws on her work. In the [design clinic](courses/edinburgh-hci-2026.md#edinburgh-hci-2026-a03), students use their research to propose five ideas, sketch two and prototype one. The public brief gives no requirement to cite Bardzell.
+
+[Utah’s March 30 calendar](courses/utah-gndr6800-2026.md#utah-gndr6800-2026-a07) goes straight to building a feminist website. The day’s readings cover networks, women in computer science and feminist digital history. The calendar gives no criteria for judging the site.
+
+Here is a question to carry from the travel example to the website or the [camera project](#a-camera-you-can-refuse). If a system gets a person’s gender wrong, who can see the classification, who can change it and what happens if the person declines to answer?
+
+## What changed at Utah?
+
+Melinda Fagan taught PHIL 3380 in consecutive springs with the same three required books by Fine, Kourany and Longino. Look at the time allotted to Lloyd’s paper on objectivity. On [January 14, 2025](courses/utah-phil3380-2025.md#utah-phil3380-2025-r003) students had the abstract and sections 1 and 5. In [2026](courses/utah-phil3380-2026.md#utah-phil3380-2026-r003), section 1 got January 12 to itself. An argument clinic on January 14 used the abstract, introduction and section 5. A writing exercise on January 16 added section 2.
+
+| What counted toward the grade | [Spring 2025](courses/utah-phil3380-2025.md#utah-phil3380-2025-a02) | [Spring 2026](courses/utah-phil3380-2026.md#utah-phil3380-2026-a01) |
+| --- | --- | --- |
+| Weekly work | Six highest quiz scores out of nine, 30% | Four in-class activities, 24% |
+| Participation or attendance | Participation, 20% | Attendance at 32 meetings after the opening class, 16% |
+| Papers | [Two papers](courses/utah-phil3380-2025.md#utah-phil3380-2025-a04), 30% | [Best two of three](courses/utah-phil3380-2026.md#utah-phil3380-2026-a04), 40% |
+| Presentation | 20% | 20% |
+
+## What did the job actually require?
+
+[Charles University](courses/charles-ymg171.md#charles-ymg171-a03) gives students about 750 words to describe their own work or someone else’s. How secure was the job? Did the duties in the contract match what the worker did? The class reads [Marx on the twofold character of labour alongside Kathi Weeks on work ethics](courses/charles-ymg171.md#charles-ymg171-r001), then [Maciejewska on women in Polish electronics factories](courses/charles-ymg171.md#charles-ymg171-r004).
+
+[Rutgers](courses/rutgers-309-2020.md#rutgers-309-2020-a06) asks for four pages on paid or unpaid work or on work and family. Students can count staff, record wages or draw on conversations. They have to use course readings to interpret their observations. [Susan Fowler’s account of working at Uber](courses/rutgers-309-2020.md#rutgers-309-2020-r030) appears in class 11, between the draft and the final paper.
+
+## Which reading of a passage works best?
+
+[West Virginia](courses/wvu-engl386-2019.md#wvu-engl386-2019-a01) holds the passage fixed. Try feminist, Marxist and psychoanalytic interpretations of the same passage and defend the most illuminating one in two or three pages. [Southern Utah](courses/suu-engl4210-2026.md#suu-engl4210-2026-a02) holds the question fixed. Over four essays, reconsider what makes a work women’s literature as the novels change. Students read [both halves of Alice Walker’s *The Color Purple*](courses/suu-engl4210-2026.md#suu-engl4210-2026-r006). The [Northeastern sample syllabus](courses/northeastern-2455.md#northeastern-2455-r039) specifies selections.
+
+At Oregon, Hornsby and Langton’s *Free Speech and Illocution* appears [April 23](courses/oregon-phil443-2012.md#oregon-phil443-2012-r010) and [May 7](courses/oregon-phil443-2012.md#oregon-phil443-2012-r014). The second entry explicitly calls for a rereading, this time alongside the first chapter of MacKinnon’s *Only Words*.
+
+[Saint Louis](courses/slu-wgst5020-2016.md#slu-wgst5020-2016-a06) asks students to compare the scientific examples in Emily Martin and Jennifer Terry. Where did curiosity, ignorance and culture enter the work in each case?
+
 ## The work of a household
 
 [Wellesley](courses/wellesley-econ343-2015.md#wellesley-econ343-2015-r029) assigned the first 30 minutes of *Who’s Counting*, a film about Marilyn Waring, for a class on care work. [Cambridge](courses/cambridge-soc9-2024.md#cambridge-soc9-2024-r029) assigned Waring’s own article on alternative accounting systems. [Göttingen](courses/goettingen-gender-development-2014.md#goettingen-gender-development-2014-r011) assigned T. Sikoska’s chapter on valuing unpaid household production.
@@ -127,5 +166,7 @@ At [UC Davis](courses/ucdavis-frs004-2020.md#ucdavis-frs004-2020-r007), the data
 ## Who gets paired with Haraway?
 
 Two courses put Donna Haraway’s cyborg manifesto in week 11. [Bard College Berlin](courses/bard-berlin-sc204-2023.md#bard-berlin-sc204-2023-r042) requires it with Hilary Malatino’s *Biohacking Gender*. [Florida](courses/florida-wst3610-2026.md#florida-wst3610-2026-r017) puts it with Sinclair’s *The Feminised Robot* and Ullmann’s *Gender Bias in Machine Translation Systems*. Berlin gives an edition and pages. Florida’s short title leaves the passage uncertain.
+
+[Harvard’s week 6](courses/harvard-fictions.md#harvard-fictions-r019) puts the manifesto between Naomi Alderman’s *The Power* and Lisa Yaszek’s essay on Afrofuturism in American science fiction.
 
 [Point Loma](courses/plnu-pol3030-2026.md#plnu-pol3030-2026-r055) assigns Haraway under the title *A Manifesto for Cyborgs*, chapter 27 of Diana Tietjens Meyers’s reader. This is one reason to check both [C](titles/a-d.md#c) and [M](titles/l-r.md#m) in the index.

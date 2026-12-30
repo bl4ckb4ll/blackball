@@ -12,11 +12,15 @@ Selected schedule entries and writing tasks. The seminar belongs to a three-cour
 
 ## Student work
 
+<a name="brynmawr-feminist-2014-intersection"></a>
+
 **Sep 28, midnight** · [Week 4 · after day 8](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>)
 
 Web event 1 · Intersectionality · 5 pages · Meet with Dalke in week 4 to discuss the paper. Choose your own example. How does intersectionality operate in a text, at Bryn Mawr or in another setting you know?
 
 - On the schedule — [Report from the Bahamas, 1982](#brynmawr-feminist-2014-jordan), [Arts of the Contact Zone](#brynmawr-feminist-2014-pratt), [Exile and Pride: Disability, Queerness, and Liberation](#brynmawr-feminist-2014-clare), [In a Queer Time and Place, Queer Temporality and Postmodern Geographies](#brynmawr-feminist-2014-halberstam)
+
+<a name="brynmawr-feminist-2014-community"></a>
 
 **Oct 6, 5 pm** · [Week 5 · after day 10](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>)
 
@@ -24,15 +28,21 @@ Posting 5 · A manifesto for collaboration · No length given · Set out your pr
 
 - On the schedule — [Examining Our History: Inclusion/Exclusion at Bryn Mawr](#brynmawr-feminist-2014-goff), [Feminist Online Spaces](#brynmawr-feminist-2014-juhasz)
 
+<a name="brynmawr-feminist-2014-americanah"></a>
+
 **Oct 20, 5 pm** · [After fall break, before day 13](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>)
 
 Posting 7 · Reading Americanah · No length given · Post a first reaction to Adichie before the class begins discussing the novel. What in Americanah intrigues, puzzles or disturbs you? Which question should the class pursue?
 
 - Named in the task — [Americanah](#brynmawr-feminist-2014-adichie)
 
+<a name="brynmawr-feminist-2014-listening"></a>
+
 **Oct 27 proposal, Nov 16 report, both 5 pm** · [After the Oct 25 workshop and after day 20](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>)
 
 Posting 8 and web event 2 · Listening at Bryn Mawr · 5 pages for the report · Plan and host a storytelling event on campus, then report on it. Collaborative work is welcome. Who on campus needs to listen to whom, and how could you use Monsoon Bissell and Benaifer Bhadha’s method to bring them together? Describe what actually happened, what you learned and what you would do next.
+
+<a name="brynmawr-feminist-2014-final"></a>
 
 **Dec 19, 12:30 pm** · [Dec 19 entry and starred instructions at the end of the schedule](<https://serendipstudio.org/oneworld/identity-matters-being-belonging-becoming/critical-feminist-studies-f14-sylla-ship>)
 

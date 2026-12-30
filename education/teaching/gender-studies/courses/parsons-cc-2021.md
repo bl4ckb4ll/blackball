@@ -12,37 +12,55 @@ The lecture and lab are corequisites. The lecture explicitly uses intersectional
 
 ## Student work
 
+<a name="parsons-cc-2021-a01"></a>
+
 **2021-09-07** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/1.html>)
 
 Lost & Found. Exchange descriptions of lost objects. Recreate a partner’s object in code without seeing an image.
+
+<a name="parsons-cc-2021-a02"></a>
 
 **2021-09-14** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/2.html>)
 
 Face Generator. Assign ranges to facial features and vary them randomly.
 
+<a name="parsons-cc-2021-a03"></a>
+
 **2021-09-21** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/3.html>)
 
 Experimental Clock. Invent a way to show the passage of time that would be hard to read off an ordinary clock.
+
+<a name="parsons-cc-2021-a04"></a>
 
 **2021-09-28** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/4.html>)
 
 Exquisite Corpse. Exchange parts of a figure with two classmates and draw the combined figure in code.
 
+<a name="parsons-cc-2021-a05"></a>
+
 **2021-10-05** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/5.html>)
 
 Optical Illusion. Animate a pattern that produces a visual illusion.
+
+<a name="parsons-cc-2021-a06"></a>
 
 **2021-10-12** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/6.html>)
 
 Data Portrait. Record 20–50 observations of a personal habit over a week. Use an array to animate them and explain how to interpret the picture.
 
+<a name="parsons-cc-2021-a07"></a>
+
 **2021-11-09** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/7.html>)
 
 Autobiographical Game. Turn an experience from your life into a playable story with a character and an ending.
 
+<a name="parsons-cc-2021-a08"></a>
+
 **2021-11-16** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/8.html>)
 
 Experimental Camera. Build a camera around a particular subject or purpose using createCapture() and an array. Show what it produces.
+
+<a name="parsons-cc-2021-a09"></a>
 
 **2021-11-30** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/9.html>)
 
@@ -51,6 +69,8 @@ Consentful Interface. Make a copy of the camera. Map the user’s decisions in a
 Apply the F.R.I.E.S. model from Lee and Toliver’s Consentful Tech Zine.
 
 - Named in the task · Camera revision — [Consentful Tech Zine](#parsons-cc-2021-r048)
+
+<a name="parsons-cc-2021-a10"></a>
 
 **2021-12-14** · [Source](<https://parsonsdt.github.io/critical-computation-2021/assignment/10.html>)
 

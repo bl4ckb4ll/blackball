@@ -12,11 +12,15 @@ All 14 weeks, including both podcasts. Some titles shortened and spelling normal
 
 ## Student work
 
+<a name="bard-berlin-sc204-2023-a01"></a>
+
 **After week 1** · [p. 2, assignment 1](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf#page=2>)
 
 In 15 minutes, present one assigned reading or a group of texts. Explain the argument and its implications and pose two or three questions (20%).
 
 Students select the material for their session.
+
+<a name="bard-berlin-sc204-2023-a02"></a>
 
 **March 10, 2023 by noon** · [p. 2, assignment 2](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf#page=2>)
 
@@ -24,17 +28,23 @@ Submit a working title, 300–500 word abstract and at least three bibliography 
 
 No individual titles specified.
 
+<a name="bard-berlin-sc204-2023-a03"></a>
+
 **March 20, 2023, week 8** · [p. 2, assignment 2](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf#page=2>)
 
 Review a peer’s proposal in 150–200 words.
 
 The object of review is a classmate’s proposal.
 
+<a name="bard-berlin-sc204-2023-a04"></a>
+
 **May 15, 2023 by noon** · [p. 2, assignment 3](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf#page=2>)
 
 Examine one or two course themes in 3,000–3,500 words (40%).
 
 Use required and suggested readings together with outside sources. No individual title is mandatory for the paper.
+
+<a name="bard-berlin-sc204-2023-a05"></a>
 
 **Week 14** · [p. 7, week 14 workshop](<https://tools.bard.edu/wwwmedia/files/8597996/56/SC204_Spring%202023_Syllabus_Szczygielska.pdf#page=7>)
 

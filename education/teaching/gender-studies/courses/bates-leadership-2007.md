@@ -12,11 +12,15 @@ Selected schedule entries and writing tasks. Students first describe an event fr
 
 ## Student work
 
+<a name="bates-leadership-2007-bio"></a>
+
 **Apr 26, 10 pm** · [Assignments · Formal writing, 1](<https://cms-content.bates.edu/prebuilt/eds29.pdf>)
 
 Autobiographical essay · 4–6 pages · Choose an episode you witnessed at close range or participated in. Other students will read it. The essay is worth 50 points. Describe an instance of leadership or the exercise of power. Did the participants’ gender make a difference to the outcome? Explain your assessment.
 
 - On the schedule — [Who Has the Power?](#bates-leadership-2007-minney)
+
+<a name="bates-leadership-2007-reviews"></a>
 
 **May 6, 13 and 20, each at 10 pm** · [Assignments · Formal writing, 2–4](<https://cms-content.bates.edu/prebuilt/eds29.pdf>)
 
@@ -25,6 +29,8 @@ Three literature reviews · 4–6 pages each · Write all three. In each, explai
 - On the schedule · May 6 · Leadership — [Selections from Scientific Management on the Taylor system](#bates-leadership-2007-thompson), [Creative Experience](#bates-leadership-2007-follett), [On Becoming a Leader](#bates-leadership-2007-bennis)
 - On the schedule · May 13 · Power — [What Is Authority?](#bates-leadership-2007-arendt), [The Power Elite](#bates-leadership-2007-mills), [Power: A Radical View](#bates-leadership-2007-lukes)
 - On the schedule · May 20 · Gender — [Gender and the Politics of History](#bates-leadership-2007-scott), [Images of Man](#bates-leadership-2007-mosse)
+
+<a name="bates-leadership-2007-case"></a>
 
 **May 21–23, 10 pm as assigned** · [Assignments · Formal writing, 5 and class 9](<https://cms-content.bates.edu/prebuilt/eds29.pdf>)
 

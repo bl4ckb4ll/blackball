@@ -12,11 +12,15 @@ All named readings and case options in weeks 1–15. Week 14 is for presentation
 
 ## Student work
 
+<a name="wisconsin-soc477-2002-a01"></a>
+
 **Selected class days at 9 a.m.** · [pp. 1 and 7, assignment 1](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=1>)
 
 Submit four responses, one before February 28 and at least two before April 18. Participation and discussion papers together count for 40%. The assignment sheet specifies 800–1,000 words per paper, while p. 1 mentions three two-to-three-page papers.
 
 Three responses address assigned theory, excluding case choices. The fourth addresses an outside speaker.
+
+<a name="wisconsin-soc477-2002-a02"></a>
 
 **2002-03-07** · [p. 7, assignment 2](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=7>)
 
@@ -24,15 +28,21 @@ Analyze how objects, environments or advertising communicate gender and status (
 
 Cite and apply course readings of the student’s choice.
 
+<a name="wisconsin-soc477-2002-a03"></a>
+
 **2002-04-18** · [p. 7, assignment 3](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=7>)
 
 Apply a theoretical concept to observable interaction in a familiar setting. Identify the behavior that supports each interpretation (15%, five pages maximum).
 
 Cite the concepts used. No title specified.
 
+<a name="wisconsin-soc477-2002-a04"></a>
+
 **2002-05-02** · [p. 5, week 14](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=5>)
 
 Present research proposals in class for peer feedback.
+
+<a name="wisconsin-soc477-2002-a05"></a>
 
 **2002-05-16** · [pp. 7–8, assignment 5](<https://users.ssc.wisc.edu/~mmferree/documents/soc477.pdf#page=7>)
 

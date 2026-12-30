@@ -12,15 +12,21 @@ The tentative calendar calls October 3, 5 and 7 Monday, Wednesday and Friday. Th
 
 ## Student work
 
+<a name="midwestern-pols4543-2021-a01"></a>
+
 **Throughout term** · [Reading logs, p. 5, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=5>)
 
 Submit reading logs on D2L (10%). One permitted format is a one-page summary and reflection.
 
 No specific text identified for a log.
 
+<a name="midwestern-pols4543-2021-a02"></a>
+
 **Each meeting** · [Engagement scale, p. 3](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=3>)
 
 Attend and engage in class (10%). The scale drops from 100 for full engagement to zero at nine unexcused absences or instances of non-engagement.
+
+<a name="midwestern-pols4543-2021-a03"></a>
 
 **October 7 as printed** · [Tentative schedule, p. 10, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=10>)
 
@@ -28,25 +34,35 @@ Submit a book analysis (15%).
 
 The public outline does not say which book.
 
+<a name="midwestern-pols4543-2021-a04"></a>
+
 **2021-10-18** · [Tentative schedule, p. 10, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=10>)
 
 Take the in-class midterm (15%).
 
 Exam coverage unspecified.
 
+<a name="midwestern-pols4543-2021-a05"></a>
+
 **2021-10-22** · [Tentative schedule, p. 11](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=11>)
 
 Turn in a term paper proposal.
 
+<a name="midwestern-pols4543-2021-a06"></a>
+
 **November 29, December 1 and 3** · [Tentative schedule, p. 12, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=12>)
 
 Present the term paper during the three scheduled sessions (8%).
+
+<a name="midwestern-pols4543-2021-a07"></a>
 
 **2021-12-03** · [Tentative schedule, p. 12, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=12>)
 
 Turn in the term paper (24%).
 
 No topic or bibliography specified.
+
+<a name="midwestern-pols4543-2021-a08"></a>
 
 **Final exam period** · [Tentative schedule, p. 12, grading p. 2](<https://directory.msutexas.edu/storage/files/pols_4543_syllabus-fall_2021_20220128093416.pdf#page=12>)
 

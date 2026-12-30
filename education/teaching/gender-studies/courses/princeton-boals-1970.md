@@ -12,11 +12,15 @@ The politics seminar met Thursday evenings and used pass/fail grading. Female St
 
 ## Student work
 
+<a name="princeton-boals-1970-a01"></a>
+
 **First meeting** · [Female Studies I, PDF p. 63, closing paragraph](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=63>)
 
 Explain why you joined the seminar and which questions you want to raise. Consider how your own ideas of masculinity and femininity relate to current American stereotypes.
 
 Boals proposes an opening conversation without specifying any texts.
+
+<a name="princeton-boals-1970-a02"></a>
 
 **February 12 and 19** · [Female Studies I, PDF p. 65, selective bibliography I, final paragraph](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=65>)
 
@@ -26,11 +30,15 @@ Boals gives five examples and particularly urges male students to do the exercis
 
 - Suggested example · One possible magazine. Students could choose other publications. — [Redbook](#princeton-boals-1970-r015), [McCall’s](#princeton-boals-1970-r016), [Ladies’ Home Journal](#princeton-boals-1970-r017), [Cosmopolitan](#princeton-boals-1970-r018), [Glamour](#princeton-boals-1970-r019)
 
+<a name="princeton-boals-1970-a03"></a>
+
 **Date unspecified** · [Female Studies I, PDF p. 64, final paragraph](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=64>)
 
 Submit either a paper of 10–15 pages or a project.
 
 No topic, required reading or project format appears in the outline.
+
+<a name="princeton-boals-1970-a04"></a>
 
 **Final examination** · [Female Studies I, PDF p. 64, final paragraph](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=64>)
 

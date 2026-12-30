@@ -4,7 +4,9 @@ A student fails a literature paper for ignoring an instruction to use gender-inc
 
 Those are two of the cases in [MIT’s Homework 10](https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/mitwgs_101_s23_homework10.pdf). The third comes from a job evaluation. Students have to say what should happen next and use [Judith Lorber, Laurel Richardson and an NPR report on women’s speech](courses/mit-wgs101-2023.md#mit-wgs101-2023-r043). These are hypothetical cases.
 
-[Browse readings by title](titles/README.md) · [Compare readings across classes](compare.md) · [Course records](courses.tsv) · [Reading lists](readings.tsv) · [Assignments](assignments.tsv) · [Which reading goes with which task?](assignment-readings.tsv)
+[Browse readings by title](titles/README.md) · [Browse assignments by school](assignments.md) · [Compare readings across classes](compare.md)
+
+The data tables cover [courses](courses.tsv), [readings](readings.tsv), [assignments](assignments.tsv) and [the evidence linking a task to a reading](assignment-readings.tsv).
 
 ## Courses
 
@@ -60,6 +62,53 @@ Each course page puts the writing, exams and projects beside the reading list. W
 | Massachusetts Amherst | [Issues in Feminist Research Seminar](courses/umass-wost691b-2002.md) | [Spring 2002](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>) |
 | Florida International | [Geography and Gender](courses/fiu-geo4990-2011.md) | [Fall 2011](<https://geog.sdsu.edu/GFDA/Syllabi/images/Faria_GenderGeog.pdf#page=1>) |
 | Rollins | [Feminist Methodologies](courses/rollins-swag350-2015.md) | [Fall 2015](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf>) |
+
+### Knowledge, language and philosophy of science
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Oregon | [Feminist Philosophy of Language](courses/oregon-phil443-2012.md) | [Spring 2012](<https://pages.uoregon.edu/uophil/files/Fem_phil_language_SYLLABUS.pdf>) |
+| Saint Louis | [Feminist Epistemologies](courses/slu-wgst5020-2016.md) | [Fall 2016](<https://www.slu.edu/arts-and-sciences/political-science/-pdf/courses-syllabi/grad/pols_5770_feminist_epistemology.pdf>) |
+| Utah · 2025 | [Feminism and Philosophy of Science](courses/utah-phil3380-2025.md) | [Spring 2025](<https://class-tools.app.utah.edu/syllabus/1254/14584/FemPhilSci_S2025.pdf>) |
+| Utah · 2026 | [Feminism and Philosophy of Science](courses/utah-phil3380-2026.md) | [Spring 2026](<https://class-tools.app.utah.edu/syllabus/1264/5812/FeministPhilsci_syllabusF2026.pdf>) |
+
+### Work and labor history
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Charles University | [Feminist Studies of Work](courses/charles-ymg171.md) · term unconfirmed | [Revised 2018](<https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet&kod=YMG171>) |
+| North Carolina at Greensboro | [Gender and History: U.S. Women’s Labor History](courses/uncg-his551-2011.md) | [Fall 2011](<https://his.uncg.edu/documents/syllabi/Fall11/551-01Robbins.pdf>) |
+| Rutgers | [Working Women in American Society](courses/rutgers-309-2020.md) | [Fall 2020](<https://smlr.rutgers.edu/sites/default/files/Documents/LSER/syllabi/undergrad-fall20/309.90and91wells.pdf>) |
+| Rutgers | [Women and Work](courses/rutgers-541-2025.md) | [Spring 2025](<https://smlr.rutgers.edu/sites/default/files/Documents/LSER/syllabi/grad-spring25/3857854190_PHILLIPS-CUNNINGHAM.pdf>) |
+
+### Literature and criticism
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Harvard | [Feminist Fictions](courses/harvard-fictions.md) · junior tutorial | [Undated](<https://english.fas.harvard.edu/sites/g/files/omnuum1611/files/english/files/mcnulty-feminist-fictions.pdf>) |
+| West Virginia | [British Women Writers](courses/wvu-engl386-2019.md) | [Spring 2019](<https://english.wvu.edu/files/d/60458690-b24b-45a9-96b3-002e65cf845e/english-386-british-women-writers-francus.pdf>) |
+| Southern Utah | [American Women Writers](courses/suu-engl4210-2026.md) | [Spring 2026](<https://my.suu.edu/syllabus/202610/ENGL-4210-01/>) |
+| Northeastern | [American Women Writers](courses/northeastern-2455.md) · sample syllabus | [Undated](<https://cssh.northeastern.edu/wgss/wp-content/uploads/sites/20/2020/05/American-Women-Writers-Syllabus.pdf>) |
+| John Cabot | [Gender and Literature](courses/jcu-engdr333-2026.md) · calendar on Moodle | [Spring 2026](<https://myjcu.johncabot.edu/syllabus/syllabus_print.aspx?IDS=25892>) |
+
+### Code, algorithms and digital media
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| San José State | [Digital Media Art](courses/sjsu-art101-2020.md) | [Fall 2020](<https://www.sjsu.edu/art/docs/greensheets/syllabi_2204_fall2020/ART_101_02_Alder_Lark_Fall%202020.pdf>) |
+| Texas at Dallas | [Research Methodology in Arts, Technology, and Emerging Communication](courses/utd-atcm7331-2021.md) | [Fall 2021](<https://dox.utdallas.edu/syl111154>) |
+| Umeå | [Digital Dilemmas: Feminist Perspectives on Artificial Intelligence](courses/umea-2in951-2025.md) · syllabus revision | [Effective March 10, 2025](<https://www.umu.se/en/education/syllabus/2in951/>) |
+| Utah | [Race, Gender, and Algorithms](courses/utah-gndr6800-2026.md) | [Spring 2026](<https://class-tools.app.utah.edu/syllabus/1264/5636/GNDR6800.Spring2026.Chakravarty.pdf>) |
+
+### Feminist human-computer interaction
+
+These records cover individual meetings in broader computing courses. [Compare three uses of the same paper](compare.md#who-is-the-user).
+
+| School | Course and student work | Syllabus |
+| --- | --- | --- |
+| Toronto | [Computer and Society — Gender, Sexuality, and Computing](courses/toronto-csc300-2023.md) · November 21 and Tutorial 9 | [Fall 2023](<https://www.cs.toronto.edu/dcs/ugdocs/course-outlines/2023/Fall/CSC300H1-Fall2023.pdf>) |
+| Stanford | [HCI Foundations and Frontiers — Societal Computing](courses/stanford-cs347-2026.md) · October 21 | [Fall 2026](<https://stanfordhci.github.io/cs347-fall-2026/syllabus>) |
+| Edinburgh | [Human Computer Interaction — Dark Patterns and Critical Perspectives](courses/edinburgh-hci-2026.md) · week 10 | [2026 materials](<https://opencourse.inf.ed.ac.uk/hci/scheduleAndMaterial>) |
 
 ### Feminist economics and development
 
@@ -122,6 +171,8 @@ Each course page puts the writing, exams and projects beside the reading list. W
 
 ## What did students actually have to do?
 
+At [West Virginia](courses/wvu-engl386-2019.md#wvu-engl386-2019-a01), students tried three interpretations of one passage and had to defend the one they found most illuminating. At [Charles University](courses/charles-ymg171.md#charles-ymg171-a03) they could ask where an employment contract and the actual work parted company. [Compare how one instructor changed a course from one spring to the next](compare.md#what-changed-at-utah).
+
 [Florida International](courses/fiu-geo4990-2011.md#student-work) asked for proof that students sent an op-ed to a publication. At [Boğaziçi](courses/bogazici-ata584-2026.md#student-work), students had to prepare a paper to a scholarly journal’s specifications. Sending it was optional. [Compare the two writing assignments](compare.md#did-the-paper-have-to-leave-the-classroom).
 
 At [Washington](courses/washington-a533-2020.md#student-work) the instructor proposed two pieces of writing. Rewrite a judicial opinion, then explain the reasoning in someone else’s rewrite. Each first draft carried as much weight as its revision. [Compare how five law courses grade student work](compare.md#what-does-a-law-student-get-graded-on).
@@ -134,11 +185,11 @@ In 2000, [Michigan gave everyone the same ad](https://websites.umich.edu/~womens
 
 ## How to read the records
 
-The collection covers **55 course documents at 47 institutions**. A dated offering, a draft and an undated outline carry different evidence. The course notes flag gaps and discrepancies. A schedule establishes what was planned. Student attendance, completed reading and grades usually remain unknown.
+The collection covers **75 course documents at 61 institutions**. The count includes selected modules and individual meetings, successive offerings, proposals and undated outlines. The course notes flag gaps and discrepancies. A schedule establishes what was planned. Student attendance, completed reading and grades usually remain unknown.
 
-- **2,362 reading and media entries** include choices, recommendations, legal reference lists, screenings, repeated meetings and different portions of a book. Some paired documents share an entry. The count measures entries, not distinct titles or required books.
-- **296 assignment records** include exam formats, paper options and project milestones. They also cover specified discussion preparation. Some group several related tasks. Instructions are paraphrased.
-- **649 links** connect assignments to specific entries in the same course. A prompt names the material. A reading set covers a group, such as all the required readings for a particular week. A choice offers alternatives. A schedule link supplies context only. Examples and uncertain links are marked separately. A blank link can mean a student chose freely or a handout is missing.
+- **2,887 reading and media entries** include choices, recommendations, legal reference lists, screenings, repeated meetings and different portions of a book. Some paired documents share an entry. The count measures entries, not distinct titles or required books.
+- **407 assignment records** include exam formats, paper options and project milestones. They also cover specified discussion preparation. Some group several related tasks. Instructions are paraphrased.
+- **758 links** connect assignments to specific entries in the same course. A prompt names the material. A reading set covers a group, such as all the required readings for a particular week. A choice offers alternatives. A schedule link supplies context only. Examples and uncertain links are marked separately. A blank link can mean a student chose freely or a handout is missing.
 - **Two further descriptions** of Feminist Theory at [Eastern Michigan](https://www.emich.edu/history-philosophy/philosophy/documents/phil_f24_ug.pdf#page=6) appear in [Blackball’s majors table](https://github.com/bl4ckb4ll/blackball/blob/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/majors/courses.tsv) as `e226a` and `e226b`. They give no reading schedules and are outside these counts.
 
 [Sources, coverage and mirror maintenance](sources.md)

@@ -12,6 +12,8 @@ The November lecture belongs to the common course. Students choose one of four s
 
 ## Student work
 
+<a name="cambridge-soc9-2024-a01"></a>
+
 **6 Nov 2023 · Common lecture** · [PDF pp. 12–13, essay questions](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=13>)
 
 Two essay questions ask whether economics can be free of values and how the field might change if more women and minority scholars joined it.
@@ -20,11 +22,15 @@ The four required readings accompany the lecture. Neither question names a text.
 
 - On the schedule · Common lecture and its two essay prompts — [Intersectionality, Socialist Feminism and Contemporary Activism: Musings by a Second-Wave Socialist Feminist](#cambridge-soc9-2024-r001), [Can feminist thought make economics more objective?](#cambridge-soc9-2024-r002), [“Under Western Eyes” Revisited: Feminist Solidarity through Anticapitalist Struggles](#cambridge-soc9-2024-r003), [Feminism and Economics](#cambridge-soc9-2024-r004)
 
+<a name="cambridge-soc9-2024-a02"></a>
+
 **22 Jan and 12 Feb 2024** · [PDF pp. 4, 35, 37, 39 and 43](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=43>)
 
 Choose a module by 22 January and one essay title by 12 February. The feminist economics lectures begin on 19 February.
 
 Six possible questions appear in pairs after the three module lists.
+
+<a name="cambridge-soc9-2024-a03"></a>
 
 **Week of 26 Feb 2024** · [PDF p. 44, first coursework supervision](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=44>)
 
@@ -32,11 +38,15 @@ Submit an outline at least 24 hours before the first coursework supervision. Bri
 
 The appendix requires completion of the required reading. It encourages further reading without specifying individual titles.
 
+<a name="cambridge-soc9-2024-a04"></a>
+
 **Week of 11 Mar 2024** · [PDF p. 44, second coursework supervision](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=44>)
 
 Submit a complete draft at least 48 hours before the second coursework supervision. The supervisor discusses the draft and gives written comments.
 
 No individual text specified.
+
+<a name="cambridge-soc9-2024-a05"></a>
 
 **2 Apr 2024 · noon** · [PDF pp. 2, 35, 37, 39 and 43, coursework questions and word limit](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=43>)
 
@@ -47,6 +57,8 @@ Each pair follows its lecture bibliography. No prompt specifies a title to cite.
 - On the schedule · Required list preceding module question pair 1 — [Social Reproduction Theory: Remapping Class, Recentering Oppression](#cambridge-soc9-2024-r026), [Ecofeminism](#cambridge-soc9-2024-r027), [Doughnut economics: seven ways to think like a 21st-century economist](#cambridge-soc9-2024-r028), [Recognising women’s contribution to the global economy through alternative accounting systems](#cambridge-soc9-2024-r029)
 - On the schedule · Required list preceding module question pair 2 — [Fixing women or fixing the world? ‘Smart economics’, efficiency approaches, and gender equality in development](#cambridge-soc9-2024-r043), [Gender equality as smart economics](#cambridge-soc9-2024-r044), [The Limits of Instrumentalism: Informal Work and Gendered Cycles of Food Insecurity in Mozambique](#cambridge-soc9-2024-r045), [Towards a radical re-appropriation: Gender, development and neoliberal feminism](#cambridge-soc9-2024-r046)
 - On the schedule · Required list preceding module question pair 3 — [Transnational Cycles of Gendered Vulnerability: A Prologue to a Theory of Global Gender Justice](#cambridge-soc9-2024-r056), [Gender, labour and the law: the nexus of domestic work, human trafficking and the informal economy in the United Arab Emirates](#cambridge-soc9-2024-r057), [Prostitution policy: Legalization, decriminalization and the nordic model](#cambridge-soc9-2024-r058), [Revolting Prostitutes](#cambridge-soc9-2024-r059)
+
+<a name="cambridge-soc9-2024-a06"></a>
 
 **End of course** · [PDF p. 2, assessment](<https://www.sociology.cam.ac.uk/files/soc_9_paper_guide_2023-24.pdf#page=2>)
 

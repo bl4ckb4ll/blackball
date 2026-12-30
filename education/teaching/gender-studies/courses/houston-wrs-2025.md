@@ -12,23 +12,33 @@ Required readings are on Canvas. The two books listed here are optional writing 
 
 ## Student work
 
+<a name="houston-wrs-2025-a01"></a>
+
 **2025-02-09 · Midnight** · [Grading and attendance, p. 2](<https://www.law.uh.edu/assignments/spring2025/25300.pdf#page=2>)
 
 Submit a three to five page précis stating a legal question and supporting the thesis with at least 15 prospective sources.
 
 Choose the sources for the paper.
 
+<a name="houston-wrs-2025-a02"></a>
+
 **2025-03-23 · Midnight** · [Grading and attendance, p. 2](<https://www.law.uh.edu/assignments/spring2025/25300.pdf#page=2>)
 
 Submit a draft of at least 5,000 words.
+
+<a name="houston-wrs-2025-a03"></a>
 
 **2025-04-25 · Midnight** · [Grading and attendance, p. 2](<https://www.law.uh.edu/assignments/spring2025/25300.pdf#page=2>)
 
 Submit a 10,000–12,000 word scholarly paper on a legal issue in feminist legal theory, including footnotes (75%). Missed deadlines can reduce the paper grade by 10–50%.
 
+<a name="houston-wrs-2025-a04"></a>
+
 **Last four classes** · [Grading and attendance, p. 2](<https://www.law.uh.edu/assignments/spring2025/25300.pdf#page=2>)
 
 Present the major findings in 10–15 minutes with slides, followed by about ten minutes of discussion (15%).
+
+<a name="houston-wrs-2025-a05"></a>
 
 **Throughout term** · [Grading and attendance, p. 2](<https://www.law.uh.edu/assignments/spring2025/25300.pdf#page=2>)
 

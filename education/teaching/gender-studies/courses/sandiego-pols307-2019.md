@@ -12,11 +12,15 @@ The 2018 meeting packet proposes a joint project with Channon Miller’s HIST 38
 
 ## Student work
 
+<a name="sandiego-pols307-2019-a01"></a>
+
 **Throughout term** · [Packet pp. 77–78](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=78>)
 
 Prepare the weekly study questions before class. The ten best surprise reading quizzes count for 14%.
 
 The study questions were on Blackboard.
+
+<a name="sandiego-pols307-2019-a02"></a>
 
 **March 8** · [Packet p. 78, reflection](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=78>)
 
@@ -26,9 +30,13 @@ The prompt names two theorists. Week 5 supplies the titles.
 
 - Choice · One of two frameworks — [The Social Construction of Black Feminist Thought](#sandiego-pols307-2019-r014), [Demarginalizing the Intersection of Race and Sex](#sandiego-pols307-2019-r015)
 
+<a name="sandiego-pols307-2019-a03"></a>
+
 **Midterm** · [Packet p. 78, exams](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=78>)
 
 Take the midterm exam (25%). The syllabus describes questions on individual concepts, comparisons and themes.
+
+<a name="sandiego-pols307-2019-a04"></a>
 
 **May 1 and 3** · [Packet p. 78, précis](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=78>)
 
@@ -38,6 +46,8 @@ The chapter is open to choice.
 
 - Named in the task · One chapter — [Embodied Power: Demystifying Disembodied Politics](#sandiego-pols307-2019-r001)
 
+<a name="sandiego-pols307-2019-a05"></a>
+
 **Joint work with HIST 385** · [Packet pp. 75–76, project proposal](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=75>)
 
 Record an initial and a follow-up interview with a student from the other course. Draw on both history and political science to interpret the testimony.
@@ -46,23 +56,33 @@ The proposal names Crenshaw, Dill and Hawkesworth as models by author and year.
 
 - Suggested example · Hawkesworth, identified by author and year — [Congressional Enactments of Race–Gender: Toward a Theory of Raced–Gendered Institutions](#sandiego-pols307-2019-r016), [Embodied Power: Demystifying Disembodied Politics](#sandiego-pols307-2019-r001)
 
+<a name="sandiego-pols307-2019-a06"></a>
+
 **May 8 · Paper 1** · [Packet pp. 75–76, 78 and 80](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=75>)
 
 Compare neighborhoods, migration histories and the role of public policy in shaping where your partner lived (7%).
 
 Use the interviews and secondary research.
 
+<a name="sandiego-pols307-2019-a07"></a>
+
 **May 8 · Paper 2** · [Packet pp. 75–76, 78 and 80](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=76>)
 
 Relate your partner’s cultural practices and encounters with other cultures to government policies (7%).
+
+<a name="sandiego-pols307-2019-a08"></a>
 
 **May 8 · Paper 3** · [Packet pp. 75–76, 78 and 80](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=76>)
 
 Study a problem the interviewee’s family or community has confronted. Explain the response and evaluate policies addressing it (7%).
 
+<a name="sandiego-pols307-2019-a09"></a>
+
 **May 8–10** · [Packet pp. 76, 78 and 80](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=76>)
 
 Give a joint presentation comparing the interviews. Use excerpts from the recordings and analysis from the papers (10%).
+
+<a name="sandiego-pols307-2019-a10"></a>
 
 **May 17 · 11 am–1 pm** · [Packet pp. 78 and 80](<https://catcher.sandiego.edu/items/usd/Meeting%20Materials%204.19.18.pdf#page=80>)
 

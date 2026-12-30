@@ -12,6 +12,8 @@ Female Studies I, printed pp. 37–39 (PDF pp. 43–45). The outline continues t
 
 ## Student work
 
+<a name="barnard-history62-a01"></a>
+
 **Unit XII** · [PDF p. 45, Common Assignment](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=45>)
 
 Write a short assessment of the required texts for discussion in class.
@@ -19,6 +21,8 @@ Write a short assessment of the required texts for discussion in class.
 Fiedler, Potter and Degler.
 
 - Named in the task · Common assignment — [The Revenge on Woman: From Lucy to Lolita](#barnard-history62-r006), [American Women and the American Character](#barnard-history62-r007), [Revolution Without Ideology: The Changing Place of Women in America](#barnard-history62-r008)
+
+<a name="barnard-history62-a02"></a>
 
 **By end of term** · [PDF p. 45, Independent Reading](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=45>)
 
