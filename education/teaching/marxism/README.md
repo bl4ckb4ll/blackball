@@ -2,17 +2,17 @@
 
 > What evidence in the short story makes it appropriate for Marxist interpretation?
 
-Arnie Sanders assigns Hemingway’s “Cat in the Rain” twice in a week at Goucher. The first time, the topic is psychoanalysis. The second time, students have to account for the bullfight on the preceding pages too. The question above comes from [the short paper](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm). Then the [take-home final](https://faculty.goucher.edu/eng215/final_take_home_essay_exam.htm) asks which methods the student would use and which they would discard, and why.
+Goucher College offered *Critical Methods* in spring 2014. Arnie Sanders put Hemingway’s “Cat in the Rain” on the [schedule](https://faculty.goucher.edu/eng215/syllabus_view.htm) twice in a week. First came psychoanalysis. For [the Marxist criticism essay](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm), Sanders asked students to read the story together with the bullfight on the preceding pages. The [take-home final](https://faculty.goucher.edu/eng215/final_take_home_essay_exam.htm) asked which methods they would keep or discard, and why.
 
-[Compare the same texts across classes](compare.md) · [Readings and films](readings.tsv) · [Student work](assignments.tsv) · [Sources and limits](sources.md)
+[Compare the same texts across classes](compare.md) · [Browse by title](titles/README.md) · [Readings and films](readings.tsv) · [Student work](assignments.tsv) · [Sources and limits](sources.md)
 
-Open a course title for the instructor, assigned pages and student work. The last column leads to the original document. The headings describe course material.
+Open a course title for the instructor, assigned pages and student work. The last column leads to the original document. A requirement here applies to students taking that particular class. These records do not establish who had to enroll.
 
 ## Reading Marx and using his economics
 
 | Where and when | Course | What to look for | Source |
 | --- | --- | --- | --- |
-| UMass Amherst · Spring 2019 | [Political Economy III](courses/umass-econ710-2019.md) | Students choose the research question. The paper must use Marxist political economy. | [Syllabus](<https://people.umass.edu/dbasu/Econ710_SP2019_Syllabus.pdf>) |
+| UMass Amherst · Spring 2019 | [Political Economy III](courses/umass-econ710-2019.md) | Deepankar Basu assigned a paper in Marxist political economy. Students chose the topic. | [Syllabus](<https://people.umass.edu/dbasu/Econ710_SP2019_Syllabus.pdf>) |
 | UT Austin · Fall 2011 | [Introduction to Marxian Economics](courses/texas-eco357k-2011.md) | Begin volume I with part VIII. At the end of term explain which ideas you took up or set aside. | [Syllabus](<https://la.utexas.edu/users/hcleaver/357k/357ksyllabus.html>) |
 | Saint Louis · Fall 2021 | [Marx’s Capital](courses/slu-pols4740-2021.md) | Turn weekly summaries of *Capital* into a paper. Graduate students also compare Marxist and mainstream accounts of a subject. | [Syllabus](<https://www.slu.edu/arts-and-sciences/political-science/academics/-pdf/pols4740_5740_marxs_capital_groff_fall2021.pdf>) |
 | Chicago · Autumn 2024 | [Reading Marx’s Capital: A Critique of Political Economy](courses/chicago-phil26425-2024.md) | Read *Wage Labor and Capital* before the first meeting. Bring volume I to every class. | [Description](<https://philosophy.uchicago.edu/node/10106>) |
@@ -51,7 +51,7 @@ Open a course title for the instructor, assigned pages and student work. The las
 
 | Where and when | Course | What to look for | Source |
 | --- | --- | --- | --- |
-| Chicago · Autumn 2018 | [Everyday Maoism: Work, Daily Life, and Material Culture in Socialist China](courses/chicago-hist24507-2018.md) | Study factory sketches, mess halls and work clothes. One paper option asks how people hold Mao’s book in photographs. | [Syllabus](<https://college.uchicago.edu/sites/default/files/documents/signature-courses/Eyferth%20Everyday%20Maoism%20Syllabus_0.pdf>) |
+| Chicago · Autumn 2018 | [Everyday Maoism: Work, Daily Life, and Material Culture in Socialist China](courses/chicago-hist24507-2018.md) | Study factory sketches, mess halls and work clothes. Eyferth suggested photographs of people holding Mao’s book as one possible paper topic. | [Syllabus](<https://college.uchicago.edu/sites/default/files/documents/signature-courses/Eyferth%20Everyday%20Maoism%20Syllabus_0.pdf>) |
 | Georgia · Spring 2026 | [Chinese Politics](courses/georgia-intl4361-2026.md) | Read Mao on contradictions, then compare a political account of the Great Leap Forward with a demographic study. | [Syllabus](<https://spia.uga.edu/wp-content/uploads/2025/10/INTL-4361-Wang-Spring-2026-Syllabus.pdf>) |
 | Johns Hopkins · Spring 2025 | [The Chinese Cultural Revolution, 1966–1976](courses/jhu-as100170-2025.md) | Read Ma Bo’s account of being sent to the countryside. The posted schedule is a draft. | [Draft](<https://history.jhu.edu/wp-content/uploads/sites/32/2024/12/AS.100.170_SP25-1.pdf>) |
 

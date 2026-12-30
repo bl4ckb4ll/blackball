@@ -2,7 +2,9 @@
 
 [Browse the courses](README.md) · [Compare texts](compare.md)
 
-These courses have publicly available syllabi, descriptions or teaching materials. A course enters the collection through an explicit method, a sustained reading of Marx or later Marxists, or a substantial unit on communist movements and governments. Someone looking for a **required Marxist argument** can start with the [Goucher paper](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm) or the [UMass research assignment](https://people.umass.edu/dbasu/Econ710_SP2019_Syllabus.pdf#page=2). Both prescribe a method. Neither prompt specifies a conclusion.
+These courses have publicly available syllabi, descriptions or teaching materials. A course enters the collection through an explicit method, a sustained reading of Marx or later Marxists, or a substantial unit on communist movements and governments. A syllabus can tell us what a professor assigned in one course. Establishing whether a student had to take that course would require the degree rules for that student’s program and year.
+
+The [Goucher exercise](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm) specified the story and the method. The [UMass Amherst paper](https://people.umass.edu/dbasu/Econ710_SP2019_Syllabus.pdf#page=2) specified the method and let students choose the subject. The [Chicago paper](https://college.uchicago.edu/sites/default/files/documents/signature-courses/Eyferth%20Everyday%20Maoism%20Syllabus_0.pdf#page=2) gave three options and suggested photographs of Mao’s book as an example for one. None of these prompts prescribed a political conclusion.
 
 The headings and the `focus` field describe the selected material. A course on Soviet history can belong here on the strength of its historical sources alone. No tally of professors’ beliefs or estimate of how common these courses are follows from these records.
 

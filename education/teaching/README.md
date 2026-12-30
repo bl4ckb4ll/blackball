@@ -8,7 +8,7 @@ Before you pay for a course, try one explanation. Pick a subject you want to lea
 
 [Feminism and gender studies](gender-studies/README.md) At Parsons, students build a camera. The next assignment asks them to revise it so the person in front of it can decide whether to take part.
 
-[Marxism and communism](marxism/README.md) At Chicago, one paper option asks students to study how people hold Mao’s book in photographs. At Grinnell, students revise their account of a revolutionary order after discussing it in class.
+[Marxism and communism](marxism/README.md) In Chicago’s 2018 course on everyday Maoism, Jacob Eyferth suggested a paper on how people hold Mao’s book in photographs. In Grinnell’s 2022 Soviet history course, Edward Cohn assigned a first draft and a revision on a revolutionary order.
 
 ## Will I spend the period copying?
 
