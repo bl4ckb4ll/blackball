@@ -27,3 +27,9 @@ Under Blackball's declared criterion, do not credit an improvement in affected w
 
 Keep project criteria, observed evidence and interpretation distinct. Public response diagnostics are exposed development material; neither their publication nor training execution establishes improved model behavior.
 
+## Curriculum and syllabus research
+
+Start with the [school directory and search log](education/discovery/README.md). Reuse
+the campus sources across subjects and check the whole school for gaps. Preserve
+the scope of outside lists, unsuccessful searches and conflicts alongside useful
+finds. Record each instructor’s role for the specific course and term.

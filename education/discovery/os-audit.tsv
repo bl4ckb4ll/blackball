@@ -1,0 +1,14 @@
+rank	collection	reading_id	course_id	decision	note
+4	gender-studies	goettingen-gender-development-2014-r056	goettingen-gender-development-2014	plausible	Recommended chapter. The local row gives the surname alone.
+11	gender-studies	brynmawr-feminist-2014-satrapi	brynmawr-feminist-2014	plausible	One course reading mirrored in two collections. The entry includes both volumes.
+11	liberal-arts	brynmawr-feminist-2014-satrapi	brynmawr-feminist-2014	plausible	One course reading mirrored in two collections. The entry includes both volumes.
+12	marxism	berkeley-soc140-2025-r004	berkeley-soc140-2025	plausible	Three separate reading dates in one course.
+12	marxism	berkeley-soc140-2025-r005	berkeley-soc140-2025	plausible	Three separate reading dates in one course.
+12	marxism	berkeley-soc140-2025-r007	berkeley-soc140-2025	plausible	Three separate reading dates in one course.
+21	liberal-arts	smith-borders-2023-bechdel	smith-borders-2023	plausible	Abbreviated local title. Author agrees.
+56	liberal-arts	smith-borders-2023-rankine	smith-borders-2023	plausible	Abbreviated local title. Author agrees.
+75	gender-studies	bard-berlin-sc204-2023-r017	bard-berlin-sc204-2023	plausible	Required excerpt. Author and full title agree.
+84	liberal-arts	grinnell-latin-2022-chasteen	grinnell-latin-2022	plausible	Two entries in one course. Only the surname and main title appear locally.
+84	liberal-arts	grinnell-latin-2022-progress	grinnell-latin-2022	plausible	Two entries in one course. Only the surname and main title appear locally.
+90	gender-studies	florida-wst6508-2025-r009	florida-wst6508-2025	plausible	Author and full title agree.
+110	gender-studies	r-8052e983434e833ee9b9	ne-cu1107	reject	Same author and main title, different subtitle. Do not count this as the book.

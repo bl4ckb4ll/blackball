@@ -1,0 +1,21 @@
+unitid	scope	host	hits	first_url	result	evidence
+126614	philosophy host	spot.colorado.edu	2	https://spot.colorado.edu/~adam/2350_2024Fall/syl.pdf#page=1	course	APPM 2350. Stewart’s Essential Calculus, second edition. The heading says spring 2023, the path says fall 2024. Keep the date unresolved.
+126614	domain	colorado.edu	3	https://math.colorado.edu/~rohi1040/1300FA15/1300fa15syllabus.pdf#page=1	course	MATH 1300-018 in fall 2015. Stewart’s Calculus, Concepts and Contexts, fourth edition.
+230603	philosophy host	my.suu.edu	3	https://my.suu.edu/syllabus/202530/MATH-1210-05/	course	MATH 1210-05, fall 2025. The choice of Stewart textbook depends on plans for Calculus III.
+230603	domain	suu.edu	3	https://my.suu.edu/syllabus/202530/MATH-1210-05/	course	MATH 1210-05, fall 2025. The choice of Stewart textbook depends on plans for Calculus III.
+228796	philosophy host	digitalmeasures.utep.edu	3	https://digitalmeasures.utep.edu/ai/ylin4/schteach/MATH_1411_Syllabus_2025%20Spring-1.pdf#page=1	course	MATH 1411 in spring 2025. Ron Larson, Calculus, 12th edition.
+228796	domain	utep.edu	3	https://math.utep.edu/faculty/duval/class/4111/951/syll.pdf#page=1	course	Math 4111 in spring 1995 assigns chapters 1–6 with some omissions. Check the preface instructions too.
+243780	philosophy host	web.ics.purdue.edu	3	https://web.ics.purdue.edu/~skoskie/640-251/640-251_su97.html	hold	640:251 in summer 1997. A current Purdue email does not establish the teaching campus in 1997.
+243780	domain	purdue.edu	3	https://www.math.purdue.edu/academic/courses/semester/202610/ma16100/syllabus_ma161_sp26_12-17-26.pdf#page=2	course	MA 16100 in spring 2026. Lectures by professors and recitations by teaching assistants. The role alone cannot establish graduate enrollment.
+132903	philosophy host	apps.cah.ucf.edu	0	-	empty	No results returned on the Arts and Humanities host.
+132903	domain	ucf.edu	3	https://curriculumalignment.ucf.edu/wp-content/uploads/sites/10/2020/09/EFSC_FA20_MAC2311.pdf#page=4	hold	The page mentions EFSC Melbourne. The title prints MAC-1311 and the file name MAC2311. Do not assign it to UCF.
+230764	philosophy host	class-tools.app.utah.edu	3	https://class-tools.app.utah.edu/syllabus/1208/17145/MATH%201210-021%20syllabus.pdf#page=1	course	Calculus I in fall 2020. The document says 1210-033 and the filename says 021. Hold the section identity.
+230764	domain	utah.edu	3	https://class-tools.app.utah.edu/syllabus/1208/17145/MATH%201210-021%20syllabus.pdf#page=1	course	Calculus I in fall 2020. The document says 1210-033 and the filename says 021. Hold the section identity.
+166683	philosophy host	ocw.mit.edu	3	https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/syllabus/	course	18.01SC, fall 2010. The OCW Scholar page explicitly says no textbook required. Keep the 2007 videos separate from this version.
+166683	domain	mit.edu	3	https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/syllabus/	course	18.01SC, fall 2010. The OCW Scholar page explicitly says no textbook required. Keep the 2007 videos separate from this version.
+459949	philosophy host	apps.tamusa.edu	3	https://apps.tamusa.edu/course-information/syllabi/Fall2026/Syllabus-of-Calculus-II-MATH2314-001-%28Fall-2026%29.pdf#page=1	course	MATH 2314-001 in fall 2026 requires Stewart’s Essential Calculus, Early Transcendentals, second edition.
+459949	domain	tamusa.edu	3	https://apps.tamusa.edu/course-information/syllabi/Fall2026/Syllabus-of-Calculus-II-MATH2314-001-%28Fall-2026%29.pdf#page=1	course	MATH 2314-001 in fall 2026 requires Stewart’s Essential Calculus, Early Transcendentals, second edition.
+176017	philosophy host	home.olemiss.edu	3	https://home.olemiss.edu/~sang/Hailin_Sang/Teaching.html	index	Faculty teaching page links to Math 261. Adjacent statistics textbooks are for other courses.
+176017	domain	olemiss.edu	3	https://math.wp.olemiss.edu/wp-content/uploads/sites/96/2020/02/268-AS-Spring20.pdf#page=1	course	Math 268 lists a required Essential Calculus courseware bundle and a print alternative.
+209551	philosophy host	profile.uoregon.edu	0	-	empty	No search results on this host.
+209551	domain	uoregon.edu	3	https://pages.uoregon.edu/lipshitz/Teaching/282Sp22FirstDayHandout.pdf#page=2	course	Math 282 in spring 2022. First-day handout lists Stewart, eighth edition, and reading directions.

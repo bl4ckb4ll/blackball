@@ -1,0 +1,29 @@
+search_token	rank	result	printed_course	url	evidence
+HIST	1	match	HIST 1460	https://class-tools.app.utah.edu/syllabus/1264/5751/HIST%2B1460%2BLow%2BSyllabus%2BSpring%2B2026.pdf	Weekly reading from Betty S. Anderson’s A History of the Modern Middle East. See the participation section and book list.
+HIST	2	match	HIST 1310-001	https://class-tools.app.utah.edu/syllabus/1264/5749/1310%2B-%2BModern%2BLatin%2BAmerica%2C%2BSP%2B2026%2BCORE%2BSYLLABUS.pdf	Two primary source analyses, 5% each.
+HIST	3	match	HIST 4990-003	https://class-tools.app.utah.edu/syllabus/1264/5727/4990%2B-%2BCommodities%2BSP26%2BCORE%2BSYLLABUS.pdf	The commodities seminar gives 10% for an annotated bibliography of primary and secondary sources.
+HIST	4	match	History 4080	https://class-tools.app.utah.edu/syllabus/1264/5717/4080%2Bcombined%2Bsyll%2Band%2Bschedule%2B2026.pdf	Three analytical essays account for 60%.
+ENGL	1	match	ENGL 2610	https://class-tools.app.utah.edu/syllabus/1264/9194/ENGL%2B2610%2BSyllabus.pdf	Required texts include Sandra Cisneros, The House on Mango Street, and R. F. Kuang, Yellowface.
+ENGL	2	match	ENGL 2250-003	https://class-tools.app.utah.edu/syllabus/1264/9190/Intro_Syllabus_Spring%2B2026.pdf	Weekly writing exercises include a short poem or one to three pages of prose.
+ENGL	3	match	ENGL 5945	https://class-tools.app.utah.edu/syllabus/1264/9155/ENGL5945_CoreSyllabus.pdf	Black Feminist Theory and Praxis gives 25% for reflection papers on texts, audio or artwork.
+ENGL	4	match	ENGL 3850-003	https://class-tools.app.utah.edu/syllabus/1264/9146/ENGL3850_CoreSyllabus.pdf	Papers and revision account for 40%.
+CHIN	1	match	CHIN 1020	https://class-tools.app.utah.edu/syllabus/1264/1401/CHIN%2B1020-001.pdf	Integrated Chinese, vols. 1 and 2, fourth edition, appears in the materials list.
+CHIN	2	match	CHIN 3020-002	https://class-tools.app.utah.edu/syllabus/1264/1405/CHIN%2B3020-002.pdf	Homework and essays together count for 20%.
+CHIN	3	other subject	ENVST 3364-001	https://class-tools.app.utah.edu/syllabus/1264/16263/ENVST%2B3364-Global%2BSustainability-Spring-2026.pdf	Environmental studies. No Chinese course established.
+MATH	1	match	MATH 1050-301	https://class-tools.app.utah.edu/syllabus/1264/18990/Math_1050_Sp26_Syllabus.pdf	Free textbook via Canvas. The policies mention the Asia Campus. Check location before assigning a campus.
+MATH	2	match	MATH 2210	https://class-tools.app.utah.edu/syllabus/1264/13782/2210_001_Spring_2026_Syllabus.pdf	Yi-Heng Tsai lists Varberg, Purcell and Rigdon, Calculus with Differential Equations, ninth edition. Online homework is 25%.
+MATH	3	match	MATH 2210-005	https://class-tools.app.utah.edu/syllabus/1264/13785/2210_005_syllabus_Spring2026.pdf	Zijie Lin lists the same ninth edition of Calculus with Differential Equations. Webwork assignments are 20%.
+MATH	4	match	MATH 3210-004	https://class-tools.app.utah.edu/syllabus/1264/13824/MATH_3210_004_SPRING_2026_SYL.pdf	Books & Other Resources names Joseph L. Taylor’s Foundations of Analysis and chapter 1 from Fonda on the Kurzweil–Henstock integral.
+ME EN	1	match	ME EN 2550	https://class-tools.app.utah.edu/syllabus/1264/13134/Syllabus_Utah_2026.pdf	OpenIntro Statistics, fourth edition. Two projects worth 20% together.
+ME EN	2	match	ME EN 3710	https://class-tools.app.utah.edu/syllabus/1264/13133/syllabus_me_en3710_fluid_mechanics_spring2026.pdf	Two projects together count for 20%. The textbook is the ninth edition of Fundamentals of Fluid Mechanics.
+ME EN	3	match	ME EN 2300	https://class-tools.app.utah.edu/syllabus/1264/13098/ME%2BEN%2B2300%2BSyllabus%2BSpring%2B2026.pdf	Thermodynamics. The syllabus describes grading homework for effort.
+ME EN	4	match	ME EN 2030	https://class-tools.app.utah.edu/syllabus/1264/17491/Syllabus%2B2026%2BSpr%2BDynamics%2BTENTATIVE.pdf	Tentative. Lists R. C. Hibbeler, Engineering Mechanics: Dynamics, 15th edition.
+CHEM	1	match	CHEM 1210-090	https://class-tools.app.utah.edu/syllabus/1264/8464/CHEM%2B1210%2Bspring%2B2026%2Bsyllabus.pdf	ALEKS assignments count for 20%.
+CHEM	2	match	CHEM 1220-090	https://class-tools.app.utah.edu/syllabus/1264/8472/CHEM%2B1220%2Bspring%2B2026%2Bsyllabus.pdf	ALEKS assignments count for 22%.
+CHEM	3	match	CHEM 1210	https://class-tools.app.utah.edu/syllabus/1264/8461/Sp26%2BCHEM%2B1210%2BSyllabus%2B-final.docx	Required Materials lists Tro, Chemistry: Structure and Properties, third edition via Canvas.
+CHEM	4	match	CHEM 1220	https://class-tools.app.utah.edu/syllabus/1264/19035/CHEM%2B1220%2BSyllabus%2BUAC_Spring%2B2026.pdf	UAC printed on the heading. Lists Tro, Chemistry: Structure and Properties, third edition. Check campus before merging.
+MUSC	1	match	MUSC 1010-302	https://class-tools.app.utah.edu/syllabus/1264/19092/MUSC%2B1010-302%2B%28Spring%2B2026%29.pdf	Introduction to Music requires concert attendance.
+MUSC	2	duplicate	MUSC 1010-302	https://class-tools.app.utah.edu/syllabus/1264/19092/MUSC%2B1010-302%2B%28Spring%2B2026%29.pdf	Same document as result 1. The search pointed to another page.
+MUSC	3	match	MUSC 1236-090/001	https://class-tools.app.utah.edu/syllabus/1264/2817/Survey%2Bof%2BJazz%2BSyllabus.pdf	Survey of Jazz covers two sections. The syllabus quiz counts for 5%.
+MUSC	4	match	MUSC 6010-001	https://class-tools.app.utah.edu/syllabus/1264/4408/Musc6010Spring26.pdf	Graduate Music Bibliography. Artist biography due January 14, worth 10%.
+Mongolian	-	no result	-	-	No search hit for this wording. Course availability unknown.
