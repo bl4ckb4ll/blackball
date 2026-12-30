@@ -1,0 +1,66 @@
+id	course_id	prior_reading	when	author	work	portion_or_edition	status	source
+st1	oh-sta		Jan 10–Mar 7	John Tosh	The Pursuit of History	5th edition, chapters 1–7. The March 5 and 7 classes divide chapters 7–11.	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Staley_SP13.PDF
+st2	oh-sta		Mar 19–28	John Lewis Gaddis	The Landscape of History	Chapters 1–2, 3–4, 5–6 and 7–8 on consecutive meetings	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Staley_SP13.PDF
+st3	oh-sta		Apr 4–18	Michel-Rolph Trouillot	Silencing the Past	Preface and chapters 1–5	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Staley_SP13.PDF
+b1	oh-beach		Jan 10, 15, 17	John Lewis Gaddis	The Landscape of History	Chapters 1–3, 4–6 and 7–8	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b2	oh-beach		Jan 17 and Assignment 1	Mary Lynn Rampolla	A Pocket Guide to Writing in History	7th edition. Schedule points to pp. 20–24 and the précis instructions to p. 27.	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b3	oh-beach		Jan 22 and 24	Natalie Zemon Davis	The Return of Martin Guerre	pp. 1–61 and 62–125	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b4	oh-beach		Jan 31 and Feb 5		The Return of Martin Guerre	Film screened across two classes	screening	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b5	oh-beach		Feb 5	Robert Finlay	AHR forum on The Return of Martin Guerre	American Historical Review 93 (1988), Finlay’s contribution	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b6	oh-beach		Feb 7	Natalie Zemon Davis	AHR forum on The Return of Martin Guerre	American Historical Review 93 (1988), Davis’s response	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b7	oh-beach		Assignment 4	Mary Lynn Rampolla	A Pocket Guide to Writing in History	7th edition, pp. 36–37 and 112	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b8	oh-beach		Assignment 5	Mary Lynn Rampolla	A Pocket Guide to Writing in History	7th edition, pp. 52–59	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b9	oh-beach		Film review deadline		1900 House	Film option for the review	option	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+b10	oh-beach		Film review deadline		The Hunt for Jack the Ripper	Film option for the review	option	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Beach_SP13.PDF
+au1	oh-au		Sep 3–Nov 12	John Tosh	The Pursuit of History	5th edition. Chapter 2 comes on Nov 5, after chapters 1 and 3–6.	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/History%202800%20syllabus%20au13.pdf
+au2	oh-au		Sep 17	Sam Wineburg	Historical Thinking	Topic as given. No full citation on the schedule.	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/History%202800%20syllabus%20au13.pdf
+au3	oh-au		Nov 19–Dec 3	Michel-Rolph Trouillot	Silencing the Past	Preface and chapters 1–5	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/History%202800%20syllabus%20au13.pdf
+ot1	oh-ott		Assignments 2 and 3	Mary Lynn Rampolla	A Pocket Guide to Writing in History	7th edition, pp. 11–12 on reviews	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Otter_SP14.PDF
+ot2	oh-ott		Mar 4	Patricia Cornwell	Portrait of a Killer	Entire book for the first review	assigned	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Otter_SP14.PDF
+ot3	oh-ott		Mar 18	Judith Walkowitz	City of Dreadful Delight	Entire book for the second review	assigned	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Otter_SP14.PDF
+ot4	oh-ott		Assignment 5	Mary Lynn Rampolla	A Pocket Guide to Writing in History	Research paper instructions, no pages in the prompt	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Otter_SP14.PDF
+k1	oh-kleit		Jan 14	James West Davidson and Mark Hamilton Lytle	After the Fact	6th edition, one-volume version. Prologue on Silas Deane.	précis option	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k2	oh-kleit		Jan 21	James West Davidson and Mark Hamilton Lytle	After the Fact	6th edition, chapter 3 on Salem	précis option	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k3	oh-kleit		Paper One	Conal Furay and Michael J. Salevouris	The Methods and Skills of History	3rd edition, p. 121 on the précis	guidance	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k4	oh-kleit		Jan 28		Documents on Resistance to the Stamp Act	Carmen packet. The first essay option specifies documents A–D.	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k5	oh-kleit		Jan 30 and Feb 6	Phillip Shaw Paludan	Victims	pp. vii–xvi and 1–55, then 56–133	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k6	oh-kleit		Feb 11 and 13	Natalie Zemon Davis	The Return of Martin Guerre	pp. 1–81 and 82–126	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k7	oh-kleit		Feb 18	Robert Finlay	The Refashioning of Martin Guerre	pp. 553–571	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k8	oh-kleit		Feb 18	Natalie Zemon Davis	On the Lame	pp. 572–603	scheduled	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+k9	oh-kleit		Feb 18		The Return of Martin Guerre	Screening begins. The Davis review excludes the film.	screening	https://history.osu.edu/sites/history.osu.edu/files/syllabi/Hist2800_Kleit_SP14.PDF
+c1	oh-cashin		Required Materials	Michael Fellman, Lesley J. Gordon and Daniel Sutherland	This Terrible War	3rd edition, 2015	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s1	oh-stebenne		Required Materials 1	Josephine Tey	The Daughter of Time	1951	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s2	oh-stebenne		Required Materials 2	James Romm	Herodotus	1998	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s3	oh-stebenne		Required Materials 3	E. H. Carr	What Is History?	1961	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s4	oh-stebenne		Required Materials 4	David Cannadine, editor	What Is History Now?	2002	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s5	oh-stebenne		Required Materials 5	John Lewis Gaddis	The Landscape of History	2002	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s6	oh-stebenne		Required Materials 6	Eric Foner	Who Owns History?	2003	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+s7	oh-stebenne		Required Materials 7	Elliott Gorn, Randy Roberts and Terry Bilhartz	Constructing the American Past	8th edition, volume 1, 2017	required material	https://history.osu.edu/courses/info/course-descriptions/sp-2026-undergraduate-courses
+p1	pdx-hst-300-summer-2007	pdx-hst-300-summer-2007-r32	Jul 24	E. H. Carr	What Is History?	Chapters 1–2	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p2	pdx-hst-300-summer-2007		Jul 24	Thucydides	History of the Peloponnesian War	Book I, chapter I to the causes of war	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p3	pdx-hst-300-summer-2007		Jul 25	Niccolò Machiavelli	History of Florence	Book III, chapter I	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p4	pdx-hst-300-summer-2007		Jul 25	Voltaire	The Age of Louis XIV	Pollack translation, pp. 1–5, 320–338, 452–460	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p5	pdx-hst-300-summer-2007	pdx-hst-300-summer-2007-r33	Aug 6–7	Carlo Ginzburg	The Cheese and the Worms	Preface and pp. 1–65, then finish	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p6	pdx-hst-300-summer-2007	pdx-hst-300-summer-2007-r35	Aug 6	Norman J. Wilson	History in Crisis?	2nd edition, pp. 70–86	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p7	pdx-hst-300-summer-2007	pdx-hst-300-summer-2007-r34	Aug 6	Martha C. Howell and Walter Prevenier	From Reliable Sources	pp. 109–112	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p8	pdx-hst-300-summer-2007		Aug 15	Gilbert Allardyce	The Rise and Fall of the Western Civilization Course	American Historical Review 87.3, pp. 695–725	scheduled	https://web.pdx.edu/~ott/hst300summer/index.html
+p9	pdx-hst-300-fall-2014	pdx-hst-300-fall-2014-r36	Oct 2	E. H. Carr	What Is History?	Chapter 1	scheduled	https://web.pdx.edu/~ott/hst300/
+p10	pdx-hst-300-fall-2014		Oct 2	Thucydides	History of the Peloponnesian War	Book I, chapter I to the causes of war	scheduled	https://web.pdx.edu/~ott/hst300/
+p11	pdx-hst-300-fall-2014	pdx-hst-300-fall-2014-r38	Nov 13	Norman J. Wilson	History in Crisis?	3rd edition, pp. 62–76 or 2nd edition, pp. 70–86	scheduled	https://web.pdx.edu/~ott/hst300/
+p12	pdx-hst-300-fall-2014	pdx-hst-300-fall-2014-r37	Nov 13	Martha C. Howell and Walter Prevenier	From Reliable Sources	pp. 109–112	scheduled	https://web.pdx.edu/~ott/hst300/
+p13	pdx-hst-300-fall-2014		Nov 13	Emmanuel Le Roy Ladurie	Montaillou	Vintage edition, pp. 139–168	scheduled	https://web.pdx.edu/~ott/hst300/
+p14	pdx-hst-300-fall-2014		Dec 2	Daniel Lord Smail	On Deep History and the Brain	The New Neurohistory, pp. 112–156	scheduled	https://web.pdx.edu/~ott/hst300/
+m1	messiah-401-f08	messiah-401-f08-r117	Sep 30	Leopold von Ranke	Histories	Excerpt, title as in the schedule. The book list calls the selection The Secret of World History.	scheduled	https://www.messiah.edu/honors-program/_files/hist_401_syllabus___lagrand.pdf
+m2	messiah-401-f08	messiah-401-f08-r118	Sep 30	Auguste Comte	Course of Positive Philosophy	Excerpt	scheduled	https://www.messiah.edu/honors-program/_files/hist_401_syllabus___lagrand.pdf
+m3	messiah-401-f08	messiah-401-f08-r119	Oct 2	Karl Marx and Friedrich Engels	Communist Manifesto	Excerpt	scheduled	https://www.messiah.edu/honors-program/_files/hist_401_syllabus___lagrand.pdf
+m4	messiah-401-f08	messiah-401-f08-r120	Oct 2	Eduard Bernstein	Evolutionary Socialism	Excerpt	scheduled	https://www.messiah.edu/honors-program/_files/hist_401_syllabus___lagrand.pdf
+l1	longwood-461-f19		Sep 9	Sam Wineburg	Historical Thinking and Other Unnatural Acts	Selection linked in the schedule	scheduled	https://www.longwood.edu/staff/isaacsw/461-SeniorSem.html
+l2	longwood-461-f19		Sep 9 and 16	Kate L. Turabian	A Manual for Writers	7th edition, chapters 1–2 and 3–4	scheduled	https://www.longwood.edu/staff/isaacsw/461-SeniorSem.html
+l3	longwood-461-f19		Sep 30	Kate L. Turabian	A Manual for Writers	7th edition, chapters 15–17	scheduled	https://www.longwood.edu/staff/isaacsw/461-SeniorSem.html
+l4	longwood-250-sp26	longwood-250-sp26-r45	Feb 17	Mary Lynn Rampolla	A Pocket Guide to Writing in History	10th edition, pp. 89–110	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l5	longwood-250-sp26	longwood-250-sp26-r44	Feb 24, Feb 26, Mar 3	Natalie Zemon Davis	The Return of Martin Guerre	pp. vii–x and 1–41, 42–81 and 82–125	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l6	longwood-250-sp26		Mar 5	Robert Finlay	Martin Guerre debate	Finlay link on the schedule	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l7	longwood-250-sp26		Mar 5	Natalie Zemon Davis	Martin Guerre debate	Davis link on the schedule	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l8	longwood-250-sp26	longwood-250-sp26-r43	Mar 26	Wendy Pojmann, Barbara Reeves-Ellington and Karen Ward Mahar	Doing History	pp. 191–202, 209–210 and 219–220	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l9	longwood-250-sp26		Apr 9 and Apr 30		German student letters	Primary document exercise, collection unspecified	assignment material	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
+l10	longwood-250-sp26	longwood-250-sp26-r45	Apr 23	Mary Lynn Rampolla	A Pocket Guide to Writing in History	10th edition, pp. 75–88	scheduled	https://www.longwood.edu/staff/isaacsw/250-HxlMethods-Spr26.html
