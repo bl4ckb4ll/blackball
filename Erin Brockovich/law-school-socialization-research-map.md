@@ -41,6 +41,8 @@ Citations:
 
 ## John Bliss — timing and identity work
 
+[Who took the large-firm internship?](first-year.md#when-do-the-offers-arrive) Among 37 participants who initially favored public-interest work, 18 accepted one. Compare the timing of the offers with the two summers described in [Richard Kahlenberg’s memoir](first-year.md).
+
 John Bliss complicates the simple story that the first-year classroom directly converts idealists into corporate lawyers.
 
 His five-year, multi-method study follows elite-school students who initially expressed public-interest preferences but moved toward large-firm work. Bliss argues that major shifts often occur during the second-year recruiting period. Law-firm interviews and career narratives help students reconstruct identities compatible with corporate work, including work they previously viewed negatively.
