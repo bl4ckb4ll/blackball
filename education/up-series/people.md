@@ -1,6 +1,6 @@
 # The fourteen people in Seven Up!
 
-[The college question](README.md) · [Bruce’s classroom](bruce.md) · [How to compare two dates](../../llm/questions/same-person-at-different-ages.md)
+[The college question](README.md) · [All fourteen chapters](README.md#the-fourteen) · [How to compare two dates](../../llm/questions/same-person-at-different-ages.md)
 
 [Bruce](#bruce-balden) · [Tony](#tony-walker) · [Paul](#paul-kligerman) · [Symon](#symon-basterfield) · [Jackie](#jackie-bassett) · [Sue](#sue-davis) · [Lynn](#lynn-johnson) · [Suzy](#suzy-lusk) · [Andrew](#andrew-brackfield) · [John](#john-brisby) · [Charles](#charles-furneaux) · [Neil](#neil-hughes) · [Peter](#peter-davies) · [Nick](#nick-hitchon)
 
@@ -10,7 +10,7 @@ Read down one life. Stop at a particular film and ask what you could have said t
 
 ## Bruce Balden
 
-**What could an Oxford maths graduate change in one classroom?**
+**[What could an Oxford maths graduate change in one classroom?](bruce.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -31,19 +31,19 @@ A university tutor once checked Bruce’s explanation. Years later Bruce asks on
 
 ## Tony Walker
 
-**What did he study every day?**
+**[What did he study every day?](tony.md)**
 
 | Film | What changed |
 | --- | --- |
 | [7](https://www.stockq.org/moviescript/0/7-plus-seven.php) | He wants to ride racehorses. |
-| [14](https://www.stockq.org/moviescript/0/7-plus-seven.php) | His father approached a trainer. Tony spends school holidays at the Epsom stables and expects to join full time. |
+| [14](https://www.stockq.org/moviescript/0/7-plus-seven.php) | His father approached a trainer. Tony spends school holidays at the Epsom stables and expects to join full time. If racing fails, he’ll learn taxis. |
 | [21](https://www.subtitlecat.com/subs/1668/The%20Up%20Series%20-%203%20-%2021%20%28AKA%2021%20Up%29%20%281977%29.EN.html) [↗](https://www.stockq.org/moviescript/0/28-up.php) | After three races he is studying hundreds of London routes for the cab licence, riding them on a motorbike and reciting them back at home. |
 | [28](https://www.stockq.org/moviescript/0/28-up.php) [↗](https://www.stockq.org/moviescript/0/35-up.php) | He owns a cab. He also remembers finishing last against his idol Lester Piggott as the proudest day of his life. |
 | [35](https://www.stockq.org/moviescript/0/35-up.php) | Debbie passed the same licensing test while raising three children. She drives by day, comes home to cook and hands the cab over to Tony for the evening. |
 | [42](https://www.stockq.org/moviescript/0/42-up.php) [↗](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) | After a costly move to Essex, Tony counts on two years of work to catch up. The two shifts continue. |
 | [49](https://www.stockq.org/moviescript/0/49-up.php) | With part of the year in Spain they switch from owning cabs to hiring them. An idle cab in the drive costs money. |
-| [56](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html) | He had hoped to open a sports bar in Spain. A supermarket went up on the site. |
-| [63](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) | He talks about competition from Uber. He and Debbie paid for their son to learn the routes as the trade of French polishing declined. |
+| [56](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html) | A supermarket went up where he hoped to open a sports bar in Spain. He and Debbie helped Nicky qualify as a cabbie, paying for the bike, the runs and tuition. |
+| [63](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) | He estimates losing a third of his earnings amid competition from Uber and others. The film replays the story of Nicky’s badge. |
 | [70](https://www.radiotimes.com/app/up-up-and-away/) | Looking back, he counts the jockey career among the things he lost, the cab licence among the things he won, and remembers how proud his parents were to see him on television. |
 
 The race result says he came last. Tony remembers the starter calling his name and Piggott’s in the same race. How many career surveys could record that ambition as fulfilled?
@@ -52,7 +52,7 @@ The race result says he came last. Tony remembers the starter calling his name a
 
 ## Paul Kligerman
 
-**What did university mean in this family?**
+**[What did university mean in this family?](paul.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -73,13 +73,13 @@ Paul’s own highest qualification would miss the change from asking what univer
 
 ## Symon Basterfield
 
-**How did a job he thought he would leave become one he wanted to keep?**
+**[How did a job he thought he would leave become one he wanted to keep?](symon.md)**
 
 | Film | What changed |
 | --- | --- |
 | [7](https://www.stockq.org/moviescript/0/7-plus-seven.php) | He and Paul live in the same charitable children’s home. |
 | [14](https://www.stockq.org/moviescript/0/7-plus-seven.php) | Back with his mother, he trades an ambition to act for electrical engineering. He thinks he cannot miss a father he never knew. |
-| [21](https://www.subtitlecat.com/subs/1668/The%20Up%20Series%20-%203%20-%2021%20%28AKA%2021%20Up%29%20%281977%29.EN.html) | In the freezer at Wall’s he likes hard work but expects the job to deaden his mind if he stays. |
+| [21](https://www.subtitlecat.com/subs/1668/The%20Up%20Series%20-%203%20-%2021%20%28AKA%2021%20Up%29%20%281977%29.EN.html) | The men joking in the freezer at Wall’s help him through the day. He likes hard work but expects the job to deaden his mind if he stays. |
 | [28](https://www.stockq.org/moviescript/0/28-up.php) | He now knows almost everyone and looks forward to the talk on shift. He doubts the factory will close. At home he values predictable routines for his children. |
 | [35](https://www.sbs.com.au/whats-on/article/70-up-cast-members-from-1964-to-now/kqn2m960d) | *No new interview.* He sits out this film. The account of his divorce comes from later coverage. |
 | [42](https://www.stockq.org/moviescript/0/42-up.php) | Wall’s closed. After several warehouse jobs he drives a forklift in air freight. His wife recalls him studying for and passing his maths GCSE alongside her daughter. |
@@ -94,7 +94,7 @@ Knowing the people on the shift changed the value of the job. The factory then c
 
 ## Jackie Bassett
 
-**Who decided which questions she was worth asking?**
+**[Who decided which questions she was worth asking?](jackie.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -115,7 +115,7 @@ Her answer changes when she gets to set the question. She wanted the education t
 
 ## Sue Davis
 
-**Who runs a university course?**
+**[Who runs a university course?](sue.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -136,7 +136,7 @@ At 28 Sue says part-time work suits her then. By 49 she welcomes responsibility 
 
 ## Lynn Johnson
 
-**Where did the books go when the van stopped coming?**
+**[Where did the books go when the van stopped coming?](lynn.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -157,7 +157,7 @@ Lynn was glad she had decided against a teaching career. Teaching children to us
 
 ## Suzy Lusk
 
-**What part of her upbringing did she want to pass on?**
+**[What part of her upbringing did she want to pass on?](suzy.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -178,7 +178,7 @@ A count of children would make seven-year-old Suzy sound prescient at 28. Ask wh
 
 ## Andrew Brackfield
 
-**How exact was the famous prediction?**
+**[How exact was the famous prediction?](andrew.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -188,7 +188,7 @@ A count of children would make seven-year-old Suzy sound prescient at 28. Ask wh
 | [28](https://www.stockq.org/moviescript/0/28-up.php) | He has the job he said he wanted at 21, a solicitor in a large City firm. |
 | [35](https://www.stockq.org/moviescript/0/35-up.php) | Now a partner in the same firm, he describes putting together acquisitions, mergers and joint ventures. |
 | [42](https://www.stockq.org/moviescript/0/42-up.php) | International work means more travel. Technology has changed how fast clients expect him to deliver. |
-| [49](https://www.stockq.org/moviescript/0/49-up.php) | After twenty years at the firm he moves to an industrial gases company for a challenge. One son is at university. The family discuss campus visits for the other. |
+| [49](https://www.stockq.org/moviescript/0/49-up.php) | After more than twenty years at the firm he moves to an industrial gases company. The family discuss campus visits for his younger son. He wishes he had spent more time at home with the boys. |
 | [56](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html) | A takeover at the industrial company left him wondering who would lose their jobs. He kept his. |
 | [63](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) | He plans to retire at year’s end while he and Jane can still travel. He wishes he had left the office for more school plays and sports days. |
 | [70](https://spectator.com/article/the-disappointment-of-70-up-so-far/) [↗](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) | The same regret features in a review of the finale. He had already said it at 63. |
@@ -199,7 +199,7 @@ The striking fact at seven is that he could already name a particular Cambridge 
 
 ## John Brisby
 
-**Which part of the route to Oxford was missing from the film?**
+**[Which part of the route to Oxford was missing from the film?](john.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -220,7 +220,7 @@ He has evidence about the work he did and the loss his family suffered. His clai
 
 ## Charles Furneaux
 
-**Who put the three boys together?**
+**[Who put the three boys together?](charles.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -241,7 +241,7 @@ At 21 he welcomed the chance to meet different people. Decades later he disputed
 
 ## Neil Hughes
 
-**Did becoming a councillor count as success to him?**
+**[Did becoming a councillor count as success to him?](neil.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -262,7 +262,7 @@ Councillor, writer and former student give different answers. Ask what the counc
 
 ## Peter Davies
 
-**Why did he stop teaching and why did he stop filming?**
+**[Why did he stop teaching and why did he stop filming?](peter.md)**
 
 | Film | What changed |
 | --- | --- |
@@ -272,7 +272,7 @@ Councillor, writer and former student give different answers. Ask what the counc
 | [28](https://www.stockq.org/moviescript/0/28-up.php) [↗](https://www.subtitlecat.com/subs/152/56%20Up%20part1_track3_eng.html) | Teaching and unhappy with the pay, he criticises the government. Looking back on his degree, he says he got by attending lectures and writing a few essays. |
 | [35](https://www.sbs.com.au/whats-on/article/70-up-cast-members-from-1964-to-now/kqn2m960d) [↗](https://cranthorpemillner.com/70-up-r-peter-davies-on-the-final-conclusion-to-the-7-up-documentary/) | *No new interview.* After the tabloid reaction to his politics he stays away from the next film. |
 | [42](https://www.sbs.com.au/whats-on/article/70-up-cast-members-from-1964-to-now/kqn2m960d) [↗](https://www.subtitlecat.com/subs/152/56%20Up%20part1_track3_eng.html) | *No new interview.* Still absent. When he returns he will distinguish the plan to leave teaching from the press controversy. |
-| [49](https://www.sbs.com.au/whats-on/article/70-up-cast-members-from-1964-to-now/kqn2m960d) [↗](https://firstrunfeatures.com/presskits/56up/56uppk.pdf) | *No new interview.* No new interview. His eventual account fills in law studies and civil service employment during the years away. |
+| [49](https://www.sbs.com.au/whats-on/article/70-up-cast-members-from-1964-to-now/kqn2m960d) [↗](https://firstrunfeatures.com/presskits/56up/56uppk.pdf) | *No new interview.* The production notes for 56 later report law studies and civil service employment during the years away. |
 | [56](https://www.subtitlecat.com/subs/152/56%20Up%20part1_track3_eng.html) [↗](https://cranthorpemillner.com/70-up-r-peter-davies-on-the-final-conclusion-to-the-7-up-documentary/) | He returns to talk about music. He says he had already been planning to leave teaching because he could see no long-term future for himself in it. |
 | [63](https://www.subtitlecat.com/subs/152/63%20Up%20part2_track3_eng.html) | With a daughter studying for a master’s he doubts today’s graduates have the prospects he had. He cites work in call centres and difficulty buying housing. |
 | [70](https://cranthorpemillner.com/70-up-r-peter-davies-on-the-final-conclusion-to-the-7-up-documentary/) | He has co-written a musical and written a novel. He says writing is central to his life and that covering his creative work was a condition of his return. |
@@ -283,7 +283,7 @@ The two exits came close together. Peter gives a separate reason for each. His t
 
 ## Nick Hitchon
 
-**Was the professor’s original experiment a success?**
+**[Was the professor’s original experiment a success?](nick.md)**
 
 | Film | What changed |
 | --- | --- |
