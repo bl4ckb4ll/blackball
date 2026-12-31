@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Alison Peterman
 
 Peterman trained in physics and philosophy and wrote *Cavendish*, a book about the seventeenth-century thinker whose account of matter she also studies.
 
 [rochester.edu](<https://www.rochester.edu/college/faculty/alisonpeterman/index.html>)
+
+[What makes a candle one thing?](#works-what-makes-a-candle-one-thing) · [Writing about a reading](#works-writing-about-a-reading)
 
 - [Introduction to Philosophy](#course-1) · Spring 2019 · PHL 101 · University of Rochester
 - [Introduction to Philosophy](#course-2) · Spring 2020 · PHL 101 · University of Rochester
@@ -22,7 +24,11 @@ Alison Peterman
 
 [Course document](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroPhilosophySyllabus.pdf>)
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[Two essays of different lengths](#work-intro)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 33
 
@@ -74,7 +80,11 @@ Alison Peterman
 
 > Term in syllabus differs from 2021 file name. Secondary readings listed separately.
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[Which topics were left for papers?](#work-exchange)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 47
 
@@ -138,7 +148,11 @@ Alison Peterman
 
 [Course document](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf>)
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[When could a writer get comments?](#work-modern)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 29
 
@@ -171,5 +185,65 @@ _No writing prompt recorded here._
 - <a name="read-ph-1173c9aea77b645b4b1b"></a>Apr 11, 16, 18 · scheduled · David Hume, **Enquiry Concerning Human Understanding**, 1748 · [PDF p. 6, layout line 40](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf>)
 - <a name="read-ph-ba5156b667f455ce10fa"></a>Apr 23 · scheduled · David Hume, **Enquiry Concerning the Principles of Morals**, selections, 1751 · [PDF p. 7, layout line 9](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf>)
 - <a name="read-ph-fdf29f4428123e77d3dd"></a>Apr 25 · scheduled · Mary Shepherd, **Essay upon the Relation of Cause and Effect**, selections, 1824 · [PDF p. 7, layout line 13](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf>)
+
+[Back to Alison Peterman](#profile)
+
+<a name="works-what-makes-a-candle-one-thing"></a>
+
+## What makes a candle one thing?
+
+<a name="work-titles"></a>**Two titles for a paper** · Peterman lists a 2012 physics MS from Maryland and philosophy PhD from Northwestern. Her bibliography distinguishes the Routledge book *Cavendish* from the 2025 paper *Margaret Cavendish on matter and materialism*. The file she links as a draft of that paper has a different title. The page references here follow the draft.
+
+[Alison Peterman · University of Rochester · faculty bibliography · Education, Books and papers 2025a–b, draft link](<https://www.rochester.edu/college/faculty/alisonpeterman/index.html>)
+
+See also [What does it mean to say everything in nature is matter?](#work-parts) · [What do the painters leave out?](#work-candle)
+
+<a name="work-parts"></a>**What does it mean to say everything in nature is matter?** · Peterman reads Cavendish as challenging the division between a substance and properties that depend on it. She asks how parts make up bodies. Simply listing what properties matter can have misses the dispute. Take motion. In Cavendish’s example a hand tosses a ball. The hand provides the occasion for the ball to move itself.
+
+> structured by parthood and composition
+
+[Alison Peterman · University of Rochester · author draft · p. 1, abstract and p. 4, example citing Observations p. 140](<https://www.rochester.edu/college/faculty/alisonpeterman/CavendishMatter.pdf#page=1>)
+
+See also [Two titles for a paper](#work-titles) · [What do the painters leave out?](#work-candle) · [Two meetings on Cavendish](#work-selections)
+
+<a name="work-candle"></a>**What do the painters leave out?** · Cavendish imagines painters dividing up a candle. One paints the wax, another the wick, another the flame. The eye catches the light and the nose catches the smell. Peterman uses these passages to explain how one body has different effects according to the structure of what perceives it.
+
+[Alison Peterman · University of Rochester · author draft · pp. 22–23, passages citing Observations pp. 176–177 and 193](<https://www.rochester.edu/college/faculty/alisonpeterman/CavendishMatter.pdf#page=22>)
+
+See also [What does it mean to say everything in nature is matter?](#work-parts) · [Two meetings on Cavendish](#work-selections)
+
+[Back to Alison Peterman](#profile)
+
+<a name="works-writing-about-a-reading"></a>
+
+## Writing about a reading
+
+<a name="work-selections"></a>**Two meetings on Cavendish** · Peterman pairs Cavendish with Marie de Gournay on February 12, then returns to Cavendish on February 14. Both dates carry the themes of substance, essence and causation, and of human nature, difference and equality. The first entry gives 1668. Neither specifies a passage. Comparing the candle with these themes is Blackball’s suggestion.
+
+[Alison Peterman · University of Rochester · syllabus · pp. 3–5, Course Organization and February 12–14](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf#page=4>)
+
+See also [University of Rochester · The Ladies Complaint](#read-ph-8eac70e730a2915d8a92) · [What do the painters leave out?](#work-candle) · [When could a writer get comments?](#work-modern)
+
+<a name="work-modern"></a>**When could a writer get comments?** · Each five-page essay counted for 20%. Peterman offered comments on drafts received at least five full calendar days in advance. Students could rely on the course texts and had to cite any additional sources they consulted.
+
+> five full calendar days before the due date
+
+[Alison Peterman · University of Rochester · assignment brief · pp. 2–3, Essays and A note on philosophy papers](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroEarlyModernSyllabus.pdf#page=3>)
+
+See also [Two meetings on Cavendish](#work-selections) · [Two essays of different lengths](#work-intro)
+
+<a name="work-intro"></a>**Two essays of different lengths** · The first essay ran to 1,000 words for 15% and the second to 1,500 for 25%. Peterman reserved the structure for class. The January 22 question about belief places al-Ghazali alongside Descartes. The schedule alone gives no reason to make that comparison an essay requirement.
+
+[Alison Peterman · University of Rochester · assignment brief · pp. 3–4, Essays and January 22](<https://www.rochester.edu/college/faculty/alisonpeterman/IntroPhilosophySyllabus.pdf#page=3>)
+
+See also [University of Rochester · Deliverance from Error](#read-ph-9df4a7f443d518944fe3) · [University of Rochester · The First Meditation](#read-ph-c5d8fda2802798fe2505) · [Which topics were left for papers?](#work-exchange) · [When could a writer get comments?](#work-modern)
+
+<a name="work-exchange"></a>**Which topics were left for papers?** · The heading says Spring 2020 despite the filename. Four reflections on distinct topics counted for 30%. An interview or debate with a friend could qualify. Two 1,000-word papers together counted for 40%. Writers chose from weeks 1–7 and 7–14, avoiding their reflection topics. They were to read the supplementary material for their chosen topics without having to discuss every item. Week 1 again pairs al-Ghazali and Descartes.
+
+> engage philosophically with others about the topic
+
+[Alison Peterman · University of Rochester · assignment brief · pp. 1–4, External engagement, Papers and Week 1](<https://www.rochester.edu/college/faculty/alisonpeterman/SyllabusIntro2021.pdf#page=3>)
+
+See also [Two essays of different lengths](#work-intro) · [University of Rochester · Deliverance from Error](#read-ph-ad6e30ce7927351a6484) · [University of Rochester · The First Meditation](#read-ph-b23b48128c5e45c82762)
 
 [Back to Alison Peterman](#profile)

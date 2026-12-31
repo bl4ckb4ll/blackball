@@ -22,7 +22,7 @@ Ahmed Ibrahim
 
 [Syllabus](<https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf>)
 
-> The online course uses a common set of questions for written responses to readings and films. Its midterm and final topics were to be distributed separately.
+> The online course used the same questions for reading and film responses. Ibrahim promised a midterm topic in week two and final paper directions in week six. Participation counted for 10%. Students had to email their work in Microsoft Word.
 
 ### Questions and assignments
 
@@ -64,7 +64,7 @@ Use course materials in each response. Apply the same questions used for reading
 
 See also [Where does a Minneapolis campaign end?](#work-campaigns) · [What would you change, and who could change it?](#work-responses)
 
-<a name="work-campaigns"></a>**Where does a Minneapolis campaign end?** · Carleton identifies Ibrahim by the title of his Mogadishu dissertation and describes a second project. He was studying how movements in Somalia affected civic organizing and US security programs in Minnesota. Some campaigns reached from Minneapolis to Mogadishu. The profile gives the research question while the work was underway.
+<a name="work-campaigns"></a>**Where does a Minneapolis campaign end?** · Carleton identifies Ibrahim by the title of his Mogadishu dissertation and describes a second project. He was studying how movements in Somalia shaped Somali political organizing in the United States and how US security authorities administered Somali communities. Government-supported programs were one place he looked. Some campaigns reached from Minneapolis to Mogadishu. The profile gives the research question while the work was underway.
 
 > the assumed congruence between nation and political space
 
@@ -92,12 +92,18 @@ See also [Who wrote the November reading?](#work-november) · [Where does a Minn
 
 [Ahmed Ibrahim · Carleton College · assignment brief · pp. 2–3 and 5 · response weights, guidelines and September 21–23](<https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3>)
 
-See also [Carleton College · The Anthropology of the State in the Age of Globalization, pp. 125–138](#read-carleton-minnesota-2020-trouillot) · [Carleton College · Human Flow, documentary](#read-carleton-minnesota-2020-flow) · [Who could settle disputes after the state collapsed?](#work-courts) · [Who wrote the November reading?](#work-november) · [What could a writer bring in from outside the course?](#work-papers)
+See also [Carleton College · The Anthropology of the State in the Age of Globalization, pp. 125–138](#read-carleton-minnesota-2020-trouillot) · [Carleton College · Human Flow, documentary](#read-carleton-minnesota-2020-flow) · [Who could settle disputes after the state collapsed?](#work-courts) · [Who wrote the November reading?](#work-november) · [What could a writer bring in from outside the course?](#work-papers) · [Two books and a documentary series](#work-books)
 
 <a name="work-papers"></a>**What could a writer bring in from outside the course?** · The four-to-five-page midterm counted for 25%. Writers had to use class materials and discuss outside sources with Ibrahim first. He offered revision if needed after feedback. The syllabus dates the midterm to October 21 and the final paper (30%) to November 18. It promises the midterm topic in week two and final instructions in week six. The calendar puts a reading by Clarence Gravlee on the midterm due date without making it the paper topic.
 
 [Ahmed Ibrahim · Carleton College · assignment brief · pp. 3, 7 and 9 · Midterm Paper, Final Paper, October 21 and November 18](<https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3>)
 
 See also [What would you change, and who could change it?](#work-responses) · [Who wrote the November reading?](#work-november)
+
+<a name="work-books"></a>**Two books and a documentary series** · Ibrahim required Ignatia Broker’s *Night Flying Woman* and Jason De León’s *The Land of Open Graves*. For November 2, 4 and 6 he listed the introduction and chapters 1, 5, 7, 8, 11 and 12 of De León’s book. On the first two dates he paired the reading with episodes 1 and 4 of *Immigration Nation*, respectively.
+
+[Ahmed Ibrahim · Carleton College · syllabus · pp. 3, 5–6 and 8 · Required Texts and week 8](<https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=8>)
+
+See also [Carleton College · Night Flying Woman: An Ojibway Narrative, pp. 1–50 and 77–126](#read-carleton-minnesota-2020-broker) · [What would you change, and who could change it?](#work-responses) · [Who wrote the November reading?](#work-november)
 
 [Back to Ahmed Ibrahim](#profile)

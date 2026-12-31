@@ -1287,7 +1287,7 @@ Analyze the site you observed in an ethnographic paper. Include both the origina
 
 SOAN 151 · [Ahmed Ibrahim](../professors/by-name/ahmed-ibrahim.md) · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf)
 
-The online course uses a common set of questions for written responses to readings and films. Its midterm and final topics were to be distributed separately.
+The online course used the same questions for reading and film responses. Ibrahim promised a midterm topic in week two and final paper directions in week six. Participation counted for 10%. Students had to email their work in Microsoft Word.
 
 **[Four reading responses](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3)** · Sign up for four meetings at the beginning of term · 1 page each, 1.5 spacing
 

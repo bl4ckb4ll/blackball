@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Alison Reiheld
 
 Reiheld studies how power affects vulnerable people in health care, and what ethical obligations we have when it comes to remembering.
 
 [siue.edu](<https://www.siue.edu/artsandsciences/philosophy/faculty-staff/reiheld.shtml>)
+
+[Who gets heard?](#works-who-gets-heard) · [Writing in Feminist Theory](#works-writing-in-feminist-theory)
 
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
@@ -79,5 +81,75 @@ PDF p. 1, course and instructor, p. 4, SIUE policies
 - <a name="read-r-9bfae2e8b0177d131c50"></a>11/16 · scheduled · Thomas Mappes, **Sexual Morality and the Concept of Using Another Person** · [PDF p. 8, 11/16](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf>)
 - <a name="read-r-b05c36842163678d8db0"></a>11/30 · scheduled · Bussel, **Beyond Yes or No: Consent as a Process** · [PDF p. 9, 11/30](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf>)
 - <a name="read-r-a99ec3572bd957657349"></a>12/2 · scheduled · Schmitt, **Profeminist Men and Their Friends** · [PDF p. 9, 12/2](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf>)
+
+[Back to Alison Reiheld](#profile)
+
+<a name="works-who-gets-heard"></a>
+
+## Who gets heard?
+
+<a name="work-medical"></a>**What changes when a complaint gets a diagnosis?** · In *Patient Complains Of . . .* a physician finally takes a patient’s symptoms seriously and diagnoses chronic fatigue syndrome. People around her still doubt what to make of it. Reiheld sets that case beside the danger of treating people who feel healthy as sick against their own judgment. Who gains authority when a condition gets a medical name?
+
+> medicalization can both reinforce and disrupt existing social hierarchies
+
+[Alison Reiheld · International Journal of Feminist Approaches to Bioethics · journal article · 3(1), Spring 2010, pp. 72–73, abstract and opening case](<https://philpapers.org/archive/REIPCO.PDF#page=1>)
+
+See also [An optional reading before a visitor](#work-guest) · [How do we remember a wrong?](#work-memory)
+
+<a name="work-guest"></a>**An optional reading before a visitor** · Reiheld suggested skimming pp. 72–77 of her article as optional background for guest speaker Alyson Spurgas. Two days earlier the schedule listed Miranda Fricker on testimonial injustice. Blackball suggests asking whose testimony the diagnosis changes for each audience. The syllabus gives no account of what Spurgas said.
+
+[Alison Reiheld · Southern Illinois University Edwardsville · syllabus · pp. 1 and 8, October 26–28](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=8>)
+
+See also [What changes when a complaint gets a diagnosis?](#work-medical) · [Southern Illinois University Edwardsville · Epistemic Injustice: Power and the Ethics of Knowing](#read-r-4a85d1948f28d5fedbef) · [What was on Blackboard?](#work-anger)
+
+<a name="work-anger"></a>**What was on Blackboard?** · Reiheld listed her own *I Can’t Hear You When You’re Angry* for November 9, after Fricker on hermeneutical injustice. Journal 3 was due that day. The calendar does not require a response to that particular text. The Blackboard listing establishes the title and author. The argument about respect and disruption comes from a separate paper.
+
+[Alison Reiheld · Southern Illinois University Edwardsville · syllabus · p. 8, November 4 and 9](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=8>)
+
+See also [Southern Illinois University Edwardsville · I Can’t Hear You When You’re Angry: Righteous Anger, Silencing and the Abuse of Civility](#read-r-ee6b4ea47ec965da31cc) · [Southern Illinois University Edwardsville · Epistemic Injustice: Power and the Ethics of Knowing](#read-r-a4edfb740c5fab7e01b2) · [When does respect require disruption?](#work-civility) · [What counted as a revision?](#work-journal)
+
+<a name="work-civility"></a>**When does respect require disruption?** · In *Asking Too Much?* Reiheld distinguishes keeping order from respecting people. A bullied student might benefit from enforced order. A minority student challenging the rules might have to interrupt it. For Reiheld, breaking the conventions of civil behavior is justified and required when doing so is necessary to preserve respect for people. Bullying itself fails that test.
+
+> respect for persons
+
+[Alison Reiheld · PhilArchive · author manuscript · Abstract and final discussion of Bonnie Mann’s example, Acceptable Exceptions rule immediately before Conclusion](<https://philarchive.org/archive/REIATM#page=1>)
+
+See also [What was on Blackboard?](#work-anger) · [At what point did a classmate read the argument?](#work-paper)
+
+<a name="work-memory"></a>**How do we remember a wrong?** · In *Rightly or for Ill*, Reiheld asks what someone can fairly be held responsible for when memory involves reconstruction. She proposes seven rules that admit exceptions and identifies remembering our own wrongs and holding grudges as applications. The abstract does not enumerate the seven rules.
+
+> how we remember events as well as whether we remember them
+
+[Alison Reiheld · Kennedy Institute of Ethics Journal · article abstract · 2018 · 28(4), 377–410, abstract · PMID 30713192](<https://pubmed.ncbi.nlm.nih.gov/30713192/>)
+
+See also [What changes when a complaint gets a diagnosis?](#work-medical) · [Which course number?](#work-course)
+
+[Back to Alison Reiheld](#profile)
+
+<a name="works-writing-in-feminist-theory"></a>
+
+## Writing in Feminist Theory
+
+<a name="work-course"></a>**Which course number?** · SIUE lists Reiheld as professor and department chair and lists Feminist Theory as PHIL/WMST 343. The Fall 2015 syllabus names her and prints WMST/PHIL 346. The dated syllabus supplies the course number here. The faculty page does not establish when she became chair.
+
+[SIUE Department of Philosophy · Southern Illinois University Edwardsville · faculty profile · Heading, Courses Taught, Research Interests and Representative Publications](<https://www.siue.edu/artsandsciences/philosophy/faculty-staff/reiheld.shtml>)
+
+See also [What counted as a revision?](#work-journal) · [At what point did a classmate read the argument?](#work-paper) · [How do we remember a wrong?](#work-memory)
+
+<a name="work-journal"></a>**What counted as a revision?** · Four entries of one or two pages together counted for 15%. Students had to apply course theory or texts to something they had read, discussed, experienced or encountered in the media. Reiheld offers Frye’s account of oppression as an example. An entry sent back for revision earned zero until it passed, with a deadline for the rewrite.
+
+> Pass/Rewrite
+
+[Alison Reiheld · Southern Illinois University Edwardsville · assignment brief · p. 6, Reflective Journal Entries](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=6>)
+
+See also [Southern Illinois University Edwardsville · The Politics of Reality](#read-r-0dde5dd581c027aefed3) · [What was on Blackboard?](#work-anger) · [At what point did a classmate read the argument?](#work-paper)
+
+<a name="work-paper"></a>**At what point did a classmate read the argument?** · Writers could propose their own topics and had to use course texts. The paper counted for 20%. The schedule called for a complete draft on December 7, peer review by December 9 and a final paper by 11:59 pm on December 11. Those dated entries give a longer interval than the general instruction on page 6 suggests.
+
+> must address at least one objection
+
+[Alison Reiheld · Southern Illinois University Edwardsville · assignment brief · pp. 6 and 9, Position Paper and Unit 6](<https://cdn.ymaws.com/www.apaonline.org/resource/resmgr/inclusiveness_syllabi/Feminist_Theory_Reiheld.pdf#page=9>)
+
+See also [What counted as a revision?](#work-journal) · [When does respect require disruption?](#work-civility) · [Which course number?](#work-course)
 
 [Back to Alison Reiheld](#profile)

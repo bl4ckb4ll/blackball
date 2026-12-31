@@ -79,17 +79,17 @@ _These descriptions are outside the directory’s task count._
 
 ## When does agreement count as evidence?
 
-<a name="work-proxy"></a>**How can a shell record temperature?** · Watkins starts with the chemistry of shells made by marine microorganisms. Temperature affects which elements end up in the shell. Scientists can compare traces with thermometer readings where the records overlap. To extend a measurement into the distant past they also need to model how other processes could have changed the trace.
+<a name="work-proxy"></a>**How can a shell record temperature?** · Watkins starts with the chemistry of shells made by marine microorganisms. Temperature affects the proportions of elements in the shell. Scientists can compare traces with thermometer readings where the records overlap. To extend a measurement into the distant past they also need to model how other processes could have changed the trace.
 
 [Aja Watkins · Philosophy of Science · Cambridge University Press · journal article · 91(4), 793–810 · online April 1, 2024 · introduction and §2, proxy calibration](<https://www.cambridge.org/core/journals/philosophy-of-science/article/paleoclimate-proxies-and-the-benefits-of-disunity/E8444E45B7D218006C4CAD4938D8A5DA>)
 
 See also [Two records agree. Did one help set the other?](#work-independence) · [From climate models to measurement](#work-schedule)
 
-<a name="work-independence"></a>**Two records agree. Did one help set the other?** · If a scientist calibrates one record against another, agreement becomes less surprising. Keeping the procedures separate can preserve an independent check and limit the spread of error between reconstructions. Watkins argues that these are possible benefits. Whether they outweigh the costs of working with incompatible records remains open.
+<a name="work-independence"></a>**Two records agree. Did one help set the other?** · If a scientist calibrates one record against another, agreement becomes less surprising. Watkins argues that calibrating proxies separately preserves independent checks and prevents errors in one reconstruction from compounding those in another. She leaves open whether these gains outweigh the costs of working with incompatible records.
 
 > a change to one measurement process would result in a corresponding change to the other measurement process
 
-[Aja Watkins · Philosophy of Science · Cambridge University Press · journal article · §2 · paragraphs beginning “First, intercalibrating” and “A second benefit” and introduction](<https://www.cambridge.org/core/journals/philosophy-of-science/article/paleoclimate-proxies-and-the-benefits-of-disunity/E8444E45B7D218006C4CAD4938D8A5DA>)
+[Aja Watkins · Philosophy of Science · Cambridge University Press · journal article · §2 · paragraphs beginning “First, intercalibrating” and “A second benefit” · §4 opening and introduction](<https://www.cambridge.org/core/journals/philosophy-of-science/article/paleoclimate-proxies-and-the-benefits-of-disunity/E8444E45B7D218006C4CAD4938D8A5DA>)
 
 See also [How can a shell record temperature?](#work-proxy) · [From climate models to measurement](#work-schedule) · [What could students put on the agenda?](#work-reflection)
 
@@ -99,11 +99,11 @@ See also [How can a shell record temperature?](#work-proxy) · [From climate mod
 
 See also [University of Wisconsin-Madison · Philosophy of Climate Science Part II: Modelling Climate Change](#read-ph-c7cb7c6bb42762a3eac1) · [University of Wisconsin-Madison · Old and new problems in philosophy of measurement](#read-ph-1b5e1719c0563b13791b) · [How can a shell record temperature?](#work-proxy) · [Two records agree. Did one help set the other?](#work-independence) · [Who did which part of the work?](#work-units)
 
-<a name="work-reflection"></a>**What could students put on the agenda?** · Before each meeting students were to submit thoughts on the new reading and reflections on the previous class. Watkins specified completion credit and said she would use the responses in deciding what to discuss. The syllabus does not record which questions students raised.
+<a name="work-reflection"></a>**What could students put on the agenda?** · Before each meeting students were to submit thoughts on the new reading and reflections on the previous class. Watkins specified completion credit and said she would use the responses in deciding what to discuss. The syllabus does not record which questions students raised. Online work and speaking in class shared 10% of the grade. Daily quizzes counted for another 10%, with roughly one multiple-choice question per reading before class. There was no final exam.
 
 > guide the class discussion
 
-[Aja Watkins · University of Wisconsin–Madison · assignment brief · p. 3 · Description of Assignments, Online participation and reflection](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf#page=3>)
+[Aja Watkins · University of Wisconsin–Madison · assignment brief · pp. 2–4 · grading and Description of Assignments, excerpt p. 3](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf#page=3>)
 
 See also [Who did which part of the work?](#work-units) · [From climate models to measurement](#work-schedule) · [Two records agree. Did one help set the other?](#work-independence)
 
