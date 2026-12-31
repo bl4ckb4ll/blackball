@@ -1,0 +1,203 @@
+Orleans + Winder acquisition log
+Collected 2026-11-28 America/Detroit
+Blackball issue: https://github.com/bl4ckb4ll/blackball/issues/202
+Blackball main inspected at 6723a613855b2741f0d8211e94498195f9dbda65.
+Checked education, the U-M dossier, entrepreneurship and employers for the
+founder/shop names. No matching tracked content in those areas. The
+recruiting-claims index was absent on that revision.
+
+Search routes and terms
+- Opened the supplied U-M Detroit URL and searched "Erin Wetzel" "Orleans"
+  site:umich.edu, the title, and the U-M Alumni and school tag indexes.
+  An independent Winter 2017 alumni publication surfaced. Tag pages lead
+  to the same 2019 story. Searches for the founder and venture across
+  U-M Detroit, SMTD, Ross, Center for Entrepreneurship, TechTown Detroit
+  and Motor City Match surfaced publicity and no identified case-specific
+  U-M business program record. These searches cover indexed pages.
+- "Orleans + Winder" "Erin Wetzel" plus "opened", "grant", "loan", "wholesale",
+  and "McCluskey"; earlier material with before:2015-01-16; and address
+  searches for "2501 Russell", "1410 Gratiot" "102" and "Tailored Detroit".
+  Found contemporaneous launch material, interviews, local and national
+  coverage, two dated tourist guides, and successor retailer coverage.
+- "2015 Hatch Detroit" "Orleans" "semifinalists", "finalists", "winner",
+  then "Live Cycle Delight" and Hatch's own alumni and historical winner
+  lists. Confirmed award winner and checked for other support. Hatch's
+  current statement that it provides funding, exposure and mentoring to
+  alumni is program-level. No source tied a different award or documented
+  consulting engagement to this shop. A 2016 Positive Detroit result on
+  Hatch alumni and a loan fund redirected to an inaccessible bot check;
+  it was not used to assert a loan or any receipt by Wetzel.
+- "Orleans + Winder" and "orleansandwinder" plus "closed", "closing", known
+  addresses and years 2020–2025, plus domain lookup at Internet Archive.
+  Checked "J'adore Detroit" with the former address and founder names.
+  No first-party closure notice or verified successor business for Wetzel
+  was located. Search terms also included the venture name with LLC, PPP
+  and Motor City Match. This was indexed discovery by trade name, not an
+  exhaustive award, loan or legal-entity search under all possible names.
+- Bentley Historical Library unit guide, finding-aid locator, Deep Blue,
+  and web queries for "School of Music" "bulletin" "2004-2005" Michigan
+  theatre performance, acting and earlier catalog years. Looked at U-M's
+  program history and the year-specific modern title on Silent Advisors.
+- Opened SBA startup guidance, Detroit zoning guidance and Michigan's
+  retail sales-tax FAQ. They supply independent operating context.
+
+Dated sources and original locators
+01. U-M Detroit / Michigan News, Karen Dybis, photography Austin Thomason,
+    October 28, 2019. Publisher web page, HTML (HTTP 200), canonical:
+    https://detroit.umich.edu/news-stories/erin-wetzel-brings-drama-to-womens-apparel-at-orleans-winder/
+    Article body paragraphs 3–7 and 9–11 counted after the photo captions.
+    The live file includes unrelated Instagram-viewer content below the
+    story. Internet Archive availability API, queried for the canonical
+    URL, returned timestamp 20251010050706, advertised status 200:
+    https://web.archive.org/web/20251010050706/https://detroit.umich.edu/news-stories/erin-wetzel-brings-drama-to-womens-apparel-at-orleans-winder/
+    Replay via id_ and the CDX request returned HTTP 503. Locator confirmed,
+    historical bytes not compared. Common Crawl CC-MAIN-2025-30 URL lookup
+    returned HTTP 400 with an upstream connection error, not a no-hit.
+    Categories linking the same story:
+    https://detroit.umich.edu/news-stories/tag/alumni/page/6/
+    https://detroit.umich.edu/news-stories/tag/school-of-music-theater-dance/
+02. U-M Alumni Association, Michigan Alumnus, Jennifer Conlin, Winter
+    2017 as labeled by publisher, HTML (200). Saturday / MARKET TIME,
+    paragraph naming Wetzel immediately after Detroit Food Academy.
+    https://alumni.umich.edu/michigan-alum/u-m-weekend-d/
+    Print page number and archive copy not obtained. One distinct item.
+03. Style Factory, Lindsey Lou, January 16, 2015. Publisher HTML (200).
+    First two substantive questions in the founder Q&A. For pop-up
+    publicity, see the two January event listings. Event listings advertise
+    activity. The Q&A is founders' testimony carried by a separate outlet.
+    https://stylefactorydgg.blogspot.com/2015/01/on-town-avant-garde-boutique-opens-in.html
+    https://stylefactorydgg.blogspot.com/2015/01/do-it-this-weekends-fashion-beauty-and.html
+    https://stylefactorydgg.blogspot.com/2015/01/do-it-this-weekends-fashion-beauty-and_15.html
+    April 2016 Style Factory archive, search "live models" and "Orleans":
+    https://stylefactorydgg.blogspot.com/2016/04/
+04. Detroit Metro Times, Sarah Rahal, November 4–10, 2015 issue. Page
+    displays November 4, 2015 and March 26, 2024, the latter as a later
+    web date. HTML (200), body paragraphs 1–5 and final location paragraph.
+    No print page number recovered.
+    https://www.metrotimes.com/arts/orleans-winder-is-pushing-the-boundaries-2379197/
+05. CBS Detroit, August 13, 2015. HTML (200), top ten roster and paragraph
+    describing the winner's package. Eater Detroit, August 21, 2015, lists
+    the four advancing finalists. The Detroit Metro Times August 2015
+    article about continuing voting gives the earlier roster beneath a
+    generalized "finalists" headline. Use the dated four-name roster
+    to distinguish finalist and semifinalist.
+    https://www.cbsnews.com/detroit/news/weigh-in-on-the-top-10-semi-finalists-for-comerica-hatch-detroit-contest/
+    https://detroit.eater.com/2015/8/21/9188477/hatch-detroit-2015-contest-final-four-norma-gs-eskimo-jacks-the-royce-live-cycle
+    https://www.metrotimes.com/arts/theres-still-time-to-vote-for-the-2015-comerica-hatch-detroit-finalists-2363033/
+    Michigan Chronicle, Miss AJ Williams, August 31, 2015. HTML (200),
+    lede and grant/package paragraph. Hatch Detroit's own June 16, 2022
+    announcement includes the 2015 winner in its retrospective list.
+    https://michiganchronicle.com/live-cycle-delight-wins-50000-comerica-hatch-detroit-contest/
+    https://hatchdetroit.com/2022/06/16/2022-comerica-hatch-detroit-contest-reveals-top-10-semifinalists/
+    Current organizer alumni page, inspected under "Orleans":
+    https://hatchdetroit.com/alumni/
+06. Fox 2 Detroit, January 20, 2016, article accompanying Style File,
+    final address paragraph. Desktop and AMP copies are the same item.
+    https://www.fox2detroit.com/mornings/build-your-wardrobe-with-orleans-and-winder
+    Architectural Digest, David Foxley and Michel Arnaud, 2017 photo
+    essay, caption 4/15 for the shop and ownership. Nearby caption 2/15
+    concerns a separate residential conversion.
+    https://www.architecturaldigest.com/gallery/detroit-design-renaissance
+07. Alchemy Detroit, June 12, 2018, founder Q&A, "SHARE YOUR STORY"
+    and "LOCATION." Publisher HTML (200).
+    https://alchemydetroit.com/blogs/threads/iamalchemy-erin-wetzel-co-owner-of-orleans-winder
+08. Visit Detroit, Fall 2019 & Winter 2020, directory, printed p. 82,
+    PDF page 84, Orleans + Winder entry. Spring & Summer 2020, printed
+    pp. 82–83, PDF page 43, J’adore Detroit entry. Original publisher
+    PDFs (200), layout-preserving text extraction compared side by side.
+    The name changes while the suite, phone, domain and description
+    carry forward. Evidence of a directory discrepancy.
+    https://cdn.visitdetroit.com/content/uploads/2019/10/17152610/F19W20_PDF.pdf
+    https://cdn.visitdetroit.com/content/uploads/2020/08/17092012/VisitDetroit-SS20-C19_DL_F2.pdf
+09. Neal Rubin, The Detroit News; accessible Crux republication dated
+    July 27, 2020. HTML (200). Opening date in second body paragraph.
+    Street address in paragraph describing the showroom sewing machines.
+    https://cruxnow.com/church-in-the-usa/2020/07/priest-calls-turning-vandalism-rubble-into-charitable-gifts-a-holy-thing
+    Eastern Market's undated Tailored Detroit directory gives the address
+    without unit. The 2022 Crazy Wisdom report records an in-person visit
+    and the same street address. Detroit Guide's later full-page listing
+    gives the street and suite. Tailored Detroit's product page supplies
+    the unit in indexed text. Direct (200) HTML provided a product shell
+    without the suite in the retrieved raw response.
+    https://easternmarket.org/directory/tailored-detroit/
+    https://www.crazywisdomjournal.com/thecrazywisdomjournalonline/2022/4/19/pursuing-detroits-hidden-gems-told-in-two-voices
+    https://detroitguides.com/places/tailored-detroit
+    https://www.tailoreddet.com/product/eastern-market-suit/159
+    Wanderlog, undated, displayed a permanent-closure label for Orleans
+    + Winder. Aggregator evidence, with no authoritative date or reason.
+    https://wanderlog.com/place/details/1856552/orleans--winder
+10. U-M School of Music, Theatre & Dance, current Acting admissions
+    page (200), sections "Curriculum" and "The BFA: Acting Experience."
+    Link from the Silent Advisors index for fall 2026 entrants led to
+    "ACTING 2026-2027." Downloaded as a text export (200), reviewed the
+    requirements headings and the admission-year applicability note.
+    https://smtd.umich.edu/degree/bachelor-of-fine-arts-in-theatre-drama-acting/
+    https://smtd.umich.edu/silent-advisors-browse-undergraduate/
+    https://smtd.umich.edu/links-documents/acting-2026-2027/
+    https://docs.google.com/document/d/1R_gzfRVTwLHnVz7JSl4Z-v7XxOYFETMm1CkV2IKBWl8/export?format=txt
+    U-M bicentennial institutional history, section on theatre, printed
+    pp. 59–60, describes the approval of BFA concentrations in 1990.
+    https://quod.lib.umich.edu/cgi/p/pod/dod-idx/school-of-music-theatre-and-dance.pdf?c=bicentennial%3Bidno%3D13950886.0016.001%3Bformat%3Dpdf
+    Bentley's unit guide identifies School of Music, Theatre & Dance
+    Publications as an archive for bulletins and web versions. The
+    linked finding aid returned 403. A result titled 2004–05 Bulletin
+    was for Engineering. The university's 2004–05 theatre production
+    index is a season list. No graduation-era Theatre Performance
+    requirements or individual course record was obtained.
+    https://bentley-umich.libguides.com/c.php?g=1489584&p=11160070
+    https://findingaids.lib.umich.edu/catalog/umich-bhl-0356
+    https://smtd.umich.edu/theatre-drama-past-performances/
+11. SBA, Plan your business, cost and break-even sections. Michigan
+    Treasury, Sales Tax License FAQ, retail and wholesale sections.
+    Detroit, Apply for zoning permit, use/occupancy steps. Publisher web
+    pages, accessed November 28, 2026. No shop-specific filings shown.
+    https://www.sba.gov/counseling/plan-your-business/
+    https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/sales-tax-license-faq
+    https://detroitmi.gov/how-do-i/apply-or-renew-permit-or-certification/apply-zoning-permit
+12. Former domain: https://orleansandwinder.com/
+    Internet Archive availability API requests using the bare domain
+    and timestamps 20201231 and 20230101 returned capture locators:
+    https://web.archive.org/web/20190129104430/https://orleansandwinder.com/
+    https://web.archive.org/web/20230219210048/http://orleansandwinder.com/
+    Replay via id_ returned HTTP 503 for both. Metadata does not identify
+    the latter capture's contents or any sale. Direct current visit
+    redirected to an unrelated domain and could not fetch the destination.
+    An indexed rendering of the former domain showed unrelated streaming
+    content. Neither is a record of when the store ceased trading.
+13. Entity/financial follow-up. Michigan LARA's public entry point
+    returned 403 in direct access. The old COFS information URL returned
+    404. No entity lookup result is asserted. Wayne County's clerk page
+    identifies the separate assumed-name filing route. No county
+    certificate, lease, occupancy file, financial statements or
+    founder compensation records were obtained.
+    https://mibusinessregistry.lara.state.mi.us/search/business
+    https://www.michigan.gov/lara/bureau-list/cscl/corps/mibrp/new-system
+    https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/General-Office/Assumed-Names
+    A period program bulletin from Bentley, legal-name or premises records,
+    and a firsthand dated closure announcement could narrow the remaining
+    questions. A filing status would still leave the shop's profits unknown.
+
+Capture receipts
+The names below are acquisition-time local filenames. Digests identify the
+bytes observed in scratch. The proposed repository exhibit carries source
+locators, brief attributed excerpts and this log. Full third-party pages,
+PDFs and photos are outside the proposed public patch because redistribution
+terms were not established. No archive replay bytes are represented as read.
+
+SHA-256                                                            local filename
+da0a81316626faa3a77ef279a7c1d4c39eb223d88359ad25c67c9bbe8b21f3c4  wetzel-article.html
+91428aa10991510921157cc074e8a4738fc7e5db0b3b91d2715a747c7d198ad7  wetzel-article-wayback
+d98c5b8b62818f45152e2b3d00dccfe59a839b738eb419721584a20b2991d871  wetzel-alumni
+f64086169f9ecf1c9c4d88ba9631667722fc1903e2b21bc02deba0f091d029de  wetzel-style
+cda1e56634876a65eb935c81cef6e82cc2b7f18c0d59c4bdbd9418bc060e25d4  wetzel-metro
+a2605383bc6b8bc16197422d73c038419e2f0f4d870e1fc448e50a87f29182f2  wetzel-hatch-semi
+9f05bac21d004a2f580e33fb3e2729b94df822511881fa552a8454660b3e3e06  wetzel-hatch-winner
+387e9c0cdabfe757bd462482b1d7b17c08cd53eacdf553fa82d46a3a2c65e4f2  wetzel-alchemy
+376364f9e9fcae5627fdcbf564ebfa7782800ca4caa11b9246562abb4ebadaae  wetzel-visit-detroit-2019
+b7482ffc2b5ea76299196b57b3d2ee918e4d135f00a38a0f71042470db0b0227  wetzel-visit-detroit
+95de78bad5a90fe1c9f2837d4513069a8db102bfa9a5341f69a1791a374dc22c  wetzel-crux
+f827c3c8ecceee5fa099920f9c57a99012a50dfbef369f8cee99cd0b6a05a40f  wetzel-tailoreddet
+0719db539c887a632df95423fb12ce8e57f126719597be9faeb97fcc660f3009  wetzel-acting
+0d905ad5e489056323a9baed90b8843bd65f3381845c25428b4b515868202442  wetzel-acting-worksheet
+de12c25d1afbf944227b85b5599237f7bd74bfea2719b7482d1a556ef9430c06  wetzel-shop-wayback
+3bfd1854ce008b9c9b19059b37ef5f46b90ea05fc2e9af782f26aa806cd7c321  wetzel-shop-wayback-2023

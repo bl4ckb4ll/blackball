@@ -1,0 +1,4 @@
+lead_id	topic	source_id	unresolved	next_check
+mi-wealth	Merrill Registered Wealth Management Client Associate (Auburn Hills, Nov 5); Detroit metro advisor development	mi	IDs, exact licenses and actual worksites not retrieved	Fetch each direct detail and attach to Merrill; separate licensing from degree
+livonia	Market Financial Center Manager (Livonia, Nov 25)	aa	ID, authority, travel radius and requirements unverified	Fetch direct body; look for explicit hiring/selection authority, rather than title
+ops	Global Operations / Enterprise Correspondence Operations and Global Financial Crimes Investigator	plano	Direct IDs and duties not captured	Census direct postings; distinguish financial-crimes operations from independent risk

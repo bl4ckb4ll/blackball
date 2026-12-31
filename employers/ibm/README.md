@@ -1,5 +1,7 @@
 # IBM opportunity map — first pass, 2026-09-30
 
+[Organization-demand expansion, 2026-11-30](org-tree/2026-11-30/) — financial segments, historical facility evidence, inherited requisition IDs and fresh-acquisition gaps.
+
 IBM is useful because its current public career structure spans software, hardware, infrastructure, consulting, research, support, sales, and corporate operations, with explicit entry gates that are not all conventional college recruiting.
 
 ## Public career areas

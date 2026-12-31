@@ -1,0 +1,21 @@
+from_node	relation	to_node	status	source_id	basis
+blue	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+model-e	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+pro	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+credit	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+blue	supports	model-e	documented	q3	Shared hardware engineering/manufacturing
+blue	builds	pro	documented	q3	Produces vehicles for Ford Pro
+model-e	builds	pro	documented	q3	Produces certain EVs for Ford Pro
+model-e	supports	company	documented	q3	Enterprise software/connected vehicle technologies
+fae	within	vme	documented	vme	Job explicitly identifies VME Final Assembly Engineering
+pvt-quality	within	fae	documented	vme	Posting names Quality/PVT within FAE
+cockpit	associated_with	supply-chain	provisional	buyer	Job category; organizational parent unknown
+ptme	associated_with	mfg	provisional	ptme	Role explicitly calls itself part of manufacturing; no formal parent chain
+vme	associated_with	mfg	provisional	vme	Job category and body; no exact parent chain
+pd-quality	associated_with	company	documented	idx-dearborn	Named company surface; parent line not asserted
+finance-career	associated_with	company	documented	idx-dearborn	Named company surface; parent line not asserted
+research-career	associated_with	company	documented	idx-dearborn	Named company surface; parent line not asserted
+customer-career	associated_with	company	documented	idx-dearborn	Named company surface; parent line not asserted
+sales-career	associated_with	company	documented	idx-dearborn	Named company surface; parent line not asserted
+rawsonville	associated_with	company	documented	sites	Official facilities directory; segment allocation unspecified
+sterling-axle	associated_with	company	documented	sites	Official facilities directory; segment allocation unspecified

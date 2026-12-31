@@ -1,0 +1,62 @@
+page	observed	source_label	name	target_url	listed_people	room
+mtu-engineering	both	facility contact	Wave Tank	https://mtuwave.org/	Tania Demonte-Gonzalez	RL Smith S001, S001A
+mtu-engineering	both	facility contact	Dynamic Systems Laboratory	-	Jason Blough | Sriram Malladi | James DeClerck	RL Smith S003, S003A, S003F
+mtu-engineering	both	facility contact	MTS Structural Test Lab	-	Jeremy Esch	RL Smith S003B
+mtu-engineering	both	facility contact	MTS Hydraulic Pump Room	-	Jeremy Esch	RL Smith S003C
+mtu-engineering	both	facility contact	MTS Mechanical Test Lab	-	Jeremy Esch	RL Smith S003D
+mtu-engineering	both	facility contact	Mechanics and Modeling of Advanced Materials	-	Trisha Sain	RL Smith S003E
+mtu-engineering	both	facility contact	Agile Energy Conversion and Control Lab	-	Wayne Weaver	RL Smith S004
+mtu-engineering	both	facility contact	Nanoindentation and Atomic Force Microscope Lab	-	Fei Long	RL Smith S005
+mtu-engineering	both	facility contact	Material Testing Lab	-	Jeremy Esch	RL Smith S007
+mtu-engineering	both	facility contact	Gan Lab	-	Ted Gan	RL Smith S008A
+mtu-engineering	both	facility contact	Recirculating Wind Tunnel	-	Jeff Allen	RL Smith S010
+mtu-engineering	both	facility contact	Wind Tunnel Control Room	-	Jeff Allen	RL Smith S011
+mtu-engineering	both	facility contact	SCD/Enterprise Collaboration Space	-	MAE Dept	RL Smith S012
+mtu-engineering	both	facility contact	Gas Turbine Observation Room	-	Jeff Allen	RL Smith S013
+mtu-engineering	both	facility contact	Test Cell Control Room	-	Jeff Allen	RL Smith S013A
+mtu-engineering	both	facility contact	Gas Turbine Test Cell	-	Jeff Allen	RL Smith S013B
+mtu-engineering	both	facility contact	Rocket Engine Test Cell	-	Kazuya Tajiri	RL Smith S014
+mtu-engineering	both	facility contact	Research Machine Shop	-	Marty Toth	RL Smith B002
+mtu-engineering	both	facility contact	Senior Capstone Design Assembly Lab	-	Bob Page	RL Smith B002A, B003, B004
+mtu-engineering	both	facility contact	Ion Space Propulsion Lab (Aerospace Enterprise)	https://www.mtu.edu/mechanical-aerospace/facilities/labs/isp-lab/index.html	Brad King	RL Smith B007C
+mtu-engineering	both	facility contact	Shock Tube Lab	-	Kazuya Tajiri	RL Smith B00D
+mtu-engineering	both	facility contact	Welding and Fabrication Lab	-	Marty Toth	RL Smith B006
+mtu-engineering	both	facility contact	CNC Lab & 3D Printer Lab (MEP1)	-	Jeremy Esch	RL Smith B007
+mtu-engineering	both	facility contact	Aerospace Enterprise	https://aerospace.enterprise.mtu.edu/	Brad King	RL Smith B004C
+mtu-engineering	both	facility contact	Nucor Metrology Center	-	Vinh Nguyen	RL Smith 101
+mtu-engineering	both	facility contact	Aerospace Enterprise Clean Room	-	Brad King	RL Smith 117
+mtu-engineering	both	facility contact	Automation in Manufacturing and Industrial Systems (AMIS) Lab	-	Vinh Nguyen	RL Smith 128
+mtu-engineering	both	facility contact	Cuskie Design and Creativity Center (SCD)	-	Bill Endres	RL Smith 209
+mtu-engineering	both	facility contact	Lagina Student Success Center	-	Jason Blough	RL Smith 203
+mtu-engineering	both	facility contact	Intelligent Robotics and System Optimization Lab	https://sites.google.com/mtu.edu/irosol/home	Jung Yun Bae	RL Smith 301
+mtu-engineering	both	facility contact	Intelligent Systems and Controls Lab	-	Tania Demonte-Gonzalez	RL Smith 306
+mtu-engineering	both	facility contact	Mechanics, Acoustics, and Dynamics Lab (MADLab)	https://www.madlab-mtu.com/	Bhisham Sharma	RL Smith 501
+mtu-engineering	both	facility contact	Calder Systems and Control Lab	-	Tania Demonte-Gonzalez	RL Smith 502
+mtu-engineering	both	facility contact	Mechanical Engineering Practice Lab 1	-	Stephen Morse	RL Smith 502A
+mtu-engineering	both	facility contact	Intelligent Mechatronics and Embedded Systems Laboratory	-	Bo Chen	RL Smith 502B
+mtu-engineering	both	facility contact	Planetary Atmosphere Works (PAWs) Lab	https://planetaryatmosphere.works/	Shawn Brueshaber	RL Smith 505A
+mtu-engineering	both	facility contact	Sound Quality Laboratory	-	Jason Blough	RL Smith 601A, 601B
+mtu-engineering	both	facility contact	Anechoic and Reverberation Chamber	-	Jason Blough	RL Smith 601C
+mtu-engineering	both	facility contact	Multiscale Transport Process Lab	-	Kazuya Tajiri	RL Smith 601D
+mtu-engineering	both	facility contact	Heat Transfer Laboratory	-	Amitabh Narain	RL Smith 602
+mtu-engineering	both	facility contact	Rivard Product Realization Center	-	Marty Toth	RL Smith 605, 606
+mtu-engineering	both	facility contact	Randolph Non-Metals Center	-	Marty Toth	RL Smith 607
+mtu-engineering	both	facility contact	Mechanical Engineering Practice Lab 1	-	Stephen Morse	RL Smith 701
+mtu-engineering	both	facility contact	Planetary Surface Technology Development Lab	https://huskyworks.space/	Paul van Susante	RL Smith 701A
+mtu-engineering	both	facility contact	Photomechanics Lab	-	MAE Dept	RL Smith 702
+mtu-engineering	both	facility contact	Strain Gage Instruction/Installation Lab	-	MAE Dept	RL Smith 702A
+mtu-engineering	both	facility contact	Optical Strain Lab	-	MAE Dept	RL Smith 702B
+mtu-engineering	both	facility contact	Aerospace Enterprise	https://aerospace.enterprise.mtu.edu/	Kazuya Tajiri	RL Smith 703
+mtu-engineering	both	facility contact	Microfluidics and Interfacial Transport Laboratory	-	Jeff Allen	RL Smith 1001
+mtu-engineering	both	facility contact	Wei Lab	-	Wei Wei	RL Smith 1003
+mtu-engineering	both	facility contact	MacRobbie Lab	-	Madelyn MacRobbie	RL Smith 1004
+mtu-engineering	both	facility contact	Sain Lab	-	Trisha Sain	RL Smith 1005
+mtu-engineering	both	facility contact	Innovative Global Solutions Enterprise Lab	https://igs.enterprise.mtu.edu/	Nathan Manser	RL Smith 1007
+mtu-engineering	both	facility contact	Mechanical Engineering Practice IV (MEP4)	-	Jim DeClerck	RL Smith 1102
+mtu-engineering	both	facility contact	Spacecraft Engineering Practice	-	Jeff Allen	RL Smith 1104
+mtu-engineering	both	facility contact	Mechanical Engineering Practice II (MEP2)	-	Jaclyn Johnson	RL Smith 1107
+mtu-engineering	both	facility contact	E-Propulsion Lab	-	Ted Gan	RL Smith 1108
+mtu-engineering	both	facility contact	MINE Enterprise	https://mine.geo.mtu.edu/	Paul van Susante	RL Smith 1109
+mtu-engineering	both	facility contact	Advanced Metal 3D Printing Center	https://www.mtu.edu/materials/facilities/processing-fabrication/metallurgy-processing-capabilities/metal-3d/index.html	Russell Stein	M&M 117
+mtu-engineering	both	facility contact	Ted Gan Lab	-	Ted Gan	Alumni Center 135
+mtu-engineering	both	facility contact	PSTDL Lab	https://huskyworks.space/	Paul van Susante	Alumni Center 144

@@ -1,0 +1,11 @@
+source_id	kind	source_date	observed_date	access	url	evidence_scope
+q3	issuer_release	2026-10-21	2026-11-30	indexed_primary_extract	https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS	Q3 segments and revenue groupings
+areas	career_page	unknown	2026-11-30	prior_dossier	https://www.ibm.com/careers/areas	Preserved Sept 30 career areas; not an org hierarchy
+infra	career_page	unknown	2026-11-30	indexed_primary_extract	https://www.ibm.com/careers/infrastructure-and-technology	Named career role families
+entry	career_page	unknown	2026-11-30	indexed_primary_extract	https://www.ibm.com/careers/career-opportunities	Full-time apprenticeship and other entry programs
+cert	certification	2022-06-09	2026-11-30	inspected_historical_primary	https://www.ibm.com/support/pages/system/files/inline-files/IBM%20Systems_9K_2025.pdf	Certificate US015666, pages 1,3–5; expired 2025-05-30; historical scope only
+seed	repository_dossier	2026-09-30	2026-11-30	inspected_prior_dossier	https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/employers/ibm/README.md	Existing three job records; not November openings
+73397	job_detail	unknown	2026-11-30	javascript_challenge	https://careers.ibm.com/en_US/careers/JobDetail/Entry-Level-Hardware-and-Systems-Engineer/73397	November direct page blocked; rely on seed for historical evidence
+107883	job_detail	unknown	2026-11-30	javascript_challenge	https://careers.ibm.com/en_US/careers/JobDetail/Software-Engineer-Apprentice/107883	November direct page blocked; rely on seed
+73787	job_detail	unknown	2026-11-30	prior_dossier_only	https://careers.ibm.com/en_US/careers/JobDetail/Entry-Level-Back-End-Developer-2026/73787	Canonical seed URL, not independently re-fetched
+search	job_index	unknown	2026-11-30	indexed_primary_extract	https://www.ibm.com/careers/search	Public search and career categories; no census performed

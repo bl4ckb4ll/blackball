@@ -12,6 +12,12 @@ In 2014, Illinois Physics circulated a postdoctoral fellowship advertisement nam
 
 Michigan MADS advertises $125,000 average salary overall and $111,000 average first salary in the field over 2023–2025. Its separate 2025 graduating-class report says 33% of 150 graduates responded or otherwise had known outcomes. That percentage cannot be used to infer the salary response rate across all three years. See the [numeric records](review/education.tsv) and [terms searches](review/terms-search.tsv). [Program](https://www.si.umich.edu/programs/degree-programs/master-applied-data-science) · [2025 graduates](https://www.si.umich.edu/student-experience/career-outcomes/2026-mads-employment-report)
 
+## What counts as one requisition
+
+The [requisition view](views.sql) groups each employer’s identifier within the November 28 snapshot. Each [posting version](tables/appearances.tsv) retains its observed source, title and date label. Its [locations](tables/locations.tsv) remain separate even for one remote role advertised across states. Apple pipeline listings stay outside this measure. The number of starts is unknown for every requisition. A separate start record requires an evidence reference and a start date. No matching 2026 degree cohort or hiring rate is established here.
+
+For a repeat census, compare team, opening period, changes in duties and any stated headcount before joining a reused identifier across snapshots. The [verification script](verify.py) checks one synthetic vacancy in three states, then adds evidence for two later starts and checks the year in which each counts.
+
 ## What the employers listed
 
 | Employer and frozen frame | Count | What the records say about place and work |

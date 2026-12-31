@@ -1,0 +1,5 @@
+feed_page_start	requested_max_results	actual_entry_count	extracted_characters	extracted_utf8_bytes	extracted_json_sha256	source_url
+1	500	150	318596	319301	cea2a0fc6f0c1ca9ef2b102860161958c4214f118d5376884e8b84964888bfdd	https://epicureandealmaker.blogspot.com/feeds/posts/summary?alt=json&max-results=500
+151	150	150	315277	315551	9fbb41022f0ec9c4beb0c30fdbda191db9de5f904e2e67c4bc6d7f43b653d026	https://epicureandealmaker.blogspot.com/feeds/posts/summary?alt=json&start-index=151&max-results=150
+301	150	150	313586	313730	9051e5f46f06b9e08cebb352ba74af02bb8e688de2fd25c3e66f7f6a352df420	https://epicureandealmaker.blogspot.com/feeds/posts/summary?alt=json&start-index=301&max-results=150
+451	150	48	93307	93360	960bc18fc312fdacfe6a46e50ecde41134de8b7789d0823af7774c73a1e0d1d2	https://epicureandealmaker.blogspot.com/feeds/posts/summary?alt=json&start-index=451&max-results=150

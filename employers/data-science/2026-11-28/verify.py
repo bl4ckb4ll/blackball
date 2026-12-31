@@ -26,7 +26,36 @@ def rejected(fn, *args):
     raise ValueError('expected rejection: ' + fn.__name__)
 
 
+def check_requisitions(db):
+    check(db.execute("SELECT count(*) FROM requisition WHERE confirmed_starts IS NOT NULL").fetchone() == (0,),
+          "advertisements cannot establish starts")
+    check(db.execute("SELECT count(*) FROM requisition WHERE employer='Amazon'").fetchone() == (106,),
+          "overlapping searches must not add requisitions")
+    check(db.execute("""SELECT count(*) FROM requisition r JOIN selected_position s USING(employer,position_id)
+                        WHERE r.employer='Apple'""").fetchone() == (7,), "Apple pipeline treated as requisition")
+    db.execute("SAVEPOINT remote_test")
+    try:
+        for rank, state in enumerate(("MI", "OH", "IN"), 1):
+            db.execute("""INSERT INTO appearance(source_id,rank,employer,position_id,posting_variant,record_type)
+                          VALUES('amazon-us-000',?,'Fixture','one',?,'requisition')""", (-rank, state))
+            db.execute("""INSERT INTO location(source_id,employer,position_id,posting_variant,country,state_or_region,work_mode_if_explicit)
+                          VALUES('amazon-us-000','Fixture','one',?,'US',?,'REMOTE')""", (state, state))
+        query = "SELECT variants,confirmed_starts FROM requisition WHERE employer='Fixture'"
+        check(db.execute(query).fetchall() == [(3, None)], "three states must yield one requisition and unknown starts")
+        check(db.execute("SELECT count(*) FROM location WHERE employer='Fixture'").fetchone() == (3,),
+              "location records were lost")
+        for worker in ("first", "second"):
+            db.execute("""INSERT INTO confirmed_start VALUES('Fixture','one','2026-11-28',?,
+                          '2027-01-01','synthetic receipt')""", (worker,))
+        check(db.execute(query).fetchall() == [(3, 2)], "one requisition may fill multiple positions")
+        check(db.execute("SELECT * FROM annual_starts").fetchall() == [('2027','Fixture',2)], "wrong start year")
+    finally:
+        db.execute("ROLLBACK TO remote_test")
+        db.execute("RELEASE remote_test")
+
+
 def check_tables(db):
+    check_requisitions(db)
     def rows(sql):
         return db.execute(sql).fetchall()
     check(rows('SELECT count(*) FROM capture') == [(109,)], 'missing dated requests')

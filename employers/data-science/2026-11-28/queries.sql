@@ -16,3 +16,10 @@ FROM asa_series a LEFT JOIN award_count f ON f.year_end=a.year_end AND f.cip_or_
 
 SELECT year_end,institution_geography,awards,positive_awarding_institutions FROM award_count
 WHERE cip_or_family='30.70' AND institution_geography IN ('MI','IN','KY') ORDER BY year_end,institution_geography;
+
+-- Start counts require a separate observed start. Compare calendar labels
+-- only. Federal award years may cover a different part of the calendar.
+SELECT s.start_year,s.employer,s.confirmed_starts,a.awards
+FROM annual_starts s LEFT JOIN award_count a
+ON a.year_end=CAST(s.start_year AS INTEGER) AND a.cip_or_family='30.70'
+AND a.institution_geography='ALL_IPEDS';

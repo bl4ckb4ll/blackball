@@ -1,0 +1,7 @@
+stage	component	version_or_git_commit	sha256	observed
+network orchestration	Grease runtime (Oils 0.37.0)	5651cf97a1b5042f24f14112a7ade9a1518eb0bc	7e31cd05b7a9d8fb2a4a9e003a7f3fcb0159138506d17f0fb28da8cbe22aa85c	Grease launcher used with ASAN_OPTIONS=detect_leaks=0
+network orchestration	Blackball replay.grease	6723a613855b2741f0d8211e94498195f9dbda65	7e0b508184d7a37b09fc83ac7e0999c7c7a0325421323c610ac6d813447b6553	Verbatim reuse of employers/michigan-trades/pilot-2026-11-28/replay.grease
+acquisition	ICU launcher	ab264e10820478437b850413c388f91e6e4b47b2	3b6e2ed8bfd4c7ce5ed9b814334d011f9b27f51a273e83eb1e00cfdd0019ccfe	Reuse of HTTP/1.1 configuration from Michigan trades pilot
+acquisition	ICU compiled application	ab264e10820478437b850413c388f91e6e4b47b2	b01b11fbe133b08ae068a5a2b8c554220c1b822bc4e361928327aa5263ffacb0	icu_app/icu.so
+acquisition	ICU native transport	468355b780d17f9b0838c8ac975962596811c484	fdc04ff9eea04eff54b2b5cd0ae7145a066ee55eccaa6462b0ed206a82fadabc	libicu_transport.so selected by path
+PDF reading aid	Poppler pdftotext	25.03.0	unknown	Layout text emitted for each page, then relevant passages reviewed manually

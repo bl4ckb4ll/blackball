@@ -1,0 +1,28 @@
+from_node	relation	to_node	status	source_id	basis
+consumer	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+gwim	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+global-banking	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+global-markets	within	company	documented	q3	Financial reporting segment, not a reporting-line claim
+retail	associated_with	company	documented	org	Named company surface; parent line not asserted
+business-banking	associated_with	company	documented	org	Named company surface; parent line not asserted
+enterprise-credit	associated_with	company	documented	org	Named company surface; parent line not asserted
+gcb	associated_with	company	documented	org	Named company surface; parent line not asserted
+gcib	associated_with	company	documented	org	Named company surface; parent line not asserted
+gps	associated_with	company	documented	org	Named company surface; parent line not asserted
+merrill	associated_with	company	documented	org	Named company surface; parent line not asserted
+private-bank	associated_with	company	documented	org	Named company surface; parent line not asserted
+risk	associated_with	company	documented	org	Named company surface; parent line not asserted
+audit	associated_with	company	documented	org	Named company surface; parent line not asserted
+legal	associated_with	company	documented	org	Named company surface; parent line not asserted
+technology	associated_with	company	documented	org	Named company surface; parent line not asserted
+operations	associated_with	company	documented	org	Named company surface; parent line not asserted
+people	associated_with	company	documented	org	Named company surface; parent line not asserted
+cfo	associated_with	company	documented	org	Named company surface; parent line not asserted
+merrill	associated_with	gwim	documented	q3	Q3 business descriptions support business association, not reporting
+private-bank	associated_with	gwim	documented	q3	Q3 business descriptions support business association, not reporting
+gcb	associated_with	global-banking	documented	q3	Q3 business descriptions support business association, not reporting
+gcib	associated_with	global-banking	documented	q3	Q3 business descriptions support business association, not reporting
+abf	serves	gcb	documented	abf	Posting identifies commercial-bank clients
+abf	serves	gcib	documented	abf	Posting identifies corporate/investment-bank clients
+abf	associated_with	enterprise-credit	provisional	mi	Recruiting division Enterprise Credit; not formal reports-to
+briarwood	associated_with	consumer-small-business	provisional	aa	Briarwood role appears under this division label

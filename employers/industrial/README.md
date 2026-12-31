@@ -1,5 +1,7 @@
 # Industrial and medical-technology employers — first pass, 2026-09-30
 
+[General Motors](general-motors/) and [Ford](ford/) — organization-demand seeds (2026-11-30).
+
 ## Stryker
 
 Stryker's current careers surface exposes much more than generic "medical device engineering."

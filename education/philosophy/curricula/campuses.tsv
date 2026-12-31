@@ -1,0 +1,551 @@
+school	domain	state	unitid
+Albertus Magnus College	albertus.edu	CT	128498
+Alfred University	alfred.edu	NY	188641
+Allegheny College	allegheny.edu	PA	210669
+Alma College	alma.edu	MI	168591
+Alvernia University	alvernia.edu	PA	210775
+American Public University System	apus.edu	WV	449339
+American University	american.edu	DC	131159
+Amherst College	amherst.edu	MA	164465
+Andrews University	andrews.edu	MI	
+Angelo State University	angelo.edu	TX	222831
+Aquinas College	aquinas.edu	MI	168786
+Arizona State University	asu.edu	AZ	104151
+Asbury University	asbury.edu	KY	156213
+Assumption University	assumption.edu	MA	164562
+Auburn University	auburn.edu	AL	100858
+Augsburg University	augsburg.edu	MN	173045
+Augustana College	augustana.edu	IL	143084
+Augustana University	augie.edu	SD	219000
+Ave Maria University	avemaria.edu	FL	446048
+Azusa Pacific University	apu.edu	CA	109785
+Baker University	bakeru.edu	KS	154688
+Ball State University	bsu.edu	IN	150136
+Bard College	bard.edu	NY	
+Barnard College	barnard.edu	NY	189097
+Barry University	barry.edu	FL	132471
+Bates College	bates.edu	ME	160977
+Baylor University	baylor.edu	TX	223232
+Belmont Abbey College	belmontabbeycollege.edu	NC	197984
+Beloit College	beloit.edu	WI	238333
+Benedictine College	benedictine.edu	KS	154712
+Bentley University	bentley.edu	MA	164739
+Berea College	berea.edu	KY	156295
+Berry College	berry.edu	GA	
+Bethany Lutheran College	blc.edu	MN	
+Bethel University	bethel.edu	MN	173160
+Binghamton University	binghamton.edu	NY	196079
+Biola University	biola.edu	CA	110097
+Boise State University	boisestate.edu	ID	142115
+Boston College	bc.edu	MA	164924
+Boston University	bu.edu	MA	164988
+Bowdoin College	bowdoin.edu	ME	161004
+Bowie State University	bowiestate.edu	MD	
+Bowling Green State University	bgsu.edu	OH	201441
+Bradley University	bradley.edu	IL	143358
+Brandeis University	brandeis.edu	MA	165015
+Brigham Young University	byu.edu	UT	230038
+Brown University	brown.edu	RI	217156
+Bryn Mawr College	brynmawr.edu	PA	211273
+Butler University	butler.edu	IN	150163
+CUNY Bernard M Baruch College	baruch.cuny.edu	NY	190512
+CUNY Brooklyn College	brooklyn.edu	NY	190549
+CUNY City College of New York	ccny.cuny.edu	NY	190567
+CUNY Hunter College	hunter.cuny.edu	NY	190594
+CUNY John Jay College of Criminal Justice	jjay.cuny.edu	NY	190600
+CUNY Lehman College	lehman.cuny.edu	NY	190637
+CUNY Queens College	qc.cuny.edu	NY	190664
+CUNY York College	york.cuny.edu	NY	190691
+California Baptist University	calbaptist.edu	CA	110361
+California Institute of Technology	caltech.edu	CA	110404
+California Polytechnic State University, San Luis Obispo	calpoly.edu	CA	110422
+California State Polytechnic University, Humboldt	humboldt.edu	CA	115755
+California State Polytechnic University, Pomona	cpp.edu	CA	110529
+California State University San Marcos	csusm.edu	CA	
+California State University, Bakersfield	csub.edu	CA	110486
+California State University, Chico	csuchico.edu	CA	110538
+California State University, Dominguez Hills	csudh.edu	CA	110547
+California State University, Fresno	fresnostate.edu	CA	110556
+California State University, Fullerton	fullerton.edu	CA	110565
+California State University, Long Beach	csulb.edu	CA	110583
+California State University, Northridge	csun.edu	CA	110608
+California State University, San Bernardino	csusb.edu	CA	110510
+California State University-East Bay	csueastbay.edu	CA	110574
+California State University-Los Angeles	calstatela.edu	CA	110592
+California State University-Sacramento	csus.edu	CA	110617
+Calvary University	calvary.edu	MO	
+Canisius University	canisius.edu	NY	189705
+Carleton College	carleton.edu	MN	173258
+Carnegie Mellon University	cmu.edu	PA	211440
+Carroll College	carroll.edu	MT	180106
+Carson-Newman University	cn.edu	TN	219806
+Case Western Reserve University	case.edu	OH	201645
+Centenary College of Louisiana	centenary.edu	LA	158477
+Central College	central.edu	IA	153108
+Central Connecticut State University	ccsu.edu	CT	128771
+Centre College	centre.edu	KY	156408
+Chaminade University of Honolulu	chaminade.edu	HI	
+Clark University	clarku.edu	MA	165334
+Clarke University	clarke.edu	IA	153126
+Clemson University	clemson.edu	SC	217882
+Cleveland State University	csuohio.edu	OH	202134
+Coastal Carolina University	coastal.edu	SC	218724
+Colby College	colby.edu	ME	161086
+Colgate University	colgate.edu	NY	190099
+College of Charleston	charleston.edu	SC	217819
+College of Saint Benedict and Saint John's University	csbsju.edu	MN	174747|174792
+College of St. Scholastica	css.edu	MN	174899
+College of the Holy Cross	holycross.edu	MA	166124
+Colorado College	coloradocollege.edu	CO	126678
+Colorado Mesa University	coloradomesa.edu	CO	
+Colorado State University-Fort Collins	colostate.edu	CO	126818
+Columbia University	columbia.edu	NY	190150
+Conception Seminary College	conception.edu	MO	177083
+Concordia College at Moorhead	concordiacollege.edu	MN	173300
+Connecticut College	conncoll.edu	CT	128902
+Converse University	converse.edu	SC	217961
+Cornell University	cornell.edu	NY	190415
+Creighton University	creighton.edu	NE	181002
+Dallas Baptist University	dbu.edu	TX	224226
+Dartmouth College	dartmouth.edu	NH	182670
+DePaul University	depaul.edu	IL	144740
+DePauw University	depauw.edu	IN	150400
+Denison University	denison.edu	OH	202523
+Dickinson College	dickinson.edu	PA	212009
+Divine Word College	dwci.edu	IA	153241
+Drake University	drake.edu	IA	153269
+Drexel University	drexel.edu	PA	212054
+Duke University	duke.edu	NC	198419
+Duquesne University	duq.edu	PA	212106
+East Tennessee State University	etsu.edu	TN	220075
+Eastern Connecticut State University	easternct.edu	CT	129215
+Eastern Illinois University	eiu.edu	IL	144892
+Eastern Kentucky University	eku.edu	KY	156620
+Eastern University	eastern.edu	PA	212133
+Eastern Washington University	ewu.edu	WA	235097
+Elmhurst University	elmhurst.edu	IL	144962
+Elon University	elon.edu	NC	198516
+Emmanuel College	emmanuel.edu	MA	165671
+Emory University	emory.edu	GA	139658
+Evangel University	evangel.edu	MO	177339
+Fairfield University	fairfield.edu	CT	129242
+Fayetteville State University	uncfsu.edu	NC	
+Florida Agricultural and Mechanical University	famu.edu	FL	
+Florida Atlantic University	fau.edu	FL	133669
+Florida Gulf Coast University	fgcu.edu	FL	433660
+Florida International University	fiu.edu	FL	133951
+Florida Southern College	flsouthern.edu	FL	134079
+Florida State University	fsu.edu	FL	134097
+Fordham University	fordham.edu	NY	191241
+Franklin & Marshall College	fandm.edu	PA	212577
+Gannon University	gannon.edu	PA	212601
+Geneva College	geneva.edu	PA	212656
+George Mason University	gmu.edu	VA	232186
+George Washington University	gwu.edu	DC	131469
+Georgetown College	georgetowncollege.edu	KY	156745
+Georgetown University	georgetown.edu	DC	131496
+Georgia College & State University	gcsu.edu	GA	139861
+Georgia Gwinnett College	ggc.edu	GA	
+Georgia Institute of Technology-Main Campus	gatech.edu	GA	
+Georgia State University	gsu.edu	GA	139940
+Gettysburg College	gettysburg.edu	PA	212674
+Gonzaga University	gonzaga.edu	WA	235316
+Goucher College	goucher.edu	MD	162654
+Grand Valley State University	gvsu.edu	MI	170082
+Grinnell College	grinnell.edu	IA	153384
+Grove City College	gcc.edu	PA	212805
+Gustavus Adolphus College	gustavus.edu	MN	173647
+Gwynedd Mercy University	gmercyu.edu	PA	212832
+Hamilton College	hamilton.edu	NY	191515
+Hampden-Sydney College	hsc.edu	VA	232256
+Hanover College	hanover.edu	IN	150756
+Harvard University	harvard.edu	MA	166027
+Haverford College	haverford.edu	PA	212911
+Hendrix College	hendrix.edu	AR	107080
+High Point University	highpoint.edu	NC	198695
+Hillsdale College	hillsdale.edu	MI	170286
+Hobart and William Smith Colleges	hws.edu	NY	191630
+Hollins University	hollins.edu	VA	232308
+Holy Apostles College and Seminary	holyapostles.edu	CT	129534
+Holy Cross College	hcc-nd.edu	IN	150774
+Hope College	hope.edu	MI	170301
+Houston Christian University	hc.edu	TX	225399
+Howard University	howard.edu	DC	131520
+Idaho State University	isu.edu	ID	142276
+Illinois State University	illinoisstate.edu	IL	145813
+Illinois Wesleyan University	iwu.edu	IL	145646
+Indiana State University	indianastate.edu	IN	151324
+Indiana University Bloomington	bloomington.iu.edu	IN	151351
+Indiana University Indianapolis	indianapolis.iu.edu	IN	151111
+Indiana University Northwest	northwest.iu.edu	IN	151360
+Indiana University South Bend	southbend.iu.edu	IN	151342
+Indiana University Southeast	southeast.iu.edu	IN	151379
+Indiana University of Pennsylvania	iup.edu	PA	213020
+Iowa State University	iastate.edu	IA	153603
+Ithaca College	ithaca.edu	NY	191968
+Jackson State University	jsums.edu	MS	
+John Carroll University	jcu.edu	OH	203368
+Johns Hopkins University	jhu.edu	MD	162928
+Juniata College	juniata.edu	PA	213251
+Kalamazoo College	kzoo.edu	MI	170532
+Kansas State University	k-state.edu	KS	155399
+Kennesaw State University	kennesaw.edu	GA	486840
+Kent State University at Kent	kent.edu	OH	203517
+Kenyon College	kenyon.edu	OH	203535
+King's College	kings.edu	PA	213321
+Knox College	knox.edu	IL	146427
+Kutztown University of Pennsylvania	kutztown.edu	PA	213349
+La Sierra University	lasierra.edu	CA	117627
+Lake Forest College	lakeforest.edu	IL	146481
+Lawrence University	lawrence.edu	WI	239017
+Lehigh University	lehigh.edu	PA	213543
+Lenoir-Rhyne University	lr.edu	NC	198835
+Lewis & Clark College	lclark.edu	OR	209056
+Liberty University	liberty.edu	VA	232557
+Lindsey Wilson University	lindsey.edu	KY	
+Linfield University	linfield.edu	OR	209065
+Longwood University	longwood.edu	VA	
+Louisiana State University	lsu.edu	LA	159391
+Loyola Marymount University	lmu.edu	CA	117946
+Loyola University Chicago	luc.edu	IL	146719
+Loyola University Maryland	loyola.edu	MD	163046
+Loyola University New Orleans	loyno.edu	LA	159656
+Lycoming College	lycoming.edu	PA	213668
+Macalester College	macalester.edu	MN	173902
+Manhattan University	manhattan.edu	NY	192703
+Marian University	marian.edu	IN	151786
+Marquette University	marquette.edu	WI	239105
+Marshall University	marshall.edu	WV	
+Mary Baldwin University	marybaldwin.edu	VA	
+Maryville College	maryvillecollege.edu	TN	220710
+Massachusetts College of Liberal Arts	mcla.edu	MA	167288
+Massachusetts Institute of Technology	mit.edu	MA	166683
+Mercer University	mercer.edu	GA	140447
+Metropolitan State University (Minnesota)	metrostate.edu	MN	174020
+Metropolitan State University of Denver	msudenver.edu	CO	127565
+Miami University-Oxford	miamioh.edu	OH	204024
+Michigan State University	msu.edu	MI	171100
+Middle Tennessee State University	mtsu.edu	TN	220978
+Middlebury College	middlebury.edu	VT	230959
+Midwestern State University	msutexas.edu	TX	
+Millersville University of Pennsylvania	millersville.edu	PA	214041
+Millsaps College	millsaps.edu	MS	175980
+Minnesota State University, Mankato	mnsu.edu	MN	173920
+Mississippi State University	msstate.edu	MS	176080
+Mississippi Valley State University	mvsu.edu	MS	
+Missouri State University-Springfield	missouristate.edu	MO	179566
+Missouri University of Science and Technology	mst.edu	MO	178411
+Missouri Western State University	missouriwestern.edu	MO	178387
+Montana State University	montana.edu	MT	180461
+Moravian University	moravian.edu	PA	214157
+Morehouse College	morehouse.edu	GA	140553
+Morgan State University	morgan.edu	MD	163453
+Mount Holyoke College	mtholyoke.edu	MA	166939
+Mount Mercy University	mtmercy.edu	IA	154013
+Mount Saint Mary's University	msmu.edu	CA	119173
+Muhlenberg College	muhlenberg.edu	PA	214175
+New College of Florida	ncf.edu	FL	262129
+New Jersey Institute of Technology	njit.edu	NJ	
+New Mexico State University	nmsu.edu	NM	188030
+New York University	nyu.edu	NY	193900
+Newlane University	newlane.edu	UT	496405
+Newman University	newmanu.edu	KS	155335
+Niagara University	niagara.edu	NY	193973
+Norfolk State University	nsu.edu	VA	
+North Carolina State University	ncsu.edu	NC	199193
+Northeastern Illinois University	neiu.edu	IL	147776
+Northeastern University	northeastern.edu	MA	167358
+Northern Arizona University	nau.edu	AZ	105330
+Northern Kentucky University	nku.edu	KY	157447
+Northern Michigan University	nmu.edu	MI	171456
+Northern State University	northern.edu	SD	
+Northwest Missouri State University	nwmissouri.edu	MO	178624
+Northwest Nazarene University	nnu.edu	ID	142461
+Northwestern University	northwestern.edu	IL	147767
+Notre Dame of Maryland University	ndm.edu	MD	163578
+Nova Southeastern University	nova.edu	FL	136215
+Oakland University	oakland.edu	MI	171571
+Oberlin College	oberlin.edu	OH	204501
+Occidental College	oxy.edu	CA	120254
+Oglethorpe University	oglethorpe.edu	GA	140696
+Ohio Dominican University	ohiodominican.edu	OH	204617
+Ohio State University-Main Campus	osu.edu	OH	204796
+Ohio University-Main Campus	ohio.edu	OH	204857
+Oklahoma City University	okcu.edu	OK	207458
+Oklahoma State University	okstate.edu	OK	207388
+Old Dominion University	odu.edu	VA	232982
+Oregon State University	oregonstate.edu	OR	209542
+Pacific Lutheran University	plu.edu	WA	236230
+Pennsylvania State University (University Park)	psu.edu	PA	214777
+Pepperdine University	pepperdine.edu	CA	121150
+Pitzer College	pitzer.edu	CA	121257
+Point Loma Nazarene University	pointloma.edu	CA	121309
+Pomona College	pomona.edu	CA	121345
+Portland State University	pdx.edu	OR	209807
+Princeton University	princeton.edu	NJ	186131
+Principia College	principiacollege.edu	IL	148016
+Providence College	providence.edu	RI	217402
+Purdue University-Main Campus	purdue.edu	IN	243780
+Quinnipiac University	qu.edu	CT	130226
+Ramapo College of New Jersey	ramapo.edu	NJ	186201
+Reed College	reed.edu	OR	209922
+Regis University	regis.edu	CO	127918
+Rhode Island College	ric.edu	RI	217420
+Rhodes College	rhodes.edu	TN	221351
+Rice University	rice.edu	TX	227757
+Roanoke College	roanoke.edu	VA	233426
+Rollins College	rollins.edu	FL	136950
+Roosevelt University	roosevelt.edu	IL	148487
+Rowan University	rowan.edu	NJ	184782
+Rutgers University-Camden	camden.rutgers.edu	NJ	186371
+Rutgers University-New Brunswick	rutgers.edu	NJ	186380
+Rutgers University-Newark	newark.rutgers.edu	NJ	186399
+SUNY Buffalo State University	buffalostate.edu	NY	196130
+SUNY Geneseo	geneseo.edu	NY	196167
+SUNY New Paltz	newpaltz.edu	NY	196176
+Sacred Heart University	sacredheart.edu	CT	130253
+Saint Joseph's University	sju.edu	PA	215770
+Saint Louis University	slu.edu	MO	179159
+Saint Mary's College of California	stmarys-ca.edu	CA	123554
+Saint Mary’s College	saintmarys.edu	IN	152390
+Saint Peter's University	saintpeters.edu	NJ	186432
+Saint Vincent College	stvincent.edu	PA	215798
+Salve Regina University	salve.edu	RI	217536
+Sam Houston State University	shsu.edu	TX	227881
+Samford University	samford.edu	AL	102049
+San Diego State University	sdsu.edu	CA	122409
+San Francisco State University	sfsu.edu	CA	122597
+San Jose State University	sjsu.edu	CA	122755
+Santa Clara University	scu.edu	CA	122931
+Seton Hall University	shu.edu	NJ	186584
+Simpson College	simpson.edu	IA	154350
+Skidmore College	skidmore.edu	NY	195526
+Slippery Rock University of Pennsylvania	sru.edu	PA	216038
+Smith College	smith.edu	MA	167835
+Sonoma State University	sonoma.edu	CA	123572
+Southeast Missouri State University	semo.edu	MO	179557
+Southern Illinois University Carbondale	siu.edu	IL	149222
+Southern Illinois University Edwardsville	siue.edu	IL	149231
+Southern Methodist University	smu.edu	TX	228246
+Southern Utah University	suu.edu	UT	230603
+Southern Virginia University	svu.edu	VA	233611
+Southwestern University	southwestern.edu	TX	228343
+Spelman College	spelman.edu	GA	141060
+Spring Hill College	shc.edu	AL	102234
+St. Ambrose University	sau.edu	IA	154235
+St. Bonaventure University	sbu.edu	NY	195164
+St. Catherine University	stkate.edu	MN	175005
+St. Edward's University	stedwards.edu	TX	227845
+St. Francis College	sfc.edu	NY	195173
+St. John's University	stjohns.edu	NY	195809
+St. Lawrence University	stlawu.edu	NY	195216
+St. Mary's University (San Antonio)	stmarytx.edu	TX	228149
+St. Norbert College	snc.edu	WI	239716
+St. Olaf College	stolaf.edu	MN	174844
+Stanford University	stanford.edu	CA	243744
+State University of New York at Cortland	cortland.edu	NY	196149
+Stephen F Austin State University	sfasu.edu	TX	228431
+Stetson University	stetson.edu	FL	137546
+Stevens Institute of Technology	stevens.edu	NJ	
+Stony Brook University	stonybrook.edu	NY	196097
+Suffolk University	suffolk.edu	MA	168005
+Sul Ross State University	sulross.edu	TX	
+Syracuse University	syracuse.edu	NY	196413
+Taylor University	taylor.edu	IN	152530
+Temple University	temple.edu	PA	216339
+Texas A & M International University	tamiu.edu	TX	
+Texas A & M University-Corpus Christi	tamucc.edu	TX	224147
+Texas A&M University-College Station	tamu.edu	TX	228723
+Texas A&M University-San Antonio	tamusa.edu	TX	
+Texas Christian University	tcu.edu	TX	228875
+Texas Lutheran University	tlu.edu	TX	228981
+Texas Southern University	tsu.edu	TX	
+Texas State University	txst.edu	TX	228459
+Texas Tech University	ttu.edu	TX	229115
+The Catholic University of America	catholic.edu	DC	131283
+The College of Idaho	collegeofidaho.edu	ID	142294
+The College of New Jersey	tcnj.edu	NJ	187134
+The New School	newschool.edu	NY	193654
+The University of Tennessee-Chattanooga	utc.edu	TN	
+The University of Texas at Austin	utexas.edu	TX	228778
+The University of Texas at Dallas	utdallas.edu	TX	228787
+The University of Texas at El Paso	utep.edu	TX	228796
+The University of Texas at Tyler	uttyler.edu	TX	
+The University of the South	sewanee.edu	TN	221519
+Thiel College	thiel.edu	PA	216357
+Thomas More University	thomasmore.edu	KY	157809
+Towson University	towson.edu	MD	164076
+Trinity College	trincoll.edu	CT	130590
+Trinity University	trinity.edu	TX	229267
+Truman State University	truman.edu	MO	
+Tufts University	tufts.edu	MA	168148
+Tulane University	tulane.edu	LA	160755
+United States Military Academy	westpoint.edu	NY	197036
+University at Albany	albany.edu	NY	196060
+University of Akron	uakron.edu	OH	200800
+University of Alabama	ua.edu	AL	100751
+University of Alabama at Birmingham	uab.edu	AL	100663
+University of Alaska Anchorage	uaa.alaska.edu	AK	102553
+University of Alaska Fairbanks	uaf.edu	AK	102614
+University of Arizona	arizona.edu	AZ	104179
+University of Arkansas at Little Rock	ualr.edu	AR	106245
+University of Arkansas at Monticello	uamont.edu	AR	
+University of Arkansas-Fayetteville	uark.edu	AR	106397
+University of California, Berkeley	berkeley.edu	CA	110635
+University of California, Davis	ucdavis.edu	CA	110644
+University of California, Irvine	uci.edu	CA	110653
+University of California, Los Angeles	ucla.edu	CA	110662
+University of California, Merced	ucmerced.edu	CA	445188
+University of California, Riverside	ucr.edu	CA	110671
+University of California, San Diego	ucsd.edu	CA	110680
+University of California, Santa Cruz	ucsc.edu	CA	110714
+University of California-Santa Barbara	ucsb.edu	CA	110705
+University of Central Arkansas	uca.edu	AR	106704
+University of Central Florida	ucf.edu	FL	132903
+University of Central Missouri	ucmo.edu	MO	176965
+University of Chicago	uchicago.edu	IL	144050
+University of Cincinnati	uc.edu	OH	201885
+University of Colorado Boulder	colorado.edu	CO	126614
+University of Colorado Colorado Springs	uccs.edu	CO	126580
+University of Colorado Denver	ucdenver.edu	CO	126562
+University of Connecticut	uconn.edu	CT	129020
+University of Dallas	udallas.edu	TX	224323
+University of Dayton	udayton.edu	OH	202480
+University of Delaware	udel.edu	DE	130943
+University of Denver	du.edu	CO	127060
+University of Detroit Mercy	udmercy.edu	MI	169716
+University of Dubuque	dbq.edu	IA	153278
+University of Florida	ufl.edu	FL	134130
+University of Georgia	uga.edu	GA	139959
+University of Guam	uog.edu	GU	
+University of Hawaii at Hilo	hilo.hawaii.edu	HI	141565
+University of Hawaiʻi at Mānoa	manoa.hawaii.edu	HI	141574
+University of Houston	uh.edu	TX	225511
+University of Houston-Clear Lake	uhcl.edu	TX	
+University of Houston-Downtown	uhd.edu	TX	225432
+University of Idaho	uidaho.edu	ID	142285
+University of Illinois Chicago	uic.edu	IL	145600
+University of Illinois Urbana-Champaign	illinois.edu	IL	145637
+University of Indianapolis	uindy.edu	IN	151263
+University of Iowa	uiowa.edu	IA	153658
+University of Kansas	ku.edu	KS	155317
+University of Kentucky	uky.edu	KY	157085
+University of La Verne	laverne.edu	CA	117140
+University of Louisville	louisville.edu	KY	157289
+University of Lynchburg	lynchburg.edu	VA	232609
+University of Mary Washington	umw.edu	VA	
+University of Maryland-Baltimore County	umbc.edu	MD	163268
+University of Maryland-College Park	umd.edu	MD	163286
+University of Massachusetts Boston	umb.edu	MA	166638
+University of Massachusetts Dartmouth	umassd.edu	MA	167987
+University of Massachusetts Lowell	uml.edu	MA	166513
+University of Massachusetts-Amherst	umass.edu	MA	166629
+University of Memphis	memphis.edu	TN	220862
+University of Miami	miami.edu	FL	135726
+University of Michigan-Ann Arbor	umich.edu	MI	170976
+University of Michigan–Dearborn	umdearborn.edu	MI	171137
+University of Minnesota Morris	morris.umn.edu	MN	174251
+University of Minnesota-Duluth	d.umn.edu	MN	174233
+University of Mississippi	olemiss.edu	MS	176017
+University of Missouri-Columbia	missouri.edu	MO	178396
+University of Missouri–Kansas City	umkc.edu	MO	178402
+University of Missouri–St. Louis	umsl.edu	MO	178420
+University of Montana	umt.edu	MT	180489
+University of Nebraska Omaha	unomaha.edu	NE	181394
+University of Nebraska-Lincoln	unl.edu	NE	181464
+University of Nevada-Las Vegas	unlv.edu	NV	182281
+University of New Hampshire-Main Campus	unh.edu	NH	183044
+University of New Mexico-Main Campus	unm.edu	NM	187985
+University of North Carolina at Chapel Hill	unc.edu	NC	199120
+University of North Carolina at Charlotte	charlotte.edu	NC	199139
+University of North Carolina at Greensboro	uncg.edu	NC	199148
+University of North Dakota	und.edu	ND	200280
+University of North Florida	unf.edu	FL	136172
+University of North Georgia	ung.edu	GA	
+University of North Texas	unt.edu	TX	227216
+University of North Texas at Dallas	untdallas.edu	TX	
+University of Northern Colorado	unco.edu	CO	127741
+University of Northern Iowa	uni.edu	IA	154095
+University of Northwestern–St. Paul	unwsp.edu	MN	174491
+University of Notre Dame	nd.edu	IN	152080
+University of Oklahoma-Norman Campus	ou.edu	OK	207500
+University of Oregon	uoregon.edu	OR	209551
+University of Pennsylvania	upenn.edu	PA	215062
+University of Pittsburgh-Pittsburgh Campus	pitt.edu	PA	215293
+University of Portland	up.edu	OR	209825
+University of Puerto Rico-Mayaguez	uprm.edu	PR	
+University of Puget Sound	pugetsound.edu	WA	236328
+University of Redlands	redlands.edu	CA	121691
+University of Rhode Island	uri.edu	RI	217484
+University of Richmond	richmond.edu	VA	233374
+University of Rochester	rochester.edu	NY	195030
+University of San Diego	sandiego.edu	CA	122436
+University of Scranton	scranton.edu	PA	215929
+University of South Alabama	southalabama.edu	AL	102094
+University of South Carolina-Columbia	sc.edu	SC	218663
+University of South Dakota	usd.edu	SD	219471
+University of South Florida	usf.edu	FL	137351
+University of St. Thomas (Houston)	stthom.edu	TX	227863
+University of St. Thomas (Minnesota)	stthomas.edu	MN	174914
+University of Tampa	ut.edu	FL	137847
+University of Texas Rio Grande Valley	utrgv.edu	TX	227368
+University of Texas at Arlington	uta.edu	TX	228769
+University of Texas at San Antonio	utsa.edu	TX	229027
+University of Toledo	utoledo.edu	OH	206084
+University of Utah	utah.edu	UT	230764
+University of Vermont	uvm.edu	VT	231174
+University of Virginia	virginia.edu	VA	234076
+University of Washington-Seattle Campus	washington.edu	WA	236948
+University of West Florida	uwf.edu	FL	138354
+University of Wisconsin-Madison	wisc.edu	WI	240444
+University of Wisconsin-Milwaukee	uwm.edu	WI	240453
+University of Wisconsin–Eau Claire	uwec.edu	WI	240268
+University of Wisconsin–Green Bay	uwgb.edu	WI	240277
+University of Wisconsin–La Crosse	uwlax.edu	WI	240329
+University of Wisconsin–Oshkosh	uwosh.edu	WI	240365
+University of Wisconsin–Parkside	uwp.edu	WI	240374
+University of Wisconsin–Stevens Point	uwsp.edu	WI	240480
+University of Wyoming	uwyo.edu	WY	240727
+University of the Pacific	pacific.edu	CA	120883
+Ursinus College	ursinus.edu	PA	216524
+Utah State University	usu.edu	UT	230728
+Utah Valley University	uvu.edu	UT	230737
+Vanderbilt University	vanderbilt.edu	TN	221999
+Villanova University	villanova.edu	PA	216597
+Virginia Commonwealth University	vcu.edu	VA	234030
+Virginia Tech	vt.edu	VA	233921
+Wabash College	wabash.edu	IN	152673
+Wake Forest University	wfu.edu	NC	199847
+Warren Wilson College	warren-wilson.edu	NC	199865
+Washburn University	washburn.edu	KS	156082
+Washington College	washcoll.edu	MD	164216
+Washington University in St. Louis	wustl.edu	MO	179867
+Wayne State University	wayne.edu	MI	172644
+Wellesley College	wellesley.edu	MA	168218
+Wesleyan College	wesleyancollege.edu	GA	
+Wesleyan University	wesleyan.edu	CT	130697
+West Chester University of Pennsylvania	wcupa.edu	PA	216764
+West Virginia Wesleyan College	wvwc.edu	WV	237969
+Western Kentucky University	wku.edu	KY	
+Western Michigan University	wmich.edu	MI	172699
+Western Oregon University	wou.edu	OR	210429
+Western Washington University	wwu.edu	WA	237011
+Westfield State University	westfield.ma.edu	MA	
+Westminster College (Missouri)	wcmo.edu	MO	179946
+Westminster University	westminsteru.edu	UT	230807
+Westmont College	westmont.edu	CA	125727
+Wheaton College	wheaton.edu	IL	149781
+Whitman College	whitman.edu	WA	237057
+Whittier College	whittier.edu	CA	125763
+Wichita State University	wichita.edu	KS	156125
+Willamette University	willamette.edu	OR	210401
+William & Mary	wm.edu	VA	231624
+William Paterson University of New Jersey	wpunj.edu	NJ	187444
+Williams College	williams.edu	MA	168342
+Wittenberg University	wittenberg.edu	OH	206525
+Wofford College	wofford.edu	SC	218973
+Wright State University-Main Campus	wright.edu	OH	206604
+Xavier University	xavier.edu	OH	206622
+Yale University	yale.edu	CT	130794
+Yeshiva University	yu.edu	NY	197708
+Youngstown State University	ysu.edu	OH	206695

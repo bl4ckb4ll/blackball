@@ -1,0 +1,37 @@
+url	status	source_sha256	note
+http://fhalab.caltech.edu/	http-only	-	lead-fhalab-caltech · The collector skips HTTP-only live addresses.
+http://gamelab.mit.edu/about/	http-only	-	lead-gamelab-mit · The collector skips HTTP-only live addresses.
+http://wurtmanlab.mit.edu/	http-only	-	lead-wurtmanlab-mit · The collector skips HTTP-only live addresses.
+http://www.shahanilab.engin.umich.edu/	http-only	-	lead-shahanilab-umich · The collector skips HTTP-only live addresses.
+http://zgwlab.che.caltech.edu/	http-only	-	lead-zgwlab-caltech · The collector skips HTTP-only live addresses.
+https://bastakotilab.com/	503	-	The CEDARS investigator profile links this laboratory.
+https://brushettresearchgroup.mit.edu/members/	403	-	lead-brushettresearchgroup-mit · Access denied.
+https://chakrabortygroup.mit.edu/	403	-	lead-chakrabortygroup-mit · Access denied.
+https://doylegroup.mit.edu/contact/	403	-	lead-doylegroup-mit · Access denied.
+https://groups.chem.cmu.edu/	503	-	cc-cmu · Service unavailable.
+https://groups.chem.cmu.edu/noonan/members/	503	-	cc-cmu-noonan · Service unavailable.
+https://hammondlab.mit.edu/publications/	403	-	lead-hammondlab-mit · Access denied.
+https://hattongroup.mit.edu/	403	-	lead-hattongroup-mit · Access denied.
+https://hsikeslab.mit.edu/people	403	-	lead-hsikeslab-mit · Access denied.
+https://jensenlab.mit.edu/research/	403	-	lead-jensenlab-mit · Access denied.
+https://juanesgroup.mit.edu/	503	-	lead-juanesgroup-mit · Service unavailable.
+https://langerlab.mit.edu/	403	-	lead-langerlab-mit · Access denied.
+https://laser.chem.olemiss.edu/~hammergroup514/	no html element	-	cc-special-13 · The live body lacked the required HTML element.
+https://medicine.buffalo.edu/departments/biochemistry/education/undergraduate/research-opportunities.html	403	-	cc-buffalo-opps · Access denied.
+https://medicine.buffalo.edu/departments/biochemistry/research/research_labs.html	403	-	cc-buffalo · Access denied.
+https://olsenlab.mit.edu/team/	403	-	lead-olsenlab-mit · Access denied.
+https://par.nsf.gov/servlets/purl/10399435	500	-	NSF 1827745 lists this public access record. The file could not be retrieved.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6527581/	203	e0a1c7aae78454bff52e066d9806b268907dd5a9ce2cbc4fe6559383e4f6e6ba	Cookie interstitial. Full text available from Europe PMC.
+https://pubmed.ncbi.nlm.nih.gov/41587360/	203	71630fac9c1a0c945f4a514b78631439b6dc296579902568f7fd42d3a82ee1fd	Cookie interstitial. Europe PMC supplied indexed affiliations.
+https://pubs.acs.org/doi/10.1021/acs.joc.5c02884	403	b5bdeb0b6fa0ad1754ba673ad643982aa92b239f704ed0a91c8c983d493cab80	The 2026 article was checked against indexed author metadata only.
+https://pubs.rsc.org/en/content/articlehtml/2025/dt/d5dt01271f	403	884936d3781b04f53eb365264bae285253165888a8a6c49e9c06cad95fb1b474	The 2025 article could not be read at this address.
+https://pubs.rsc.org/en/content/articlelanding/2025/dt/d5dt01271f	403	1b8083165b7d10b86b2d74d25d64f81e9c0ee1896a867ab7697b83247f753a85	No publisher landing page for the Brezny group’s 2025 article could be read.
+https://qigroup.mit.edu/	403	-	lead-qigroup-mit · Access denied.
+https://taplab.psy.msu.edu/contact/	301	-	lead-taplab-msu · Redirect. The direct check stops here.
+https://thurberlab.engin.umich.edu/research/	403	-	lead-thurberlab-umich · Access denied.
+https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/chemistry-and-biochemistry/research-opportunities/biochemistry-bioorganic-chemistry-and-chemical-biology	403	-	cc-cmich · Access denied.
+https://www.haverford.edu/chemistry/research-publications	403	a22dc626a126cb63c97c862f56a4612d90a625aa3e7eb43a3fc8eb1f53d0c730	An indexed copy of the department page was readable.
+https://www.haverford.edu/college-communications-chemistry-integrated-natural-sciences-center/news/summer-centered-scott	403	cbb4c78e0e55954c9fb8b00cd3d20b97ada775842aad76574fbf67b59aa2fcd9	An indexed copy of the Kaiser interview was readable.
+https://www.haverford.edu/college-communications-chemistry/news/sam-epstein-19-co-authors-chemistry-research-scientific	403	323352fa719a75983fa8c49e7526f97fd579874c7e0a4c2015f22724950acf66	An indexed copy of the Epstein interview was readable. Check the article via Europe PMC.
+https://www.nature.com/articles/s41467-019-10184-2	503	ee48ccfd143806b0bc56c0c382f1015dca3d85c7c8f23e77db12267204dec5e2	Publisher page unavailable. Full text available from Europe PMC.
+https://www.sciencedirect.com/science/article/pii/S2211715625000724	403	5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7	Publisher page unavailable. Crossref supplied byline metadata only.

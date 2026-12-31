@@ -26,6 +26,21 @@ Cornell book page:
 
 - https://history.cornell.edu/node/4940
 
+## Critical reception of *Creating an Old South* (2002)
+
+Daniel Kilbride said Baptist helped him answer a question from his own research. Why did wealthy men complain so much about their insecurity as they grew richer? In Kilbride’s reading of events in Jackson and Leon counties, planters kept their wealth and most political offices. They lost a fight over deference. Poorer white men won recognition as their equals within white society.
+
+Kilbride praised Baptist for showing how contingent that settlement was. He also doubted that protecting the myth of a changeless South drove secession more than threats to slavery, white solidarity and regional honor did. See [Daniel Kilbride, John Carroll University, “Not Your Father's Old South,” *H-South*, January 2003, pp. 1–3](https://rmtrain.h-net.org/reviews/showpdf.php?id=7061) (full review).
+
+Two other reviews singled out different strengths. Only the linked excerpts were inspected.
+
+- [Christopher Waldrep, San Francisco State University, *Journal of American History* 89, no. 4 (March 2003), p. 1523](https://academic.oup.com/jah/article-abstract/89/4/1523/744986) called the book “an exemplary local study” and credited Baptist with reviving Frederick Jackson Turner's emphasis on the frontier.
+- [J. William Harris, *Journal of the Early Republic* 23, no. 3 (2003), beginning on p. 459](https://www.researchgate.net/publication/275813429_Creating_an_Old_South_Middle_Florida%27s_Plantation_Frontier_before_the_Civil_War) praised the breadth and depth of the research. He described how Baptist traced individual lives through family papers, court records, newspapers and WPA interviews with formerly enslaved people.
+
+The book also won the [Florida Historical Society’s Rembert Patrick Award](https://history.cornell.edu/news/baptist-hutchinson-awarded-guggenheim-fellowships) in [2003](https://uncpress.org/9780807853535/creating-an-old-south/).
+
+Record critical approval in its own right. Keep the reviewer's reasons and reservations attached to the work and the particular claim they address. The value Kilbride found in the Florida study stands independently of its popularity and of the later dispute over cotton productivity.
+
 ## Cotton productivity thesis
 
 Baptist's most important Blackball contribution is his attempt to connect plantation ledgers and first-person slave narratives to the long-run increase in cotton picked per worker per day.

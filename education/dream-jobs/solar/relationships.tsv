@@ -1,0 +1,36 @@
+posting_id	advertiser	from_role	relationship	to_role_or_party	scope	source_phrase
+PV028	Harvest Solar	Installer	takes direction from	Construction project managers and supervisors	Site assignments under the director of construction	Following instructions from construction project managers and supervisors
+PV028	Harvest Solar	Installer	works with	Electricians	Crew handles posts, racks, panels, wiring and testing	other installers and electricians
+PV027	Harvest Solar	Journey worker electrician	reports to	Director of Construction	Electrical installation and diagnostics	will report to the Director of Construction
+PV027	Harvest Solar	Journey worker electrician	works with	Master electrician	Install the system together	side by side with the Master Electrician
+PV027	Harvest Solar	Journey worker electrician	trains	Apprentices	Coaching, committee participation and documentation	participation on the apprentice committee
+PV056	New England Clean Energy	Installer	assists	Electrician and apprentices	Both installer and electrical apprentice put up racks, but the installer helps with non-electrical duties	Assist Electrician and Apprentices with non electrical duties
+PV055	New England Clean Energy	Electrical apprentice	assists	Electricians	Wiring trade work explicitly assigned to the apprentice	Assist Electricians with electrical duties
+PV055	New England Clean Energy	Apprentice	employer reports past move to	Licensed electrician	Employer describes the origins of most current electricians. No count of apprentices who finished or left	started out with our company as new apprentices
+PV095	Solar States	Installer	reports to	Lead Installer	Reporting line in installer description	Lead Installer
+PV094	Solar States	Lead Solar Installer	reports to	Chief Installer / Project Manager	Source lists both titles together	Chief Installer / Project Manager
+PV092	Solar States	Commercial Construction Manager	coordinates with	Structural engineer	Check whether loading and staging are structurally sound	coordination with the Structural Engineer
+PV092	Solar States	Commercial Construction Manager	needs approval from	Project managers	Deviations from the plan	approval before any deviation
+PV093	Solar States	Commercial lead electrician	reports to	Foreman / Master Electrician	Source lists both titles together	Foreman / Master Electrician
+PV091	Solar States	Battery installer	reports to	Foreman	Battery role includes commissioning and customer instruction	Foreman
+PV088	Same Sun of Vermont	Installation foreman	consults	Project manager	Discuss deviations before making a field change, mark up plans	deviations from design prior to implementation
+PV070	PPM Solar	Solar Installer I	supervises	Assistants and technicians	Also expected to do both jobs at advanced proficiency	Manage assistants and technicians effectively
+PV075	PPM Solar	Solar Technician I	must know duties of	Solar Installation Assistant	Qualification does not specify holding the prior title	Proficiency in all qualifications of a Solar Installation Assistant
+PV064	Photon Brothers	Installer II	directs	Installer I	Technical direction on rooftop work	Provide technical direction to Solar Installer I team members
+PV035	MARS Builder Solutions	Installer I	advertised progression to	Installer II	New homes. Level II calls for previous installation work	Installer I through Installer II
+PV035	MARS Builder Solutions	Installer II	advertised progression to	Installer III	No timetable or counts	Installer II, Installer III
+PV035	MARS Builder Solutions	Installer III	advertised progression to	Foreman	No timetable or counts	Installer III, and Foreman
+PV081	ReNu Solar & Roofing	Helper	advertised progression to	Lead installer or foreman	Paid training offered. No stated promotion rate	grow into Lead Installer or Foreman roles
+PV020	Envinity	Installer	advertised progression to	Site Manager	One possibility among other roles	This position can evolve into a Site Manager
+PV108	Sunrun	Lead Solar Installer	can substitute for	Foreperson	Temporary responsibility when foreperson is away	acting Foreperson
+PV106	Sunrun	Foreperson	can substitute for	Supervisor or manager	Temporary coverage during absence	acting supervisor/manager
+PV086	ReVision Energy	Service apprentice	works with	Service electrician	Paired on service calls. Previous PV installation experience required	paired with an electrician on the Service Team
+PV050	Mortenson	Solar laborer lead	directs	Laborers I and II, helpers and apprentices	Project leadership duty	Laborer I, II, Helpers, and Apprentice
+PV101	Sun Tribe	Mechanical superintendent	reports to	Senior Quality & Commissioning Manager	Field leadership for utility solar	reports directly to the Senior Quality & Commissioning Manager
+PV101	Sun Tribe	Mechanical superintendent	coordinates with	Subcontractors and manufacturers	Tracker checks and troubleshooting	coordination with subcontractors and manufacturers
+PV038	McCarthy Building Companies, Inc.	Commissioning engineer	schedules	Equipment manufacturers and third-party testers	Commissioning and test scheduling alongside utility interconnection	Scheduling of OEM commissioning activities
+PV043	Melink Solar LLC	Commissioning and warranty specialist	reports to	Director of Engineering & Quality	Transition from construction to operation	Reporting to the Director of Engineering & Quality
+PV043	Melink Solar LLC	Commissioning and warranty specialist	coordinates with	Subcontractors, vendors and utilities	Repair issues discovered during monitoring	Coordinate with subcontractors, vendors
+PV096	SolarCraft	Assistant project manager	coordinates with	Equipment manufacturers and utilities	Contacts include PG&E. No specific contract identified	utilities such as PG&E
+PV031	K2 Systems	Technical trainer	reports to	Director of Product Marketing and VP of Sales	Field training for customers who use the supplier’s mounting products	Director of Product Marketing and the VP of Sales
+PV002	A1A Solar Contracting, Inc.	Photovoltaic technician	coordinates with	Manufacturers	Return equipment when components need replacing	Coordinate with manufacturers on equipment return merchandise procedures

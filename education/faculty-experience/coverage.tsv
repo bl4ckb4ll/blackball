@@ -1,0 +1,10 @@
+cohort	unit	metric	observed	attempted	scope
+florida	course record	course-to-instructor link	5	5	Three USF originals and two FSU repository attestations; no full department roster
+florida	course record	retained original syllabus	3	5	Two FSU originals unavailable at recorded URLs
+florida	instructor	public CV found and relevant content read	3	4	Obert, Rayman, McNaughton; Wholuba profile and dissertation biography evidence
+florida	instructor	CV output captured through ICU	3	4	Two PDF files and one HTML response with HTTP chunk framing
+florida	instructor	institutional profile or directory reviewed	4	4	Coverage of this source type only
+history-extension	course record	course-to-instructor link	1	1	Yale HIST 119; first row from existing history intake
+history-extension	instructor	public CV found, read and captured through ICU	1	1	David W. Blight; 5/5 pages yielded nonempty text
+engineering-extension	teaching assignment	course-to-instructor link	1	1	U-M Fall 2020 ROB 101, Grizzle crosswalk from existing five-CV pilot; other teaching team members outside this crosswalk
+engineering-extension	instructor	public CV found, read and captured through ICU	1	1	Jessy Grizzle; 30/30 pages yielded nonempty text

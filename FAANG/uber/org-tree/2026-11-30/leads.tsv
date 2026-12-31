@@ -1,0 +1,4 @@
+lead_id	topic	source_id	unresolved	next_check
+inventory	November 28 848-ID inventory (all English sitemap and nine index pages)	pr219	Exact frozen raw receipts not present locally; PR open	Replay pinned collector/projector and compare ID sets before expanding all non-science detail
+mi	Michigan corporate, Freight, service/support and Greenlight sites	seed	No verified Michigan corporate job in this seed	Scan all index locations; join direct job and site evidence, not driver market coverage
+freight	Freight job portal/operating entities	q3	Corporate portal may omit subsidiary inventory	Test separate career search and employer identity; separate carriers and contractor listings
