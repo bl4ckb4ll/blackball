@@ -25,7 +25,7 @@ The British *Up* films began with fourteen seven-year-olds in 1964. Open a name 
 | [Lynn Johnson](lynn.md) | Where did the books go when the van stopped coming? | [Timeline](people.md#lynn-johnson) |
 | [Suzy Lusk](suzy.md) | What part of her upbringing did she want to pass on? | [Timeline](people.md#suzy-lusk) |
 | [Andrew Brackfield](andrew.md) | How exact was the famous prediction? | [Timeline](people.md#andrew-brackfield) |
-| [John Brisby](john.md) | Which part of the route to Oxford was missing from the film? | [Timeline](people.md#john-brisby) |
+| [John Brisby](john.md) | Which part of the route to Oxford was missing from the film? [Who sent him work at the Bar?](john.md#a-choice-of-work) | [Timeline](people.md#john-brisby) |
 | [Charles Furneaux](charles.md) | Who put the three boys together? | [Timeline](people.md#charles-furneaux) |
 | [Neil Hughes](neil.md) | Did becoming a councillor count as success to him? | [Timeline](people.md#neil-hughes) |
 | [Peter Davies](peter.md) | Why did he stop teaching and why did he stop filming? | [Timeline](people.md#peter-davies) |
