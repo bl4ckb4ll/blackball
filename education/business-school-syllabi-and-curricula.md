@@ -83,3 +83,9 @@ For additional schools, degrees, cohorts, and courses, collect the following wit
 6. **Counterexamples in both directions.** Document practical and demanding business classes as readily as weak ones. Avoid turning criticism of university bundles into an assumption that their business content has no value.
 
 The [business-school/university-bundle research question](../llm/questions/business-school-university-bundle.md) addresses *why* the degree combines these subjects. This file records *which* subjects and teaching materials can actually be established from evidence.
+
+## What the record supports
+
+The [publisher entry](zipf/leads.tsv) is one lead. We have no [section-specific reading record](zipf/readings.tsv) or [graded problem](zipf/tasks.tsv) for this edition. Those empty files describe our evidence. They say nothing about how often instructors use the book.
+
+A dated syllabus should identify the instructor, term, course section, edition, assigned sections and reading instruction. If a course packet changes the pagination, check the named topics and instructions before joining records. Record the graded problem separately with its dependency on that assignment. [Run the evidence checks](zipf/verify.py) with Python 3 to see the bookstore-only control and the separate syllabus and grading examples.

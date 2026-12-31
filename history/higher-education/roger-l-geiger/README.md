@@ -2,7 +2,7 @@
 
 ## Blackball status
 
-**Role:** provisional bibliography, lawful-access map, and inspection queue for
+**Role:** selected page notes, provisional bibliography, lawful-access map, and inspection queue for
 the history of American higher education.
 
 **Intended scope:** colonial colleges through the present. Publication metadata
@@ -84,11 +84,15 @@ These are retrieval headings, not conclusions. Each claimed mechanism still need
 7. Distinguish a history of institutions from a history of students' realized outcomes.
 8. Do not infer that the historical purpose of an institution is the purpose advertised to a present-day applicant.
 
+## Inspected pages
+
+[Ambition, athletes and veterans](AMBITION-AND-ATHLETICS.md) follows the references in the two national histories, including Trow, Smith, Humphrey and Stanley. [The Yale case](../../patronage/ambition/YALE.md) compares an institutional argument with an account of what students did with their time.
+
 ## Current focal claim
 
 The user's remembered formulation about the founding of Johns Hopkins is that **students were an afterthought**. That is a useful retrieval target and likely captures a faculty-first or research-first institutional ordering, but the exact wording and scope have not been verified. It may concern undergraduate students rather than every student.
 
-See [JOHNS-HOPKINS.md](JOHNS-HOPKINS.md). Until the relevant page is inspected, do not present the phrase as a quotation from Geiger.
+See [JOHNS-HOPKINS.md](JOHNS-HOPKINS.md). Page 324 supports a narrower account of the addition of undergraduates. Advanced students were central to the initial plan. The phrase remains unattributed.
 
 ## Files
 

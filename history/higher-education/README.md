@@ -2,17 +2,16 @@
 
 Blackball uses higher-education history to test what colleges and universities were built to do, whom they served, how they were financed, and when later claims about teaching, research, careers, access, or public service entered the institutional record.
 
-## Provisional Geiger acquisition map
+## Geiger pages and acquisition map
 
-[Roger L. Geiger](roger-l-geiger/README.md) is presently a bibliography,
-lawful-access map, and inspection queue for the national history of American
-higher education. No book-length Geiger text has yet been inspected for this
-repository, so Blackball does not currently treat him as its default synthesis
-or as an authority for substantive claims.
+The [Geiger dossier](roger-l-geiger/README.md) now includes [selected pages,
+citations and counterchecks](roger-l-geiger/AMBITION-AND-ATHLETICS.md) from both
+national histories. Coverage is local to each passage. The [two cases](../patronage/ambition/README.md)
+ask how people acquire ambitions and the means of pursuing them.
 
-That means:
+For additional claims:
 
-- use the listed works as acquisition leads rather than evidence;
+- use uninspected works as acquisition leads;
 - after inspection, cite the exact Geiger work, edition, and page when making a claim;
 - follow inspected notes backward to the institutional records and earlier scholarship they cite;
 - preserve disagreement with Geiger rather than treating his synthesis as self-authenticating;

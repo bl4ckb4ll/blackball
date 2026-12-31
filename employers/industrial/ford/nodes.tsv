@@ -1,0 +1,20 @@
+node_id	label	node_type	status	source_id	responsibility
+company	Ford Motor Company	employer	documented	q3	Vehicles, fleet solutions and financing
+blue	Ford Blue	reportable_segment	documented	q3	Retail combustion/hybrid vehicles; shared hardware and manufacturing
+model-e	Ford Model e	reportable_segment	documented	q3	EV and digital vehicle tech; battery storage business
+pro	Ford Pro	reportable_segment	documented	q3	Commercial fleet vehicles, maintenance, charging and telematics
+credit	Ford Credit	reportable_segment	documented	q3	Vehicle financing and leasing
+ptme	Powertrain Manufacturing Engineering (PTME)	team	documented	ptme	Assembly system launch engineering
+vme	Vehicle Manufacturing Engineering (VME)	organization	documented	vme	Manufacturing engineering for vehicles
+fae	Final Assembly Engineering	team	documented	vme	Assembly engineering
+pvt-quality	FAE Quality/PVT (Plant Vehicle Team)	team	documented	vme	Quality improvement and recurrence prevention
+cockpit	Cockpit commodity sourcing	functional_slice	documented	buyer	Supplier sourcing, cost, risk and resilience
+supply-chain	Supply Chain	recruiting_label	documented	buyer	ATS job category
+mfg	Manufacturing	recruiting_label	documented	idx	ATS career category
+pd-quality	PD Operations and Quality	recruiting_label	documented	idx-dearborn	ATS category
+finance-career	Finance	recruiting_label	documented	idx-dearborn	ATS category
+research-career	Research and Advance Engineering	recruiting_label	documented	idx-dearborn	ATS category
+customer-career	Customer Experience	recruiting_label	documented	idx-dearborn	ATS category
+sales-career	Marketing & Sales	recruiting_label	documented	idx-dearborn	ATS category
+rawsonville	Rawsonville Components Plant	facility	documented	sites	Transmission oil pumps, hybrid battery packs and other components; 10300 Textile Rd Ypsilanti MI; June 2026 approx 621 total / 527 hourly
+sterling-axle	Sterling Axle Plant	facility	documented	sites	Axles and rear drive units; Sterling Heights MI; June 2026 approx 2388 total / 2141 hourly

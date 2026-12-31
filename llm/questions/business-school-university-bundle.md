@@ -81,9 +81,8 @@ Do not treat the modern university business school as the only conceivable form 
 The important question is not simply whether alternatives existed. It is **which interface controlled access to the jobs and status people wanted**.
 
 ## Sources already relevant in Blackball
+
 For the **published content of a concrete business degree**, see [Business-school curricula, syllabi, and books](../../education/business-school-syllabi-and-curricula.md). That ledger begins with the 2025–26 Michigan Ross BBA bulletin and Robert Zipf's *Fixed Income Mathematics* as separate evidence kinds. Neither a curriculum title nor a suggested book proves what a particular course teaches; assess actual syllabi and assignments before judging.
-
-
 
 ### David L. Kirp
 
@@ -109,6 +108,10 @@ Use the [Sharlet / Dartmouth dossier](../jeff-sharlet-dartmouth-finance-consulti
 - an explicit example of an elite liberal-arts institution also operating as a recruiting interface for high-status business occupations.
 
 This is a one-institution, one-period case. It bears directly on recruiting-channel and occupational-allocation mechanisms but does not by itself establish a general causal theory of elite higher education or class reproduction.
+
+### Chris Voss and the purchase of professional instruction
+
+The [Voss case](../../education/chris-voss-expert-performance-and-customer-outcomes.md) applies these distinctions to a narrower educational purchase: negotiation instruction sold through a veteran practitioner's performance. It separates the reported classroom agreement, subsequent commercial consequences, a novice's acquired skill, and the customer's return. Its [evidence record](../../sources/chris-voss/never-split-the-difference/README.md) preserves favorable studies, competing professional reasoning, seller claims, unsuccessful searches for the original exercise, and a comparison with the MIT tour's teaching and evaluation materials. The separate worker-perspective annotation remains outside that comparison.
 
 ### Next source families to build
 

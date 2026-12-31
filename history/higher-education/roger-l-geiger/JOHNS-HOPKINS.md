@@ -12,7 +12,7 @@ The likely underlying claim is narrower and structurally important:
 
 > Johns Hopkins was planned first around a university faculty, advanced study, and original research; the precise student body and ordinary collegiate program were worked out afterward.
 
-That proposition is plausible from the founding record, but it still needs to be tied to Geiger's exact page and wording.
+Geiger’s p. 324 supports the narrower claim about adding undergraduates. The broader formulation would erase the advanced students whom the university set out to attract.
 
 ## Ambiguities that matter
 
@@ -25,20 +25,19 @@ That proposition is plausible from the founding record, but it still needs to be
 
 The remembered phrase may be false under one meaning and revealing under another. It should not be flattened into “Hopkins did not care about students.”
 
-## Geiger location to inspect
+## Geiger’s account on p. 324
 
-Primary target:
+Roger L. Geiger, [*The History of American Higher Education*](https://www.jstor.org/stable/j.ctt7ztpf4), Princeton, ISBN 9780691149394, ch. 8, p. 324, especially n. 15. Paraphrase checked 14 December 2026. Gilman initially envisioned graduate education and advanced scholarship. Criticism in Baltimore prompted the inclusion of undergraduates. The trustees increased the planned number of fellowships from ten to twenty in response to applications. This is direct evidence of the institutional effort to attract advanced students in Geiger’s account. His text here does not contain the remembered formulation.
 
-- Roger L. Geiger, *The History of American Higher Education: Learning and Culture from the Founding to World War II*.
-- Chapter 8: “The Creation of American Universities.”
-- Subsections shown in catalog records include “The academic revolution” and “Research, graduate education, and the new universities.”
-- Search the chapter and index for: `Johns Hopkins`, `Hopkins`, `Gilman`, `graduate`, `undergraduate`, `faculty`, `professors`, `students`, `college`, `afterthought`.
+Note 15 cites Hugh Hawkins, *Pioneer*, pp. 21–37, Gilman, “The University of California in Its Infancy,” in *University Problems in the United States*, pp. 153–188, and Francesco Cordasco, *The Shaping of American Graduate Education*, pp. 35–53. The note follows the discussion of Gilman’s successive plans. Check which work documents the local response before attributing that statement to a particular witness.
+
+Geiger gives 54 graduate students and 12 undergraduates at opening. The [parallel syllabus investigation](https://github.com/bl4ckb4ll/syllabus/blob/de5823544ca53a49a97e7240919295ad2f6a97d7/history-of-education/geiger/README.md) reports an additional column of 23 non-matriculates in the [registrar’s annual table, p. 74](https://jscholarship.library.jhu.edu/bitstream/handle/1774.2/33063/27_202.pdf?sequence=1#page=84). The annual-table details here come through that investigation. Opening figures do not give a total for the whole academic year.
 
 Secondary Geiger target:
 
 - Roger L. Geiger, “After the Emergence: Voluntary Support and the Building of American Research Universities,” *History of Education Quarterly* 25, no. 3 (1985): 369–381.
 - The published extract places Johns Hopkins among the “new” endowed universities and compares institutions by enrollment, budgets, and faculty achievement.
-- This is later than the founding moment and cannot substitute for the missing book passage.
+- The article discusses a period after the founding. Keep that comparison separate from the p. 324 account.
 
 ## Founding record already located
 
@@ -134,9 +133,9 @@ Other checks:
 
 **Claim:** The phrase refers specifically to undergraduate students or conventional collegiate education.
 
-**Current support:** plausible inference from Gilman's distinction between college and university.
+**Current support:** Geiger p. 324 specifically discusses the decision to include undergraduates.
 
-**Status:** requires Geiger page and focused institutional history.
+**Status:** The narrower historical account is supported. The remembered phrase and its intended referent remain unattributed.
 
 ## Why this matters to Blackball
 

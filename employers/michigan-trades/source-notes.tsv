@@ -1,0 +1,24 @@
+cell_id	interpretation
+probe-michigan-talent-connect	Public search form; no verified noninteractive filtered request or pagination. A form capture supplies no posting count.
+probe-detroit-public-jobs	Official citywide careers index linked by Detroit HR; posts from many departments.
+probe-a2-public-jobs	Official city careers hub links its job listings. Capture of the hub is not a job enumeration.
+probe-um-skills-trades	Official career interest listing. Keep each worksite on its own evidence.
+probe-michigan-apprenticeship	State navigation guide points to Michigan Talent Connect and Apprenticeship.gov. Guide is not an open opportunity.
+probe-ibew252-apprenticeship	Local sponsor publishes entry gates, but a program description is not a dated vacancy.
+probe-local190-apprenticeship	Official local sponsor recruitment-window page. No posted opening inferred from this endpoint.
+probe-local98-apprenticeship	Sponsor advertises a dated application window. The intake target and actual hires require separate records. No application is submitted.
+probe-wca-directory	Official member directory supplies employer leads for identity resolution only.
+probe-gabletek-ats	Employer JazzHR index includes roles and places. Individual worksite and travel evidence still needed.
+target-um-electrician	Named U-M Medicine requisition 285635, also in the pilot.
+target-um-pipefitter-285174	Named U-M requisition 285174; preserve the conflicting source dates from the pilot.
+target-um-pipefitter-285730	Named U-M requisition 285730; a distinct requisition even though 285174 has the same title.
+target-trusted-hvac	Employer careers page interleaves multiple roles and markets; preserve the duplicate-location disagreement.
+target-ford-welder-pool	Employer labels the recruiting pool Southeast MI. Dearborn heading is not an assignment address.
+target-express-dexter-welder	Named staffing-firm posting for Dexter. The client employer is not disclosed.
+target-gabletek-robotics	Named employer ATS req. Duties include integration and commissioning, with travel.
+target-cbre-state-mechatronics	Named state job code from the pilot. Verify source and dated staffing relationship on capture.
+target-detroit-auto-5426464	City of Detroit historical job bulletin. Its dates and published requirements are evidence about that req.
+target-detroit-auto-5341568	City of Detroit Water and Sewerage Department req. Distinct from general auto mechanic.
+probe-common-crawl-catalog	Archive control. Lists collection endpoints and crawl windows. Availability of an index does not establish that a specific URL is archived.
+target-watson-indeed-ad	Exact known posting key to compare with the mirror and archive targets. Expiration and publisher date conflicts remain visible.
+target-watson-career-mirror	Known title and employer match from the pilot, with role-dependent terms. Preserve mirror dates and candidate relationship rather than automatically merging IDs.

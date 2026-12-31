@@ -1,0 +1,228 @@
+page	institution	fetched_utc	html_sha256	html_bytes	normalized_text	directory_archive	directory_live	review_phrase_live	limitation
+cc-boise	Boise State University	2026-12-28T22:13:47.368Z	4b689d167a65cac0e69ce7327742dc4ef93564c9fb05c35150737b7bf0560318	different	same	0	0	-	-
+cc-buffalo	University at Buffalo	2026-12-28T22:13:50.068Z	-	uncompared	uncompared	6	-	-	-
+cc-buffalo-opps	University at Buffalo	2026-12-28T22:13:52.383Z	-	uncompared	uncompared	0	-	-	-
+cc-carlini	University of California, Santa Barbara	2026-12-28T22:13:55.949Z	a2b13241c6373926d5186a661d0576e35cb4a54b9f8ee3544fe3aa6180146dc4	different	same	0	0	-	-
+cc-cedars	North Carolina A&T State University	2026-12-28T22:08:47.089Z	cdba38146d4de667aab82e232c90c1cc478c9c6163034874009812b58f74602d	different	same	0	0	-	-
+cc-cedars-paper	North Carolina A&T State University	2026-12-28T22:08:50.013Z	5c5a77c20020eb80403541960f668167291df8045946ed8b2a9f724567a1258f	different	insufficient	0	0	-	title and reconnect notice
+cc-cedars-project	North Carolina A&T State University	2026-12-28T22:08:54.422Z	19740466c4aba78a661c75961928566ac11d03eb71276b49a7e4ff83ab29de8f	different	same	0	0	-	-
+cc-cmich	Central Michigan University	2026-12-28T22:13:58.253Z	-	uncompared	uncompared	0	-	-	-
+cc-cmu	Carnegie Mellon University	2026-12-28T22:09:09.847Z	-	uncompared	uncompared	20	-	-	-
+cc-cmu-noonan	Carnegie Mellon University	2026-12-28T22:09:24.402Z	-	uncompared	uncompared	0	-	-	-
+cc-colgate	Colgate University	2026-12-28T22:14:02.299Z	2207628f441ac67109b08196c534ee8e0cecaf0758444874c9e4eaf4ac829270	different	changed	0	0	-	-
+cc-csun	California State University, Northridge	2026-12-28T22:14:05.635Z	b0d5301b6af1576aa29920bc4478b9e89a45be22fa36979a537c83857f7f973c	different	changed	0	0	-	-
+cc-davidson	Davidson College	2026-12-28T22:14:09.316Z	5a0b69e810a8bd8d6cc3afed24e523c939c97297f6f78fa7544f172eb9f7efd3	different	changed	0	0	-	-
+cc-denver	University of Colorado Denver	2026-12-28T22:09:31.174Z	f12d6344b4018357f36b5e3c4ebd7e68198512793656200cb7b5c1074dac95fa	different	same	0	0	-	-
+cc-desai	Drexel University	2026-12-28T22:14:12.722Z	5dc36fee3a81ef6c9ebe3aac85bb2d51d692e9d4d4fc089927d7fb5d08e07747	different	same	0	0	-	-
+cc-drexel	Drexel University	2026-12-28T22:14:15.562Z	a33d7abc52da6c4849f5e56884f55e9592833682b90380ff67d1578f76e2090b	different	same	3	3	-	-
+cc-emory	Emory University	2026-12-28T22:14:18.435Z	aac12ca896e32a91b363424689ca09240aa4c67553d7093383de7cc9209d9ec2	different	same	15	15	-	-
+cc-geneseo	SUNY Geneseo	2026-12-28T22:09:33.932Z	a62158a4559c9f2105f53e0ca490602526a854486e05c8e9777d6b455cd3f021	different	same	7	7	-	-
+cc-geneseo-funds	SUNY Geneseo	2026-12-28T22:09:38.584Z	26a728bc19a6eff038f5a76b6209d46af96a782a205a0782acbc0dc8cca1e079	different	same	0	0	-	-
+cc-geneseo-videos	SUNY Geneseo	2026-12-28T22:09:43.885Z	8378bca3c153f3cc79da4f13d6a676c892c48234f3bbcc088231476ed2f23f8d	different	same	0	0	-	-
+cc-ithaca	Ithaca College	2026-12-28T22:09:47.430Z	b687e344d82291d2132e066d3f7ab47925c118fc03c1770ed8c7e654401c1e05	different	changed	0	0	-	-
+cc-kienzler	University of Connecticut	2026-12-28T22:14:21.757Z	29ba5d39c0a3e7723267500227db1f7a57eb8a727a773113264ccd04526c251f	different	same	0	0	-	-
+cc-louisville	University of Louisville	2026-12-28T22:09:51.145Z	97eff2ccf8f7ca3b76363a6dc9ac7afc9529c802bf9e5f63e55133bf67e3f027	different	same	12	12	-	-
+cc-macalester	Macalester College	2026-12-28T22:14:24.306Z	37ae2418fb148d7deb5238ed03be3f66227ead0094d921ac04a9213c92142eb4	different	same	0	0	-	-
+cc-maine	University of Southern Maine	2026-12-28T22:14:27.229Z	77369a8d99ac9bc8f27d24646cb4cd075496994a69cab76572fbb7edb76b44ce	different	same	0	0	-	-
+cc-match-0	California State University, Fullerton	2026-12-28T22:14:56.175Z	482ee0b2ecba44da8f896bf00ff284a160996dcba6b60a24af83d296a1e74038	different	same	0	0	-	-
+cc-match-1	The College of Wooster	2026-12-28T22:15:26.730Z	40345c2ff3ec95949581630589b7db71b738b4176b5fd7b468dc9106b89db989	different	same	0	0	-	-
+cc-match-2	The College of Wooster	2026-12-28T22:15:30.661Z	077605e115ac952e6664da94b8875e84b7b8d4ebda7ed876da55c557c2ffd1f3	different	same	0	0	-	-
+cc-match-3	Oberlin College	2026-12-28T22:15:33.940Z	41d445399dbdd687697b50d8587de2a935aa9a930002aec90c104d39630784d0	different	changed	0	0	-	-
+cc-match-4	Pomona College	2026-12-28T22:15:38.221Z	64b1bdcbfec0b467b36c1c14a10b3fa5e7c62a9712c165379d81aa76d63d1c34	different	changed	0	0	-	-
+cc-match-5	Pomona College	2026-12-28T22:15:41.861Z	59ae38f95c7da993194d8b1948de05a43c9c237b2c8a98e31d8ddf3846ef4648	different	changed	0	0	-	-
+cc-merritt	University of Florida	2026-12-28T22:14:30.305Z	f5ff96b6da9fe993a6e7192b50c6accbf3066c1f0c1c98e2c4ec3c0c5d9811fe	different	same	0	0	-	-
+cc-miami-bachas	University of Miami	2026-12-28T22:09:57.095Z	22f4ac64427b905ea30a0db4dc3de29d593fffdc60e15f197adcf9e3b0ea8e38	different	changed	0	0	-	-
+cc-mines	Colorado School of Mines	2026-12-28T22:14:34.301Z	9aec3bed841abe816667d723ba51e56092b50afee0aa58c1f987599e07212063	different	changed	0	0	-	-
+cc-morgan	Morgan State University	2026-12-28T22:14:36.911Z	ce77a087cff67f891e86ab48ac67c781088861901f62f5b64d4e8d317c02a88f	different	changed	0	0	-	-
+cc-nau	Northern Arizona University	2026-12-28T22:14:39.674Z	abb8f27f31cf9a62336bedc158ed8110925e9af6b466918f5130fce9d6bea5c2	different	same	3	3	-	-
+cc-nmsu	New Mexico State University	2026-12-28T22:14:43.621Z	45e39174c62c49bc71c2e6484a23e398f071aa1647ee285a31df17481dae8cd1	different	same	0	0	-	-
+cc-odu-h	Old Dominion University	2026-12-28T22:14:47.581Z	d7757bd63af926d8317101797c47f60250d0da34f77d2167a261bf49b5d789f9	different	changed	0	0	-	-
+cc-odu-l	Old Dominion University	2026-12-28T22:14:51.483Z	a4e9118f37ef8767423da6231398fbf8d6659602ce036724e05938bb13c6c55d	different	changed	0	0	-	-
+cc-pappas	Texas Tech University	2026-12-28T22:14:54.060Z	3c49bab95e081cfdbcf8d984648d4a0d969525b3cd9ec6c9378e102dfc185de8	identical	same	0	0	-	-
+cc-quitevis	Texas Tech University	2026-12-28T22:15:21.497Z	308e437fe727c66f327c153f4b28f693a54ae314184a84db71a25c96c9ae1330	identical	same	0	0	-	-
+cc-reginato	Drexel University	2026-12-28T22:15:27.035Z	1841a4a1fc09a0ed93379bbd011389eb20427ebaa945ac1e2c2ad1943c737143	different	same	0	0	-	-
+cc-rice	Rice University	2026-12-28T22:15:30.727Z	3a56e0c605a6512a40e8dad8879dfefab330abf2121e5c34e524b108dfae079d	different	same	0	0	-	-
+cc-rochester	University of Rochester	2026-12-28T22:10:05.503Z	f3b692e9ee4a39adcbb7b3761f983acbcd4040a5c688c62e085502d7cdb379b9	identical	same	24	24	-	-
+cc-rochester-access	University of Rochester	2026-12-28T22:10:08.529Z	7fcccf9f0459c4b3729e0b6b6269bd5cbf75d2e0007d1f75f8b4c7ea7bd58b5b	identical	same	0	0	-	-
+cc-rochester-bren	University of Rochester	2026-12-28T22:10:11.997Z	9df7d9fec8bbdeb8c7b2bff776d26c242dde52d14191c0e68831b668bf625cd1	identical	same	0	0	-	-
+cc-rochester-frontier	University of Rochester	2026-12-28T22:10:16.435Z	086f3384c1d964bc16ac420d979e18aa9fa97b22c974ba7d5df74b02f595980c	identical	same	0	0	-	-
+cc-rutgers	Rutgers University	2026-12-28T22:15:35.424Z	c6b1026b60eeb54ad5326611e74ee1f0dba6ac70438d2fe1443b1fd5d46df085	different	same	0	0	-	-
+cc-sdsu	South Dakota State University	2026-12-28T22:15:41.534Z	5d0094b1b8631ad55e9c1f3144511ba99bdc22be926fdb18519e97a4408e6ef9	different	same	0	0	-	-
+cc-special-0	Wayne State University	2026-12-28T22:14:54.646Z	0b70e77475aec84d6b30e1f3d0672c460ab0104b56a833474cc2e0e6c6eb0e7f	different	same	0	0	-	-
+cc-special-13	University of Mississippi	2026-12-28T22:15:22.507Z	-	uncompared	uncompared	0	-	-	-
+cc-special-14	Wright State University	2026-12-28T22:15:26.474Z	423f1975dbcacb2bc6262638b5565ac3a8f8a3d3f12fb5d403f80351b26d98b2	different	same	0	0	-	-
+cc-spelman	Spelman College	2026-12-28T22:15:45.537Z	c7732c8525e4fb8e3122584f82fd7c314ff933e71cebe291450b972715830511	identical	same	0	0	-	-
+cc-tamu	Texas A&M University	2026-12-28T22:15:50.414Z	4d91db657e0e916e50de784c4d7075700d5b970498b26c8272a6e1e77d2af29a	different	same	0	0	-	-
+cc-temple	Temple University	2026-12-28T22:15:55.175Z	62d7ebfc5aeddbdf1a7e4b7c444f49bd08712a20ed5138791586939ff25fcbd5	different	same	0	0	-	-
+cc-towson	Towson University	2026-12-28T22:15:58.228Z	e83038c8b518f902bbe44049a7bdb2776814b69a21af78d2772da02b658e473c	identical	same	0	0	-	-
+cc-tucker	Southern Illinois University Edwardsville	2026-12-28T22:10:20.289Z	b43ef911731029fd8e33b27b8b84be3bea1cd02a28d6a9dc20668985d0daa3e4	different	same	0	0	-	-
+cc-tucker-alumni	Southern Illinois University Edwardsville	2026-12-28T22:16:01.769Z	e9cd9bb210109baaf45546df04e7c4037144557f0f1ad613a0fd32d5bdb3065f	different	same	0	0	-	-
+cc-tucker-products	Southern Illinois University Edwardsville	2026-12-28T22:10:23.999Z	2f9b8a312d0f5c157c0fd99197face8654874dd3dd6607312ca084a5889faaa2	different	same	0	0	-	-
+cc-ucf	University of Central Florida	2026-12-28T22:16:06.408Z	0fd3dea79582f8fb4cbf38c2a1473915abd9239073700feceefb550cc82f3d11	different	same	0	0	-	-
+cc-ucr	University of California, Riverside	2026-12-28T22:16:13.462Z	b5fa3095c6db4bd6c9a6cd3eb9c644d6ba9a0119356cbbe13daf0e32bae23a24	different	same	0	0	-	-
+cc-ucsb	University of California, Santa Barbara	2026-12-28T22:16:17.244Z	26d847f0ef836e8e7dcb2e85a4c03ad97f8bd0c4376fef9b8ef4da3e458ca7a7	different	same	0	0	-	-
+cc-udel	University of Delaware	2026-12-28T22:16:21.116Z	a555bfdc398e02d0b2626087bf396567d99d39f685a6c80963741fc97f8c027b	different	changed	0	0	-	-
+cc-uh	University of Houston	2026-12-28T22:16:24.830Z	8dc97462a95f8cd8409c130ad346066f0049618a64a116a0d05b38f338e4a114	different	changed	0	0	-	-
+cc-uic-faculty	University of Illinois Chicago	2026-12-28T22:10:26.191Z	17e7c6dac614504e25fcea90a189491ca0e286fd9eda7b69749df2f9da9632c6	different	same	0	0	-	-
+cc-uic-grants	University of Illinois Chicago	2026-12-28T22:10:29.904Z	43a2319c5ce2acaaff30d4c2e3bf3a9eb267f681594fdabf24f3d73017375213	different	same	0	0	-	-
+cc-uic-staff	University of Illinois Chicago	2026-12-28T22:10:34.883Z	25d2f967ae5ae23ee8ccff6295d863737df9c50b224f1d360fb68588ce42de09	different	same	8	8	-	-
+cc-umass	University of Massachusetts Amherst	2026-12-28T22:16:28.413Z	3c6491d3100689f569ffc1d2128b97d77dfa46c06f779023ae68243ab3661cac	different	changed	0	0	-	-
+cc-und	University of North Dakota	2026-12-28T22:16:32.510Z	a6696cbc02e361d75bb200532e3a9e49ae5afef1f27ebb4bfa839063e1c5261b	different	same	0	0	-	-
+cc-vcu-1	Virginia Commonwealth University	2026-12-28T22:16:25.891Z	f10e8e8f9059495d1847620cfb6b423ed2e708b047d45ac5696ab8755401de98	identical	same	0	0	-	-
+cc-vcu-10	Virginia Commonwealth University	2026-12-28T22:16:29.450Z	b00a55976cab31e797a7095226f28e3b33c4a2e76e1219c29e35f91aad1caa8f	identical	same	1	1	-	-
+cc-vcu-11	Virginia Commonwealth University	2026-12-28T22:16:32.892Z	6e7fffa944075536e28a240182c6753f36413aa50f1a19bc48a013e320d69d7b	identical	same	1	1	-	-
+cc-vcu-12	Virginia Commonwealth University	2026-12-28T22:16:35.567Z	6023ee4e84a04f57cca6af5fcc3bf53e16e546a09117d3cc8227bf835665e3cc	identical	same	0	0	-	-
+cc-vcu-2	Virginia Commonwealth University	2026-12-28T22:16:40.023Z	f9165efe6260759c39f121a8a1c3e6e48643e8a762f6fe051f2d9e91070a04dc	identical	same	0	0	-	-
+cc-vcu-3	Virginia Commonwealth University	2026-12-28T22:16:43.665Z	e1e2b05d332b54999c49d059c23618681c78909e68dabd0f18d998f88e4d7f38	identical	same	1	1	-	-
+cc-vcu-4	Virginia Commonwealth University	2026-12-28T22:16:47.240Z	8c107ee45cff44742357dab0aba37f5dc5a11b029cdea6aae2eff06ae9cbb1ee	identical	same	1	1	-	-
+cc-vcu-5	Virginia Commonwealth University	2026-12-28T22:16:52.530Z	6de3132b39ffe80da4473e16d3082ec299b034388982690ad6a2c96a3b9e3c0e	identical	same	1	1	-	-
+cc-vcu-6	Virginia Commonwealth University	2026-12-28T22:16:56.784Z	bb28e9904d5b1fea4c545ffd5af10e03fd5c3e3dadf1668b4b3e641b7f1ff96f	identical	same	0	0	-	-
+cc-vcu-7	Virginia Commonwealth University	2026-12-28T22:17:00.971Z	fa758c4dfea8f7a2c45795e6d54156bc832eaa9f45d90913245a61786fc7d676	identical	same	0	0	-	-
+cc-vcu-8	Virginia Commonwealth University	2026-12-28T22:17:05.806Z	0b7864ceea59816530e0d1511c143239c5326cc3a0e8e2c632ae7b73dc6c009f	identical	same	1	1	-	-
+cc-vcu-9	Virginia Commonwealth University	2026-12-28T22:17:09.477Z	ba935b5e29218401db0d8006a9f679ae86019a8c9393832bfc84f101f16bc2eb	identical	same	0	0	-	-
+lead-aqualab-northwestern	Northwestern University	2026-12-28T22:08:03.262Z	590039710bdea54134567d73b41235e252cdeb804ea4c551c56bfd943c0d2566	identical	same	0	0	present	-
+lead-autismlab-msu	Michigan State University	2026-12-28T22:08:04.779Z	13bb6972c179a9efa36a1f67b431c0dd211cdfdd7140127f21ae28eb02f26925	different	same	0	0	present	-
+lead-beerylab-mit	MIT	2026-12-28T22:08:07.277Z	1a7f4221516f030e80ecca0c2553a7a3272f948239926762e0547776dc12efe2	different	changed	0	0	present	-
+lead-bosslab-msu	Michigan State University	2026-12-28T22:08:04.549Z	c3ff5d4b05e94d99fc4cb5f54067bae36142dce3b20129e025485b9c1eebc7ea	different	same	0	0	present	-
+lead-bronnerlab-caltech	Caltech	2026-12-28T22:08:04.411Z	1c4cbcb96763d26965d999791b95e7ea789dcd4d24a93937a2c7f857a9b3b995	different	same	0	0	present	-
+lead-brushettresearchgroup-mit	MIT	2026-12-28T22:08:07.602Z	-	uncompared	uncompared	0	-	-	-
+lead-bucsekgroup-umich	University of Michigan	2026-12-28T22:08:10.641Z	b67dda1797f0f785cafa9b51628cc4b721f4ce3768708d4b5f98ff87750e4b58	different	same	0	0	present	-
+lead-camerergroup-caltech	Caltech	2026-12-28T22:08:09.665Z	54874f867bd776a1076ad4f3b91e03670f64b227fa106eb0a495a12b3ed581e9	different	same	0	0	present	-
+lead-chakrabortygroup-mit	MIT	2026-12-28T22:08:07.297Z	-	uncompared	uncompared	0	-	-	-
+lead-chamorrolab-cmu	Carnegie Mellon University	2026-12-28T22:08:13.342Z	e5b277439ebd88a7cdf7d7b692b4f3119cead2b27a470f0da317a2cd3a0544dd	identical	same	0	0	present	-
+lead-chan-lab-caltech	Caltech	2026-12-28T22:08:16.140Z	6b74d48369e0036ec61dd95e8d6bec387e7b511df555d438310350d665c9cfff	different	same	0	0	present	-
+lead-chanlab-caltech	Caltech	2026-12-28T22:08:10.375Z	6672b617add8798078f286e5fc834a258959bb4a6da23a4cd4a6d2015e2d3e89	different	same	0	0	present	-
+lead-climatedevlab-brown	Brown University	2026-12-28T22:08:12.951Z	e914564839dd07e321480ea6d5b92fac4bb7598ce6d4e96a812a99ea44e2e918	different	changed	0	0	present	-
+lead-colab-gatech	Georgia Tech	2026-12-28T22:08:07.256Z	d983ffb133b61c7a572d6521f60200e11ba64fcc2cd7145f3d51708f0ac52f94	different	same	0	0	present	-
+lead-colab-mit	MIT	2026-12-28T22:08:10.204Z	ae5787eb0e5685cea6b81dabd37ffdfc957804ceb07002ac5a383fd529185931	different	same	0	0	present	-
+lead-collablab-northwestern	Northwestern University	2026-12-28T22:08:19.578Z	2379e102c7679eb5f1eaccbbf510d1754705fc9a752959bd8a0f633fe7eb4b47	identical	same	0	0	present	-
+lead-commlab-gatech	Georgia Tech	2026-12-28T22:08:12.611Z	e48ec62e61d7ecf66bd7a4f7109daa05813e909e0d2530415f8f8f0b5c57daef	different	same	0	0	present	-
+lead-commtechlab-msu	Michigan State University	2026-12-28T22:08:14.308Z	791f182a6257bfe2a4967680a4cba4b3b799b3762a41b2081fdf7eeab534b031	identical	same	0	0	present	-
+lead-contilab-wayne	Wayne State University	2026-12-28T22:08:15.610Z	9790bdac5b798a29903f3571d22272243874e7b60b2a21948018e60953a2f8a5	different	same	0	0	present	-
+lead-cylab-cmu	Carnegie Mellon University	2026-12-28T22:08:17.086Z	0e6f97ef97340b32f5997436dadd99bff913affbf8eb0f5519401cc97e31b955	different	changed	0	0	present	-
+lead-d-lab-mit	MIT	2026-12-28T22:08:18.427Z	4c1d7473500fe27cc2ac7020c570107f693bc1aaa1d465a38e2f060cfd4d5322	different	same	0	0	present	-
+lead-dattalab-caltech	Caltech	2026-12-28T22:08:17.240Z	24f4219215ac2cf51ac267921c495791f8f9b90567a2e111a9937e49bc8e068b	different	same	0	0	present	-
+lead-davidandersonlab-caltech	Caltech	2026-12-28T22:08:22.572Z	0d0ee220bcc1dfcc94763294cdbb722f04b8d460ee8fd09de5324aab1975f13c	different	same	0	0	present	-
+lead-doylegroup-mit	MIT	2026-12-28T22:08:22.155Z	-	uncompared	uncompared	0	-	-	-
+lead-dvlab-mit	MIT	2026-12-28T22:08:21.518Z	27904d4362be385ab75d9696b7e4286a1ef918c5ca44420d7a3e1deb6e52e129	different	same	0	0	present	-
+lead-eiclab-gatech	Georgia Tech	2026-12-28T22:08:24.877Z	7886ef66bfdfab6df14fe51dcbc351d65e9fccae7edb2c20af306c4050686d67	identical	same	0	0	present	-
+lead-eralabs-mit	MIT	2026-12-28T22:08:19.727Z	dd1c943b7303a7e688de439ed87dd2a13876fd15d71c2ebda0820bea7654fb7d	identical	same	0	0	present	-
+lead-facchettilab-gatech	Georgia Tech	2026-12-28T22:08:25.385Z	a111cdad52f45b3e369b239cbe31eae536fb45e77de34f2f7b8fc2cb90cfea8a	different	same	0	0	present	-
+lead-fhalab-caltech	Caltech	2026-12-28T22:08:24.878Z	-	uncompared	uncompared	0	-	-	-
+lead-fianulab-caltech	Caltech	2026-12-28T22:08:29.702Z	c450b220d434a0192f75db299cdd446a5dd7c0289af3711bc0062b028e29bfbe	different	same	0	0	present	-
+lead-fletcher-lab-mit	MIT	2026-12-28T22:08:25.176Z	9a0c5ea0f93674300eb5b6424ab84f6ecca9058b9ebf4f18a8460eb82ba5162c	different	same	0	0	present	-
+lead-fonglab-caltech	Caltech	2026-12-28T22:08:22.270Z	c0bb6432d9a10e02096e18e14cae334a92bc51ace273214c0a38f354246ab208	different	same	0	0	present	-
+lead-freddolino-lab-umich	University of Michigan	2026-12-28T22:08:32.883Z	f314b2e434e091fd4a102088edc870fa4f6b6b76dcbf999f7b72e50b14269420	different	same	0	0	present	-
+lead-gamelab-mit	MIT	2026-12-28T22:08:24.878Z	-	uncompared	uncompared	0	-	-	-
+lead-gordongroup-umich	University of Michigan	2026-12-28T22:08:27.501Z	95e31a048f22b37fc167a53164e83ac854b4ea713149f87a0bb19536f810e90f	different	same	0	0	present	-
+lead-greenlabs-caltech	Caltech	2026-12-28T22:08:29.169Z	9e75d22d0d9d46518f11b40aaee4849d372ee3190d39938748eae49d287b0fe0	different	same	0	0	present	-
+lead-halab-northwestern	Northwestern University	2026-12-28T22:08:37.244Z	8952827198e38c2d6299688af98441d94c7733dab915ce227db5f772020ba004	different	same	0	0	present	-
+lead-hammondlab-mit	MIT	2026-12-28T22:08:40.274Z	-	uncompared	uncompared	0	-	-	-
+lead-hanlab-mit	MIT	2026-12-28T22:08:30.534Z	feb0c982787fce36eb6d7e40ea0591b1da3fdf821d2468a3968ac29657b7fa26	different	changed	0	0	present	-
+lead-hanlab-mtu	Michigan Technological University	2026-12-28T22:08:33.644Z	0f0208c79c5f5873fe4996e0c883fcbc4069e119fe946bd0dfc764b00bdbebdf	different	same	0	0	present	-
+lead-hanlab-northwestern	Northwestern University	2026-12-28T22:08:36.330Z	568e008e80e544c02561130524eb190d16f8f124de670188bff920361991444e	different	same	0	0	present	-
+lead-haroldkimlab-gatech	Georgia Tech	2026-12-28T22:08:38.773Z	2d66b871185cded11c41c3ed951a1646769a985903bad9f98e1c8f58e42a7a49	identical	same	0	0	present	-
+lead-hattongroup-mit	MIT	2026-12-28T22:08:32.022Z	-	uncompared	uncompared	0	-	-	-
+lead-healthycollab-caltech	Caltech	2026-12-28T22:08:28.438Z	346f177111a35348eda8be45a7c6f4ad82a5d6db5f6e13385c89edb02f0b4962	different	same	0	0	present	-
+lead-heldtlab-mtu	Michigan Technological University	2026-12-28T22:08:35.046Z	abc99b0254da3682a393ed3d5325b2b88896eb587d7b5529966e510fb6d59daa	different	same	0	0	present	-
+lead-henrylesterresearchgroup-caltech	Caltech	2026-12-28T22:08:43.658Z	7c75a76a4ae9902258a869107c5d932e0431decc2da419f700d0da2a3f57436e	different	same	0	0	present	-
+lead-hsikeslab-mit	MIT	2026-12-28T22:08:30.636Z	-	uncompared	uncompared	0	-	-	-
+lead-hwanglab-mit	MIT	2026-12-28T22:08:48.569Z	9e5300da149f411db52df3d24ff8c3b8a8cf3b0edb4c0090d528210719151aa6	different	same	0	0	present	-
+lead-isaacslab-msu	Michigan State University	2026-12-28T22:08:37.828Z	701ea98936241f29ad0aa3498c14515855e78955eb80101541e79443990071b0	different	same	0	0	present	-
+lead-ismagilovlab-caltech	Caltech	2026-12-28T22:08:42.387Z	b90b3ddd251f8b336270c3ad5c56a70a13332bd769a1c6d5a7085a3dd2561670	different	changed	3	3	present	-
+lead-jcpgroup-caltech	Caltech	2026-12-28T22:08:40.511Z	61968e309e6d9f80edb16ebddc94c1805c1abee9ebffca6826c7f42d5bbe17e6	different	same	0	0	present	-
+lead-jensenlab-mit	MIT	2026-12-28T22:08:45.341Z	-	uncompared	uncompared	0	-	-	-
+lead-jrlab-wayne	Wayne State University	2026-12-28T22:08:35.903Z	c2e6503b86c6b1db9e91052c24225cb9e1e3c3e7b7472ddeb64856ae44155d52	different	same	0	0	present	-
+lead-juanesgroup-mit	MIT	2026-12-28T22:08:44.553Z	-	uncompared	uncompared	0	-	-	-
+lead-kaushallab-mtu	Michigan Technological University	2026-12-28T22:08:38.948Z	0b8c68f01f098954a9e7b7a915643c60835edac7642268f13161334cb7f98550	different	insufficient	0	0	present	title only
+lead-keatinglab-mit	MIT	2026-12-28T22:08:42.382Z	357493a8667039677b0f513869bdc1ba293fdad1bb3ea70eb1704a7d41c59d73	identical	same	0	0	present	-
+lead-kennedylab-caltech	Caltech	2026-12-28T22:08:44.445Z	657d0289ee88f5bb6d86f77fe4b289b0f8259622721b23776adcdea720f40cd9	different	insufficient	0	0	present	generic title
+lead-ketterle-group-mit	MIT	2026-12-28T22:08:51.718Z	dcbd7a9cbb7e8bf4fbf93923d1ce630af18bf8608a7383115e52c3bb5b57b3b5	different	same	0	0	present	-
+lead-kidneurolab-cmu	Carnegie Mellon University	2026-12-28T22:08:48.826Z	836e8b9a4867a03550488d2238dd1913b7c5f00229cd7334d8f48bf48dee536c	different	same	0	0	present	-
+lead-kinggroup-northwestern	Northwestern University	2026-12-28T22:08:47.194Z	eb1dbac1c48793088e96b6c58b047641bdbdfa211217159b5166b62685ed7d6c	identical	same	0	0	present	-
+lead-kitchingroup-cmu	Carnegie Mellon University	2026-12-28T22:08:49.851Z	83f652b6f97039dd048b05d183c92070db4edcc9583b7c9cf5dc4c1d864bc59a	identical	same	0	0	present	-
+lead-langerlab-mit	MIT	2026-12-28T22:08:51.687Z	-	uncompared	uncompared	0	-	-	-
+lead-laublab-mit	MIT	2026-12-28T22:08:53.338Z	9e23fd4c3ed3fcab14e720f23d970738e787716261be1d5cf759cc71d52a45e2	different	same	0	0	present	-
+lead-learnlab-northwestern	Northwestern University	2026-12-28T22:08:48.530Z	9bf179a5ebfe25ce466a45cecff4a1eaf2e114f9a6e76f5b6e70668205f2a3dc	identical	same	0	0	present	-
+lead-lindhurstlab-caltech	Caltech	2026-12-28T22:08:55.423Z	b194287681bbffddcb20e9342c7ea07a1c5848eb87202605c40bfb8909c650fe	different	same	0	0	present	-
+lead-locolab-umich	University of Michigan	2026-12-28T22:08:57.236Z	3417f4be3df97164c1c9f149e0d04196b87ce7f1ebd39c3d1ee071ae7dcef5dc	identical	same	0	0	present	-
+lead-losegolab-gatech	Georgia Tech	2026-12-28T22:09:05.556Z	7e1319498917b63c8f96833671ef5153f5c65619bede868a8cdebbf13fbb75a8	identical	same	0	0	present	-
+lead-lulab-gatech	Georgia Tech	2026-12-28T22:08:52.320Z	7151166a433a7fa8ebb2bd5a04afcd3f35a2ed16bd7835be96c71587d445d840	identical	same	0	0	present	-
+lead-lumalab-mit	MIT	2026-12-28T22:08:55.201Z	63abc7d64d6f9c41f4d23281e71abb91be9f92a6bd23c0cb48e97c6b8b013f51	identical	same	0	0	present	-
+lead-marcarelli-lab-mtu	Michigan Technological University	2026-12-28T22:08:59.185Z	5ba6056a9979ce019f5dda5804925647bc5db7039c9f7ff94eabc1a48b2b5a60	different	same	0	0	present	-
+lead-martinlab-umich	University of Michigan	2026-12-28T22:08:58.268Z	e71fd7944b7417779cb8ef3746755f3d539e9422c64b78b1c90d2df6606586ed	different	same	0	0	present	-
+lead-maternalhealthlab-msu	Michigan State University	2026-12-28T22:09:05.869Z	b8b8701c3ec61d8a02ea281dcddd4c7e6dd0cf347da2e701dd2df45d444cca65	different	same	0	0	present	-
+lead-mcgeelab-mit	MIT	2026-12-28T22:09:03.808Z	1e821c611a081d5b6089750a14f0f5cc884ba9693a25d301660162ec32df71b9	different	same	0	0	present	-
+lead-mcmahonlab-caltech	Caltech	2026-12-28T22:08:54.391Z	906526fb1c0e0dea767ec90f106d28698cc0fb9ba0cb24baac90a4706b1dfb92	different	same	0	0	present	-
+lead-miblab-gatech	Georgia Tech	2026-12-28T22:09:08.755Z	2c5d56890e4a785d75dedb8f8719e46a8e5c0fd577a8f0f5addfa79de6005a51	different	same	0	0	present	-
+lead-mindlab-cmu	Carnegie Mellon University	2026-12-28T22:09:09.178Z	bb1e92f7f45db7720a9f5ba637975ce4d3e52714f808479cc685faaf6a0be302	different	same	0	0	present	-
+lead-mirkin-group-northwestern	Northwestern University	2026-12-28T22:09:12.911Z	e222c45a7f692e55dd20ce1d54636cfe438509cac063aaa4215b0a1aee1450e5	different	same	0	0	present	-
+lead-mitcommlab-mit	MIT	2026-12-28T22:08:58.322Z	4073a4a5263e258ea945a57ce82e6f9d9450454a36cab9b8bc733a4b3394c1c1	different	changed	0	0	present	-
+lead-moffatlab-gatech	Georgia Tech	2026-12-28T22:09:01.488Z	dee0bc8c3dba348ef32b83a0362d685377deb80d9a3299688f40b4e424ec75e2	identical	same	0	0	present	-
+lead-morsteinlab-caltech	Caltech	2026-12-28T22:09:09.320Z	c2eca78a8dbc1db7ed6b68d9bc37e952b696604b0178846cfd8ccccd54fc261d	different	same	0	0	present	-
+lead-najarianlab-umich	University of Michigan	2026-12-28T22:09:16.153Z	ea6075bfb75251ca0182e233046b05ccf376332d3419d1436bf4e5042a6e5cc7	different	same	0	0	present	-
+lead-netlab-caltech	Caltech	2026-12-28T22:09:12.316Z	285dfff08c9845ab316cb07284562212c31996efd86c3087f9a76912d6b3189b	identical	same	0	0	present	-
+lead-nggroup-caltech	Caltech	2026-12-28T22:09:19.482Z	11376ccb1d7e97dce93b5355a5d092f1a223414752e56501b03b7db78a9ed2e4	different	same	0	0	present	-
+lead-odomgroup-northwestern	Northwestern University	2026-12-28T22:09:06.303Z	4ca6e971743d01b4844a3fdd67a1413f70433b51dddfcfbe1941377dcc25d7c2	different	same	0	0	present	-
+lead-okalab-caltech	Caltech	2026-12-28T22:09:09.780Z	b9461936322a7678286ae024b8d534697ee7eab718c1a44ca57e28496624d56b	different	same	0	0	present	-
+lead-okumuragroup-caltech	Caltech	2026-12-28T22:09:13.896Z	869f56a8de1e4f768ffdad590fd4586da8e920f2b0a6d729efb18f29a9dd7618	different	same	0	0	present	-
+lead-olsenlab-mit	MIT	2026-12-28T22:09:16.887Z	-	uncompared	uncompared	0	-	-	-
+lead-onelab-mit	MIT	2026-12-28T22:09:15.463Z	7f65b82fc1630055af0089e4fda9ed90b7ded270bdd5c792c190a9797b3a1608	different	same	0	0	present	-
+lead-orphanlab-caltech	Caltech	2026-12-28T22:09:19.126Z	8b412f64764d2b74f25cac5f91ee505a6cf41ad8e3179b77c3da966ee01d7099	different	same	0	0	present	-
+lead-ozturklab-caltech	Caltech	2026-12-28T22:09:22.117Z	36bdc16f4b121049eae9a97eaad8bcc426a8c5515720321f64fa1db3f798fcc0	different	same	0	0	present	-
+lead-pagelab-mit	MIT	2026-12-28T22:09:24.638Z	2774169df505f3fdfa943e231c476d813723112c543e99559a8c983fe5241d62	different	same	0	0	present	-
+lead-perrinelab-wayne	Wayne State University	2026-12-28T22:09:30.080Z	4dab707af6bfa4b27559ae038a33a9a6aec0757b6094a8bfa388268dbec4f88b	different	same	0	0	present	-
+lead-piercelab-caltech	Caltech	2026-12-28T22:09:13.684Z	e153c42cd1fa3d461de7c8ccedf0d1e428e7f7139b4fb53cf1a5921ac84d674f	different	same	0	0	present	-
+lead-politicaleconomylab-mit	MIT	2026-12-28T22:09:16.643Z	81d9df2f452bd47a7e7edf6854fdb346e2d59cded0aef8b6aaa37aba16ae6c51	different	same	0	0	present	-
+lead-proberlab-caltech	Caltech	2026-12-28T22:09:20.688Z	6162553879ee4671448fcf52414be9de2d04ce47c26618d802b29771c67c4e4e	different	changed	0	0	present	-
+lead-qigroup-mit	MIT	2026-12-28T22:09:22.846Z	-	uncompared	uncompared	0	-	-	-
+lead-raolab-mtu	Michigan Technological University	2026-12-28T22:09:19.770Z	6255a281316e00bd833201a3081abd1137bce656df8da96c2e1aa8ba2f1bc3e7	different	same	0	0	present	-
+lead-ratclifflab-gatech	Georgia Tech	2026-12-28T22:09:25.411Z	1450d0d1d339e19b4a35f072dd7dc8f00c7ae08ac96bba90fdc2ad9b06cde54b	identical	same	0	0	present	-
+lead-reddienlab-mit	MIT	2026-12-28T22:09:21.627Z	b393d954fb9acef6550a33fbf9455743f9d92228622aac15ccdb93f0fe71607b	different	changed	0	0	present	-
+lead-reslab-umich	University of Michigan	2026-12-28T22:09:23.012Z	8054ed1165f395fb46d69780ba92b8a259484d6710b11c84ea4cc5b804d51dd4	different	same	0	0	present	-
+lead-rogersgroup-northwestern	Northwestern University	2026-12-28T22:09:27.698Z	ab5c97a60cb626cf99b211442c69aec9f62baa79ffa1e2027a397b99d61dff2e	different	changed	0	0	present	-
+lead-romangroup-mit	MIT	2026-12-28T22:09:32.687Z	0da6bf9785087bbeeac44c470e3515d4069a22243436a44c6894946c5092324b	different	same	0	0	present	-
+lead-rothenberglab-caltech	Caltech	2026-12-28T22:09:30.688Z	2ec4c2ed307bd50fe67ceb8186a04ce23216d96120585644bf36d8c6badd1f87	different	same	0	0	present	-
+lead-rpgroup-caltech	Caltech	2026-12-28T22:09:35.177Z	f9ce13261699da66ea0150101a6ba83ec74a97d0f60399142c885772667e8c23	identical	same	0	0	present	-
+lead-sartorlab-umich	University of Michigan	2026-12-28T22:09:30.484Z	f56f54804a297c4f29b58e32b37cf4957c4e5e00a0417c886086d8d6c981b734	different	same	0	0	present	-
+lead-schatzlab-gatech	Georgia Tech	2026-12-28T22:09:34.888Z	565aa9eac415c34e81c2fc992c8d7e2dfa7f36476b6e26c297893688fecdf62e	different	same	0	0	present	-
+lead-seegroup-caltech	Caltech	2026-12-28T22:09:25.953Z	b72dfde6d3cf0ec66129184114df5c91c8593fd874d84852e4966517eb4f0015	different	changed	0	0	present	-
+lead-seismolab-caltech	Caltech	2026-12-28T22:09:33.624Z	3a14dfbfbea64389e066d344a688e076972cac8bff75bd1b254d75e979bd0194	different	same	0	0	present	-
+lead-selfassemblylab-mit	MIT	2026-12-28T22:09:28.784Z	e5e91960fad46378b3bb67282cc3f7fe164cd43d4c9b2639616ab130eebd95b1	different	same	0	0	present	-
+lead-shahanilab-umich	University of Michigan	2026-12-28T22:09:34.890Z	-	uncompared	uncompared	0	-	-	-
+lead-shofnerlab-gatech	Georgia Tech	2026-12-28T22:09:39.931Z	ce70cfed9e53db18a2ed57c7c6600d2c77312dd74ca43d87a63a95a1332a3d93	identical	same	0	0	present	-
+lead-sinhalab-mit	MIT	2026-12-28T22:09:38.993Z	7dba7d0a4648dd414ec2114e65005c554a5aee056f1fef5c59897b61ed72d916	different	same	0	0	present	-
+lead-slalab-msu	Michigan State University	2026-12-28T22:09:43.454Z	be302563eba5639d59f0babdc2197326d617d56681ab8108ac056740575dd9f5	different	same	0	0	present	-
+lead-soniclab-msu	Michigan State University	2026-12-28T22:09:31.848Z	fe1294279ee7d823758a81407a2d07506a1741e7ebce157c0f2df302fdf92598	different	same	0	0	present	-
+lead-sotofelicianolab-mit	MIT	2026-12-28T22:09:37.506Z	508e9713838702a3c5b78c97bbde86c32e2d71a007f9cb7e7a2732dad9f06810	different	same	0	0	present	-
+lead-ssolomongroup-mit	MIT	2026-12-28T22:09:51.755Z	93052b605f6cddc9efac2e9fc222196e58cd295f7c14a5ca77a8ae4fefae4656	different	same	0	0	present	-
+lead-startuplab-gatech	Georgia Tech	2026-12-28T22:09:34.661Z	30efe813d9cc39303d194702807082245c449447ad28101f1e8a791f54416aea	different	changed	0	0	present	-
+lead-stathlab-caltech	Caltech	2026-12-28T22:09:41.305Z	7e3ad9b17d70256ad8fef2cfae47057f2b309da99508fae4c68548910f8f0386	different	same	0	0	present	-
+lead-storicilab-gatech	Georgia Tech	2026-12-28T22:09:45.558Z	8fda1dd5a8caca30233b32e4c25c972e80f357996ad203bb3112202086a66084	different	same	0	0	present	-
+lead-sunlab-mit	MIT	2026-12-28T22:09:38.069Z	6ea868b17845641f6587de14992a946592312edcc5280011d0ca269971ba82d7	identical	same	0	0	present	-
+lead-swilab-gatech	Georgia Tech	2026-12-28T22:09:43.632Z	410cba040b33e11d0f7feb72f33e8639852fe8eef0d03d6c48276b6c1921f7c0	different	same	0	0	present	-
+lead-talresearchgroup-mit	MIT	2026-12-28T22:09:48.607Z	7e385a036087964e44df619c2e4781247d55a9da753b7446a94966899e3bf9bb	different	same	0	0	present	-
+lead-taplab-msu	Michigan State University	2026-12-28T22:09:51.445Z	-	uncompared	uncompared	0	-	-	-
+lead-tarcalab-wayne	Wayne State University	2026-12-28T22:09:41.720Z	fe02638759951240812e3b8af75df5e2f57432300063474fddbe45b2fda48c00	different	same	0	0	present	-
+lead-tedlab-mit	MIT	2026-12-28T22:09:46.320Z	e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84	identical	same	0	0	present	-
+lead-thurberlab-umich	University of Michigan	2026-12-28T22:09:54.708Z	-	uncompared	uncompared	0	-	-	-
+lead-tirrell-lab-caltech	Caltech	2026-12-28T22:09:59.056Z	a02107cc1988b374b199c7a1a18b658b08905173782c16e5c7887486a597a377	different	same	0	0	present	-
+lead-tisdalelab-mit	MIT	2026-12-28T22:10:02.892Z	fa655d9d081e74ca620cb80288790eee1976d53e5f31ff02d72684a068b89896	different	same	0	0	present	-
+lead-tjr-lab-mit	MIT	2026-12-28T22:09:44.696Z	ae5172af33279671e123dbbb49ad208e6d9663104845694ea08d29f86bb33f21	different	same	0	0	present	-
+lead-transitlab-mit	MIT	2026-12-28T22:09:54.416Z	7acb25577bd83f1ed49331d3019150e152f884f4d81837bc5235a02136816b2f	different	same	0	0	present	-
+lead-ulissigroup-cmu	Carnegie Mellon University	2026-12-28T22:10:06.263Z	310d7d0428a0a04da4754bab6f33c845a4691bf55df36f9532e032f11e567e57	identical	same	0	0	present	-
+lead-vanvoorhisgroup-mit	MIT	2026-12-28T22:09:49.044Z	4570d1cd328246dc7feb065b13f0452237c9448f3d0379d0a0f4e93384601bd7	identical	same	0	0	present	-
+lead-veenemalab-msu	Michigan State University	2026-12-28T22:09:53.550Z	66ee66c80c6ff5d5c40d5d29f62602a485d4a54da58ad2c1856d8bb9fb225259	identical	same	0	0	present	-
+lead-venturelab-gatech	Georgia Tech	2026-12-28T22:10:09.345Z	b2475b6c8b57acf3fce6ad67f84ce577b35ff17bcce5c0722d0e3ff22349cc5c	identical	same	0	0	present	-
+lead-voorheeslab-caltech	Caltech	2026-12-28T22:09:47.523Z	9f76f870746510fb441d983328c4b131b70478fcd7319c318d25bc42816442b5	different	same	0	0	present	-
+lead-wanglab-caltech	Caltech	2026-12-28T22:09:58.471Z	16a8d8332d57b1462d68435dc05b0dd4284cf905cd7883c2366f81fdf101c464	different	same	0	0	present	-
+lead-weinberglab-mit	MIT	2026-12-28T22:10:13.165Z	4ce9ab2504a6e8cb6a5d4072503217e20d6cf6062300e508603a2095027c04c0	different	same	0	0	present	-
+lead-wennberglab-caltech	Caltech	2026-12-28T22:09:57.366Z	b962080c19e75b14b443b816d0a70f3f0945b982c551eafdf8c22b4d851b005e	different	same	0	0	present	-
+lead-winslab-mit	MIT	2026-12-28T22:09:50.677Z	18a4747868d6174913fae7c9f8379e8df4b8dee57d3d3390d83e8386f0f635d6	different	same	0	0	present	-
+lead-wurtmanlab-mit	MIT	2026-12-28T22:09:58.472Z	-	uncompared	uncompared	0	-	-	-
+lead-yanlab-msu	Michigan State University	2026-12-28T22:10:16.768Z	a222f02403c37c04fa736122673e08718393fbb74e99d87e0d45c1319dd8b127	different	same	0	0	present	-
+lead-yanzhanglab-umich	University of Michigan	2026-12-28T22:09:56.397Z	761c8489090f20b6a0fec0104d6b691f1e4a98d35d235014cc961370bea2af1b	different	same	0	0	present	-
+lead-zgwlab-caltech	Caltech	2026-12-28T22:10:16.808Z	-	uncompared	uncompared	0	-	-	-
+lead-zhenchenlab-caltech	Caltech	2026-12-28T22:09:59.630Z	925403e3d9ca5c6dff71be6a0e0d47d0bdd0cf18f194fb45845631365b781de9	different	same	0	0	present	-
+lead-zhugroup-gatech	Georgia Tech	2026-12-28T22:10:02.614Z	6b4e31a65a4d1fac1a10e97bafa45329cd31b0e27df6f4b97a72000a455dbb88	identical	same	0	0	present	-
+lead-zinnlab-caltech	Caltech	2026-12-28T22:10:01.485Z	aa0b75b51c74535c90ad203bffeb634cc05e72faef875b127971e2ac92eb0534	different	same	0	0	present	-

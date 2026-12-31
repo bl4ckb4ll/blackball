@@ -1,0 +1,4 @@
+req_id	city	region	country	site_node	address	evidence_status	source_id	address_source_id
+JR-202614010	Lansing	MI	US	unknown	unknown	listed	lansing	unknown
+JR-202623531	Flint	MI	US	flint-engine	2100 Bristol Rd, Flint MI 48552	site_address_join_from_sites	flint	sites
+JR-202618635	Detroit	MI	US	factory-zero	2500 East Grand Blvd, Detroit MI 48211	site_address_join_from_sites	zero	sites

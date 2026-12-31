@@ -1,0 +1,4 @@
+req_id	city	region	country	site_node	address	evidence_status	source_id	address_source_id
+73571	Dearborn	MI	US	unknown	20901 Oakwood Blvd, Dearborn MI 48124	listed	ptme	ptme
+74137	Dearborn	MI	US	unknown	unknown	listed	vme	unknown
+71080	Dearborn	MI	US	unknown	20901 Oakwood Blvd, Dearborn MI 48124	listed	buyer	buyer

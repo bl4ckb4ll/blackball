@@ -1,5 +1,7 @@
 # Uber employment map
 
+[Organization-demand expansion, 2026-11-30](org-tree/2026-11-30/) — non-software work, authority evidence and pinned PR #219 inventory handoff.
+
 This is an employer case in Blackball's large-technology-employer area. Uber is useful because its engineering surface includes ordinary software work, infrastructure, information security, applications engineering, machine learning, maps, marketplace systems, and autonomous-mobility work, while also exposing explicit university/new-graduate pathways.
 
 Primary sources:
@@ -77,6 +79,10 @@ For a worker or graduate trying to enter software, Uber lets us compare three di
 3. **employer-selected success stories** — examples of people who crossed the gate.
 
 Those must not be collapsed. The first tells us demand, the second tells us an advertised path, and the third proves only that some individual paths occurred.
+
+## Graduate degrees among drivers
+
+A passenger reported an Uber driver with a master’s in electrical engineering. Hall and Krueger’s December 2014 driver survey offers a broader comparison across fields. In that survey, 10.8% of respondents held postgraduate degrees. Platform driving and corporate engineering are separate workforces. The [electrical engineering case](../../history/engineering-careers/electrical-engineering.md#how-often-would-a-passenger-encounter-this) records the testimony, primary survey and assumptions for modeling repeat encounters.
 
 ## Worker-facing questions
 

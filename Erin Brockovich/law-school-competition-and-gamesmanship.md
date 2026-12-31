@@ -12,6 +12,10 @@ Blackball has evidence for the first two. It does not yet have the third. Do not
 
 The contrary account is rarely “this never happens and the trope was invented.” It is usually local and qualified: “not at our school,” “our students collaborate,” or “we are competitive without hiding books.” Those accounts may show meaningful variation among schools, but they also demonstrate that the audience is expected to recognize the underlying pattern.
 
+## Where a classmate’s mistake can help
+
+[Read the student accounts](first-year.md) alongside [Indiana’s limits on A grades and Cooley’s scholarship amounts](what-a-grade-is-worth.md#what-if-everybody-learns-the-material). Thomas Graham describes what he found missing in the library. A student in Kathryne Young’s interviews describes what she caught herself hoping for. These are separate observations of damage and incentive.
+
 ## User correction and screenshot provenance
 
 A September 2026 screenshot supplied in the conversation shows an earlier Blackball answer describing recurring stories about hiding books, withholding outlines, and manipulating study materials. **The screenshot is a record of the assistant’s prior summary and the user’s correction; it is not itself a primary account from law students and must not be cited as evidence that an incident occurred.**

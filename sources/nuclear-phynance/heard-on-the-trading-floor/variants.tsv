@@ -1,0 +1,34 @@
+post_id_key	eye51_id	change	original_detail	mirror_detail
+6101	np_p1012	gesture	Spitting on the pit floor	Omitted in extracted text
+13590	np_p1021	emoticon_label	No corresponding label in normalized text	Label in extracted text
+14742	np_p1026	stage_directions	Call, silence, sales pitch, hold, elapsed time and failed resale	Omitted in extracted text
+14821	np_p1027	end_marker	Closing marker for a rant	Omitted in extracted text
+15689	np_p1030	emoticon_label	No corresponding label in normalized text	Label in extracted text
+20719	np_p1039	emoticon_label	No corresponding label in normalized text	Label in extracted text
+22817	np_p1040	emoticon_label	No corresponding label in normalized text	Label in extracted text
+22850	np_p1041	emoticon_label	No corresponding label in normalized text	Label in extracted text
+32097	np_p1049	emoticon_label	No corresponding label in normalized text	Label in extracted text
+32341	np_p1053	emoticon_label	No corresponding label in normalized text	Label in extracted text
+35635	np_p1055	setup	Target is a staffing business	Omitted in extracted text
+41550	np_p1060	emoticon_label	No corresponding label in normalized text	Label in extracted text
+41558	np_p1061	emoticon_label	No corresponding label in normalized text	Label in extracted text
+43681	np_p1065	emoticon_label	No corresponding label in normalized text	Label in extracted text
+44080	np_p1068	emoticon_label	No corresponding label in normalized text	Label in extracted text
+44081	np_p1069	emoticon_label	No corresponding label in normalized text	Label in extracted text
+44604	np_p1075	emoticon_label	No corresponding label in normalized text	Label in extracted text
+45666	np_p1082	emoticon_label	No corresponding label in normalized text	Label in extracted text
+46562	np_p1085	terminal_key	GO terminal key	Omitted in extracted text
+117621	np_p1094	image_path	Image element in HTML	GSE.jpg path
+118452	np_p1096	emoticon_label	No corresponding label in normalized text	Label in extracted text
+120609	np_p1100	emoticon_label	No corresponding label in normalized text	Label in extracted text
+123107	np_p1116	emoticon_label	No corresponding label in normalized text	Label in extracted text
+125397	np_p1120	emoticon_label	No corresponding label in normalized text	Label in extracted text
+145147	np_p1135	smiley	Smiley in question	Omitted in extracted text
+145148	np_p1136	smiley	Smiley in quoted question	Omitted in extracted text
+148830	np_p1154	image_path	Image element in HTML	cash.jpg path
+152939	np_p1165	stage_direction	Part of the muttered line is unintelligible	Omitted in extracted text
+158923	np_p1180	emoticon_label	No corresponding label in normalized text	Label in extracted text
+163180	np_p1197	image_path	Image element in HTML	FinancialCrisis_TheEnd.jpg path
+174330	np_p1198	emoticon_label	No corresponding label in normalized text	Label in extracted text
+175329	np_p1200	spacing	Space between sentences	Sentences joined
+180096	np_p1207	image_paths	Image element in HTML	Two equation GIF paths

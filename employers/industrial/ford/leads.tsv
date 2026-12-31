@@ -1,0 +1,4 @@
+lead_id	topic	source_id	unresolved	next_check
+ypsi-maint	Maintenance Supervisor, Ypsilanti (Nov 24, onsite)	idx	ID, direct description and plant unknown; do not assign to Rawsonville by city alone	Recover direct job and exact worksite; extract supervision, shift, gate and budget/hiring clauses
+ford-credit	Ford Credit Services, finance and customer-service careers	idx	Direct job IDs, legal employing entity and site missing	Search Ford Credit-specific portal/category; do not merge dealer roles
+plants	Wayne, Livonia, Romeo, Dearborn, Flat Rock, Marshall, Redford and other sites	idx-dearborn	Location facets are not facility identifiers	Reconcile corporate directory and direct postings; separate hybrid hub from factory

@@ -1,0 +1,89 @@
+page	institution	fetched_utc	html_sha256	html_bytes	normalized_text	directory_archive	directory_live	limitation
+bgsu-photo	Bowling Green State University	2026-12-28T20:25:21.724Z	37ee37f35daebcf505c8322d0c7bb697ce1d477ae57e20422dbd89f03fdfe5bf	different	changed	15	29	-
+bgsu-siva	Bowling Green State University	2026-12-28T20:25:26.254Z	24a42433874cc3219b9e07fd3a776758b3263372a75b54d2407ccdfa45522b28	different	changed	-	-	-
+brown-physical	Brown University	2026-12-28T20:25:29.680Z	4db8ac7366ee206c9d9f1551f277db6273e2c5e16b059726e41477710dcd5354	different	same	7	7	-
+caltech-marcus	Caltech	2026-12-28T20:25:34.838Z	d2131378ea4f79fa8bfb533608ed2f0eb58258ab5db44817cec081794ba911ff	different	same	4	4	-
+cam-luisi	University of Cambridge	2026-12-28T20:26:53.671Z	f32edd539cf693048daa04b0009cdc21040e94acc45134ff63a0a51f42111555	different	changed	-	-	-
+cam-pellegrini	University of Cambridge	2026-12-28T20:26:59.678Z	43c329c0d85d2a6fbf1590c873baf9d3339701f645af6c5d7cbbe693e66984ec	different	insufficient	-	-	no members in main text
+gatech-research	Georgia Tech	2026-12-28T20:25:38.380Z	b62f95ebe0daa7ee970e0220f6f726ae175ebe7fb36d014e69788671d2f64c4e	different	changed	17	17	-
+iu-faculty	Indiana University Bloomington	2026-12-28T20:27:04.213Z	0b082a86302046323fe23fe6fa2c0bc12261961c22e4e4ee0903821814b6a4a6	different	same	-	-	-
+mit-adam-p-willard	MIT	2026-12-28T20:25:41.747Z	2131e903c93e63158032895571020940713dbc0a934cafc80de36d20d2ebc44b	identical	same	1	1	-
+mit-alex-k-shalek	MIT	2026-12-28T20:25:45.579Z	cfb952a3dbf5dbf1b4188890d7c61a03e488837066dafa40b12d2da31031cf54	identical	same	1	1	-
+mit-alexander-m-klibanov	MIT	2026-12-28T20:25:48.790Z	117338279e493cc72c116b6c3ce682fcd1a4541f70ef8c54fa7e5ef6c7f73e18	identical	same	1	1	-
+mit-alison-wendlandt	MIT	2026-12-28T20:25:51.830Z	d58d3bbf666c3bfca09adb247bab19d3ee37c8b953a063398bbcf671e4b4692d	identical	same	1	1	-
+mit-christopher-c-cummins	MIT	2026-12-28T20:25:55.184Z	3867d1dc2ba7c41a74a16b2d030d97608553e3cf8363bacfdf310a2c87b38b31	identical	same	1	1	-
+mit-daniel-l-m-suess	MIT	2026-12-28T20:25:59.876Z	6a3eda4ae0e2d313d2738684eb7825aff742379c0bfb8beff16dbb2ae2763740	identical	same	1	1	-
+mit-detection	MIT	2026-12-28T20:23:07.552Z	3b97831af5999b8f757377190a7ddee2d77d8404bc70efa702ad05455b5994b7	different	changed	-	-	-
+mit-elizabeth-marie-nolan	MIT	2026-12-28T20:26:03.108Z	270c547656cd266fe4c89195193cd423ae71c22a68255ead6f4b793e0d46d1a3	identical	same	1	1	-
+mit-fried	MIT	2026-12-28T20:23:09.532Z	73d54dc60ed363800fdee393bf863293f59490245afd631a2f33a13caf83b1b3	different	changed	-	-	-
+mit-gabriela-s-schlau-cohen	MIT	2026-12-28T20:26:06.285Z	50b6fd27e7eb5144223bac6201d01ac12a2141e37aebf72550bdf37a78219955	identical	same	1	1	-
+mit-jeremiah-a-johnson	MIT	2026-12-28T20:26:09.453Z	20a8956209a801ae9dccd6a98466b7b867640a7af3f6e5bd18397105b09bf16f	identical	same	1	1	-
+mit-laura-l-kiessling	MIT	2026-12-28T20:26:12.500Z	ad268e93bb13244ba4d73957b4e54050a09a0fba5e68cc00eb9f68883c03d560	identical	same	1	1	-
+mit-masha-elkin	MIT	2026-12-28T20:26:16.735Z	b3bd4ae73366d454ba1278a4182226b1ced9941de64d81958e4200082ac0ecd5	identical	same	1	1	-
+mit-mcguire	MIT	2026-12-28T20:23:16.293Z	9ad5ae068fc9bc659153e8a733c0e46f270c4cc25c661bf45febac00ba1dd30e	identical	same	1	1	-
+mit-physical	MIT	2026-12-28T20:26:20.323Z	d2eb6d8247cd0c57575693a95e9b4c28fefac65cc787ba22e58d941979c30e25	different	changed	20	20	-
+mit-robert-j-gilliard	MIT	2026-12-28T20:26:23.404Z	7a4bba00d4a5eb7fbf2f5743b0e52b84798d21066f5ed684e83fdc2887159ead	identical	same	1	1	-
+mit-xiao-wang	MIT	2026-12-28T20:26:26.878Z	ee02da40c5c8971deabbeeda12ed3dabe4ae29a3ff4c3bdea853c6f4f10a1019	identical	same	1	1	-
+mit-yogesh-surendranath	MIT	2026-12-28T20:26:30.289Z	0e206e8bbf0ead536590f9780e78bacae47317b0c3d6a4fdcc2588fa79c9c509	identical	same	1	1	-
+msu-maleczka	Michigan State University	2026-12-28T20:26:33.663Z	d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d	different	insufficient	-	-	request interstitial
+mtu-chem-news	Michigan Technological University	2026-12-28T20:24:01.594Z	f8d07b9fb8bcca57ff12b99ab050b07207e7a2e78fb278f97708c44389175eef	identical	same	-	-	-
+mtu-fang-members	Michigan Technological University	2026-12-28T20:24:06.673Z	06bc9102790ed4538731fab06de584c410a493c9bcc75bfae610fd86676c613b	different	changed	-	-	-
+mtu-projects	Michigan Technological University	2026-12-28T20:27:08.231Z	54ccba8f99644fa99194ad1fa97a5a75d0d167143ad7eef3d271408ea2884e33	identical	same	-	-	-
+mtu-tiwari-awards	Michigan Technological University	2026-12-28T20:24:11.682Z	dbf56b5e691fb4ef0645693fa2776fc278319f4f8e06c847d39d0b388593ca1c	different	same	-	-	-
+mtu-undergrad	Michigan Technological University	2026-12-28T20:23:15.835Z	72c2810a7035736a4405e0f05eea6b5213dc3bc5dca793a23c287bc00b19096c	identical	same	-	-	-
+nu-bryan-hunter	Northwestern University	2026-12-28T20:26:38.438Z	-	uncompared	uncompared	1	-	-
+nu-chad-mirkin	Northwestern University	2026-12-28T20:26:42.316Z	-	uncompared	uncompared	1	-	-
+nu-christian-malapit	Northwestern University	2026-12-28T20:26:45.860Z	-	uncompared	uncompared	1	-	-
+nu-franz-geiger	Northwestern University	2026-12-28T20:26:49.168Z	-	uncompared	uncompared	1	-	-
+nu-george-schatz	Northwestern University	2026-12-28T20:26:53.907Z	-	uncompared	uncompared	1	-	-
+nu-igal-szleifer	Northwestern University	2026-12-28T20:26:56.833Z	-	uncompared	uncompared	1	-	-
+nu-jesse-gordon	Northwestern University	2026-12-28T20:26:59.682Z	-	uncompared	uncompared	1	-	-
+nu-john-a-rogers	Northwestern University	2026-12-28T20:27:03.314Z	-	uncompared	uncompared	1	-	-
+nu-karl-scheidt	Northwestern University	2026-12-28T20:27:06.145Z	-	uncompared	uncompared	1	-	-
+nu-kenneth-poeppelmeier	Northwestern University	2026-12-28T20:27:10.381Z	-	uncompared	uncompared	1	-	-
+nu-mercouri-kanatzidis	Northwestern University	2026-12-28T20:27:14.651Z	-	uncompared	uncompared	1	-	-
+nu-neil-kelleher	Northwestern University	2026-12-28T20:27:17.576Z	-	uncompared	uncompared	1	-	-
+nu-omar-farha	Northwestern University	2026-12-28T20:27:21.113Z	-	uncompared	uncompared	1	-	-
+nu-teri-odom	Northwestern University	2026-12-28T20:27:25.843Z	-	uncompared	uncompared	1	-	-
+nu-tobin-marks	Northwestern University	2026-12-28T20:27:29.066Z	-	uncompared	uncompared	1	-	-
+nu-vinayak-p-dravid	Northwestern University	2026-12-28T20:27:32.474Z	-	uncompared	uncompared	1	-	-
+nu-william-dichtel	Northwestern University	2026-12-28T20:27:36.096Z	-	uncompared	uncompared	1	-	-
+ox-fisher	University of Oxford	2026-12-28T20:27:13.207Z	c4fa229b6ee2d6dc69243e622195ca7c6907c24efe62fa10428b4bb0ea19e3e8	different	changed	9	9	-
+ox-structural	University of Oxford	2026-12-28T20:27:18.452Z	b60698e7449a1d0a04aaec1ba1564fae1669c103de341db75c4650daa52ef0f6	different	changed	13	13	-
+ox-themes	University of Oxford	2026-12-28T20:27:21.774Z	905b0f9f9f70f653ecaddce2b7ab3362e146b87266ad665344cd55615c10c70a	different	changed	-	-	-
+ubc-faculty	University of British Columbia	2026-12-28T20:27:26.440Z	ecc6e92478d23fb76c779bc39bfffb976c072f149fd855337631cd884832842f	different	same	-	-	-
+ucla-faculty	UCLA	2026-12-28T20:27:40.251Z	66a368089d7c3c37619e98c058b9503f09dae113c41a909afcac192745304d59	different	same	-	-	-
+ucla-research	UCLA	2026-12-28T20:27:44.292Z	e9dbcce5c2b6552973068c2f2213426da68577a07318c52a77f066356e7b6b4e	different	changed	-	-	-
+uga-faculty	University of Georgia	2026-12-28T20:27:32.269Z	d6ba76fe572ffde818cab253c9f302950c5f1a4a0e1ea75e5a7ed96c3db19d00	different	changed	-	-	-
+umich-student	University of Michigan	2026-12-28T20:23:19.306Z	e653f1f95b03525f0a04384e7d3f62dddc63032d89e9e7728f9a08b960a5f063	identical	same	-	-	-
+umn-lamb	University of Minnesota	2026-12-28T20:27:47.351Z	dee50fffe2606657761a4ed30a15180aaa8642ae1b795c59a6003932d9017b0b	different	same	10	10	-
+unl-research	University of Nebraska–Lincoln	2026-12-28T20:27:36.506Z	05be06b435b7ca96849f35dd52955e75737e3db649ba914181ccb1f3b81ac6c6	identical	same	-	-	-
+unl-trainees	University of Nebraska–Lincoln	2026-12-28T20:27:39.625Z	ba4ccffa35f3cb11451e5becebad149c0e9abec05c6cd9bcf362f294a336da89	identical	same	70	70	-
+ut-clifford-lingwood	University of Toronto	2026-12-28T20:27:50.431Z	eb2dff848985ae9d3aa1c425cf835dc66b15eebbba5507e87ae96aea021a7e50	different	changed	1	1	-
+ut-frank-sicheri	University of Toronto	2026-12-28T20:27:54.018Z	c511f5c2947ce9998fd4de5a816d97020697bb548200864fdd56c4d22218deef	different	changed	1	1	-
+ut-grant-brown	University of Toronto	2026-12-28T20:27:57.259Z	8cb69b717249e8317bc57f29e3286bab5f4edb0fd80a8bba3cdcd162ac02ea27	different	changed	1	1	-
+ut-haley-wyatt	University of Toronto	2026-12-28T20:28:00.642Z	ce7ea8dffe3d2ed649c332f87d45f97cf713c7190e5c3ab2c23c094829f7ea85	different	changed	1	1	-
+ut-james-rini	University of Toronto	2026-12-28T20:28:04.060Z	fd85fc4a8f8999b472ea44a66ab067ce5583a369683bf3d120407cfd80c6f7bb	different	changed	1	1	-
+ut-khosrow-adeli	University of Toronto	2026-12-28T20:28:08.875Z	20e370bd3542bfd262515708fe9d77488ab87c8b89a914bb59b1ad38c3a64009	different	changed	1	1	-
+ut-oliver-ernst	University of Toronto	2026-12-28T20:28:13.000Z	0a56761df789d3367012ac77db387c02018c174e3650bd8879e2a1316f03a109	different	changed	1	1	-
+ut-rop	University of Toronto	2026-12-28T20:27:42.760Z	19d5cf66cadc50c764b200c32110f9a27cf42f2a59d36cf4939bc387a396d435	different	changed	-	-	-
+ut-spencer-freeman	University of Toronto	2026-12-28T20:28:15.945Z	ac3c2bf0f9db120acd4bc231b79c83de2ac3f0964d416b0f461fcc91ee08d9e7	different	changed	1	1	-
+uw-berry	University of Wisconsin–Madison	2026-12-28T20:28:20.484Z	44833e162289653d976444a7d68935f1bdca9c17371e7a85feb7796ad8d0123f	different	same	12	12	-
+uw-biochem	University of Wisconsin–Madison	2026-12-28T20:28:24.361Z	bb06894c12e95e300d071e549be4138e8f549954f86fc0ce07c91fea6e79b371	different	insufficient	-	-	filter placeholder
+uw-butcher-alumni	University of Wisconsin–Madison	2026-12-28T20:25:28.953Z	b66333931443d3bb11225e6f8b28ba8f48340e03aeee1445f87f183c3b011980	different	same	-	-	-
+uw-butcherlab	University of Wisconsin–Madison	2026-12-28T20:28:27.784Z	15cb3c225212d93b7bff7345715cd8331cae6ee39658aa9387eb805bc8e3dace	different	same	-	-	-
+uw-craiglab	University of Wisconsin–Madison	2026-12-28T20:28:31.740Z	955d7caf7da3a450034809c9d8974eefc711957c4d827206a6b5d8a4927f6275	different	same	-	-	-
+uw-henzlerwildmanlab	University of Wisconsin–Madison	2026-12-28T20:28:35.269Z	817d9b95b1f2542b13cd39c30f136be8e7654b31228c0c5845d2756a5a2c7a9e	different	same	-	-	-
+uw-kimblelab	University of Wisconsin–Madison	2026-12-28T20:28:38.563Z	292d17336ddcb3adb554bc19416f2ca88cc9790d9747dce07b931ebc92c197ff	different	same	-	-	-
+uw-ntambilab	University of Wisconsin–Madison	2026-12-28T20:28:41.824Z	e2a5336e45a52b388570f885579de8d9eb172ac1d98143d6f55f0687598262b9	different	same	-	-	-
+uw-recordlab	University of Wisconsin–Madison	2026-12-28T20:28:45.574Z	ded12e24ec2a06302c1ab434d3c206465204d3a80f53e275dd63188df89ac325	different	same	-	-	-
+uw-reznikofflab	University of Wisconsin–Madison	2026-12-28T20:28:49.837Z	221b54f82ae9e681b68000e8d837bb3982c7e9269fd3447b0b6cabd5e9a28f10	different	same	-	-	-
+uw-senes	University of Wisconsin–Madison	2026-12-28T20:28:53.028Z	d6e3e255bd626608b7b066ca3f943ad6a4e0c4f2736fbc22da189f73d2a3aa2c	different	same	-	-	-
+uw-seneslab	University of Wisconsin–Madison	2026-12-28T20:28:56.490Z	2e4040f2e56d7ce88fc47ed556b04493cd1b1551368bac699e6f071047846100	different	insufficient	-	-	empty main section
+uw-sjin	University of Wisconsin–Madison	2026-12-28T20:28:59.623Z	6d3d9deca88bf5108f528833fd9569ccfe1d02e3335fa3202435eabde7bbfeea	different	insufficient	-	-	loading placeholders
+uw-sussmanlab	University of Wisconsin–Madison	2026-12-28T20:29:03.038Z	7f649f3d6e956728c2f3662be2e136c0a39513bf790402dbbba3702a61cb4af7	different	same	-	-	-
+uw-wickens	University of Wisconsin–Madison	2026-12-28T20:29:07.084Z	62a659b079270ba76009171a57d93af6f28b47373e0ed1c653a4e4d37bfef515	different	insufficient	-	-	heading only
+uw-zanni	University of Wisconsin–Madison	2026-12-28T20:29:10.446Z	c3497d3707f6fbabbad9874310b522e3723819c705aa33c3d3d3b9516cba5006	different	same	12	12	-
+wmu-hanson	Western Michigan University	2026-12-28T20:29:15.065Z	1aa16a72c0c07cd143026150fb3dc713794fc60cf41b6bb19e6f5ad830796011	different	changed	0	0	-
+wmu-mezei	Western Michigan University	2026-12-28T20:29:19.871Z	2e9f6983a26f7594d6cc7b4e55e1153c9c9e1b832ba30a0d184b2cbbfada95de	different	changed	1	1	-
+wmu-schoffers	Western Michigan University	2026-12-28T20:29:24.253Z	97d69b563120a0a18c1509eab2aa492dd966277e81f3269eabf5ac1f8b9751fc	different	changed	0	0	-

@@ -1,0 +1,65 @@
+# December 8, 2026 — competition medal as a career-recruiting cover
+
+Follow-up to #202 and the [November 28 exhibit](README.md) in #220. This is an extension, not a new sample of graduates. The question is whether completing WCC welding training gives an ordinary applicant a credible route to family-sustaining employment.
+
+## New primary evidence: Winter 2027 Launch, front cover
+
+User-supplied photograph uploaded 2026-12-08 01:03:27 UTC (December 7, 8:03 pm EST). Visually inspected the original: masthead **Launch**, subtitle identifying Washtenaw Community College, edition **WINTER 2027**, and headline **CLASSROOM TO CAREER**. Subheading reads “Preparing Students for In-Demand Jobs” (partly affected by glare). The cover caption reports Sposito's bronze in welding at WorldSkills 2026 in China. The opening words are washed out. The user's contemporaneous observation was “Notice even the possessive”; a previous reading suggested “WCC’s Mikala Sposito,” but the photograph does not permit an exact independent transcription of those opening words. Do not silently repair it from the other publicity.
+
+The issue is identifiable from the printed masthead, not an inferred publication date or OCR. Locator: front cover, unnumbered; physical delivery date, entire issue contents and interior page references unknown. The photo establishes possession of a physical copy by the upload date, not its mailing date. The archive at https://www.wccnet.edu/news/launch/ describes its admissions audience, programs and graduate career advancement and includes application links. The accessible index did not expose a Winter 2027 digital issue; searches of the publisher domain, Issuu and Dialog did not recover it. A separately dated November 16 [registration announcement](https://www.wccnet.edu/news/articles/2026-11-16-winter.php) establishes that winter registration was underway.
+
+**Acquisition / preservation:** original library filename image-1796691804843.webp, 119698 bytes, SHA-256 ae490e5e03255d84445f68d0a045fc58ee14d254b18ce2e8d9da4d5aa6d2ed47. Original contains unrelated personal correspondence; do not publish it. A rotated, masked and cropped derivative, blackball-launch-winter-2027-cover.jpg, SHA-256 127e28e42a5958ee7277f8264f85702d5f9f6d4ef946a459ddae2a0597942b75, is supplied separately to the investigator, not yet in this Git tree. No generative reconstruction, OCR correction or glare repair was used. For a durable public facsimile obtain a clean publisher copy or archive the redacted derivative after review. Previous May 2026 physical pagination is still unverified.
+
+## Counting rule: separate the publication, person, event, and job start
+
+| Date or edition | Publisher / locator | Classification |
+|---|---|---|
+| 2026-03-11 | [WCC](https://www.wccnet.edu/news/articles/2026-3-11-sposito.php) | National qualification report; first core use |
+| 2026-04-10; May 2026 On The Record | [WCC profile](https://www.wccnet.edu/news/articles/2026-04-10-sposito.php), [issue index](https://www.wccnet.edu/news/index-otr.php?tags=May+2026) | New profile of same qualification; issue index is not a new story |
+| 2026-09-27 | [WCC](https://www.wccnet.edu/news/articles/2026-09-27-sposito.php) | International bronze report; genuinely new competition result |
+| 2026-09-28 17:09 ET | [WCC-origin GlobeNewswire release](https://www.globenewswire.com/news-release/2026/09/28/3370299/0/en/mikala-sposito-brings-home-welding-bronze-from-worldskills-shanghai-2026.html) | Adaptation of medal story, includes president's statement; separately logged distribution, not a new achievement |
+| 2026-09-28 | [Ann Arbor/Ypsilanti chamber](https://business.a2ychamber.org/news/details/wcc-s-mikala-sposito-brings-home-welding-bronze-from-worldskills-in-china) | Syndicated/adapted release, headline “WCC’s Mikala Sposito brings home welding bronze from WorldSkills in China”; not independent outcome evidence |
+| 2026-09-29 | [DBusiness](https://www.dbusiness.com/people/wccs-mikala-sposito-brings-home-welding-bronze-from-worldskills-in-china/) | Same medal and overlapping release text; distinct outlet, not new recruiting exemplar |
+| Winter 2027 (observed 2026-12-07 EST) | WCC Launch front cover, recovered photograph | Fourth core promotional use; reuses the September achievement under a career-preparation headline |
+
+Thus **at least four distinct core WCC uses**, with a separate WCC-origin release adaptation and its republications tracked without inflating the primary count. One featured person, two principal competition events (qualification and medal), zero documented new paid welding starts for Sposito in these core uses. This does not mean she was unemployed or never worked. The 2026-03-27 [SkillsUSA announcement](https://worldskillsusa.org/2026/03/27/skillsusa-names-michigan-welding-champion/), undated [team page](https://worldskillsusa.org/team/mikala-sposito/), 2026-04-15 [AWS announcement](https://www.aws.org/about/news/mikala-worldskills-press-release/), and October 29 [WDIV report](https://www.clickondetroit.com/news/local/2026/10/29/washtenaw-community-college-student-wins-medal-at-an-international-welding-competition/) are outside the four core uses; independent coverage does not establish an additional WCC student or job. WCC subdomain copies likewise do not count separately. This is a minimum, not an exhaustive circulation audit.
+
+The chamber and DBusiness headlines corroborate the institutional possessive as publicity language, not the illegible cover caption. The possessive associates an individual's accomplishment with the institution; the cover puts it underneath a career promise. That is an observable editorial choice, not proof of deceptive intent.
+
+## What is actually being claimed?
+
+- 2025-06-15 [president](https://www.wccnet.edu/news/articles/2025-06-15-prescolumn.php): “What do you call someone who attended WCC? Employed.” The next sentence calls this the college's promise. College-wide rhetoric; no stated contractual guarantee or remedy.
+- 2026-04-21 [president](https://www.wccnet.edu/news/articles/2026-04-21-column.php), May issue: “family-sustaining wages and long-term stability”; applies to career pathways across multiple industries, not a quantified starting wage guarantee for welding.
+- 2025-06-26 [Weekend Welder recruitment](https://www.wccnet.edu/news/articles/2025-06-26-weekendwelder.php): dean says the format supports entry into “high-demand, high-wage careers”; the article envisages some students entering entry-level welding in Fall 2026. No observed Fall 2026 paid-start count in that announcement.
+- Winter 2027 cover: the explicit claim is preparation for in-demand jobs, not a promise of a particular salary. The juxtaposition with the medal supplies a competition result as visual support for career preparation. It cannot answer the number of entrants who obtain new paid welding jobs, their wages or job continuity.
+
+## Local offered terms, checked December 8
+
+| Advertiser / role | Base hourly | Gross annual base | Late shift hourly | Late shift gross annual |
+|---|---:|---:|---:|---:|
+| Watson production robotic | $18–20 | $37,440–41,600 | $20–22 | $41,600–45,760 |
+| Watson manual MIG | $20–23 | $41,600–47,840 | $22–25 | $45,760–52,000 |
+| Watson manual TIG | $23–26 | $47,840–54,080 | $25–28 | $52,000–58,240 |
+| Alternative Staffing entry-level production MIG | $19.50 | $40,560 | not specified | not calculated |
+
+Annualization = 40 paid hours per week × 52 weeks × base hourly rate; Watson afternoon/midnight premium = $2 × 2080 = $4,160 annually if every paid hour qualifies. No overtime, unpaid time, conversion raise, benefits valuation, taxes or commuting costs assumed. No actual wage receipt, personal earnings inference, middle-class threshold or graduate placement estimate.
+
+**Watson** — 16455 Racho Blvd, Taylor, Michigan. [Indeed ID e0c2bb4366c6a81d](https://www.indeed.com/viewjob?jk=e0c2bb4366c6a81d), expired when opened December 8, full description lines on rates, schedules and requirements. [Career.com ID j202610161421090932222](https://www.career.com/job/watson-engineering/welders-needed-manual-mig-tig/j202610161421090932222), board posting date October 17, 2026. Both give same three rate bands, contingent on weld-test score. Day shift 7–3 Monday–Friday; afternoons 3–11 Monday–Friday; nights 11–7 Sunday–Thursday. Overtime depends on customer demand. Physical and ability to lift 50 lb, drug screen, background check; degree not expressly required by these descriptions. Conversion to direct hire depends on performance and attendance; advertised raise and insurance, retirement and leave benefits after conversion, amounts/actual eligibility unknown. Indeed says initial 30 days or longer; Career.com says 45 days or longer. One matching ad family, not two independent employers or two jobs. Do not infer a fixed conversion time or that anyone was converted. The Career.com availability label is not employer confirmation.
+
+Additional [Watson midnight robotic ad, Indeed ID f3b36e0a21b688f8](https://www.indeed.com/viewjob?jk=f3b36e0a21b688f8) retrieved December 8: starting $20/hr on midnight shift; 60–90 days or longer conditional contract, same address. Its $20 already includes night shift context; do not add another $2. Date of original posting not displayed in retrieved result; separate narrower listing/version, not evidence of an additional hire. This is consistent with the low end of the broader late-shift range.
+
+**Alternative Staffing Inc.** — [Tallo ID mig-welder-1eb104c6](https://tallo.com/talent/job/manufacturing/welder-or-solderer/mi/taylor/mig-welder-1eb104c6). Taylor, onsite, full-time, production MIG and minor fabrication of racks and shelving, first shift 7–3:30 Monday–Friday, candidate supplies shield and gloves; contract-to-hire without stated conversion duration or direct-hire terms. Tallo labels it entry-level and no experience needed; no specified degree or weld test in retrieved description. Unnamed client: do not assume Watson or a different end employer. The user supplied October 5, 2026 as the posting date; the retrieved page only displayed a relative posting age, so the exact date is reported, not independently verified. Explicit expiration November 12, 2026. Offsite employer board link failed to load: https://jobboard.ontempworks.com/supplemental/jobs/Details/31637?Distance=Fifty&RowNum=20&SortBy=Date . The half-hour difference in the workday is not assumed paid; 40 hours is a comparison convention.
+
+Two named advertisers; four role/rate rows in the primary comparison; not four vacancies or hires. Retain the earlier eight-ad regional comparison separately; do not recalculate its denominator using these nonrandom additions.
+
+## Positive evidence and what it does not resolve
+
+A search for WCC's direct high-wage claims also found its [August 16, 2022 skilled-trades article](https://www.wccnet.edu/news/articles/2022-08-16-skilledtrades.php). WCC reports that Caleb Rogers, a high-honors graduate with dual-enrollment credits, began a maintenance welder craftsman job at Marathon Petroleum's Detroit refinery June 20, 2022 at a base salary near $80,000. This is a school-reported named paid start and stated pay, not independently payroll-confirmed. It is stronger outcome evidence than the medal, and belongs in the collection rather than being omitted. It is a different person, year, employer, work and selection history, and supplies no denominator or 2026 starting-wage distribution.
+
+The contrast is not a proof that all local welding jobs are low-paid. It is a demonstration that an individual exceptional achievement, even when repeated in admissions material, does not establish the earnings or employment probability for the next entrant.
+
+## Reproducible acquisition and acceptance
+
+Checked Dec 8, 2026: recovered the prior photograph via library image search for Sposito and career recruitment, inspected original pixels and rotated/masked them; queried WCC's Launch archive and publication mirrors using “Winter 2027”, “Sposito”, “classroom to career”; searched the name with the possessive and traced matching release text to WCC as source; opened both matching Watson ads and the Tallo listing, attempted its offsite application; searched direct high-wage claims and recorded the 2022 named start. Exact source links and locators above. Only short excerpts are retained; full webpage bytes and online Winter 2027 facsimile not acquired. The new image derivative remains outside the repository pending review. Source table from #220 is unchanged, including its digest.
+
+To close #202's outstanding exhibit work: obtain the publisher's Winter 2027 issue or an unglared scan of cover/caption and interior pages; locate May physical pages; attach a privacy-safe copy to this case; preserve date-specific job-ad captures; obtain welding cohort-specific new paid starts, hours, benefits, starting wages and nonresponses (including whether already employed). Do not treat a reported median for all welders as a graduate starting rate. No claim here establishes Sposito's personal wage.

@@ -1,0 +1,5 @@
+node_id	role_or_office	power_type	evidence_status	source_id	scope	limit
+people-sp	Director of People Strategy & Planning	role_supervisor	documented	people-job	Explicit role reports-to line; planning coordination	Approval or signature limits not stated
+people-org	People team leaders	budget_headcount_request	documented	people-job	Submit departmental headcount and budget inputs	Request is not final approval
+people-opx	Program Manager, People Operational Excellence	budget_headcount_coordination	documented	people-job	Coordinate requests, roster and procurement with Finance, S&P and TA	No final hiring or purchase authorization established
+finops-analytics	Manager, Analytics	project_prioritization_and_supervision	documented	finance-job	Manages analysts and evaluates analytics project returns	No hiring or spending delegation established

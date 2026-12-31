@@ -1,0 +1,23 @@
+node_id	label	node_type	status	source_id	responsibility
+company	General Motors	employer	documented	q3	Vehicle production, sales and finance
+gmna	GM North America	reportable_segment	documented	q3	North American automotive reporting
+gmi	GM International	reportable_segment	documented	q3	International automotive reporting
+gm-financial	GM Financial	reportable_segment	documented	q3	Vehicle financing
+cruise-fy25	Cruise (FY2025 reporting)	reportable_segment	historical	fy25	Former separate reportable segment at FY2025
+global-mfg	Global Manufacturing	organization	documented	mfg-lead	Manufacturing operations
+mfg-eng	Global Manufacturing Engineering	organization	documented	mfg-lead	Engineering for production
+global-markets	Global Markets	organization	documented	markets	Commercial strategy, sales, service and ownership experience
+facilities-career	Facilities & Real Estate	recruiting_label	documented	lansing	Career category
+finance-career	Finance	recruiting_label	documented	lansing	Career category
+purchasing-career	Purchasing & Supply Chain	recruiting_label	documented	lansing	Career category
+quality-career	Quality	recruiting_label	documented	lansing	Career category
+service-career	Sales, Service & Marketing	recruiting_label	documented	lansing	Career category
+eng-career	Engineering	recruiting_label	documented	lansing	Career category
+safety-career	Workplace Safety	recruiting_label	documented	lansing	Career category
+trades-career	Production & Skilled Trades	recruiting_label	documented	lansing	Career category
+factory-zero	Factory ZERO Detroit-Hamtramck Assembly Center	facility	documented	sites	Electric truck/SUV assembly; UAW Local 22; Detroit MI
+flint-engine	Flint Engine Operations	facility	documented	sites	Engine machining/assembly; UAW Local 659; Flint MI
+flint-assembly	Flint Assembly	facility	documented	sites	Heavy-duty pickup assembly; UAW Local 598; Flint MI
+flint-metal	Flint Metal Center	facility	documented	sites	Sheet metal stampings; UAW Local 659; Flint MI
+flint-tooling	Flint North American Engineering Tooling Center	facility	documented	sites	Tool and die fabrication; Flint MI
+lansing-maint	Manufacturing Group – Lansing maintenance	functional_slice	documented	lansing	Supervision of hourly repair and maintenance work; exact plant unspecified
