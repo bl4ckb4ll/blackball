@@ -55,6 +55,12 @@ Use the following prompts and fields as a starting codebook, not a forced rating
 
 Suggested time points for future collection: pre-enrollment and last semester, first paid assignment, 3/6/12/24 months, and a later change in role or employer. These are proposed intervals, not a claim that existing studies observed everyone on those dates. Record actual observed dates rather than inventing missing interviews. A later profile can supplement an earlier narrative but cannot retroactively supply motive. Retain both accounts when a person's evaluation changes. Career change can be advancement, preference, constrained choice or other; report the speaker's reason rather than guessing.
 
+### Compare the same person at two dates
+
+Use [the fourteen lives in *Seven Up!*](up-series/README.md) as worked examples. Ask the earlier question again even if the job title never changed. What became easier, harder or worth doing? Which option appeared or disappeared, who had a say, and who paid? Record the date of the event separately from the date of the account. Label a replay, a relative’s recollection or a refusal to participate. Leave unobserved years open.
+
+[Peter Davies](up-series/people.md#peter-davies) explains two departures that are easy to confuse. Press coverage drove him away from the programme. He had already planned to leave teaching. [Apply the comparison to a Michigan curator](../llm/questions/same-person-at-different-ages.md#try-it-with-a-michigan-curator) before using the requirements of a later vacancy to explain an earlier hire.
+
 ## 4. Discovery passes
 
 For each program, run and log searches in distinct channels, using exact and historical names, spelling variants, course identifiers and alternate phrases. Avoid limiting the query to either positive or negative accounts.

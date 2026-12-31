@@ -77,6 +77,8 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 ## Current question surfaces
 
+- [What does university mean?](education/up-series/README.md) Paul asks at seven. At fourteen a teacher tells him he would need to go if he wanted to teach PE. At 49 his daughter describes writing university essays without help at home. [Follow all fourteen people in *Seven Up!*](education/up-series/people.md) or [compare the same person at different ages](llm/questions/same-person-at-different-ages.md).
+
 - [Who gets to decide what to do with an afternoon?](history/patronage/ambition/README.md) follows the Blackball argument from school fees and the labor behind intellectual work to the formation of ambition. Two cases examine students at elite colleges and James Truslow Adams’s turn to history.
 
 - [What do people do in Manhattan's office towers?](llm/questions/what-do-people-do-in-office-towers.md) — building-by-building investigation of who is paid to do what, who benefits or loses, and whether the paid work creates value or harm; includes advertising, recruiters and a link to bankruptcy cases.

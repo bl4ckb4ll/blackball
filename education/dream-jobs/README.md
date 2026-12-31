@@ -25,6 +25,8 @@ Choose a job to read about the work. The links with times jump to the passage on
 
 ## First-person accounts
 
+[When did the job change?](../up-series/people.md#symon-basterfield) At 21 Symon could hardly imagine staying in the freezer room. At 28 he knew everyone on the shift and wanted to stay. The factory closed. [Paul’s carpentry certificate](../../llm/questions/same-person-at-different-ages.md#paul-and-the-carpentry-certificate) · [Tony’s race against his idol](../up-series/people.md#tony-walker)
+
 [Three shifts at Chernobyl Unit 4](chernobyl-unit-4.md) pairs interviews with the operating log and six passages from Michael Short’s MIT lecture. The turbine test passed from one shift to the next as the crew waited for the grid dispatcher. [Follow seven accounts to 21 job descriptions at US plants](nuclear-plant-work.md#from-the-lecture-to-a-job).
 
 Start with one person’s account, then follow the work through someone else’s day. WWOOF is an unpaid exchange for meals and lodging.
