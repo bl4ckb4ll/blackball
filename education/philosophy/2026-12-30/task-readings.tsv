@@ -1,0 +1,147 @@
+key	task_id	reading_id	basis	note
+unt-2050-s24	t-unt-2050-s24-01	r-unt-2050-s24-01	text	The book is specified. No problem numbers in this document.
+unt-2050-s26	t-unt-2050-s26-01	r-unt-2050-s26-02	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-02	r-unt-2050-s26-03	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-03	r-unt-2050-s26-04	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-03	r-unt-2050-s26-05	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-04	r-unt-2050-s26-08	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-04	r-unt-2050-s26-09	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-05	r-unt-2050-s26-10	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-2050-s26	t-unt-2050-s26-05	r-unt-2050-s26-11	section	Exercise number matches a scheduled section. Textbook edition conflict remains.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-01	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-02	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-03	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-04	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-05	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-06	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-07	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-08	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-09	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-10	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-11	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-12	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-13	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-14	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-15	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-16	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-17	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-18	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-19	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-20	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-21	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-22	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-23	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-01	r-unt-3310-f24-24	all	The journal instruction covers each assigned reading.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-18	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-19	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-20	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-21	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-22	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-23	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f24	t-unt-3310-f24-03	r-unt-3310-f24-24	scope	Only Aristotle is in scope. A particular passage or question is unknown.
+unt-3310-f25	t-unt-3310-f25-02	r-unt-3310-f25-01	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-03	r-unt-3310-f25-03	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-04	r-unt-3310-f25-04	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-05	r-unt-3310-f25-05	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-06	r-unt-3310-f25-06	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-07	r-unt-3310-f25-07	number	Numbered set on this schedule row. Both texts are listed. No separate quota per text stated.
+unt-3310-f25	t-unt-3310-f25-07	r-unt-3310-f25-08	number	Numbered set on this schedule row. Both texts are listed. No separate quota per text stated.
+unt-3310-f25	t-unt-3310-f25-08	r-unt-3310-f25-09	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-09	r-unt-3310-f25-10	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-10	r-unt-3310-f25-11	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-11	r-unt-3310-f25-12	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-12	r-unt-3310-f25-13	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-13	r-unt-3310-f25-14	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3310-f25	t-unt-3310-f25-14	r-unt-3310-f25-15	number	Numbered set on this schedule row. Supplementary items excluded.
+unt-3400-f24	t-unt-3400-f24-01	r-unt-3400-f24-01	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-02	r-unt-3400-f24-02	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-03	r-unt-3400-f24-03	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-04	r-unt-3400-f24-04	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-05	r-unt-3400-f24-06	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-06	r-unt-3400-f24-07	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-07	r-unt-3400-f24-08	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-08	r-unt-3400-f24-09	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-09	r-unt-3400-f24-10	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-10	r-unt-3400-f24-11	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3400-f24	t-unt-3400-f24-11	r-unt-3400-f24-12	number	Printed on this reading row. The quiz may also draw on other material that week.
+unt-3630-s25	t-unt-3630-s25-01	r-unt-3630-s25-03	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-01	r-unt-3630-s25-04	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-02	r-unt-3630-s25-05	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-03	r-unt-3630-s25-07	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-04	r-unt-3630-s25-12	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-05	r-unt-3630-s25-14	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-06	r-unt-3630-s25-15	number	Printed homework and quiz number in the same entry.
+unt-3630-s25	t-unt-3630-s25-07	r-unt-3630-s25-16	number	Printed homework and quiz number in the same entry.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-02	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-03	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-04	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-05	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-06	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-07	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-09	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-10	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-12	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-13	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-14	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-15	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-16	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-17	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-19	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-20	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-21	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-01	r-unt-3680-f24-22	schedule	Syllabus pairs the assigned text with a reading quiz.
+unt-3680-f24	t-unt-3680-f24-02	r-unt-3680-f24-18	schedule	Review appears beside the continuation of this film.
+unt-4200-f25	t-unt-4200-f25-05	r-unt-4200-f25-04	named	The schedule specifies this episode.
+unt-4200-f25	t-unt-4200-f25-06	r-unt-4200-f25-10	named	The schedule specifies this episode.
+unt-4500-f25	t-unt-4500-f25-01	r-unt-4500-f25-06	sequence	The screening immediately precedes the review discussion. No specific reading named.
+unt-4500-f25	t-unt-4500-f25-02	r-unt-4500-f25-09	sequence	The screening immediately precedes the review discussion. No specific reading named.
+unt-4500-f25	t-unt-4500-f25-03	r-unt-4500-f25-13	sequence	The screening immediately precedes the review discussion. No specific reading named.
+unt-4500-f25	t-unt-4500-f25-04	r-unt-4500-f25-16	sequence	The screening immediately precedes the review discussion. No specific reading named.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-01	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-02	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-03	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-04	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-05	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-01	r-unt-4700-s26-06	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-07	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-08	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-09	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-10	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-11	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-12	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-13	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-14	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-02	r-unt-4700-s26-15	scope	Inside the stated weeks. Individual questions are unavailable.
+unt-4700-s26	t-unt-4700-s26-03	r-unt-4700-s26-07	named	The viewing instructions explicitly mention the exercise.
+unt-4700-s26	t-unt-4700-s26-05	r-unt-4700-s26-16	named	Game and condition explicit.
+unt-4700-s26	t-unt-4700-s26-06	r-unt-4700-s26-16	named	Named game in the paper title.
+unt-4740-f23	t-unt-4740-f23-03	r-unt-4740-f23-07	choice	One eligible source among five named options. The schedule calls Action part 3.
+unt-4740-f23	t-unt-4740-f23-03	r-unt-4740-f23-08	choice	One eligible source among five named options. The schedule calls Action part 3.
+unt-4740-f23	t-unt-4740-f23-03	r-unt-4740-f23-09	choice	One eligible source among five named options. The schedule calls Action part 3.
+unt-4740-f23	t-unt-4740-f23-03	r-unt-4740-f23-10	choice	One eligible source among five named options. The schedule calls Action part 3.
+unt-4740-f23	t-unt-4740-f23-03	r-unt-4740-f23-11	choice	One eligible source among five named options. The schedule calls Action part 3.
+unt-4740-f23	t-unt-4740-f23-06	r-unt-4740-f23-01	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-06	r-unt-4740-f23-02	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-06	r-unt-4740-f23-03	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-06	r-unt-4740-f23-04	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-07	r-unt-4740-f23-05	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-07	r-unt-4740-f23-06	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-08	r-unt-4740-f23-07	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-08	r-unt-4740-f23-08	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-08	r-unt-4740-f23-09	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-08	r-unt-4740-f23-10	scope	Covered weeks only. No individual question identified.
+unt-4740-f23	t-unt-4740-f23-08	r-unt-4740-f23-11	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-03	r-unt-4740-f25-07	choice	One eligible source among five named options. Lerner lacks a matching schedule entry.
+unt-4740-f25	t-unt-4740-f25-03	r-unt-4740-f25-08	choice	One eligible source among five named options. Lerner lacks a matching schedule entry.
+unt-4740-f25	t-unt-4740-f25-03	r-unt-4740-f25-09	choice	One eligible source among five named options. Lerner lacks a matching schedule entry.
+unt-4740-f25	t-unt-4740-f25-03	r-unt-4740-f25-10	choice	One eligible source among five named options. Lerner lacks a matching schedule entry.
+unt-4740-f25	t-unt-4740-f25-06	r-unt-4740-f25-01	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-06	r-unt-4740-f25-02	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-06	r-unt-4740-f25-03	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-06	r-unt-4740-f25-04	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-07	r-unt-4740-f25-05	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-07	r-unt-4740-f25-06	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-08	r-unt-4740-f25-07	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-08	r-unt-4740-f25-08	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-08	r-unt-4740-f25-09	scope	Covered weeks only. No individual question identified.
+unt-4740-f25	t-unt-4740-f25-08	r-unt-4740-f25-10	scope	Covered weeks only. No individual question identified.
