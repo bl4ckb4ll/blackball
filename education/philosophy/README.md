@@ -18,7 +18,7 @@ The other 340 documents came from supplemental university searches. [Download ch
 
 ## Philosophy majors
 
-[Find a college by state](major-requirements/README.md#find-a-college) · [652 of 691 reporting units with a rule](major-requirements/coverage.tsv) · [39 gaps](major-requirements/gaps.tsv) · [Five students at Union College](major-requirements/karp-002.md)
+[Find a college by state](major-requirements/README.md#find-a-college) · [688 of 691 reporting units with a rule](major-requirements/coverage.tsv) · [3 gaps](major-requirements/gaps.tsv) · [65 source checks](major-requirements/review.md) · [Five students at Union College](major-requirements/karp-002.md)
 
 [Compare 60 more programs](2026-12-30/README.md) · [Earlier inventory of 691 reporting units](2026-12-30/coverage.tsv) · [Follow a North Texas BA through 18 syllabi](2026-12-30/north-texas.md)
 

@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## Illinois
 
-27 direct · 2 indexed only · 1 unresolved
+30 direct · 0 indexed only · 0 unresolved
 
 ### Augustana College
 
@@ -163,13 +163,14 @@ UNITID 146612 · First major · Direct evidence
 
 ### Loyola University Chicago
 
-UNITID 146719 · First major · **Indexed excerpt only**
+UNITID 146719 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA** · 2026–27
 
-[Philosophy major overview, p. 1](<https://catalog.luc.edu/undergraduate/arts-sciences/philosophy/philosopy-ba/philosopy-ba.pdf#page=1>)
+[Overview and Curriculum, Formal Logic and Philosophy Capstone Seminar](<https://catalog.luc.edu/undergraduate/arts-sciences/philosophy/philosopy-ba/>) · [Earlier reference](<https://catalog.luc.edu/undergraduate/arts-sciences/philosophy/philosopy-ba/philosopy-ba.pdf#page=1>)
 
-- **Prescribed** · PHIL 274, PHIL 304, PHIL 309. Indexed source only. Only three of eleven courses are fixed. They cover logic, ancient and modern philosophy.
+- **Requirements** · At least 11 courses (33 hours). PHIL 304 and 309, formal logic, one ethics choice, one metaphysics or epistemology choice, one capstone and five electives, four of them at 300 level. Seven courses at 300 level overall, eight with PHIL 301.
+- **Limits** · The overview names PHIL 274 as fixed. The table also permits PHIL 301 and the level rule explicitly addresses that substitution. The four specializations are optional.
 
 ### Millikin University
 
@@ -313,7 +314,14 @@ UNITID 149222 · First major · Direct evidence
 
 ### Trinity Christian College
 
-UNITID 149505 · First major · **Rule still missing**
+UNITID 149505 · First major · Direct evidence
+
+**Philosophy BA, standalone** · 2024–25
+
+[Traditional Undergraduate Catalog, vol. 61, pp. 142 and 206, Philosophy and PHIL 401–402](<https://trnty.app.box.com/s/w95uj6e7qiiq4mpr58gvcis121c4t73f/file/2428391792786>)
+
+- **Requirements** · 30 hours. PHIL 101, one of PHIL 102, PHIL 111 and INQ 204, then three courses from the philosophy core sequence, two courses bridging disciplines and two further choices. Both senior seminars are compulsory. PHIL 401 earns one hour and meets field education. PHIL 402 earns two.
+- **Limits** · The Philosophy, Politics, and Law degree uses a different list. The college announced the end of academic operations after 2025–26. <https://trnty.edu/>
 
 ### University of Chicago
 
@@ -333,13 +341,14 @@ UNITID 144050 · First major · Direct evidence
 
 ### University of Illinois Chicago
 
-UNITID 145600 · First major · **Indexed excerpt only**
+UNITID 145600 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA** · 2025–26
 
-[Major Requirements](<https://catalog.uic.edu/ucat/colleges-depts/liberal-arts-sciences/phil/ba/>)
+[Undergraduate Catalog, BA with a Major in Philosophy, Major Requirements and notes a–c](<https://catalog.uic.edu/pdf/UIC%20Undergraduate%20Catalog%202025-2026.pdf#page=402>) · [Earlier reference](<https://catalog.uic.edu/ucat/colleges-depts/liberal-arts-sciences/phil/ba/>)
 
-- **Prescribed** · PHIL 102, PHIL 300. Indexed source only. The catalog lists introductory logic and philosophical discourse in a 33-hour major. Consult the footnotes for credit conditions.
+- **Requirements** · 33 hours. PHIL 102 and 300, three history courses spanning at least two groups, two courses from the first elective list and one from the second, then three more PHIL courses including one above 100 level.
+- **Limits** · A course can fill only one major slot. PHIL 102 also meets college quantitative reasoning and 300 meets writing in the discipline. The sequence that follows is a recommendation.
 
 ### University of Illinois Springfield
 
@@ -382,7 +391,7 @@ UNITID 149781 · First major · Direct evidence
 
 ## Indiana
 
-23 direct · 0 indexed only · 1 unresolved
+24 direct · 0 indexed only · 0 unresolved
 
 ### Ball State University
 
@@ -580,7 +589,14 @@ UNITID 151786 · First major · Direct evidence
 
 ### Purdue University Northwest
 
-UNITID 490805 · First major · **Rule still missing**
+UNITID 490805 · First major · Direct evidence
+
+**Historical BA, suspension commitment** · 2024–25
+
+[Philosophy, BA, Major Core, Degree Map requirements, Note 3 and Resources](<https://catalog.pnw.edu/preview_program.php?catoid=12&poid=4887&returnto=1788>)
+
+- **Requirements** · 30 credits. PHIL 11000, 11100, another ethics course, one each in aesthetics, meaning of life and history, two in metaphysics and theory of knowledge, two electives. Six credits at the 40000 level. Minimum C in philosophy.
+- **Limits** · The eight-term order is recommended. Indiana lists a commitment to suspend before 2026–27, item 390. The last graduation date is unconfirmed. <https://www.in.gov/che/files/Info-Item-Voluntary-Early-Actions-and-Future-Commitments-Before-HEA1001-2025-Implementation-2.pdf#page=14>
 
 ### Purdue University-Main Campus
 
@@ -995,7 +1011,7 @@ UNITID 172699 · First major · Direct evidence
 
 ## Ohio
 
-26 direct · 2 indexed only · 2 unresolved
+30 direct · 0 indexed only · 0 unresolved
 
 ### Antioch College
 
@@ -1125,13 +1141,14 @@ UNITID 203368 · First major · Direct evidence
 
 ### Kent State University at Kent
 
-UNITID 203517 · First major · **Indexed excerpt only**
+UNITID 203517 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA, Kent** · 2025–26
 
-[Program requirements, p. 1](<https://catalog.kent.edu/colleges/as/phil/philosophy-ba/philosophy-ba.pdf#page=1>)
+[Kent State University Catalog, pp. 1–2, Major Requirements](<https://catalog.kent.edu/colleges/as/phil/philosophy-ba/philosophy-ba.pdf#page=1>)
 
-- **Choose one** · PHIL 21002, PHIL 41038. Indexed source only. Formal or intermediate logic for three credits. The listed URL returned HTTP 404.
+- **Requirements** · PHIL 11001 and 21001, either 21002 or 41038, the three history courses 31011–31013, PHIL 31091 and a philosophical pluralism selection. Add three upper-division elective credits and nine more at 40000 level.
+- **Limits** · The three history courses and the pluralism choice carry C minima. The later Roadmap shows timing.
 
 ### Kenyon College
 
@@ -1145,7 +1162,14 @@ UNITID 203535 · First major · Direct evidence
 
 ### Malone University
 
-UNITID 203775 · Second major only · **Rule still missing**
+UNITID 203775 · Second major only · Direct evidence
+
+**Philosophy BA, historical tracks** · 2018–19
+
+[Archived Undergraduate Catalog, Philosophy BA, core and track requirements](<https://catalog.malone.edu/preview_program.php?catoid=22&poid=1758&returnto=1492>)
+
+- **Requirements** · All tracks require a 2.5 major GPA and 12 hours in PHIL 211, 232, 354 and 355. General Philosophy totals 30 hours, with four or five listed philosophy electives and one or two upper-level interdisciplinary electives. Philosophy–Theology totals 36 hours and Philosophy–Law 33.
+- **Limits** · A second major is encouraged in the general track. The BA does not appear in the 2020–21 Programs of Study list at <https://catalog.malone.edu/content.php?catoid=26&navoid=1856.> The final admission year and catalog governing the 2024 completion remain unverified.
 
 ### Miami University-Oxford
 
@@ -1184,7 +1208,14 @@ UNITID 204617 · First major · Direct evidence
 
 ### Ohio Northern University
 
-UNITID 204635 · First major · **Rule still missing**
+UNITID 204635 · First major · Direct evidence
+
+**Standalone philosophy BA** · 2024–25
+
+[University Catalog, printed p. 51, Philosophy Major](<https://digitalcommons.onu.edu/cgi/viewcontent.cgi?article=1129&context=univ_catalogs#page=52>) · [Catalog record](<https://digitalcommons.onu.edu/univ_catalogs/130/>)
+
+- **Requirements** · 30 hours by addition. PHIL 2021 and 2341, either 3201 or 3441, either 3401 or 3551 and five electives, three at 2000 or above. Finish with PHIL 4811 and 4911, Senior Essay I and II (one and two hours).
+- **Limits** · The 2022–24 catalog describes drafting, completing and presenting the essay on p. 134. The 2025–27 catalog lists a combined philosophy, politics and economics BA on pp. 44–45 and a philosophy minor on p. 46. Whether or when standalone admissions ended remains unverified. <https://digitalcommons.onu.edu/cgi/viewcontent.cgi?article=1128&context=univ_catalogs#page=135> and <https://drive.google.com/file/d/1d9ihS3M1eG6eu_WSKvfO9w-5ckz1aIqe/view?usp=sharing>
 
 ### Ohio State University-Main Campus
 
@@ -1292,13 +1323,14 @@ UNITID 202480 · First major · Direct evidence
 
 ### University of Toledo
 
-UNITID 206084 · First major · **Indexed excerpt only**
+UNITID 206084 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Historical philosophy BA** · 2020–21
 
-[Major requirements, p. 1](<https://catalog.utoledo.edu/undergraduate/arts-letters/philosophy-religious-studies/ba-philosophy/ba-philosophy.pdf#page=1>)
+[Undergraduate Catalog, B.A. in Philosophy, major courses through Additional Major Electives](<https://catalog.utoledo.edu/pdf/2020-2021-undergraduate.pdf>) · [Earlier reference](<https://catalog.utoledo.edu/undergraduate/arts-letters/philosophy-religious-studies/ba-philosophy/ba-philosophy.pdf#page=1>)
 
-- **Distribution** Indexed source only. At least two major courses must be at level 4000.
+- **Requirements** · 30 hours with at least two courses at 4000 level. PHIL 3210 and 3230, at least one analytical choice (3000 or 3060), one in ethical and political theory, one in diverse traditions and 15 elective hours.
+- **Limits** · A recommendation for graduate preparation names both analytical courses. The major table asks for one. The sample plan places seminars in particular terms.
 
 ### Wittenberg University
 

@@ -35,7 +35,7 @@ UNITID 102614 · First major · Direct evidence
 
 ## California
 
-53 direct · 0 indexed only · 1 unresolved
+54 direct · 0 indexed only · 0 unresolved
 
 ### Azusa Pacific University
 
@@ -307,7 +307,14 @@ UNITID 112260 · First major · Direct evidence
 
 ### Fresno Pacific University
 
-UNITID 114813 · First major · **Rule still missing**
+UNITID 114813 · First major · Direct evidence
+
+**Historical BA** · 2022–23
+
+[Undergraduate Academic Catalog, Philosophy B.A., Lower Division Major Prerequisites, Required Courses and Note](<https://catalog.fresno.edu/preview_program.php?catoid=31&poid=4800&returnto=1158>)
+
+- **Requirements** · PHIL 100 is a three-unit prerequisite. The 33-unit minimum includes PHIL 103, 110, 331, senior project 485, either 335 or 450, and at least 18 elective units. The director may approve relevant upper-division work outside philosophy.
+- **Limits** · Taking 103, 331 and 335 before other upper-division courses is encouraged. The current minor page <https://www.fresno.edu/undergraduate/program/philosophy-minor> does not establish a BA closure date.
 
 ### Loyola Marymount University
 
@@ -753,7 +760,7 @@ UNITID 141574 · First major · Direct evidence
 
 ## Oregon
 
-8 direct · 2 indexed only · 0 unresolved
+10 direct · 0 indexed only · 0 unresolved
 
 ### Lewis & Clark College
 
@@ -828,26 +835,25 @@ UNITID 209807 · First major · Direct evidence
 
 ### Reed College
 
-UNITID 209922 · First major · **Indexed excerpt only**
+UNITID 209922 · First major · Direct evidence
 
-**Philosophy major** · Undated
+**Philosophy major** · August 2022 revision
 
-[Major planner, A and D, p. 1](<https://www.reed.edu/registrar/planners_2019/philosophy-major-planner-2019.pdf#page=1>)
+[Registrar planner, A, C and D, footer BW 8/2022](<https://www.reed.edu/registrar/planners_2019/philosophy-major-planner-2019.pdf#page=1>)
 
-- **Prescribed** · 470. Indexed source only. The thesis requirement is independent of the area and level requirements. The listed URL returned HTTP 404.
+- **Requirements** · One unit each in epistemology, ethics, logic and metaphysics, ancient or modern philosophy and one further history unit. Two 200-level units, PHIL 370, two 400-level units and three more at 300 or 400. Junior qualifying exam and thesis 470.
+- **Limits** · A course may meet one area and one level. At most two 200-level courses count for areas. The thesis counts toward neither. The filename says 2019, the footer dates the worksheet.
 
 ### University of Oregon
 
-UNITID 209551 · First major · **Indexed excerpt only**
+UNITID 209551 · First major · Direct evidence
 
-**Philosophy BA/BS** · Undated
+**Philosophy BA or BS** · 2026–27
 
-[Philosophy Major Requirements, p. 1](<https://catalog.uoregon.edu/arts-sciences/humanities/philosophy/ug-philosophy/ug-philosophy.pdf#page=1>)
+[Requirements, Philosophy Major Requirements and Additional Requirements](<https://catalog.uoregon.edu/arts-sciences/humanities/philosophy/ug-philosophy/>) · [Earlier reference](<https://catalog.uoregon.edu/arts-sciences/humanities/philosophy/ug-philosophy/ug-philosophy.pdf#page=1>)
 
-- **Prescribed** · PHIL 225. Indexed source only. Formal logic is required. The major totals 52 credits with 40 upper-division credits.
-- **Distribution** · PHIL 310, PHIL 311, PHIL 312. Indexed source only. Choose two of these three, plus two further history or traditions courses.
-- **Distribution** · PHIL 421, PHIL 433, PHIL 453, PHIL 463. Indexed source only. Take two of these four courses on historical philosophers.
-- **Choose one** · PHIL 110, PHIL 170, PHIL 216, PHIL 315, PHIL 342, PHIL 443, PHIL 451, PHIL 452. Indexed source only. Select one for four credits.
+- **Requirements** · 52 credits. PHIL 225, two of 310–312 and two further history or traditions courses. Choose two of 421, 433, 453 and 463, one from 110, 170, 216, 315, 342, 443, 451 and 452, then 20 more credits. At least 40 upper-division credits including 20 upper-division credits at Oregon.
+- **Limits** · C− or better or P in major work. At most eight credits pass/no pass. The sample sequence and honors rules are separate.
 
 **Dated course documents**
 

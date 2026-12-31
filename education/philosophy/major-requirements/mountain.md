@@ -299,7 +299,7 @@ UNITID 142285 · First major · Direct evidence
 
 ## Montana
 
-2 direct · 1 indexed only · 0 unresolved
+3 direct · 0 indexed only · 0 unresolved
 
 ### Carroll College
 
@@ -317,14 +317,14 @@ UNITID 180106 · First major · Direct evidence
 
 ### Montana State University
 
-UNITID 180461 · First major · **Indexed excerpt only**
+UNITID 180461 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA** · 2026–27
 
-[Freshman Year · Sophomore Year, Ethics/Aesthetics/Political Philosophy](<https://catalog.montana.edu/undergraduate/letters-science/philosophy/philosophy-option/>)
+[B.A. in Philosophy, year tables, PHL 494 note and graduation footnote](<https://catalog.montana.edu/undergraduate/letters-science/philosophy/philosophy-option/>)
 
-- **Choose one** · PHL 101IH. Indexed source only. Introductory philosophy is one lower-division option among nine.
-- **Choose one** · PHL 351. Indexed source only. Philosophy and Feminism is one choice for this group.
+- **Requirements** · Choose a lower-division course, a course in ethics, aesthetics or political philosophy, and a course from the theory group. The table lists PHL 236Q, 361RH, 362 and four further upper-division choices. PHL 494 carries six required credits with a nine-credit maximum. Required courses need C− or better.
+- **Limits** · PHL 101IH and 351 are options. The year headings supply a sequence. The catalogue expressly waives the language year upon completion of a second major or double degree. The 42 credits at 300 or above apply to the whole 120-credit degree.
 
 **Dated course documents**
 
@@ -413,7 +413,7 @@ UNITID 187985 · First major · Direct evidence
 
 ## Utah
 
-7 direct · 1 indexed only · 0 unresolved
+8 direct · 0 indexed only · 0 unresolved
 
 ### Brigham Young University
 
@@ -443,14 +443,14 @@ UNITID 496405 · First major · Direct evidence
 
 ### Southern Utah University
 
-UNITID 230603 · First major · **Indexed excerpt only**
+UNITID 230603 · First major · Direct evidence
 
-**Philosophy major, historical** · Undated
+**Historical philosophy BA/BS, teach-out** · Undated
 
-[Philosophy Major, p. 1 · Philosophy Electives, p. 1](<https://www.suu.edu/hss/languages/philosophy/pdf/philosophy-major-minor.pdf#page=1>)
+[Historical worksheet, p. 1, Philosophy Major and Philosophy Electives](<https://www.suu.edu/hss/languages/philosophy/pdf/philosophy-major-minor.pdf#page=1>)
 
-- **Prescribed** · PHIL 1250, PHIL 3200, PHIL 3300, PHIL 3400, PHIL 3500, PHIL 3700, PHIL 4010, PHIL 4110, PHIL 4120. Indexed source only. The historical worksheet prescribes these courses in a 36-hour major. The university is phasing out this degree. The listed URL returned HTTP 404.
-- **Elective** · PHIL 1000, PHIL 3011, PHIL 4900, PHIL 4850. Indexed source only. The historical worksheet lists nine elective hours. The university is phasing out this degree. The listed URL returned HTTP 404.
+- **Requirements** · 36 hours. PHIL 1250, 3200, 3300, 3400, 3500, 3700, 4010 senior seminar, 4110 and 4120. Select nine hours from 1000, 3011, 4900 and 4850.
+- **Limits** · The undated worksheet survives in a cached copy. The earlier review recorded a 404 at this address. The university discontinued the BA/BS and retained the minor. Students already enrolled under the 2024–25 or an earlier catalog can finish through summer 2027. The notice does not date the worksheet. <https://www.suu.edu/erm/compliance/hb265/programs.html>
 
 **Dated course documents**
 

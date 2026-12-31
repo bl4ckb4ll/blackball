@@ -3,7 +3,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 100706	University of Alabama in Huntsville	AL	first	twelve	direct	../../majors/majors.tsv	100706	1	2	2	1	east-south-central.md#alabama	0
 100751	The University of Alabama	AL	first	outline	direct	../curricula/majors.tsv	University of Alabama	12	9	13	8	east-south-central.md#alabama	0
 100858	Auburn University	AL	first	history	direct	../readings/programs.tsv	Auburn University	6		5	1	east-south-central.md#alabama	0
-101693	University of Mobile	AL	first	missing	none	../curricula/gaps.tsv	101693	3		0		east-south-central.md#alabama	0
+101693	University of Mobile	AL	first	review	direct	review.tsv	101693	3		0		east-south-central.md#alabama	0
 102049	Samford University	AL	first	outline	direct	../curricula/majors.tsv	Samford University	0		5	2	east-south-central.md#alabama	0
 102094	University of South Alabama	AL	first	outline	direct	../curricula/majors.tsv	University of South Alabama	1	8	4	7	east-south-central.md#alabama	0
 102553	University of Alaska Anchorage	AK	first	outline	direct	../curricula/majors.tsv	University of Alaska Anchorage	0		3		pacific.md#alaska	0
@@ -16,7 +16,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 106458	Arkansas State University	AR	first	extension	direct	majors.tsv	106458	4		2	2	west-south-central.md#arkansas	0
 106704	University of Central Arkansas	AR	first	outline	direct	../curricula/majors.tsv	University of Central Arkansas	7	1	6	1	west-south-central.md#arkansas	0
 107080	Hendrix College	AR	first	outline	direct	../curricula/majors.tsv	Hendrix College	3		0	4	west-south-central.md#arkansas	0
-107141	John Brown University	AR	first	missing	none	../curricula/gaps.tsv	107141	1		4		west-south-central.md#arkansas	0
+107141	John Brown University	AR	first	review	direct	review.tsv	107141	1		4		west-south-central.md#arkansas	0
 107512	Ouachita Baptist University	AR	first	extension	direct	majors.tsv	107512	2		1	2	west-south-central.md#arkansas	0
 107558	University of the Ozarks	AR	first	extension	direct	majors.tsv	107558	1	2	0	1	west-south-central.md#arkansas	0
 109785	Azusa Pacific University	CA	first	outline	direct	../curricula/majors.tsv	Azusa Pacific University	0		2		pacific.md#california	0
@@ -47,7 +47,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 110714	University of California-Santa Cruz	CA	first	outline	direct	../curricula/majors.tsv	University of California, Santa Cruz	40	9	43	6	pacific.md#california	0
 111948	Chapman University	CA	first	extension	direct	majors.tsv	111948	19	3	8	4	pacific.md#california	0
 112260	Claremont McKenna College	CA	first	supplement	direct	../2026-12-30/majors.tsv	112260	7	8	8	11	pacific.md#california	0
-114813	Fresno Pacific University	CA	first	missing	none	../curricula/gaps.tsv	114813	0	1	2		pacific.md#california	0
+114813	Fresno Pacific University	CA	first	review	direct	review.tsv	114813	0	1	2		pacific.md#california	0
 115755	California State Polytechnic University-Humboldt	CA	first	outline	direct	../curricula/majors.tsv	California State Polytechnic University, Humboldt	3		2		pacific.md#california	0
 117140	University of La Verne	CA	first	outline	direct	../curricula/majors.tsv	University of La Verne	1		1		pacific.md#california	0
 117946	Loyola Marymount University	CA	first	outline	direct	../curricula/majors.tsv	Loyola Marymount University	14	2	13	6	pacific.md#california	0
@@ -86,10 +86,10 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 128498	Albertus Magnus College	CT	first	outline	direct	../curricula/majors.tsv	Albertus Magnus College	2		0		new-england.md#connecticut	0
 128771	Central Connecticut State University	CT	first	outline	direct	../curricula/majors.tsv	Central Connecticut State University	0	1	4		new-england.md#connecticut	0
 128902	Connecticut College	CT	first	outline	direct	../curricula/majors.tsv	Connecticut College	3	1	2	5	new-england.md#connecticut	0
-129020	University of Connecticut	CT	first	history	indexed	../readings/programs.tsv	University of Connecticut	10	5	14	5	new-england.md#connecticut	0
+129020	University of Connecticut	CT	first	review	direct	review.tsv	129020	10	5	14	5	new-england.md#connecticut	0
 129215	Eastern Connecticut State University	CT	first	outline	direct	../curricula/majors.tsv	Eastern Connecticut State University	2		1	2	new-england.md#connecticut	0
 129242	Fairfield University	CT	first	outline	direct	../curricula/majors.tsv	Fairfield University	2		0	2	new-england.md#connecticut	0
-129525	University of Hartford	CT	first	missing	none	../curricula/gaps.tsv	129525	2	1	0		new-england.md#connecticut	0
+129525	University of Hartford	CT	first	review	direct	review.tsv	129525	2	1	0		new-england.md#connecticut	0
 129534	Holy Apostles College and Seminary	CT	first	outline	direct	../curricula/majors.tsv	Holy Apostles College and Seminary	12	4	12		new-england.md#connecticut	0
 130226	Quinnipiac University	CT	first	outline	direct	../curricula/majors.tsv	Quinnipiac University	1	1			new-england.md#connecticut	0
 130253	Sacred Heart University	CT	first	outline	direct	../curricula/majors.tsv	Sacred Heart University	3	2	3	2	new-england.md#connecticut	0
@@ -98,7 +98,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 130697	Wesleyan University	CT	first	outline	direct	../curricula/majors.tsv	Wesleyan University	14	4	14	2	new-england.md#connecticut	0
 130794	Yale University	CT	first	history	direct	../readings/programs.tsv	Yale University	16	7	21	7	new-england.md#connecticut	3
 130943	University of Delaware	DE	first	history	direct	../readings/programs.tsv	University of Delaware	6	2	12	7	south-atlantic.md#delaware	1
-131159	American University	DC	first	missing	none	../curricula/gaps.tsv	131159	4	4	13	5	south-atlantic.md#district-of-columbia	0
+131159	American University	DC	first	review	direct	review.tsv	131159	4	4	13	5	south-atlantic.md#district-of-columbia	0
 131283	The Catholic University of America	DC	first	outline	direct	../curricula/majors.tsv	The Catholic University of America	20		30	3	south-atlantic.md#district-of-columbia	0
 131450	Gallaudet University	DC	first	extension	direct	majors.tsv	131450	1		0		south-atlantic.md#district-of-columbia	0
 131469	George Washington University	DC	first	outline	direct	../curricula/majors.tsv	George Washington University	11	7	19	15	south-atlantic.md#district-of-columbia	0
@@ -107,7 +107,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 132471	Barry University	FL	first	outline	direct	../curricula/majors.tsv	Barry University	1		0		south-atlantic.md#florida	0
 132903	University of Central Florida	FL	first	history	direct	../readings/programs.tsv	University of Central Florida	26		27	1	south-atlantic.md#florida	10
 133492	Eckerd College	FL	first	supplement	direct	../2026-12-30/majors.tsv	133492	3	3	2		south-atlantic.md#florida	0
-133669	Florida Atlantic University	FL	first	history	indexed	../readings/programs.tsv	Florida Atlantic University	3		7		south-atlantic.md#florida	0
+133669	Florida Atlantic University	FL	first	review	direct	review.tsv	133669	3		7		south-atlantic.md#florida	0
 133951	Florida International University	FL	first	history	direct	../readings/programs.tsv	Florida International University	17	9	18	6	south-atlantic.md#florida	5
 134079	Florida Southern College	FL	first	outline	direct	../curricula/majors.tsv	Florida Southern College	4		0	2	south-atlantic.md#florida	0
 134097	Florida State University	FL	first	history	direct	../readings/programs.tsv	Florida State University	22	10	19	5	south-atlantic.md#florida	1
@@ -116,7 +116,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 135726	University of Miami	FL	first	outline	direct	../curricula/majors.tsv	University of Miami	5	10	6	5	south-atlantic.md#florida	0
 136172	University of North Florida	FL	first	history	direct	../readings/programs.tsv	University of North Florida	11	1	7	3	south-atlantic.md#florida	0
 136215	Nova Southeastern University	FL	first	outline	direct	../curricula/majors.tsv	Nova Southeastern University	2		0		south-atlantic.md#florida	0
-136330	Palm Beach Atlantic University	FL	first	missing	none	../curricula/gaps.tsv	136330	2		3		south-atlantic.md#florida	0
+136330	Palm Beach Atlantic University	FL	first	review	direct	review.tsv	136330	2		3		south-atlantic.md#florida	0
 136950	Rollins College	FL	first	outline	direct	../curricula/majors.tsv	Rollins College	7	4	8	4	south-atlantic.md#florida	0
 137272	St. John Vianney College Seminary	FL	first	extension	direct	majors.tsv	137272	10		11		south-atlantic.md#florida	0
 137351	University of South Florida	FL	first	history	direct	../readings/programs.tsv	University of South Florida	18	3	21	2	south-atlantic.md#florida	0
@@ -149,7 +149,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 144740	DePaul University	IL	first	outline	direct	../curricula/majors.tsv	DePaul University	20	3	13	5	east-north-central.md#illinois	0
 144892	Eastern Illinois University	IL	first	outline	direct	../curricula/majors.tsv	Eastern Illinois University	3	5	2	2	east-north-central.md#illinois	0
 144962	Elmhurst University	IL	first	outline	direct	../curricula/majors.tsv	Elmhurst University	1	1	4	3	east-north-central.md#illinois	0
-145600	University of Illinois Chicago	IL	first	history	indexed	../readings/programs.tsv	University of Illinois Chicago	6	2	8		east-north-central.md#illinois	0
+145600	University of Illinois Chicago	IL	first	review	direct	review.tsv	145600	6	2	8		east-north-central.md#illinois	0
 145619	Benedictine University	IL	first	extension	direct	majors.tsv	145619	1		0	2	east-north-central.md#illinois	0
 145637	University of Illinois Urbana-Champaign	IL	first	outline	direct	../curricula/majors.tsv	University of Illinois Urbana-Champaign	21	7	22	14	east-north-central.md#illinois	0
 145646	Illinois Wesleyan University	IL	first	outline	direct	../curricula/majors.tsv	Illinois Wesleyan University	1	1	0	2	east-north-central.md#illinois	0
@@ -157,7 +157,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 146427	Knox College	IL	first	outline	direct	../curricula/majors.tsv	Knox College	1	2	6	2	east-north-central.md#illinois	0
 146481	Lake Forest College	IL	first	outline	direct	../curricula/majors.tsv	Lake Forest College	7	5	3	5	east-north-central.md#illinois	0
 146612	Lewis University	IL	first	supplement	direct	../2026-12-30/majors.tsv	146612	1		2		east-north-central.md#illinois	0
-146719	Loyola University Chicago	IL	first	history	indexed	../readings/programs.tsv	Loyola University Chicago	22	8	17	3	east-north-central.md#illinois	0
+146719	Loyola University Chicago	IL	first	review	direct	review.tsv	146719	22	8	17	3	east-north-central.md#illinois	0
 147244	Millikin University	IL	first	extension	direct	majors.tsv	147244	1	3	1	1	east-north-central.md#illinois	0
 147341	Monmouth College	IL	first	supplement	direct	../2026-12-30/majors.tsv	147341	1	2	0		east-north-central.md#illinois	0
 147660	North Central College	IL	first	supplement	direct	../2026-12-30/majors.tsv	147660	3	2	1	3	east-north-central.md#illinois	0
@@ -171,7 +171,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 148654	University of Illinois Springfield	IL	first	supplement	direct	../2026-12-30/majors.tsv	148654	2		5		east-north-central.md#illinois	0
 149222	Southern Illinois University-Carbondale	IL	first	outline	direct	../curricula/majors.tsv	Southern Illinois University Carbondale	3	2	1	1	east-north-central.md#illinois	0
 149231	Southern Illinois University Edwardsville	IL	first	history	direct	../readings/programs.tsv	Southern Illinois University Edwardsville	4	1	5	1	east-north-central.md#illinois	0
-149505	Trinity Christian College	IL	first	missing	none	../curricula/gaps.tsv	149505	1		0		east-north-central.md#illinois	0
+149505	Trinity Christian College	IL	first	review	direct	review.tsv	149505	1		0		east-north-central.md#illinois	0
 149781	Wheaton College	IL	first	outline	direct	../curricula/majors.tsv	Wheaton College	17	2	13	6	east-north-central.md#illinois	0
 150136	Ball State University	IN	first	outline	direct	../curricula/majors.tsv	Ball State University	5	1	2	2	east-north-central.md#indiana	0
 150145	Bethel University	IN	first	extension	direct	majors.tsv	150145	1		0	1	east-north-central.md#indiana	0
@@ -205,8 +205,8 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 153384	Grinnell College	IA	first	history	direct	../readings/programs.tsv	Grinnell College	4	2	8	4	west-north-central.md#iowa	0
 153603	Iowa State University	IA	first	outline	direct	../curricula/majors.tsv	Iowa State University	8	1	2		west-north-central.md#iowa	0
 153658	University of Iowa	IA	first	history	direct	../readings/programs.tsv	University of Iowa	11		19	1	west-north-central.md#iowa	0
-153825	Loras College	IA	first	missing	none	../curricula/gaps.tsv	153825	4	3	2	1	west-north-central.md#iowa	0
-153834	Luther College	IA	first	missing	none	../curricula/gaps.tsv	153834	1	1			west-north-central.md#iowa	0
+153825	Loras College	IA	first	review	direct	review.tsv	153825	4	3	2	1	west-north-central.md#iowa	0
+153834	Luther College	IA	first	review	direct	review.tsv	153834	1	1			west-north-central.md#iowa	0
 154013	Mount Mercy University	IA	second_only	outline	direct	../curricula/majors.tsv	Mount Mercy University	0		0	1	west-north-central.md#iowa	0
 154095	University of Northern Iowa	IA	first	history	direct	../readings/programs.tsv	University of Northern Iowa	3	2	5	1	west-north-central.md#iowa	0
 154235	Saint Ambrose University	IA	first	outline	direct	../curricula/majors.tsv	St. Ambrose University	0	1	4		west-north-central.md#iowa	0
@@ -214,14 +214,14 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 154688	Baker University	KS	first	outline	direct	../curricula/majors.tsv	Baker University	1		0		west-north-central.md#kansas	0
 154712	Benedictine College	KS	first	outline	direct	../curricula/majors.tsv	Benedictine College	6	16	10	8	west-north-central.md#kansas	0
 155061	Fort Hays State University	KS	first	extension	direct	majors.tsv	155061	6		6		west-north-central.md#kansas	0
-155317	University of Kansas	KS	first	history	indexed	../readings/programs.tsv	University of Kansas	9	6	19	2	west-north-central.md#kansas	0
+155317	University of Kansas	KS	first	review	direct	review.tsv	155317	9	6	19	2	west-north-central.md#kansas	0
 155335	Newman University	KS	first	outline	direct	../curricula/majors.tsv	Newman University	5		6		west-north-central.md#kansas	0
 155399	Kansas State University	KS	first	outline	direct	../curricula/majors.tsv	Kansas State University	3	5	3	2	west-north-central.md#kansas	0
 155900	Southwestern College	KS	first	extension	direct	majors.tsv	155900			1		west-north-central.md#kansas	0
 156082	Washburn University	KS	first	outline	direct	../curricula/majors.tsv	Washburn University	3	2	1	4	west-north-central.md#kansas	0
 156125	Wichita State University	KS	first	outline	direct	../curricula/majors.tsv	Wichita State University	0	3	3		west-north-central.md#kansas	0
 156213	Asbury University	KY	first	outline	direct	../curricula/majors.tsv	Asbury University	2		0		east-south-central.md#kentucky	0
-156286	Bellarmine University	KY	first	missing	none	../curricula/gaps.tsv	156286	0		1	3	east-south-central.md#kentucky	0
+156286	Bellarmine University	KY	first	review	direct	review.tsv	156286	0		1	3	east-south-central.md#kentucky	0
 156295	Berea College	KY	first	outline	direct	../curricula/majors.tsv	Berea College	1		1		east-south-central.md#kentucky	0
 156408	Centre College	KY	first	outline	direct	../curricula/majors.tsv	Centre College	0	2	3		east-south-central.md#kentucky	0
 156620	Eastern Kentucky University	KY	first	outline	direct	../curricula/majors.tsv	Eastern Kentucky University	1		3		east-south-central.md#kentucky	0
@@ -250,7 +250,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 163268	University of Maryland-Baltimore County	MD	first	history	direct	../readings/programs.tsv	University of Maryland-Baltimore County	6	1	8		south-atlantic.md#maryland	4
 163286	University of Maryland-College Park	MD	first	history	direct	../readings/programs.tsv	University of Maryland-College Park	13	2	20	3	south-atlantic.md#maryland	2
 163453	Morgan State University	MD	first	outline	direct	../curricula/majors.tsv	Morgan State University	1		2		south-atlantic.md#maryland	0
-163462	Mount St. Mary's University	MD	first	missing	none	../curricula/gaps.tsv	163462	2	2	1		south-atlantic.md#maryland	0
+163462	Mount St. Mary's University	MD	first	review	direct	review.tsv	163462	2	2	1		south-atlantic.md#maryland	0
 163851	Salisbury University	MD	first	extension	direct	majors.tsv	163851	12	2	4	1	south-atlantic.md#maryland	0
 163912	St. Mary's College of Maryland	MD	first	supplement	direct	../2026-12-30/majors.tsv	163912	1	2	5	4	south-atlantic.md#maryland	0
 164076	Towson University	MD	first	outline	direct	../curricula/majors.tsv	Towson University	10		7		south-atlantic.md#maryland	0
@@ -261,12 +261,12 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 164924	Boston College	MA	first	outline	direct	../curricula/majors.tsv	Boston College	31	40	27	39	new-england.md#massachusetts	0
 164988	Boston University	MA	first	history	direct	../readings/programs.tsv	Boston University	56	11	47	14	new-england.md#massachusetts	2
 165015	Brandeis University	MA	first	outline	direct	../curricula/majors.tsv	Brandeis University	12	10	8	3	new-england.md#massachusetts	0
-165024	Bridgewater State University	MA	first	missing	none	../curricula/gaps.tsv	165024	2		5		new-england.md#massachusetts	0
+165024	Bridgewater State University	MA	first	review	direct	review.tsv	165024	2		5		new-england.md#massachusetts	0
 165334	Clark University	MA	first	history	direct	../readings/programs.tsv	Clark University	4		7	1	new-england.md#massachusetts	0
 165671	Emmanuel College	MA	first	outline	direct	../curricula/majors.tsv	Emmanuel College	1	1	2		new-england.md#massachusetts	0
 165936	Gordon College	MA	first	extension	direct	majors.tsv	165936	0	3	6		new-england.md#massachusetts	0
-166018	Hampshire College	MA	first	missing	none	../curricula/gaps.tsv	166018	1		3		new-england.md#massachusetts	0
-166027	Harvard University	MA	first	history	indexed	../readings/programs.tsv	Harvard University	20	11	29	22	new-england.md#massachusetts	0
+166018	Hampshire College	MA	first	missing	none	gaps.tsv	166018	1		3		new-england.md#massachusetts	0
+166027	Harvard University	MA	first	review	direct	review.tsv	166027	20	11	29	22	new-england.md#massachusetts	0
 166124	College of the Holy Cross	MA	first	history	direct	../readings/programs.tsv	College of the Holy Cross	6	2	8	1	new-england.md#massachusetts	0
 166513	University of Massachusetts-Lowell	MA	first	outline	direct	../curricula/majors.tsv	University of Massachusetts Lowell	5	1	9	4	new-england.md#massachusetts	0
 166629	University of Massachusetts-Amherst	MA	first	history	direct	../readings/programs.tsv	University of Massachusetts-Amherst	21	9	11	8	new-england.md#massachusetts	4
@@ -285,7 +285,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 168148	Tufts University	MA	first	outline	direct	../curricula/majors.tsv	Tufts University	18	17	14	13	new-england.md#massachusetts	0
 168218	Wellesley College	MA	first	outline	direct	../curricula/majors.tsv	Wellesley College	10	6	7	8	new-england.md#massachusetts	0
 168254	Western New England University	MA	first	extension	direct	majors.tsv	168254	1		0		new-england.md#massachusetts	0
-168281	Wheaton College (Massachusetts)	MA	first	missing	none	../curricula/gaps.tsv	168281	6	1	3	3	new-england.md#massachusetts	0
+168281	Wheaton College (Massachusetts)	MA	first	review	direct	review.tsv	168281	6	1	3	3	new-england.md#massachusetts	0
 168342	Williams College	MA	first	outline	direct	../curricula/majors.tsv	Williams College	6	8	10	10	new-england.md#massachusetts	0
 168528	Adrian College	MI	first	supplement	direct	../2026-12-30/majors.tsv	168528	1		1		east-north-central.md#michigan	0
 168546	Albion College	MI	first	supplement	direct	../2026-12-30/majors.tsv	168546	3	2	2	1	east-north-central.md#michigan	0
@@ -315,7 +315,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 173258	Carleton College	MN	first	outline	direct	../curricula/majors.tsv	Carleton College	8	1	15	2	west-north-central.md#minnesota	0
 173300	Concordia College at Moorhead	MN	second_only	outline	direct	../curricula/majors.tsv	Concordia College at Moorhead	0	1	0	1	west-north-central.md#minnesota	0
 173647	Gustavus Adolphus College	MN	first	outline	direct	../curricula/majors.tsv	Gustavus Adolphus College	4		11		west-north-central.md#minnesota	0
-173665	Hamline University	MN	first	missing	none	../curricula/gaps.tsv	173665	2	1	2		west-north-central.md#minnesota	0
+173665	Hamline University	MN	first	review	direct	review.tsv	173665	2	1	2		west-north-central.md#minnesota	0
 173902	Macalester College	MN	first	history	direct	../readings/programs.tsv	Macalester College	6	2	7	2	west-north-central.md#minnesota	4
 173920	Minnesota State University-Mankato	MN	first	outline	direct	../curricula/majors.tsv	Minnesota State University, Mankato	1		0		west-north-central.md#minnesota	0
 174020	Metropolitan State University	MN	first	outline	direct	../curricula/majors.tsv	Metropolitan State University (Minnesota)	4		1	1	west-north-central.md#minnesota	0
@@ -326,17 +326,17 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 174747	College of Saint Benedict	MN	first	outline	direct	../curricula/majors.tsv	College of Saint Benedict and Saint John's University	2		0		west-north-central.md#minnesota	0
 174783	Saint Cloud State University	MN	first	extension	direct	majors.tsv	174783	3		2	1	west-north-central.md#minnesota	0
 174792	Saint Johns University	MN	first	outline	direct	../curricula/majors.tsv	College of Saint Benedict and Saint John's University	0		2	2	west-north-central.md#minnesota	0
-174817	Saint Mary's University of Minnesota	MN	first	missing	none	../curricula/gaps.tsv	174817	3		9		west-north-central.md#minnesota	0
+174817	Saint Mary's University of Minnesota	MN	first	review	direct	review.tsv	174817	3		9		west-north-central.md#minnesota	0
 174844	St Olaf College	MN	first	outline	direct	../curricula/majors.tsv	St. Olaf College	6	5	10	4	west-north-central.md#minnesota	0
 174899	The College of Saint Scholastica	MN	second_only	outline	direct	../curricula/majors.tsv	College of St. Scholastica	0		0	1	west-north-central.md#minnesota	0
 174914	University of St Thomas	MN	first	outline	direct	../curricula/majors.tsv	University of St. Thomas (Minnesota)	19	11	16	11	west-north-central.md#minnesota	0
 175005	St Catherine University	MN	first	outline	direct	../curricula/majors.tsv	St. Catherine University	4		3		west-north-central.md#minnesota	0
-175078	Southwest Minnesota State University	MN	first	missing	none	../curricula/gaps.tsv	175078	0	1	2		west-north-central.md#minnesota	0
+175078	Southwest Minnesota State University	MN	first	review	direct	review.tsv	175078	0	1	2		west-north-central.md#minnesota	0
 175980	Millsaps College	MS	first	outline	direct	../curricula/majors.tsv	Millsaps College	0		1		east-south-central.md#mississippi	0
-176017	University of Mississippi	MS	first	history	indexed	../readings/programs.tsv	University of Mississippi	5		2		east-south-central.md#mississippi	8
+176017	University of Mississippi	MS	first	review	direct	review.tsv	176017	5		2		east-south-central.md#mississippi	8
 176080	Mississippi State University	MS	first	outline	direct	../curricula/majors.tsv	Mississippi State University	6		7		east-south-central.md#mississippi	0
 176372	University of Southern Mississippi	MS	first	extension	direct	majors.tsv	176372	5	2			east-south-central.md#mississippi	0
-177065	Columbia College	MO	first	missing	none	../curricula/gaps.tsv	177065	1		0		west-north-central.md#missouri	0
+177065	Columbia College	MO	first	review	direct	review.tsv	177065	1		0		west-north-central.md#missouri	0
 177083	Conception Seminary College	MO	first	outline	direct	../curricula/majors.tsv	Conception Seminary College	3		7		west-north-central.md#missouri	0
 177339	Evangel University	MO	first	outline	direct	../curricula/majors.tsv	Evangel University	0		4		west-north-central.md#missouri	0
 177968	Lindenwood University	MO	first	extension	direct	majors.tsv	177968	3	1	3	4	west-north-central.md#missouri	0
@@ -353,7 +353,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 179894	Webster University	MO	first	extension	direct	majors.tsv	179894	4		2	1	west-north-central.md#missouri	0
 179955	William Jewell College	MO	second_only	extension	direct	majors.tsv	179955	0	1	0	1	west-north-central.md#missouri	0
 180106	Carroll College	MT	first	outline	direct	../curricula/majors.tsv	Carroll College	1	1	2	2	mountain.md#montana	0
-180461	Montana State University	MT	first	history	indexed	../readings/programs.tsv	Montana State University	5	4	7	2	mountain.md#montana	2
+180461	Montana State University	MT	first	review	direct	review.tsv	180461	5	4	7	2	mountain.md#montana	2
 180489	The University of Montana	MT	first	outline	direct	../curricula/majors.tsv	University of Montana	10		4	1	mountain.md#montana	0
 181002	Creighton University	NE	first	outline	direct	../curricula/majors.tsv	Creighton University	8	2	6	3	west-north-central.md#nebraska	0
 181394	University of Nebraska at Omaha	NE	first	outline	direct	../curricula/majors.tsv	University of Nebraska Omaha	2	4	1	4	west-north-central.md#nebraska	0
@@ -368,16 +368,16 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 184782	Rowan University	NJ	first	outline	direct	../curricula/majors.tsv	Rowan University	7		10		middle-atlantic.md#new-jersey	0
 185129	New Jersey City University	NJ	first	supplement	direct	../2026-12-30/majors.tsv	185129	3		2		middle-atlantic.md#new-jersey	0
 185590	Montclair State University	NJ	first	twelve	direct	../../majors/majors.tsv	185590	7		10		middle-atlantic.md#new-jersey	0
-186131	Princeton University	NJ	first	history	indexed	../readings/programs.tsv	Princeton University	20		21		middle-atlantic.md#new-jersey	4
+186131	Princeton University	NJ	first	review	direct	review.tsv	186131	20		21		middle-atlantic.md#new-jersey	4
 186201	Ramapo College of New Jersey	NJ	first	outline	direct	../curricula/majors.tsv	Ramapo College of New Jersey	0		2		middle-atlantic.md#new-jersey	0
 186283	Rider University	NJ	first	twelve	direct	../../majors/majors.tsv	186283	0		2		middle-atlantic.md#new-jersey	0
 186371	Rutgers University-Camden	NJ	first	history	direct	../readings/programs.tsv	Rutgers University-Camden	6		3		middle-atlantic.md#new-jersey	0
 186380	Rutgers University-New Brunswick	NJ	first	history	direct	../readings/programs.tsv	Rutgers University-New Brunswick	23		35		middle-atlantic.md#new-jersey	4
 186399	Rutgers University-Newark	NJ	first	history	direct	../readings/programs.tsv	Rutgers University-Newark	3		6		middle-atlantic.md#new-jersey	0
 186432	Saint Peter's University	NJ	first	outline	direct	../curricula/majors.tsv	Saint Peter's University	1		0		middle-atlantic.md#new-jersey	0
-186584	Seton Hall University	NJ	first	outline	indexed	../curricula/majors.tsv	Seton Hall University	2	19	2	16	middle-atlantic.md#new-jersey	0
+186584	Seton Hall University	NJ	first	review	direct	review.tsv	186584	2	19	2	16	middle-atlantic.md#new-jersey	0
 187134	The College of New Jersey	NJ	first	outline	direct	../curricula/majors.tsv	The College of New Jersey	3		1		middle-atlantic.md#new-jersey	0
-187444	William Paterson University of New Jersey	NJ	first	history	indexed	../readings/programs.tsv	William Paterson University of New Jersey	1		1		middle-atlantic.md#new-jersey	0
+187444	William Paterson University of New Jersey	NJ	first	review	direct	review.tsv	187444	1		1		middle-atlantic.md#new-jersey	0
 187985	University of New Mexico-Main Campus	NM	first	history	direct	../readings/programs.tsv	University of New Mexico-Main Campus	14	9	16	16	mountain.md#new-mexico	1
 188030	New Mexico State University-Main Campus	NM	first	outline	direct	../curricula/majors.tsv	New Mexico State University	8		6		mountain.md#new-mexico	0
 188429	Adelphi University	NY	first	extension	direct	majors.tsv	188429	4		1		middle-atlantic.md#new-york	0
@@ -391,7 +391,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 190549	CUNY Brooklyn College	NY	first	outline	direct	../curricula/majors.tsv	CUNY Brooklyn College	17	1	14	1	middle-atlantic.md#new-york	0
 190558	College of Staten Island CUNY	NY	first	extension	direct	majors.tsv	190558	4		4		middle-atlantic.md#new-york	0
 190567	CUNY City College	NY	first	outline	direct	../curricula/majors.tsv	CUNY City College of New York	12	4	9	2	middle-atlantic.md#new-york	0
-190594	CUNY Hunter College	NY	first	history	indexed	../readings/programs.tsv	CUNY Hunter College	14	1	20	5	middle-atlantic.md#new-york	0
+190594	CUNY Hunter College	NY	first	review	direct	review.tsv	190594	14	1	20	5	middle-atlantic.md#new-york	0
 190600	CUNY John Jay College of Criminal Justice	NY	first	outline	direct	../curricula/majors.tsv	CUNY John Jay College of Criminal Justice	10	1	5	2	middle-atlantic.md#new-york	0
 190637	CUNY Lehman College	NY	first	outline	direct	../curricula/majors.tsv	CUNY Lehman College	11	1	14	1	middle-atlantic.md#new-york	0
 190664	CUNY Queens College	NY	first	outline	direct	../curricula/majors.tsv	CUNY Queens College	3	4	4	1	middle-atlantic.md#new-york	0
@@ -401,7 +401,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 191533	Hartwick College	NY	second_only	extension	direct	majors.tsv	191533	0	1	0	3	middle-atlantic.md#new-york	0
 191630	Hobart William Smith Colleges	NY	first	outline	direct	../curricula/majors.tsv	Hobart and William Smith Colleges	8	4	11	1	middle-atlantic.md#new-york	0
 191649	Hofstra University	NY	first	supplement	direct	../2026-12-30/majors.tsv	191649	4	3	10	4	middle-atlantic.md#new-york	0
-191931	Iona University	NY	first	missing	none	../curricula/gaps.tsv	191931	1	1	2	1	middle-atlantic.md#new-york	0
+191931	Iona University	NY	first	review	direct	review.tsv	191931	1	1	2	1	middle-atlantic.md#new-york	0
 191968	Ithaca College	NY	first	outline	direct	../curricula/majors.tsv	Ithaca College	1		4	3	middle-atlantic.md#new-york	0
 192323	Le Moyne College	NY	first	extension	direct	majors.tsv	192323	2		2		middle-atlantic.md#new-york	0
 192703	Manhattan University	NY	first	outline	direct	../curricula/majors.tsv	Manhattan University	0	1	12	4	middle-atlantic.md#new-york	0
@@ -409,7 +409,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 192819	Marist University	NY	first	supplement	direct	../2026-12-30/majors.tsv	192819	5	1	4	3	middle-atlantic.md#new-york	0
 193292	Molloy University	NY	second_only	supplement	direct	../2026-12-30/majors.tsv	193292	0	3	0	1	middle-atlantic.md#new-york	0
 193399	University of Mount Saint Vincent	NY	first	extension	direct	majors.tsv	193399	1		1	2	middle-atlantic.md#new-york	0
-193584	Nazareth University	NY	first	missing	none	../curricula/gaps.tsv	193584	1		1		middle-atlantic.md#new-york	0
+193584	Nazareth University	NY	first	review	direct	review.tsv	193584	1		1		middle-atlantic.md#new-york	0
 193654	The New School	NY	first	outline	direct	../curricula/majors.tsv	The New School	12	1	9	1	middle-atlantic.md#new-york	0
 193900	New York University	NY	first	outline	direct	../curricula/majors.tsv	New York University	51	25	37	19	middle-atlantic.md#new-york	0
 193973	Niagara University	NY	first	outline	direct	../curricula/majors.tsv	Niagara University	1		0		middle-atlantic.md#new-york	0
@@ -437,7 +437,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 196194	State University of New York at Oswego	NY	first	extension	direct	majors.tsv	196194	1		0	2	middle-atlantic.md#new-york	0
 196200	SUNY College at Potsdam	NY	second_only	extension	direct	majors.tsv	196200	0	2	0		middle-atlantic.md#new-york	0
 196219	SUNY at Purchase College	NY	first	supplement	direct	../2026-12-30/majors.tsv	196219	4	1	3	2	middle-atlantic.md#new-york	0
-196246	State University of New York at Plattsburgh	NY	second_only	missing	none	../curricula/gaps.tsv	196246	0	1	0		middle-atlantic.md#new-york	0
+196246	State University of New York at Plattsburgh	NY	second_only	review	direct	review.tsv	196246	0	1	0		middle-atlantic.md#new-york	0
 196413	Syracuse University	NY	first	outline	direct	../curricula/majors.tsv	Syracuse University	11	9	14	10	middle-atlantic.md#new-york	0
 196866	Union College	NY	first	extension	direct	majors.tsv	196866	2	6	3	3	middle-atlantic.md#new-york	0
 197036	United States Military Academy	NY	first	outline	direct	../curricula/majors.tsv	United States Military Academy	9		14	4	middle-atlantic.md#new-york	0
@@ -445,7 +445,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 197708	Yeshiva University	NY	first	history	direct	../readings/programs.tsv	Yeshiva University	2		2		middle-atlantic.md#new-york	1
 197869	Appalachian State University	NC	first	supplement	direct	../2026-12-30/majors.tsv	197869	14		14	1	south-atlantic.md#north-carolina	0
 197984	Belmont Abbey College	NC	first	outline	direct	../curricula/majors.tsv	Belmont Abbey College	7	1	2		south-atlantic.md#north-carolina	0
-198385	Davidson College	NC	first	missing	none	../curricula/gaps.tsv	198385	8	3	6	2	south-atlantic.md#north-carolina	0
+198385	Davidson College	NC	first	review	direct	review.tsv	198385	8	3	6	2	south-atlantic.md#north-carolina	0
 198419	Duke University	NC	first	outline	direct	../curricula/majors.tsv	Duke University	6	4	7	7	south-atlantic.md#north-carolina	0
 198464	East Carolina University	NC	first	supplement	direct	../2026-12-30/majors.tsv	198464	6	3	4	1	south-atlantic.md#north-carolina	0
 198516	Elon University	NC	first	outline	direct	../curricula/majors.tsv	Elon University	3		3	2	south-atlantic.md#north-carolina	0
@@ -471,19 +471,19 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 202480	University of Dayton	OH	first	outline	direct	../curricula/majors.tsv	University of Dayton	11	1	9	2	east-north-central.md#ohio	0
 202523	Denison University	OH	first	outline	direct	../curricula/majors.tsv	Denison University	6	4	4	1	east-north-central.md#ohio	0
 203368	John Carroll University	OH	first	outline	direct	../curricula/majors.tsv	John Carroll University	3	2	5		east-north-central.md#ohio	0
-203517	Kent State University at Kent	OH	first	history	indexed	../readings/programs.tsv	Kent State University at Kent	6		2		east-north-central.md#ohio	0
+203517	Kent State University at Kent	OH	first	review	direct	review.tsv	203517	6		2		east-north-central.md#ohio	0
 203535	Kenyon College	OH	first	history	direct	../readings/programs.tsv	Kenyon College	6	3	10	3	east-north-central.md#ohio	0
-203775	Malone University	OH	second_only	missing	none	../curricula/gaps.tsv	203775	0	1			east-north-central.md#ohio	0
+203775	Malone University	OH	second_only	review	direct	review.tsv	203775	0	1			east-north-central.md#ohio	0
 204024	Miami University-Oxford	OH	first	history	direct	../readings/programs.tsv	Miami University-Oxford	4	9	5	11	east-north-central.md#ohio	0
 204501	Oberlin College	OH	first	twelve	direct	../../majors/majors.tsv	204501	9	3	13	1	east-north-central.md#ohio	0
 204617	Ohio Dominican University	OH	first	outline	direct	../curricula/majors.tsv	Ohio Dominican University	1		1		east-north-central.md#ohio	0
-204635	Ohio Northern University	OH	first	missing	none	../curricula/gaps.tsv	204635	1	2	1		east-north-central.md#ohio	0
+204635	Ohio Northern University	OH	first	review	direct	review.tsv	204635	1	2	1		east-north-central.md#ohio	0
 204796	Ohio State University-Main Campus	OH	first	history	direct	../readings/programs.tsv	Ohio State University-Main Campus	20	1	19	5	east-north-central.md#ohio	2
 204857	Ohio University-Main Campus	OH	first	outline	direct	../curricula/majors.tsv	Ohio University-Main Campus	5		8		east-north-central.md#ohio	0
 204909	Ohio Wesleyan University	OH	first	extension	direct	majors.tsv	204909	3	2	0	3	east-north-central.md#ohio	0
 205027	Pontifical College Josephinum	OH	first	supplement	direct	../2026-12-30/majors.tsv	205027	5		0		east-north-central.md#ohio	0
 205957	Franciscan University of Steubenville	OH	first	supplement	direct	../2026-12-30/majors.tsv	205957	33	4	31	10	east-north-central.md#ohio	0
-206084	University of Toledo	OH	first	history	indexed	../readings/programs.tsv	University of Toledo	9	2	12	1	east-north-central.md#ohio	0
+206084	University of Toledo	OH	first	review	direct	review.tsv	206084	9	2	12	1	east-north-central.md#ohio	0
 206525	Wittenberg University	OH	first	outline	direct	../curricula/majors.tsv	Wittenberg University	1	2	1	1	east-north-central.md#ohio	0
 206589	The College of Wooster	OH	first	twelve	direct	../../majors/majors.tsv	206589	5	2	7	3	east-north-central.md#ohio	0
 206604	Wright State University-Main Campus	OH	first	extension	direct	majors.tsv	206604	3		2		east-north-central.md#ohio	0
@@ -498,15 +498,15 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 209065	Linfield University	OR	first	outline	direct	../curricula/majors.tsv	Linfield University	1	1	3	1	pacific.md#oregon	0
 209241	Mount Angel Seminary	OR	first	supplement	direct	../2026-12-30/majors.tsv	209241	8		6		pacific.md#oregon	0
 209542	Oregon State University	OR	first	outline	direct	../curricula/majors.tsv	Oregon State University	10	4	17	2	pacific.md#oregon	0
-209551	University of Oregon	OR	first	history	indexed	../readings/programs.tsv	University of Oregon	21	8	28	4	pacific.md#oregon	10
+209551	University of Oregon	OR	first	review	direct	review.tsv	209551	21	8	28	4	pacific.md#oregon	10
 209612	Pacific University	OR	first	supplement	direct	../2026-12-30/majors.tsv	209612	5	2	2	1	pacific.md#oregon	0
 209807	Portland State University	OR	first	history	direct	../readings/programs.tsv	Portland State University	15	1	7		pacific.md#oregon	0
 209825	University of Portland	OR	first	outline	direct	../curricula/majors.tsv	University of Portland	5	1	3	2	pacific.md#oregon	0
-209922	Reed College	OR	first	history	indexed	../readings/programs.tsv	Reed College	9		9		pacific.md#oregon	0
+209922	Reed College	OR	first	review	direct	review.tsv	209922	9		9		pacific.md#oregon	0
 210401	Willamette University	OR	first	history	direct	../readings/programs.tsv	Willamette University	5		5	1	pacific.md#oregon	0
-210571	Albright College	PA	first	missing	none	../curricula/gaps.tsv	210571	0	2	1	1	middle-atlantic.md#pennsylvania	0
+210571	Albright College	PA	first	review	direct	review.tsv	210571	0	2	1	1	middle-atlantic.md#pennsylvania	0
 210669	Allegheny College	PA	first	outline	direct	../curricula/majors.tsv	Allegheny College	0		2	1	middle-atlantic.md#pennsylvania	0
-210739	DeSales University	PA	first	missing	none	../curricula/gaps.tsv	210739	0		1	2	middle-atlantic.md#pennsylvania	0
+210739	DeSales University	PA	first	review	direct	review.tsv	210739	0		1	2	middle-atlantic.md#pennsylvania	0
 210775	Alvernia University	PA	first	outline	direct	../curricula/majors.tsv	Alvernia University	1	1	0		middle-atlantic.md#pennsylvania	0
 211088	Arcadia University	PA	first	extension	direct	majors.tsv	211088	1		0	1	middle-atlantic.md#pennsylvania	0
 211273	Bryn Mawr College	PA	first	outline	direct	../curricula/majors.tsv	Bryn Mawr College	5	1	9	1	middle-atlantic.md#pennsylvania	0
@@ -538,12 +538,12 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 213996	Messiah University	PA	first	extension	direct	majors.tsv	213996	2	1	1		middle-atlantic.md#pennsylvania	0
 214041	Millersville University of Pennsylvania	PA	first	outline	direct	../curricula/majors.tsv	Millersville University of Pennsylvania	3	3	1	1	middle-atlantic.md#pennsylvania	0
 214069	Misericordia University	PA	first	extension	direct	majors.tsv	214069	0		1		middle-atlantic.md#pennsylvania	0
-214157	Moravian University	PA	first	history	indexed	../readings/programs.tsv	Moravian University	2	2	1	2	middle-atlantic.md#pennsylvania	4
+214157	Moravian University	PA	first	review	direct	review.tsv	214157	2	2	1	2	middle-atlantic.md#pennsylvania	4
 214175	Muhlenberg College	PA	first	outline	direct	../curricula/majors.tsv	Muhlenberg College	3	6	4	2	middle-atlantic.md#pennsylvania	0
 214777	Pennsylvania State University-Main Campus	PA	first	outline	direct	../curricula/majors.tsv	Pennsylvania State University (University Park)	36		34		middle-atlantic.md#pennsylvania	0
-215062	University of Pennsylvania	PA	first	outline	indexed	../curricula/majors.tsv	University of Pennsylvania	16	10	16	8	middle-atlantic.md#pennsylvania	0
+215062	University of Pennsylvania	PA	first	review	direct	review.tsv	215062	16	10	16	8	middle-atlantic.md#pennsylvania	0
 215293	University of Pittsburgh-Pittsburgh Campus	PA	first	history	direct	../readings/programs.tsv	University of Pittsburgh-Pittsburgh Campus	27	19	39	17	middle-atlantic.md#pennsylvania	1
-215770	Saint Joseph's University - Philadelphia	PA	first	outline	indexed	../curricula/majors.tsv	Saint Joseph's University	3		2	1	middle-atlantic.md#pennsylvania	0
+215770	Saint Joseph's University - Philadelphia	PA	first	review	direct	review.tsv	215770	3		2	1	middle-atlantic.md#pennsylvania	0
 215798	Saint Vincent College	PA	first	outline	direct	../curricula/majors.tsv	Saint Vincent College	1		3	1	middle-atlantic.md#pennsylvania	0
 215929	University of Scranton	PA	first	outline	direct	../curricula/majors.tsv	University of Scranton	5	30	2	24	middle-atlantic.md#pennsylvania	0
 216038	Slippery Rock University of Pennsylvania	PA	first	outline	direct	../curricula/majors.tsv	Slippery Rock University of Pennsylvania	1	2	3	1	middle-atlantic.md#pennsylvania	0
@@ -554,7 +554,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 216357	Thiel College	PA	second_only	outline	direct	../curricula/majors.tsv	Thiel College	0	1	0	2	middle-atlantic.md#pennsylvania	0
 216524	Ursinus College	PA	first	outline	direct	../curricula/majors.tsv	Ursinus College	1		2	1	middle-atlantic.md#pennsylvania	0
 216597	Villanova University	PA	first	outline	direct	../curricula/majors.tsv	Villanova University	8	3	5	5	middle-atlantic.md#pennsylvania	0
-216667	Washington & Jefferson College	PA	first	missing	none	../curricula/gaps.tsv	216667	2		3	1	middle-atlantic.md#pennsylvania	0
+216667	Washington & Jefferson College	PA	first	review	direct	review.tsv	216667	2		3	1	middle-atlantic.md#pennsylvania	0
 216764	West Chester University of Pennsylvania	PA	first	outline	direct	../curricula/majors.tsv	West Chester University of Pennsylvania	2	1	3	1	middle-atlantic.md#pennsylvania	0
 216807	Westminster College	PA	first	extension	direct	majors.tsv	216807	1		0		middle-atlantic.md#pennsylvania	0
 217059	York College of Pennsylvania	PA	first	extension	direct	majors.tsv	217059	1		1		middle-atlantic.md#pennsylvania	0
@@ -565,19 +565,19 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 217518	Roger Williams University	RI	first	extension	direct	majors.tsv	217518	2		0		new-england.md#rhode-island	0
 217536	Salve Regina University	RI	first	outline	direct	../curricula/majors.tsv	Salve Regina University	0	2	1	1	new-england.md#rhode-island	0
 217688	Charleston Southern University	SC	first	extension	direct	majors.tsv	217688	1		1		south-atlantic.md#south-carolina	0
-217819	College of Charleston	SC	first	history	indexed	../readings/programs.tsv	College of Charleston	8	2	7	3	south-atlantic.md#south-carolina	3
+217819	College of Charleston	SC	first	review	direct	review.tsv	217819	8	2	7	3	south-atlantic.md#south-carolina	3
 217882	Clemson University	SC	first	outline	direct	../curricula/majors.tsv	Clemson University	16	3	10	1	south-atlantic.md#south-carolina	0
 217961	Converse University	SC	first	outline	direct	../curricula/majors.tsv	Converse University	0		3		south-atlantic.md#south-carolina	0
-218070	Furman University	SC	first	missing	none	../curricula/gaps.tsv	218070	4	8	8	12	south-atlantic.md#south-carolina	0
+218070	Furman University	SC	first	review	direct	review.tsv	218070	4	8	8	12	south-atlantic.md#south-carolina	0
 218663	University of South Carolina-Columbia	SC	first	outline	direct	../curricula/majors.tsv	University of South Carolina-Columbia	8	2	8	5	south-atlantic.md#south-carolina	0
 218724	Coastal Carolina University	SC	first	outline	direct	../curricula/majors.tsv	Coastal Carolina University	2		4	4	south-atlantic.md#south-carolina	0
 218973	Wofford College	SC	first	outline	direct	../curricula/majors.tsv	Wofford College	6	2	3	5	south-atlantic.md#south-carolina	0
 219000	Augustana University	SD	first	outline	direct	../curricula/majors.tsv	Augustana University	2	4	1	2	west-north-central.md#south-dakota	0
-219471	University of South Dakota	SD	first	missing	none	../curricula/gaps.tsv	219471	2	1	2	1	west-north-central.md#south-dakota	0
+219471	University of South Dakota	SD	first	review	direct	review.tsv	219471	2	1	2	1	west-north-central.md#south-dakota	0
 219602	Austin Peay State University	TN	first	extension	direct	majors.tsv	219602	2		3		east-south-central.md#tennessee	0
-219709	Belmont University	TN	first	missing	none	../curricula/gaps.tsv	219709	4	1	5	1	east-south-central.md#tennessee	0
+219709	Belmont University	TN	first	review	direct	review.tsv	219709	4	1	5	1	east-south-central.md#tennessee	0
 219806	Carson-Newman University	TN	first	outline	direct	../curricula/majors.tsv	Carson-Newman University	1	1	2		east-south-central.md#tennessee	0
-219976	Lipscomb University	TN	first	missing	none	../curricula/gaps.tsv	219976	3	1	6		east-south-central.md#tennessee	0
+219976	Lipscomb University	TN	first	review	direct	review.tsv	219976	3	1	6		east-south-central.md#tennessee	0
 220075	East Tennessee State University	TN	first	outline	direct	../curricula/majors.tsv	East Tennessee State University	4	1	6	1	east-south-central.md#tennessee	0
 220710	Maryville College	TN	first	outline	direct	../curricula/majors.tsv	Maryville College	2		1		east-south-central.md#tennessee	0
 220862	University of Memphis	TN	first	outline	direct	../curricula/majors.tsv	University of Memphis	8	3	6	1	east-south-central.md#tennessee	0
@@ -594,7 +594,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 224226	Dallas Baptist University	TX	second_only	outline	direct	../curricula/majors.tsv	Dallas Baptist University	0	1	0		west-south-central.md#texas	0
 224323	University of Dallas	TX	first	outline	direct	../curricula/majors.tsv	University of Dallas	14		12		west-south-central.md#texas	0
 225399	Houston Christian University	TX	first	outline	direct	../curricula/majors.tsv	Houston Christian University	1		0		west-south-central.md#texas	0
-225432	University of Houston-Downtown	TX	first	missing	none	../curricula/gaps.tsv	225432	7		6		west-south-central.md#texas	0
+225432	University of Houston-Downtown	TX	first	review	direct	review.tsv	225432	7		6		west-south-central.md#texas	0
 225511	University of Houston	TX	first	history	direct	../readings/programs.tsv	University of Houston	29	3	21	1	west-south-central.md#texas	3
 225627	University of the Incarnate Word	TX	first	supplement	direct	../2026-12-30/majors.tsv	225627	1		1	1	west-south-central.md#texas	0
 227216	University of North Texas	TX	first	history	direct	../readings/programs.tsv	University of North Texas	13	2	14		west-south-central.md#texas	18
@@ -612,20 +612,20 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 228769	The University of Texas at Arlington	TX	first	outline	direct	../curricula/majors.tsv	University of Texas at Arlington	15		4		west-south-central.md#texas	0
 228778	The University of Texas at Austin	TX	first	history	direct	../readings/programs.tsv	The University of Texas at Austin	46		50		west-south-central.md#texas	4
 228787	The University of Texas at Dallas	TX	first	history	direct	../readings/programs.tsv	The University of Texas at Dallas	11		10	1	west-south-central.md#texas	6
-228796	The University of Texas at El Paso	TX	first	history	indexed	../readings/programs.tsv	The University of Texas at El Paso	5	3	7		west-south-central.md#texas	9
+228796	The University of Texas at El Paso	TX	first	review	direct	review.tsv	228796	5	3	7		west-south-central.md#texas	9
 228875	Texas Christian University	TX	first	outline	direct	../curricula/majors.tsv	Texas Christian University	3	1	8	2	west-south-central.md#texas	0
 228981	Texas Lutheran University	TX	second_only	outline	direct	../curricula/majors.tsv	Texas Lutheran University	0	1	0		west-south-central.md#texas	0
 229027	The University of Texas at San Antonio	TX	first	outline	direct	../curricula/majors.tsv	University of Texas at San Antonio	10		12	2	west-south-central.md#texas	0
 229115	Texas Tech University	TX	first	outline	direct	../curricula/majors.tsv	Texas Tech University	12	1	4	3	west-south-central.md#texas	0
 229267	Trinity University	TX	first	outline	direct	../curricula/majors.tsv	Trinity University	3	2	6	1	west-south-central.md#texas	0
 230038	Brigham Young University	UT	first	outline	direct	../curricula/majors.tsv	Brigham Young University	22		18	2	mountain.md#utah	0
-230603	Southern Utah University	UT	first	history	indexed	../readings/programs.tsv	Southern Utah University	3	3	1		mountain.md#utah	11
+230603	Southern Utah University	UT	first	review	direct	review.tsv	230603	3	3	1		mountain.md#utah	11
 230728	Utah State University	UT	first	history	direct	../readings/programs.tsv	Utah State University	17		16		mountain.md#utah	0
 230737	Utah Valley University	UT	first	outline	direct	../curricula/majors.tsv	Utah Valley University	15		17		mountain.md#utah	0
 230764	University of Utah	UT	first	history	direct	../readings/programs.tsv	University of Utah	18		24		mountain.md#utah	8
 230782	Weber State University	UT	first	supplement	direct	../2026-12-30/majors.tsv	230782	3		5		mountain.md#utah	0
 230807	Westminster University	UT	first	outline	direct	../curricula/majors.tsv	Westminster University	0		1		mountain.md#utah	0
-230816	Bennington College	VT	first	missing	none	../curricula/gaps.tsv	230816	3		0	2	new-england.md#vermont	0
+230816	Bennington College	VT	first	missing	none	gaps.tsv	230816	3		0	2	new-england.md#vermont	0
 230959	Middlebury College	VT	first	history	direct	../readings/programs.tsv	Middlebury College	9	2	3	4	new-england.md#vermont	0
 231059	Saint Michael's College	VT	first	extension	direct	majors.tsv	231059	1	2	3	2	new-england.md#vermont	0
 231174	University of Vermont	VT	first	outline	direct	../curricula/majors.tsv	University of Vermont	11		16		new-england.md#vermont	0
@@ -634,19 +634,19 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 232025	Emory & Henry University	VA	first	extension	direct	majors.tsv	232025	0	1	1	1	south-atlantic.md#virginia	0
 232186	George Mason University	VA	first	history	direct	../readings/programs.tsv	George Mason University	6	1	12		south-atlantic.md#virginia	0
 232256	Hampden-Sydney College	VA	first	outline	direct	../curricula/majors.tsv	Hampden-Sydney College	1	3	4	1	south-atlantic.md#virginia	0
-232308	Hollins University	VA	first	outline	indexed	../curricula/majors.tsv	Hollins University	1		2	1	south-atlantic.md#virginia	0
+232308	Hollins University	VA	first	review	direct	review.tsv	232308	1		2	1	south-atlantic.md#virginia	0
 232609	University of Lynchburg	VA	first	outline	direct	../curricula/majors.tsv	University of Lynchburg	1	1	1		south-atlantic.md#virginia	0
 232706	Marymount University	VA	first	extension	direct	majors.tsv	232706	1		0		south-atlantic.md#virginia	0
 232982	Old Dominion University	VA	first	history	direct	../readings/programs.tsv	Old Dominion University	9	4	13	1	south-atlantic.md#virginia	1
 233295	Randolph-Macon College	VA	second_only	extension	direct	majors.tsv	233295	0		0	2	south-atlantic.md#virginia	0
 233374	University of Richmond	VA	first	outline	direct	../curricula/majors.tsv	University of Richmond	4	1	2	3	south-atlantic.md#virginia	0
 233426	Roanoke College	VA	first	outline	direct	../curricula/majors.tsv	Roanoke College	4	2	1		south-atlantic.md#virginia	0
-233611	Southern Virginia University	VA	first	outline	indexed	../curricula/majors.tsv	Southern Virginia University	4		1	1	south-atlantic.md#virginia	0
-233718	Sweet Briar College	VA	first	missing	none	../curricula/gaps.tsv	233718	0	2	1	1	south-atlantic.md#virginia	0
+233611	Southern Virginia University	VA	first	review	direct	review.tsv	233611	4		1	1	south-atlantic.md#virginia	0
+233718	Sweet Briar College	VA	first	review	direct	review.tsv	233718	0	2	1	1	south-atlantic.md#virginia	0
 233921	Virginia Polytechnic Institute and State University	VA	first	outline	direct	../curricula/majors.tsv	Virginia Tech	56		47		south-atlantic.md#virginia	0
 234030	Virginia Commonwealth University	VA	first	outline	direct	../curricula/majors.tsv	Virginia Commonwealth University	20	7	16	4	south-atlantic.md#virginia	0
 234076	University of Virginia-Main Campus	VA	first	outline	direct	../curricula/majors.tsv	University of Virginia	19	16	19	14	south-atlantic.md#virginia	0
-234173	Virginia Wesleyan University	VA	first	missing	none	../curricula/gaps.tsv	234173	0		1	1	south-atlantic.md#virginia	0
+234173	Virginia Wesleyan University	VA	first	review	direct	review.tsv	234173	0		1	1	south-atlantic.md#virginia	0
 234207	Washington and Lee University	VA	first	twelve	direct	../../majors/majors.tsv	234207	3	6	2	11	south-atlantic.md#virginia	0
 235097	Eastern Washington University	WA	first	outline	direct	../curricula/majors.tsv	Eastern Washington University	15		4		pacific.md#washington	0
 235316	Gonzaga University	WA	first	outline	direct	../curricula/majors.tsv	Gonzaga University	9	2	9	5	pacific.md#washington	0
@@ -678,15 +678,15 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 243744	Stanford University	CA	first	outline	direct	../curricula/majors.tsv	Stanford University	23	2	15	1	pacific.md#california	0
 243780	Purdue University-Main Campus	IN	first	history	direct	../readings/programs.tsv	Purdue University-Main Campus	21		39		east-north-central.md#indiana	10
 262129	New College of Florida	FL	first	outline	direct	../curricula/majors.tsv	New College of Florida			1		south-atlantic.md#florida	0
-433660	Florida Gulf Coast University	FL	first	history	indexed	../readings/programs.tsv	Florida Gulf Coast University	10	2	14		south-atlantic.md#florida	2
+433660	Florida Gulf Coast University	FL	first	review	direct	review.tsv	433660	10	2	14		south-atlantic.md#florida	2
 445188	University of California-Merced	CA	first	outline	direct	../curricula/majors.tsv	University of California, Merced	4	1	7	1	pacific.md#california	0
 446048	Ave Maria University	FL	first	outline	direct	../curricula/majors.tsv	Ave Maria University	14		13		south-atlantic.md#florida	0
 449339	American Public University System	WV	first	history	direct	../readings/programs.tsv	American Public University System	20		21		south-atlantic.md#west-virginia	0
-479956	Pennsylvania State University-World Campus	PA	first	missing	none	../curricula/gaps.tsv	479956	0		1		middle-atlantic.md#pennsylvania	0
+479956	Pennsylvania State University-World Campus	PA	first	missing	none	gaps.tsv	479956	0		1		middle-atlantic.md#pennsylvania	0
 483018	Antioch College	OH	first	extension	direct	majors.tsv	483018	0		1		east-north-central.md#ohio	0
 483124	Arizona State University Digital Immersion	AZ	first	supplement	direct	../2026-12-30/majors.tsv	483124	65		58		mountain.md#arizona	0
-486840	Kennesaw State University	GA	first	history	indexed	../readings/programs.tsv	Kennesaw State University	6		13		south-atlantic.md#georgia	0
-490805	Purdue University Northwest	IN	first	missing	none	../curricula/gaps.tsv	490805	1		2		east-north-central.md#indiana	0
+486840	Kennesaw State University	GA	first	review	direct	review.tsv	486840	6		13		south-atlantic.md#georgia	0
+490805	Purdue University Northwest	IN	first	review	direct	review.tsv	490805	1		2		east-north-central.md#indiana	0
 496405	Newlane University	UT	first	outline	direct	../curricula/majors.tsv	Newlane University	1		4		mountain.md#utah	0
-498562	Commonwealth University of Pennsylvania	PA	first	missing	none	../curricula/gaps.tsv	498562	1	1	0	1	middle-atlantic.md#pennsylvania	0
-498571	Pennsylvania Western University	PA	first	missing	none	../curricula/gaps.tsv	498571	0		1		middle-atlantic.md#pennsylvania	0
+498562	Commonwealth University of Pennsylvania	PA	first	review	direct	review.tsv	498562	1	1	0	1	middle-atlantic.md#pennsylvania	0
+498571	Pennsylvania Western University	PA	first	review	direct	review.tsv	498571	0		1		middle-atlantic.md#pennsylvania	0
