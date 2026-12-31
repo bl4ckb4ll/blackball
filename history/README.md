@@ -4,7 +4,8 @@ Blackball history material is organized as inspectable source trails rather than
 
 ## Higher education
 
-- [Higher-education history](higher-education/README.md) — provisional Roger L. Geiger bibliography and lawful-access queue covering national chronology, research-university development, finance, knowledge, careers, culture, and institutional form; no book-length text has yet been inspected.
+- [Higher-education history](higher-education/README.md) — selected pages from both national histories by Roger L. Geiger, with further acquisitions pending.
+- [Who gets to decide what to do with an afternoon?](patronage/ambition/README.md) connects ambition, intellectual work, labor and access to the historical record.
 - [Roger L. Geiger dossier](higher-education/roger-l-geiger/README.md) — core books and edited series, a machine-readable works ledger, current acquisition status, citation-spider queue, and strict separation between inspected text and discovery metadata.
 - [Johns Hopkins founding case](higher-education/roger-l-geiger/JOHNS-HOPKINS.md) — tests the remembered “students were an afterthought” formulation against Geiger, Daniel Coit Gilman's 1876 address, and focused institutional history; exact Geiger wording remains unverified.
 
@@ -36,6 +37,7 @@ Blackball history material is organized as inspectable source trails rather than
 
 ## Labor and organization
 
+- [The value of a dollar](labor/house-of-labor/README.md) opens with what a puddler paid to stay at work. [Read David Montgomery's *The Fall of the House of Labor*](labor/house-of-labor/READING.md) alongside workers' accounts, union rules and mortality records.
 - [Homestead strike and Pinkerton battle, 1892](homestead-strike-1892-pinkertons.md) — Carnegie Steel lockout/strike, Pinkerton battle, militia intervention, and a 1–80 Wikipedia footnote map backed by an annotated source ledger.
 - [Apprenticeship](apprenticeship/README.md) — apprenticeship as an institution to investigate rather than a default alternative to college: craft, pauper, industrial, union/joint, and modern forms; contract enforcement, actual training, exit, deferred benefits, exclusion, and outcomes; JSTOR/peer-reviewed source ledger plus a retrieval queue.
 - [Teachers’ unions](teachers-unions/README.md) — Boston, Chicago, St. Paul, AFT/NEA history, women teachers’ organization, professionalization, administrative centralization, women’s schooling, and a recursively inspected citation graph.

@@ -1,0 +1,4 @@
+req_id	title	node_id	attachment_status	posted	observed	status	source_id	work	required	preferred	constraints
+73397	Entry Level Hardware and Systems Engineer	hardware-dev	prior_dossier	unknown	2026-11-30	historical_seed_unverified	seed	Mechanical, electrical, materials, firmware, thermal, manufacturing readiness	unknown	unknown	Location and exact requirements to recover
+107883	Software Engineer Apprentice	apprentice	prior_dossier	unknown	2026-11-30	historical_seed_unverified	seed	Software apprenticeship; approximately 12 months	HS/GED; basic programming knowledge	Associate degree	Onsite; no relocation or sponsorship; prior seed only
+73787	Entry Level Back End Developer 2026	ai-on-z	prior_dossier	unknown	2026-11-30	historical_seed_unverified	seed	Accelerator integration, Linux/mainframe, compilers and libraries	BS related field or equivalent experience	unknown	Current opening and site not established

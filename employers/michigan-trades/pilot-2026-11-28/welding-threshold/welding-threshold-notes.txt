@@ -1,0 +1,11 @@
+2026-11-28 · What did the Ann Arbor and Detroit welder search pages display around $30/hour?
+
+The two frozen queries contributed 35 and 38 appearances. Twelve IDs appeared on both pages. All 12 had consistent pay fields, including two whose copies both omitted pay. The sample is 61 distinct board IDs, before matching equivalent ads across IDs or checking title, duties, worksite, automotive flat rates, premiums or applicant qualifications.
+
+There are 30 two-ended hourly ranges, four hourly point quotes, three hourly floors without an upper limit, and one hourly ceiling without a lower limit. Two additional cards quote annual pay, and 21 omit a wage. All 40 displayed pay strings agree with their structured endpoints after parsing the literal text. For three “From” cards the publisher uses -1 for the missing maximum. Its “Up to” card encodes the missing minimum as zero. The SQL assigns NULL to the missing endpoints.
+
+The mutually exclusive results appear in welding-threshold-summary.tsv. Of the 37 cards with an identifiable hourly point or lower amount, 11 display at least $30 and 26 display less. The remaining 24 give no comparable hourly lower amount. Thirteen two-ended ranges start below $30 and reach at least $30. Three of the thirteen top out at exactly $30. Eleven cards have a ceiling or point below $30. A floor below $30 cannot establish a ceiling.
+
+Open-ended hourly IDs: 7420f3e8c729ea9c (from $20), 02ce1f336c064738 (from $22), dcb0f48765ee4430 (from $32), b02e6f5c4ede0f80 (up to $31.75). Annual-only IDs: 9f8b691701241eb0 and 24819012b4fcd48b. Every missing-pay key is listed in the detail TSV. The board's rendering of a single figure can also suppress a distinction such as starting versus top rate from the full posting.
+
+Run welding-threshold.sql against corridor.sqlite3. It creates two temporary views. Export them with the SELECT statements at the end of the file. Wage categories use the displayed string, cross-check extracted numeric fields, require consistency across duplicate appearances and keep annual amounts in their native period. In the detail TSV amounts are integer cents per displayed unit; empty fields mean missing. The 61 distinct keys, 73 appearances, each original pay string and all literal monetary endpoints were checked against the two preserved ICU-fetched search-page entities with an independent parser.

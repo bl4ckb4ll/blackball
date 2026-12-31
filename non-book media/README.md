@@ -7,6 +7,7 @@ Film, television, audio, and other non-book sources that belong in Blackball bec
 - [Jamie Johnson — *Born Rich* (2003)](born-rich.md)
 - [Jamie Johnson — *The One Percent* (2006)](the-one-percent.md) — includes the explicit Josiah Hornblower / Chuck Collins comparison
 - [The *Up* series — *Seven Up!* through *70 Up*](up-series.md)
+- [MIT OpenCourseWare — *New Balance plant tour* (Lawrence, 2008)](mit-new-balance-plant-tour/README.md) — complete licensed film, transcript link and two scenes about who speaks for the people making the shoes.
 - [Rights and mirroring decisions](RIGHTS.md)
 
 ## Evidence rule

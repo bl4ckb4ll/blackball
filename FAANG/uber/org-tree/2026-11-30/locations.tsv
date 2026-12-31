@@ -1,0 +1,9 @@
+req_id	city	region	country	site_node	address	evidence_status	source_id	address_source_id
+305406	San Francisco	CA	US	unknown	unknown	listed	people-job	unknown
+305406	New York City	NY	US	unknown	unknown	listed	people-job	unknown
+305406	Washington	DC	US	unknown	unknown	listed	people-job	unknown
+305118	New York City	NY	US	unknown	unknown	listed	mobility-job	unknown
+305118	San Francisco	CA	US	unknown	unknown	listed	mobility-job	unknown
+305118	Washington	DC	US	unknown	unknown	listed	mobility-job	unknown
+304925	unknown	unknown	US	unknown	unknown	country_only	grocery-job	unknown
+legacy:157568	San Francisco	CA	US	unknown	unknown	listed	finance-job	unknown

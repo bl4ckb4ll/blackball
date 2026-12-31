@@ -1,0 +1,22 @@
+id	date	provider	scope	exact_query	outcome
+R01	2026-11-28	GitHub code search	bl4ckb4ll/blackball	syllabus	0 returned; later issue and repository searches located sibling syllabus repository
+R02	2026-11-28	GitHub code search	bl4ckb4ll/blackball	Florida	0 returned
+R03	2026-11-28	GitHub code search	bl4ckb4ll/blackball	faculty	0 returned; later directory and PR reads found a relevant main-branch file
+R04	2026-11-28	GitHub issue search	bl4ckb4ll/blackball	repo:bl4ckb4ll/blackball syllabus	2 returned, issue 191 and 149
+R05	2026-11-28	GitHub issue search	bl4ckb4ll/blackball	repo:bl4ckb4ll/blackball Florida	0 returned
+R06	2026-11-28	GitHub issue search	bl4ckb4ll/blackball	repo:bl4ckb4ll/blackball faculty	3 returned, issue 199, 64 and 100
+R07	2026-11-28	GitHub issue search	bl4ckb4ll	org:bl4ckb4ll syllabi	Located sibling repository and USF issue 27
+R08	2026-11-28	GitHub repository search	bl4ckb4ll	syllabus	1 returned, bl4ckb4ll/syllabus
+R09	2026-11-28	GitHub branch search	bl4ckb4ll/syllabus	usf	3 returned, usf-edric-book-parser, usf-philosophy-common-crawl and book-first-usf
+R10	2026-11-28	GitHub branch search	bl4ckb4ll/syllabus	coverage	1 returned, sun/coverage-cdx-warc-2026-10
+R11	2026-11-28	GitHub PR search	bl4ckb4ll/syllabus	USF	8 returned; PRs 39, 35, 37, 36, 5, 7, 4 and 6
+R12	2026-11-28	GitHub PR search	bl4ckb4ll/syllabus	Florida	1 returned, open PR 39
+R13	2026-11-28	GitHub PR search	bl4ckb4ll/syllabus	history	7 returned; merged PR 40 indexed Yale and Grinnell
+R14	2026-11-28	GitHub branch search	bl4ckb4ll/blackball	faculty	1 returned, faculty-work-cv-pilot
+R15	2026-11-28	GitHub branch search	bl4ckb4ll/blackball	professor	1 returned, research/professor-credential-versus-student-access-20261014
+R16	2026-11-28	GitHub branch search	bl4ckb4ll/blackball	work-experience	0 returned
+R17	2026-11-28	GitHub branch search	bl4ckb4ll/blackball	michigan-trades	1 returned, research/michigan-trades-pilot
+R18	2026-11-28	GitHub PR search	bl4ckb4ll/blackball	faculty	6 returned; first was merged faculty-CV pilot PR 197
+R19	2026-11-28	GitHub PR search	bl4ckb4ll/blackball	professor	8 returned; first was open professor credentials PR 166
+R20	2026-11-28	GitHub PR search	bl4ckb4ll/blackball	grease	2 returned; résumé PR 180 and Michigan trades PR 213
+R21	2026-11-28	GitHub PR search	bl4ckb4ll/blackball	michigan-trades	1 returned, merged PR 213

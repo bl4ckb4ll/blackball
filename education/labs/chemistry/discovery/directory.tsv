@@ -1,0 +1,441 @@
+page	institution	observed	evidence	label	person	role	target_url	locator
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	Christine Schaner-Tooley	Christine Schaner-Tooley	faculty	https://www.nrmteam.org/	Christine Schaner-Tooley
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	D. Fernando Estrada	D. Fernando Estrada	faculty	https://www.estradalab.info/	D. Fernando Estrada
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	Gabriela K. Popescu	Gabriela K. Popescu	faculty	https://www.acsu.buffalo.edu/~popescu/	Gabriela K. Popescu
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	M. Laura Feltri	M. Laura Feltri	faculty	https://www.buffalo.edu/myelin-glia-exploration/laboratories/Feltri-lab.html	M. Laura Feltri
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	Marc S. Halfon	Marc S. Halfon	faculty	https://halfonlab.ccr.buffalo.edu/	Marc S. Halfon
+cc-buffalo	University at Buffalo	uncompared	faculty research labs list	Yungki Park	Yungki Park	faculty	https://www.buffalo.edu/myelin-glia-exploration/laboratories/Park-lab.html	Yungki Park
+cc-cmu	Carnegie Mellon University	uncompared	department listing	BernLab	-	-	https://www.bernlab.org/	BernLab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Bier Research Group	-	-	https://groups.chem.cmu.edu/bier/	Bier Research Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Garcia Bosch Group	-	-	https://groups.chem.cmu.edu/garcia-bosch/	Garcia Bosch Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Guo Group	-	-	http://www.chem.cmu.edu/groups/guo/	Guo Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Isayev Lab	-	-	https://groups.chem.cmu.edu/isayev/	Isayev Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Kietrys Lab	-	-	https://groups.chem.cmu.edu/kietrys/	Kietrys Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Kim Group	-	-	http://www.chem.cmu.edu/groups/kim/	Kim Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Kowalewski Lab	-	-	http://www.chem.cmu.edu/groups/kowalewski/	Kowalewski Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Kurnikova Research Group	-	-	https://crete.chem.cmu.edu/	Kurnikova Research Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Ly Group	-	-	https://groups.chem.cmu.edu/ly/	Ly Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	McDonough Lab	-	-	https://groups.chem.cmu.edu/mcdonough/	McDonough Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Noonan Lab	-	-	https://groups.chem.cmu.edu/noonan/	Noonan Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Peteanu Group	-	-	https://groups.chem.cmu.edu/peteanu/	Peteanu Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Sullivan Lab	-	-	https://groups.chem.cmu.edu/sullivan/	Sullivan Lab
+cc-cmu	Carnegie Mellon University	uncompared	department listing	The Armitage Group	-	-	http://www.chem.cmu.edu/groups/army/	The Armitage Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	The Hendrich Metalloprotein Group	-	-	http://www.chem.cmu.edu/groups/hendrich/	The Hendrich Metalloprotein Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	The Matyjaszewski Polymer Group	-	-	https://www.cmu.edu/maty/	The Matyjaszewski Polymer Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	The Sydlik Group	-	-	http://sydlikgroup.blogspot.com/p/welcome.html	The Sydlik Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	The Yaron Research Group	-	-	http://www.chem.cmu.edu/groups/yaron/	The Yaron Research Group
+cc-cmu	Carnegie Mellon University	uncompared	department listing	Washburn Lab	-	-	https://groups.chem.cmu.edu/washburn/	Washburn Lab
+cc-drexel	Drexel University	both	department listing	Chaiken Research Group	-	-	https://drexel.edu/medicine/about/departments/biochemistry-molecular-biology/research/chaiken-research-group/	Chaiken Research Group
+cc-drexel	Drexel University	both	department listing	Noguchi Lab	-	-	https://drexel.edu/medicine/about/departments/biochemistry-molecular-biology/research/noguchi-lab/	Noguchi Lab
+cc-drexel	Drexel University	both	department listing	Reginato Lab	-	-	https://drexel.edu/medicine/about/departments/biochemistry-molecular-biology/research/reginato-lab/	Reginato Lab
+cc-emory	Emory University	both	department listing	The Avci Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/avci/index.html	The Avci Lab
+cc-emory	Emory University	both	department listing	The Bou-Nader Lab	-	-	https://biochem.emory.edu/bou-nader/index.html	The Bou-Nader Lab
+cc-emory	Emory University	both	department listing	The Calvert Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/calvert/index.html	The Calvert Lab
+cc-emory	Emory University	both	department listing	The Conn Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/conn/index.html	The Conn Lab
+cc-emory	Emory University	both	department listing	The Ghalei Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/ghalei/index.html	The Ghalei Lab
+cc-emory	Emory University	both	department listing	The Khoshnevis Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/khoshnevis/index.html	The Khoshnevis Lab
+cc-emory	Emory University	both	department listing	The Liang Lab	-	-	http://biochem.emory.edu/liang/index.html	The Liang Lab
+cc-emory	Emory University	both	department listing	The Liu Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/liu/index.html	The Liu Lab
+cc-emory	Emory University	both	department listing	The Ortlund Lab	-	-	http://biochem.emory.edu/ortlund/	The Ortlund Lab
+cc-emory	Emory University	both	department listing	The Pallas Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/pallas/index.html	The Pallas Lab
+cc-emory	Emory University	both	department listing	The Roberts Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/roberts/index.html	The Roberts Lab
+cc-emory	Emory University	both	department listing	The Seyfried Lab	-	-	https://med.emory.edu/departments/biochemistry/index.html	The Seyfried Lab
+cc-emory	Emory University	both	department listing	The Song Lab	-	-	https://www.cores.emory.edu/egmic/about/index.html	The Song Lab
+cc-emory	Emory University	both	department listing	The Sundberg Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/sundberg/index.html	The Sundberg Lab
+cc-emory	Emory University	both	department listing	Xhemalçe Lab	-	-	https://med.emory.edu/departments/biochemistry/research-labs/xhemal%C3%A7e/index.html	Xhemalçe Lab
+cc-geneseo	SUNY Geneseo	both	department listing	Helms Group	-	-	https://www.geneseo.edu/chemistry/eric_helms	Helms Group
+cc-geneseo	SUNY Geneseo	both	department listing	McKnight Group	-	-	https://www.geneseo.edu/chemistry/ruel_mcknight	McKnight Group
+cc-geneseo	SUNY Geneseo	both	department listing	Peterson Group	-	-	https://www.geneseo.edu/chemistry/jeffrey_peterson	Peterson Group
+cc-geneseo	SUNY Geneseo	both	department listing	Pogozelski Group	-	-	https://www.geneseo.edu/chemistry/wendy_pogozelski	Pogozelski Group
+cc-geneseo	SUNY Geneseo	both	department listing	Tarun Group	-	-	https://www.geneseo.edu/chemistry/salvador-tarun	Tarun Group
+cc-geneseo	SUNY Geneseo	both	department listing	Webb Group	-	-	https://www.geneseo.edu/chemistry/michael-webb	Webb Group
+cc-geneseo	SUNY Geneseo	both	department listing	Yokoyama Group	-	-	https://www.geneseo.edu/chemistry/yokoyama	Yokoyama Group
+cc-louisville	University of Louisville	both	department listing	Andrew Wilson Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/andrew-wilson-lab	Andrew Wilson Lab about
+cc-louisville	University of Louisville	both	department listing	Computational Chemistry Research Group	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/computational-chemistry-group	Computational Chemistry Research Group about
+cc-louisville	University of Louisville	both	department listing	Craig Grapperhaus Research Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/craig-grapperhaus-lab	Craig Grapperhaus Research Lab about
+cc-louisville	University of Louisville	both	department listing	Farshid Ramezanipour Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/farshid-ramezanipour-lab	Farshid Ramezanipour Lab about
+cc-louisville	University of Louisville	both	department listing	Frank Zamborini Research Group	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/frank-zamborini-research-group	Frank Zamborini Research Group about
+cc-louisville	University of Louisville	both	department listing	Frederick Luzzio Laboratory	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/frederick-luzzio-laboratory	Frederick Luzzio Laboratory about
+cc-louisville	University of Louisville	both	department listing	Kevin Basemann Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/kevin-basemann-lab	Kevin Basemann Lab about
+cc-louisville	University of Louisville	both	department listing	Lee Thompson Research Group	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/lee-thompson-research-group	Lee Thompson Research Group about
+cc-louisville	University of Louisville	both	department listing	Morgan Balabanoff Group	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/morgan-balabanoff-group	Morgan Balabanoff Group about
+cc-louisville	University of Louisville	both	department listing	Protein Chemistry Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/protein-chemistry-lab	Protein Chemistry Lab about
+cc-louisville	University of Louisville	both	department listing	Robert Buchanan Research Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/robert-buchanan-research-lab	Robert Buchanan Research Lab about
+cc-louisville	University of Louisville	both	department listing	Xiang Zhang Lab	-	-	https://labs.louisville.edu/life-physical-sciences/chemistry/xiang-zhang-lab	Xiang Zhang Lab about
+cc-nau	Northern Arizona University	both	department listing	Browder Group	-	-	https://sites.google.com/view/browderresearchgroup/research-projects	Browder Group website
+cc-nau	Northern Arizona University	both	department listing	Lee Group	-	-	https://naomileelab.wixsite.com/research	Lee Group website.
+cc-nau	Northern Arizona University	both	department listing	Ramos Sánchez lab	-	-	https://sites.google.com/view/ramossanchezlabatnau/	Ramos Sánchez lab website.
+cc-rochester	University of Rochester	both	department listing	Barnett Research Group	-	-	https://sas.rochester.edu/chm/groups/barnett/	Barnett Research Group
+cc-rochester	University of Rochester	both	department listing	Bren Research Group	-	-	https://www.sas.rochester.edu/chm/groups/bren/	Bren Research Group
+cc-rochester	University of Rochester	both	department listing	Eisenberg Research Group	-	emeritus, not accepting graduate students	https://www.sas.rochester.edu/chm/people/faculty/eisenberg-richard/index.html	Eisenberg Research Group
+cc-rochester	University of Rochester	both	department listing	Farrar Research Group	-	emeritus, not accepting graduate students	https://www.sas.rochester.edu/chm/groups/farrar/	Farrar Research Group
+cc-rochester	University of Rochester	both	department listing	Fasan Research Group	-	-	https://www.sas.rochester.edu/chm/groups/fasan	Fasan Research Group
+cc-rochester	University of Rochester	both	department listing	Franco Research Group	-	-	http://www.sas.rochester.edu/chm/groups/franco	Franco Research Group
+cc-rochester	University of Rochester	both	department listing	Frontier Research Group	-	-	http://www.sas.rochester.edu/chm/groups/frontier/	Frontier Research Group
+cc-rochester	University of Rochester	both	department listing	Huo Research Group	-	-	https://huogroup.github.io/	Huo Research Group
+cc-rochester	University of Rochester	both	department listing	Jones Research Group	-	-	https://www.sas.rochester.edu/chm/groups/jones/	Jones Research Group
+cc-rochester	University of Rochester	both	department listing	Kennedy Research Group	-	-	http://www.sas.rochester.edu/chm/groups/kennedy/	Kennedy Research Group
+cc-rochester	University of Rochester	both	department listing	Knowles Research Group	-	-	http://www.sas.rochester.edu/chm/groups/knowles/	Knowles Research Group
+cc-rochester	University of Rochester	both	department listing	Krauss Research Group	-	-	https://www.sas.rochester.edu/chm/groups/krauss/	Krauss Research Group
+cc-rochester	University of Rochester	both	department listing	Matson Research Group	-	-	https://www.ellenmatsonlab.com/	Matson Research Group
+cc-rochester	University of Rochester	both	department listing	McCamant Research Group	-	-	http://www.sas.rochester.edu/chm/groups/mccamant/index.php	McCamant Research Group
+cc-rochester	University of Rochester	both	department listing	Miller Research Group	-	-	https://www.urmc.rochester.edu/labs/benjamin-miller.aspx	Miller Research Group
+cc-rochester	University of Rochester	both	department listing	Neidig Research Group	-	-	http://www.sas.rochester.edu/chm/groups/neidig/	Neidig Research Group
+cc-rochester	University of Rochester	both	department listing	Nilsson Research Group	-	-	http://www.sas.rochester.edu/chm/groups/nilsson/	Nilsson Research Group
+cc-rochester	University of Rochester	both	department listing	Paradine Research Group	-	-	http://www.sas.rochester.edu/chm/groups/paradine	Paradine Research Group
+cc-rochester	University of Rochester	both	department listing	Partridge Research Group	-	-	https://sas.rochester.edu/chm/groups/partridge/	Partridge Research Group
+cc-rochester	University of Rochester	both	department listing	Paton Lab	-	-	https://sas.rochester.edu/chm/groups/paton/	Paton Lab
+cc-rochester	University of Rochester	both	department listing	Rothberg Research Group	-	-	https://www.sas.rochester.edu/chm/groups/rothberg/index.htm	Rothberg Research Group
+cc-rochester	University of Rochester	both	department listing	Schröder Research Group	-	-	http://nuchem.chem.rochester.edu/	Schröder Research Group
+cc-rochester	University of Rochester	both	department listing	Turner Research Group	-	emeritus, not accepting graduate students	https://www.sas.rochester.edu/chm/people/faculty/turner-douglas/index.html	Turner Research Group
+cc-rochester	University of Rochester	both	department listing	White Research Group	-	-	http://thewhitelab.org/	White Research Group
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Caffrey Lab	Caffrey, Veronique	Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Caffrey, Veronique | Research Specialist (Caffrey Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Hay Lab	Jin, Ling	Senior Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Jin, Ling | Senior Research Specialist (Hay Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Jun Lab	Shin, Seung Won	Senior Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Shin, Seung Won | Senior Research Specialist (Jun Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Lavie Lab	Su, Ying	Senior Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Su, Ying | Senior Research Specialist (Lavie Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Rehman Lab	Wang, Xinhe	Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Wang, Xinhe | Research Specialist (Rehman Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Rehman Lab	Ye, Zijing (Erika)	Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Ye, Zijing (Erika) | Research Specialist (Rehman Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Salahudeen Lab	Karginova, Olga	Senior Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Karginova, Olga | Senior Research Specialist (Salahudeen Lab)
+cc-uic-staff	University of Illinois Chicago	both	research staff affiliation	Segev Lab	Zhao, Sarah	Senior Research Specialist	https://chicago.medicine.uic.edu/bmg/people/research-staff/	Zhao, Sarah | Senior Research Specialist (Segev Lab)
+cc-vcu-10	Virginia Commonwealth University	both	faculty lab link	Ka Un Lao	Ka Un Lao	faculty	https://kaunlaolab.com/	Ka Un Lao
+cc-vcu-11	Virginia Commonwealth University	both	faculty lab link	Katharine Tibbetts	Katharine Tibbetts	faculty	https://tibbettslab.wixsite.com/lasers	Katharine Tibbetts
+cc-vcu-3	Virginia Commonwealth University	both	faculty lab link	Soma Dhakal	Soma Dhakal	faculty	https://blogs.vcu.edu/sndhakal/	Soma Dhakal
+cc-vcu-4	Virginia Commonwealth University	both	faculty lab link	Xuewei Wang	Xuewei Wang	faculty	https://www.xueweiwanglab.com/	Xuewei Wang
+cc-vcu-5	Virginia Commonwealth University	both	faculty lab link	Brian Fuglestad	Brian Fuglestad	faculty	https://www.fuglelab.com/	Brian Fuglestad
+cc-vcu-8	Virginia Commonwealth University	both	faculty lab link	Xuewei Wang	Xuewei Wang	faculty	https://www.xueweiwanglab.com/	Xuewei Wang
+lead-ismagilovlab-caltech	Caltech	archive_only	group roster	Ismagilov Group	Matt Cooper	Graduate student, Biochemistry & Molecular Biophysics	https://ismagilovlab.caltech.edu/lab-members	Matt Cooper Graduate student, Biochemistry & Molecular Biophysics
+lead-ismagilovlab-caltech	Caltech	both	group roster	Ismagilov Group	Anika Gupta	Lab Technician	https://ismagilovlab.caltech.edu/lab-members	Anika Gupta Lab Technician
+lead-ismagilovlab-caltech	Caltech	both	group roster	Ismagilov Group	Emily Tu	Undergraduate Research Assistant	https://ismagilovlab.caltech.edu/lab-members	Emily Tu Undergraduate Research Assistant
+lead-ismagilovlab-caltech	Caltech	live_only	group roster	Ismagilov Group	Matt Cooper	Staff Research Scientist, Sequencing and AI	https://ismagilovlab.caltech.edu/lab-members	Matt Cooper Staff Research Scientist, Sequencing and AI
+web-columbia	Columbia University	live_uncompared	department listing	Al-Hashimi Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/al-hashimi-lab	Al-Hashimi Lab
+web-columbia	Columbia University	live_uncompared	department listing	Axel Lab	-	-	http://www.axellab.columbia.edu/	Axel Lab
+web-columbia	Columbia University	live_uncompared	department listing	Califano Lab	-	-	http://califano.c2b2.columbia.edu/	Califano Lab
+web-columbia	Columbia University	live_uncompared	department listing	Fitzpatrick Lab	-	-	https://fitzpatricklab.zuckermaninstitute.columbia.edu/	Fitzpatrick Lab
+web-columbia	Columbia University	live_uncompared	department listing	Frank Lab	-	-	https://joachimfranklab.org/	Frank Lab
+web-columbia	Columbia University	live_uncompared	department listing	Glasgow Lab	-	-	https://www.glasgowlab.org/	Glasgow Lab
+web-columbia	Columbia University	live_uncompared	department listing	Goff Lab	-	-	https://microbiology.columbia.edu/goff-lab-home	Goff Lab
+web-columbia	Columbia University	live_uncompared	department listing	Greene Lab	-	-	http://www.thegreenelab.com/	Greene Lab
+web-columbia	Columbia University	live_uncompared	department listing	Greenwald Lab	-	-	http://www.greenwaldlab.org/	Greenwald Lab
+web-columbia	Columbia University	live_uncompared	department listing	Hendrickson Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/hendrickson-lab	Hendrickson Lab
+web-columbia	Columbia University	live_uncompared	department listing	Hobert Lab	-	-	http://hobertlab.org/	Hobert Lab
+web-columbia	Columbia University	live_uncompared	department listing	Honig Lab	-	-	http://honig.c2b2.columbia.edu/	Honig Lab
+web-columbia	Columbia University	live_uncompared	department listing	Kandel Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/kandel-lab	Kandel Lab
+web-columbia	Columbia University	live_uncompared	department listing	Landweber Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/landweber-lab	Landweber Lab
+web-columbia	Columbia University	live_uncompared	department listing	Lomvardas Lab	-	-	https://zuckermaninstitute.columbia.edu/stavros-lomvardas-phd	Lomvardas Lab
+web-columbia	Columbia University	live_uncompared	department listing	Maniatis Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/maniatis-lab	Maniatis Lab
+web-columbia	Columbia University	live_uncompared	department listing	Mann Lab	-	-	https://mannlab.zuckermaninstitute.columbia.edu/	Mann Lab
+web-columbia	Columbia University	live_uncompared	department listing	Palmer Lab	-	-	https://www.biochem.cuimc.columbia.edu/research/research-labs/palmer-lab	Palmer Lab
+web-columbia	Columbia University	live_uncompared	department listing	Shapiro Lab	-	-	http://www.shapirolab.org/	Shapiro Lab
+web-columbia	Columbia University	live_uncompared	department listing	Sims Lab	-	-	http://www.columbia.edu/~pas2182/index.php/home-top.html	Sims Lab
+web-columbia	Columbia University	live_uncompared	department listing	Sobolevsky Lab	-	-	http://sobolevskylab.org/	Sobolevsky Lab
+web-columbia	Columbia University	live_uncompared	department listing	Steckelberg Lab	-	-	https://www.steckelberglab.org/	Steckelberg Lab
+web-columbia	Columbia University	live_uncompared	department listing	Sternberg Lab	-	-	https://www.sternberglab.org/	Sternberg Lab
+web-columbia	Columbia University	live_uncompared	department listing	Tavazoie Lab	-	-	https://tavazoielab.c2b2.columbia.edu/lab/	Tavazoie Lab
+web-columbia	Columbia University	live_uncompared	department listing	Zhang Lab	-	-	https://zhanglab.c2b2.columbia.edu/index.php/Main_Page	Zhang Lab
+web-columbia	Columbia University	live_uncompared	department listing	Zuker Lab	-	-	http://www.columbia.edu/cu/zukerlab/Zuker_Lab.html	Zuker Lab
+web-denver	University of Colorado Denver	live_uncompared	department listing	The Knight Group	-	-	https://clas.ucdenver.edu/jeff-knight-lab/	The Knight Group
+web-denver	University of Colorado Denver	live_uncompared	department listing	The Vugmeyster Group	-	-	http://liliyavugmeyster.wixsite.com/research-group	The Vugmeyster Group
+web-indiana	Indiana University Bloomington	live_uncompared	department listing	Bronstein Group	-	-	http://www.indiana.edu/~lbrongrp/	Bronstein Group
+web-indiana	Indiana University Bloomington	live_uncompared	department listing	Skrabalak Group	-	-	http://www.indiana.edu/~skrablab/	Skrabalak Group
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Akiko Fillinger	Akiko Fillinger	faculty	https://faculty.ithaca.edu/afillinger/	Akiko Fillinger
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Andrew Torelli	Andrew Torelli	faculty	https://faculty.ithaca.edu/atorelli/	Andrew Torelli
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Anna Larsen	Anna Larsen	faculty	https://faculty.ithaca.edu/alarsen/	Anna Larsen
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Bryan Ferlez	Bryan Ferlez	faculty	https://www.ithaca.edu/faculty/bferlez	Bryan Ferlez
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	DJ Robinson	DJ Robinson	faculty	https://faculty.ithaca.edu/djrobinson/	DJ Robinson
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Janet Hunting	Janet Hunting	faculty	https://faculty.ithaca.edu/jhunting/	Janet Hunting
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Michael Haaf	Michael Haaf	faculty	https://faculty.ithaca.edu/mhaaf/	Michael Haaf
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Rebecca Craig	Rebecca Craig	faculty	https://faculty.ithaca.edu/rcraig2/	Rebecca Craig
+web-ithaca	Ithaca College	live_uncompared	faculty lab project examples	Scott Ulrich	Scott Ulrich	faculty	https://faculty.ithaca.edu/sulrich/	Scott Ulrich
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Bob Dunn Group	-	-	https://dunngroup.ku.edu/	Bob Dunn Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Christian Schöneich Group	-	-	https://pharmchem.ku.edu/christian-sch%C3%B6neich-1	Christian Schöneich Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Cindy Berrie Group	-	-	https://berriegroup.ku.edu/	Cindy Berrie Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	David Weis Group	-	-	https://weisgroup.ku.edu/	David Weis Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Heather Desaire Group	-	-	https://desairegroup.ku.edu/	Heather Desaire Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Jeff Krise Group	-	-	https://pharmchem.ku.edu/jeff-krise-research	Jeff Krise Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	John Stobaugh Group	-	-	https://pharmchem.ku.edu/john-stobaugh-0	John Stobaugh Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Karen Nordheden Group	-	-	https://cpe.ku.edu/people/karen-j-nordheden	Karen Nordheden Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Meredith Hartley Group	-	-	https://hartleygroup.blog.ku.edu/	Meredith Hartley Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Mike Johnson Group	-	-	https://mjohnsongroup.ku.edu/	Mike Johnson Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Steven Soper Group	-	-	https://chem.ku.edu/people/steven-soper	Steven Soper Group
+web-ku	University of Kansas	live_uncompared	Adams Institute research group	Sue Lunte Group	-	-	http://sluntegroup.ku.edu/	Sue Lunte Group
+web-miami	University of Miami	live_uncompared	department listing	Acevedo Research Group	-	-	https://web.as.miami.edu/chemistrylabs/acevedogroup/	Acevedo Research Group
+web-miami	University of Miami	live_uncompared	department listing	Bachas Research Group	-	-	https://chemistry.as.miami.edu/research-groups/bachas-research-group/index.html	Bachas Research Group
+web-miami	University of Miami	live_uncompared	department listing	Barskiy Research Group	-	-	https://www.barskiylab.com/	Barskiy Research Group
+web-miami	University of Miami	live_uncompared	department listing	Calvin Research Group	-	-	https://jasonjcalvin.github.io/	Calvin Research Group
+web-miami	University of Miami	live_uncompared	department listing	Captain Research Group	-	-	https://chemistry.as.miami.edu/research-groups/captain-research-group/index.html	Captain Research Group
+web-miami	University of Miami	live_uncompared	department listing	Hoff Research Group	-	-	https://chemistry.as.miami.edu/research-groups/hoff-research-group/index.html	Hoff Research Group
+web-miami	University of Miami	live_uncompared	department listing	Knecht Research Group	-	-	https://chemistry.as.miami.edu/research-groups/knecht-research-group/index.html	Knecht Research Group
+web-miami	University of Miami	live_uncompared	department listing	Leblanc Research Group	-	-	https://chemistry.as.miami.edu/research-groups/leblanc-research-group/index.html	Leblanc Research Group
+web-miami	University of Miami	live_uncompared	department listing	Lee Research Group	-	-	https://www.lee-research-group.org/	Lee Research Group
+web-miami	University of Miami	live_uncompared	department listing	Meier Research Group	-	-	https://chemistry.as.miami.edu/research-groups/meier-research-group/index.html	Meier Research Group
+web-miami	University of Miami	live_uncompared	department listing	Prabhakar Research Group	-	-	https://chemistry.as.miami.edu/research-groups/prabhakar-research-group/index.html	Prabhakar Research Group
+web-miami	University of Miami	live_uncompared	department listing	Ramamurthy Research Group	-	-	https://chemistry.as.miami.edu/research-groups/ramamurthy-group/index.html	Ramamurthy Research Group
+web-miami	University of Miami	live_uncompared	department listing	Raymo Research Group	-	-	https://chemistry.as.miami.edu/research-groups/raymo-research-group/index.html	Raymo Research Group
+web-miami	University of Miami	live_uncompared	department listing	Walls Research Group	-	-	https://sites.google.com/view/wallsnmrgroup/home	Walls Research Group
+web-miami	University of Miami	live_uncompared	department listing	Wilson Research Group	-	-	https://chemistry.as.miami.edu/research-groups/wilson-research-group/index.html	Wilson Research Group
+web-miami	University of Miami	live_uncompared	department listing	Zhang Research Group	-	-	https://sites.google.com/view/zhangfuwu	Zhang Research Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Bernadette Broderick Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Bernadette Broderick Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Brandi MacDonald Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Brandi MacDonald Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Gary Baker Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Gary Baker Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Kurt Brorsen Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Kurt Brorsen Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Matthias Young Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Matthias Young Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Michael Harmata Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Michael Harmata Group
+web-missouri	University of Missouri	live_uncompared	department listing	Dr. Victor Outlaw Group	-	-	https://chemistry.missouri.edu/undergrad/research-opportunities	Dr. Victor Outlaw Group
+web-odu	Old Dominion University	live_uncompared	department listing	Bayse Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Bayse Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Bender Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Bender Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Bernath Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Bernath Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Cooper Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Cooper Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Greene Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Greene Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Hatcher Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Hatcher Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Holder Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Holder Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Lambert Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Lambert Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Lee Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Lee Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Mao Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Mao Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Pascal Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Pascal Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Purcell Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Purcell Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Ramjee Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Ramjee Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Wang Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Wang Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Xu Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Xu Lab
+web-odu	Old Dominion University	live_uncompared	department listing	Zhu Lab	-	-	https://www.odu.edu/chemistry/graduate-research	Zhu Lab
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Anderson Group	Anderson, Laura	Instructional and Research Faculty	https://www.sas.rochester.edu/chm/people/group.html	Anderson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Anderson Group	Nallamilli, Tarun	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Anderson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Barnett Group	Aby, Irin	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Barnett Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Barnett Group	Barnett, Brandon R.	Assistant Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Barnett Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Barnett Group	Hern, Morgan	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Barnett Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Barnett Group	Huffman, Lucy	Graduate Student	https://www.sas.rochester.edu/chm/people/group.html	Barnett Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Blok Group	Jan, Hsien-Chao	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Blok Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Ali, Afsar	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	B. R., Karishma	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Bandyopadhyay, Shamitri	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Bren, Kara L.	Richard S. Eisenberg Professor in Chemistry in the School of Arts & Sciences	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Huynh, Alana	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Kane, Lizzie	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Bren Group	Rajendran, Rohith	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Bren Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Collins Group	LaPierre, Alexa	Graduate Student ('20)	https://www.sas.rochester.edu/chm/people/group.html	Collins Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Collins Group	Lofton, Kylie	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Collins Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Anfield, Walker	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Dinga, Philip	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Driver, Tom G.	Robert K. Boeckman, Jr. and Mary H. Delton Family Distinguished Professorship in Organic Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Fathima, Sana	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Guo, Yifei	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Jang, Eric	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Li, Monica	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Panda, Asutosh	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Powell, Jair	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Driver Group	Sikdar, Asmita	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Driver Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Anderson, Michelle	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Carrió, Cristóbal	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Cho, Kwanghyun	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Dora, Rishabh	Graduate Student	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Fernandez Sanchez, Jhoan	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Franco, Ignacio	Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Longo, Hank	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Franco Group	Rodriguez Betancourt, Juan Camilo	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Franco Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Frontier, Alison J.	Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Gorman, Simone	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Grant, Kyla	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Ibrahim, Yusuf	Graduate Student ('22)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Kaltenhauser, Nicolas	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Piacquadio, Michael	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Sushil Kumar, Akshaya	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Frontier Group	Zybura, Patrycia Krystyna	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Frontier Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Gourdain Group	Chourasiya, Rahul	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Gourdain Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Grossfield Group	Grossfield, Alan	Associate Professor of Biochemistry and Biophysics	https://www.sas.rochester.edu/chm/people/group.html	Grossfield Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Haines, Ian	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Huo, Pengfei	Dean and Laura Marvin Endowed Professor in Physical Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Liu, Hangyu	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Mondal, Subhadip	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Montilla Ortega, John Alejandro	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Poddar, Santanu	Graduate Student ('22)	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Sannigrahi, Sanchari	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Huo Group	Wu, Weijun	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Huo Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Jiang Group	Jiang, Yishu	Assistant Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Jiang Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Jones Group	Jones, William D.	Charles Frederick Houghton Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Jones Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Jones Group	King, Andrew	Scientist	https://www.sas.rochester.edu/chm/people/group.html	Jones Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Akuamoah, Daniel Aboagye	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Gangadharan Pillai, Vivek (G Pillai)	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Kennedy, C. Rose	James P. Wilmot Distinguished Assistant Professor in the Department of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Mitiku, Hailemariam (Haile) Alaye	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Navarro Vega, Jessica	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Pohorenec, Ryan	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Samarasekara Witharana, Dilmi	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Singh, Abhishek	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Suber, Robert	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Tsiskarishvili, Manana	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Kennedy Group	Yoon, Jin	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Kennedy Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Knowles Group	Khatua, Samata	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Knowles Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Knowles Group	Knowles, Kathryn	Associate Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Knowles Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Knowles Group	Sahu, Ankita	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Knowles Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Knowles Group	Sithari, Hashini	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Knowles Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Awan, Farwa	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Banerjee, Sreeparna	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Burke, Liam	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Caruso, John	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Chiang, Wesley	Postdoctoral Fellow	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Crompton, Lisbeth	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Hintz, Margaret	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Krauss Group	Krauss, Todd D.	Jay Last Professor in Arts, Sciences & Engineering	https://www.sas.rochester.edu/chm/people/group.html	Krauss Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Mathews Group	Keedakkatt Puthenpeedikakkal, Anees Mohammed	Graduate Student ('19)	https://www.sas.rochester.edu/chm/people/group.html	Mathews Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Mathews Group	Mandal, Subhajyoti	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Mathews Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Mathews Group	Mathews, David H.	Lynne E. Maquat Distinguished Professor	https://www.sas.rochester.edu/chm/people/group.html	Mathews Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Ferrigno, Baela	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Gorski, Hannah	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Guirguis, Hania	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Gunarathna, Nadeeshan	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Kar, Ketaki	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Kreeger, Annika	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Lu, Zhou	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Mathias, Vivienne Judith	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Matson, Ellen	Marshall D. Gates, Jr. Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Shiels, Dominic	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Matson Group	Walls, Madelyn (Becca)	Graduate Student	https://www.sas.rochester.edu/chm/people/group.html	Matson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	McCamant Group	Cueva-Leon, Nicholas	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	McCamant Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	McCamant Group	McCamant, David W.	Associate Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	McCamant Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	McCamant Group	Suresh Babu, Abhijith	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	McCamant Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Miller Group	Miller, Benjamin L.	Professor of Dermatology	https://www.sas.rochester.edu/chm/people/group.html	Miller Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Ghosh, Shruti	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Karlin, Hannah	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Manathunga Mudiyanselage, Lakshan Buddhika Jayawardena	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Mohan , Ritty	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Nilsson, Bradley L.	Andrew S. Kende Professor in Synthetic Organic Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Panagoda Weththasinghage, Nadeeka Navajalee Teklani	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Panda, Rishab	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Shibu, Aaron	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Nilsson Group	Silva Rodriguez, Christian Sujham	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Nilsson Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Borrego, Livan	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Chakraborty, Arundhuti	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Chapman, Niav	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Leon Baxin, Roberto	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Nayar, Pranav	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	O'Neil, Shannon Theresa	Graduate Student ('21)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Paradine, Shauna	Associate Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paradine Group	Tlapale Lara, Neively	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Paradine Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Biju Aliyas, Basil	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Claus, Hannah	Graduate Student	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Herath, Ruwani	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Huynh, Alana	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Kumar, Parbhat	Graduate Student ('22)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Lazaro, Alejandro	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Partridge, Benjamin E.	Assistant Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Roy, Abhishek	Graduate Student ('22)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Uche, Miracle	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Partridge Group	Ward, Aiden	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Partridge Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Alwali, Amir	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Garcia, Benji	Graduate Student ('26)	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Gibson, Wesley	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Ineson, Sophie	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Paton, Alexandra E.	Assistant Professor	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Paton Group	Whitsitt, Madeleine	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Paton Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Rothberg Group	Marchetti, Al	Senior Scientist	https://www.sas.rochester.edu/chm/people/group.html	Rothberg Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Rothberg Group	Rothberg, Lewis	Professor Emeritus of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Rothberg Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Rothberg Group	Young, Ralph	Senior Scientist	https://www.sas.rochester.edu/chm/people/group.html	Rothberg Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Acosta Vera, Alonso	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Catalano, Luca	Research Associate Scientist	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Hastings, Josephine	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Kolbel, Johanna	Postdoctoral Scholar	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Petrov, Maria	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Pittalis, Michele	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Ruggiero, Michael T.	Associate Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Ruggiero Group	Stoll, William	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Ruggiero Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Schröder Group	Schröder, Wolf-Udo	Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Schröder Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	Boivin, Christophe	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	Carmona Perez, Daniela	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	De, Anyesh	Graduate Student ('23)	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	Jaiswal, Vartika	Graduate Student ('24)	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	Prescott, Sydney	Graduate Student ('25)	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-rochester-staff	University of Rochester	live_uncompared	group directory	Thorarinsdottir Group	Thorarinsdottir, Agnes E.	Assistant Professor of Chemistry	https://www.sas.rochester.edu/chm/people/group.html	Thorarinsdottir Group
+web-sc	University of South Carolina	live_uncompared	group site on research card	Aaron K. Vannucci	Aaron K. Vannucci	faculty	https://www.sc.edu/study/colleges_schools/chemistry_and_biochemistry/our_people/directory/vannucci_aaron.php	Aaron K. Vannucci Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Amir Hosseini	Amir Hosseini	faculty	https://hosseinilab.com/	Amir Hosseini Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Andrew B. Greytak	Andrew B. Greytak	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/andrew_b_greytak/index.php	Andrew B. Greytak Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Caryn E. Outten	Caryn E. Outten	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/caryn_e_outten/index.php	Caryn E. Outten Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Christian Johnson	Christian Johnson	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/johnson_christian/index.php	Christian Johnson Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Chuanbing Tang	Chuanbing Tang	faculty	http://www.tangpolymer.org/	Chuanbing Tang Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Dmitry V. Peryshkov	Dmitry V. Peryshkov	faculty	http://peryshkovgroup.org/	Dmitry V. Peryshkov Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	F. Wayne Outten	F. Wayne Outten	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/f_wayne_outten/index.php	F. Wayne Outten Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Heui Beom Lee	Heui Beom Lee	faculty	https://sites.google.com/view/heuibeomlee	Heui Beom Lee Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Hui Wang	Hui Wang	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/wang_hui/index.php	Hui Wang Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Junfeng Chen	Junfeng Chen	faculty	https://jfchenpolymer.wordpress.com/	Junfeng Chen Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Ka Ho Leung	Ka Ho Leung	faculty	https://autumnkaholeung.wixsite.com/leunglab	Ka Ho Leung Group site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Ken D. Shimizu	Ken D. Shimizu	faculty	https://shimizu-uofsc.net/Ken_Shimizu/	Ken D. Shimizu Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Linda S. Shimizu	Linda S. Shimizu	faculty	https://shimizu-uofsc.net/Linda_Shimizu/	Linda S. Shimizu Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Morgan Stefik	Morgan Stefik	faculty	http://www.stefikgroup.com/	Morgan Stefik Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Natalia Shustova	Natalia Shustova	faculty	http://shustovalab.org/	Natalia Shustova Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Olja Simosjka	Olja Simosjka	faculty	http://simoskalab.org/	Olja Simosjka Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Qian Wang	Qian Wang	faculty	http://qianwanggroup.com/	Qian Wang Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Richard D. Adams	Richard D. Adams	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/richard_d_adams/index.php	Richard D. Adams Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Sheryl L. Wiskur	Sheryl L. Wiskur	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/wiskur_sheryl/index.php	Sheryl L. Wiskur Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Sophya Garashchuk	Sophya Garashchuk	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/sophya_garashchuk/index.php	Sophya Garashchuk Group Site
+web-sc	University of South Carolina	live_uncompared	group site on research card	Vitaly Rassolov	Vitaly Rassolov	faculty	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/rassolov_vitaly/index.php	Vitaly Rassolov Group Site
+web-sjsu	San José State University	live_uncompared	department listing	Arhar Research Group	-	-	https://www.arharlab.org/	Arhar Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Brook Research Group	-	-	https://www.sjsu.edu/brook/	Brook Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Carroll Lab Research Group	-	-	https://www.ecarrolllab.com/	Carroll Lab Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Esker Research Group	-	-	https://sites.google.com/sjsu.edu/esker-lab/home?authuser=0	Esker Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Grazioli Group	-	-	http://gianmarc.com/	Grazioli Group Research Page
+web-sjsu	San José State University	live_uncompared	department listing	Kelly Research Group	-	-	https://sjsu.edu/people/resa.kelly/	Kelly Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Lustig Research Group	-	-	https://sjsu.edu/people/brooke.lustig/	Lustig Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Miller Conrad Research Group	-	-	https://www.sjsu.edu/miller/	Miller Conrad Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Muller Research Group	-	-	https://sjsu.edu/people/gilles.muller/	Muller Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Radlauer Research Group	-	-	https://sjsu.edu/radlauer	Radlauer Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Terrill Research Group	-	-	http://www.chemistry.sjsu.edu/rterrill/	Terrill Research Group Page
+web-sjsu	San José State University	live_uncompared	department listing	Wang Research Group	-	-	https://sjsu.edu/wang/	Wang Research Group Page
+web-tufts	Tufts University	live_uncompared	department listing	Bennett Group	-	-	https://chem.tufts.edu/node/1901	Bennett Group
+web-tufts	Tufts University	live_uncompared	department listing	Caspari Group	-	-	https://sites.google.com/tufts.edu/caspari-research-group	Caspari Group
+web-tufts	Tufts University	live_uncompared	department listing	Clark Group	-	-	https://www.clarklabrna.com/	Clark Group
+web-tufts	Tufts University	live_uncompared	department listing	Davis Group	-	-	https://sites.tufts.edu/davislab/	Davis Group
+web-tufts	Tufts University	live_uncompared	department listing	Ding Group	-	-	https://dinglab.io/	Ding Group
+web-tufts	Tufts University	live_uncompared	department listing	Kounaves Group	-	-	http://planetary.chem.tufts.edu/index.html	Kounaves Group
+web-tufts	Tufts University	live_uncompared	department listing	Kritzer Group	-	-	https://chem.tufts.edu/node/1596	Kritzer Group
+web-tufts	Tufts University	live_uncompared	department listing	Kumar Group	-	-	https://www.kumarlabs.org/	Kumar Group
+web-tufts	Tufts University	live_uncompared	department listing	Lin Group	-	-	https://sites.tufts.edu/ysllab/	Lin Group
+web-tufts	Tufts University	live_uncompared	department listing	Mace Group	-	-	https://macelab.org/	Mace Group
+web-tufts	Tufts University	live_uncompared	department listing	Scheck Group	-	-	https://sites.tufts.edu/scheckresearchgroup/	Scheck Group
+web-tufts	Tufts University	live_uncompared	department listing	Shultz Group	-	-	https://sites.tufts.edu/shultzresearchlab/	Shultz Group
+web-tufts	Tufts University	live_uncompared	department listing	Sykes Group	-	-	https://chem.tufts.edu/node/1601	Sykes Group
+web-tufts	Tufts University	live_uncompared	department listing	Utz Group	-	-	https://sites.tufts.edu/utzgroup/	Utz Group
+web-tufts	Tufts University	live_uncompared	department listing	Zhang Group	-	-	https://sites.tufts.edu/zhanginorganiclab/	Zhang Group
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Ackerman Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/ackerman-steven/	Ackerman Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Benevolenskaya Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/benevolenskaya-elizaveta/	Benevolenskaya Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Caffrey Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/caffrey-michael/	Caffrey Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Chronis Lab	-	-	https://www.chronislab.com/	Chronis Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Frolov Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/frolov-maxim/	Frolov Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Gaponenko Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/gaponenko-vadim/	Gaponenko Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Hay Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/hay-nissim/	Hay Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Jun Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/jun-joonil/	Jun Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Kuchay Lab	-	-	https://www.kuchaylab.org/	Kuchay Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Lavie Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/lavie-arnon/	Lavie Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Markiewicz-Potoczny Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/markiewicz-potoczny-marta/	Markiewicz-Potoczny Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Merrill Lab	-	-	https://merrillb.people.uic.edu/	Merrill Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Nakamura Lab	-	-	https://nakamura.lab.uic.edu/	Nakamura Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Qiu Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/qiu-yuchi/	Qiu Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Raychaudhuri Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/raychaudhuri-pradip/	Raychaudhuri Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Rehman Lab	-	-	https://chicago.medicine.uic.edu/bmg/bmg-research/labs/rehman-lab/	Rehman Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Salahudeen Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/salahudeen-ameen/	Salahudeen Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Segev Lab	-	-	https://sites.google.com/view/navasegevlab	Segev Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Shikano Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/shikano-sojin/	Shikano Lab
+web-uic	University of Illinois Chicago	live_uncompared	department listing	Tyner Lab	-	-	https://chicago.medicine.uic.edu/bmg/profiles/tyner-angela-l/	Tyner Lab
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Craig Martin	Craig Martin	Emeritus Professor	https://martinlab.chem.umass.edu/	Craig Martin
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Dhandapani Venkataraman	Dhandapani Venkataraman	Professor, Department Head	https://dvgroup.umasscreate.net/	Dhandapani Venkataraman
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Eric Strieter	Eric Strieter	Professor	https://websites.umass.edu/strieterlab	Eric Strieter
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Igor Kaltashov	Igor Kaltashov	Professor	https://websites.umass.edu/kaltashovlab	Igor Kaltashov
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	James Walsh	James Walsh	Associate Professor	https://walshlab.science/	James Walsh
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Jeanne Hardy	Jeanne Hardy	Professor	https://hardylab.chem.umass.edu/	Jeanne Hardy
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Jiahui (Chris) Wu	Jiahui (Chris) Wu	Assistant Professor	https://chriswulab.com/	Jiahui (Chris) Wu
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Jianhan Chen	Jianhan Chen	Professor	https://mdlab-um.github.io/lab/	Jianhan Chen
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Joseph DuChene	Joseph DuChene	Assistant Professor	https://websites.umass.edu/duchenelab	Joseph DuChene
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Lynmarie Thompson	Lynmarie Thompson	Emeritus Professor	https://websites.umass.edu/thompsonlab	Lynmarie Thompson
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Michelle Farkas	Michelle Farkas	Associate Professor	https://websites.umass.edu/farkasgroup	Michelle Farkas
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Min Chen	Min Chen	Professor	https://websites.umass.edu/chengroup	Min Chen
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Mingxu You	Mingxu You	Professor	https://websites.umass.edu/youlab	Mingxu You
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Ricardo Metz	Ricardo Metz	Professor, Associate Head	https://websites.umass.edu/rbmetz	Ricardo Metz
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Richard Vachet	Richard Vachet	Professor	https://websites.umass.edu/vachetgroup/	Richard Vachet
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	S. Thai Thayumanavan	S. Thai Thayumanavan	Distinguished Professor	https://websites.umass.edu/thaigroup	S. Thai Thayumanavan
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Scott Auerbach	Scott Auerbach	Provost Professor	https://websites.umass.edu/crunch	Scott Auerbach
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Trisha Andrew	Trisha Andrew	Professor	https://welab.chem.umass.edu/	Trisha Andrew
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Vincent Rotello	Vincent Rotello	Distinguished Professor	https://websites.umass.edu/rotellogroup/	Vincent Rotello
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Zachary Riedel	Zachary Riedel	Assistant Professor	https://www.riedelmaterialslab.com/	Zachary Riedel
+web-umass	University of Massachusetts Amherst	live_uncompared	faculty lab link	Zhou Lin	Zhou Lin	Assistant Professor	https://websites.umass.edu/zlinqcgroup/	Zhou Lin
+web-wlu	Washington and Lee University	live_uncompared	department listing	The Friend Research Group	-	-	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	The Friend Research Group
+web-wlu	Washington and Lee University	live_uncompared	department listing	The Gray Research Group	-	-	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	The Gray Research Group
+web-wlu	Washington and Lee University	live_uncompared	department listing	The LaRiviere Research Group	-	-	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	The LaRiviere Research Group
+web-wlu	Washington and Lee University	live_uncompared	department listing	The Tuchler Research Group	-	-	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	The Tuchler Research Group
+web-wlu	Washington and Lee University	live_uncompared	department listing	The Uffelman Research Group	-	-	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	The Uffelman Research Group

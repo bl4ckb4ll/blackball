@@ -1,0 +1,19 @@
+posting_id	assignment	pay_unit	low_usd_cents	high_usd_cents	basis	additional_terms
+watson	production robot welder	hour	1800	2000	starting range	+200 cents/hour afternoons and midnights
+watson	manual MIG	hour	2000	2300	starting range	+200 cents/hour afternoons and midnights
+watson	manual TIG	hour	2300	2600	starting range	+200 cents/hour afternoons and midnights
+globe	weld cell support	hour	3300	3800	advertised range	Second shift; distinct premium unspecified
+lincoln	panel assembly	hour	1585	2263	advertised range	5% target bonus
+cbre	apprenticeship	undisclosed			paid training	
+trusted-hvac	service	hour	1800	4500	advertised range	Additional commission; amount unknown
+trusted-electric	journey electrician	hour	3500	5000	advertised range	
+um-electric	hospital maintenance	year	11196640	11300640	published salary	Skilled Trades Union
+um-west	campus plumbing	year	10849280	10953280	published salary	Skilled Trades Union
+um-east	campus plumbing	year	10849280	10953280	published salary	Skilled Trades Union
+canton	apprentice title	year	4400000	5500000	advertised range	Base/variable composition unresolved
+valvoline	lube service	hour	1725	1725	fixed advertised rate	
+belle	tire service	hour	1500	1750	advertised range	Seasonal and part-time
+honda	express lube	hour	2000	2200	advertised range	Possible overtime
+ddot	transit fleet	hour	2856	3519	advertised range	Also displays USD 59,405–73,195/year for this same job
+gsd	general fleet	hour	2793	3155	advertised range	Also displays USD 58,095–65,614/year for this same job
+flat	dealer technician	flat_rate_hour	4000	5000	flat-rate range	Sign-on/relocation conditional; clock-hour guarantee unestablished

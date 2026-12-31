@@ -1,0 +1,25 @@
+node_id	label	node_type	status	source_id	responsibility
+company	Bank of America Corporation	employer	documented	q3	Banking, markets and investment services
+consumer	Consumer Banking	reportable_segment	documented	q3	Consumer deposits, card and borrowing
+gwim	Global Wealth & Investment Management	reportable_segment	documented	q3	Investment and wealth advisory
+global-banking	Global Banking	reportable_segment	documented	q3	Commercial and corporate finance
+global-markets	Global Markets	reportable_segment	documented	q3	Institutional trading and financing
+retail	Consumer, Retail and Preferred	department_or_function	documented	org	Household financial services
+business-banking	Business Banking	department_or_function	documented	org	Smaller business relationships
+enterprise-credit	Enterprise Credit	department_or_function	documented	org	Underwriting and credit portfolio control
+gcb	Global Commercial Banking	department_or_function	documented	org	Middle-market and specialized clients
+gcib	Global Corporate & Investment Banking	department_or_function	documented	org	Corporate advisory, capital and treasury
+gps	Global Payments Solutions	department_or_function	documented	org	Payments, liquidity and working capital
+merrill	Merrill Wealth Management	department_or_function	documented	org	Investment planning and advice
+private-bank	Private Bank	department_or_function	documented	org	Private wealth, trust and estate planning
+risk	Global Risk Management	department_or_function	documented	org	Independent risk oversight
+audit	Corporate Audit and Credit Review	department_or_function	documented	org	Independent control and lending review
+legal	Legal and Public Policy	department_or_function	documented	org	Legal advice and policy
+technology	Technology	department_or_function	documented	org	Enterprise systems and platforms
+operations	Global Operations	department_or_function	documented	org	Trade processing and enterprise transaction controls
+people	Chief People Organization	department_or_function	documented	org	Talent and employee support
+cfo	Chief Financial Officer Group	department_or_function	documented	org	Financial management and capital requirements
+briarwood	Briarwood Financial Center	facility	documented	briar	Client banking and small-business advisory at 395 Briarwood Cir, Ann Arbor MI
+abf	Asset Based Finance group	team	documented	abf	Credit facilities secured by business assets; collateral, underwriting and workouts
+consumer-small-business	Consumer & Small Business	recruiting_label	documented	aa	Job-index division label, not an established parent
+tech-risk-oversight	Application Security and Technology Risk Oversight	unresolved_label	provisional	risk-job	Title-level risk specialization; exact organizational parent unknown

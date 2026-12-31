@@ -91,3 +91,9 @@ If — **counterfactually, not as a finding** — all 468 Revelio-reported 2025 
 5. Compare positions to **both** new graduates and the existing international applicant pool; capture genuine applicants, offers, rejections, first job outcomes, pay net of costs, and career persistence. Do not derive employment probabilities from two unrelated aggregate counts.
 
 Related: [Quant finance: entering, working, and leaving](quant-finance-entry-work-and-exit.md); [Where are the students' jobs?](../../education/where-are-the-students-jobs.md).
+
+## Reproduce the count
+
+The [October 15 ledger](jane-street/postings.tsv) includes the two first-party quantitative research identifiers above. Both list [New York](jane-street/locations.tsv). The dated evidence supports **two advertised identifiers**. It leaves the number of distinct seats and [paid starts](jane-street/starts.tsv) unknown. The Penn listings have no matched employer identifiers here and add nothing to this count.
+
+Run [count.py](jane-street/count.py) with Python 3. It keeps cities under the original observation and groups independently evidenced starts by calendar year. A changed team, date or headcount under a reused key calls for review of the opening episode. Neither the U.S. nor Indian cohort above has a verified matching series of starts.

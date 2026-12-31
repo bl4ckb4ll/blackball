@@ -18,6 +18,12 @@ A prospective law student may enter with ideas about justice, rights, constituti
 
 None of these categories proves that every lawyer performing the work is acting wrongfully. It does mean that **“became a lawyer” is not a sufficient outcome measure**. Ask what the lawyer actually does, for whom, against whom, under what incentives, and what alternatives were financially available.
 
+[Why should a law school care whether holes exist?](what-a-grade-is-worth.md) A metaphysics paper at Oberlin could count for 30% of a course grade. Follow grades into scholarships, interviews and the work of a Wesleyan philosophy graduate who helped defend Canon USA.
+
+[What happens when your classmate gets it wrong?](first-year.md) Read Scott Turow and Richard Kahlenberg alongside students interviewed weeks into law school. Then see who got Turow’s help as a lawyer.
+
+[Who gets an interview at 2.99?](law-grades-and-hiring.md) An IRS employee missed an interview for an attorney job over grades. A student below a firm’s reported cutoff got an offer before he secured a clerkship. [Did the grades predict the work?](grades-and-legal-work.md)
+
 ## Core transition to measure
 
 **justice image → law-school selection and competition → debt / sunk investment → recruiting and labor-market sorting → actual clients and tasks → who ultimately benefits and who bears the cost**
@@ -31,6 +37,8 @@ A graduate can be highly paid and still have traveled very far from the reason l
 - [Anh Do — *The Happiest Refugee*](anh-do-the-happiest-refugee.md) — poor-family economic pressure, the school-produced doctor-or-lawyer funnel, dislike of competitive legal education, and an exceptional exit.
 - [Lawyer work as calibrated threat](lawyer-work-as-calibrated-threat.md) — demand letters, debt collection, denials, coded escalation language, and the difference between heroic courtroom imagery and ordinary paid legal work.
 - [Before law school: what successful corporate lawyers do](before-law-school-what-successful-lawyers-do.md) — directly explains to prospective law students (roughly ages 19–27) who pays corporate bankruptcy lawyers, what they seek, who bears losses, and examples of contrasting actual court orders; disclosure does not wait for a survey of students' ignorance.
+- [Who hires the lawyers in the Am Law 100 and Vault Law 100?](law-firm-clients.md) — why Wal-Mart fought to separate workers’ claims, how two firms fought over the same takeover and what lawyers signed so Apple could borrow. [Case records](law-firm-cases.tsv)
+  - [Which side of the search line gets the time clock?](law-firm-clients.md#which-side-of-the-search-line-gets-the-time-clock) follows warehouse workers from an unpaid search to a Nevada settlement. Compare the closing shift at Starbucks and the claims against the Sacklers. [Downloadable reading copy with 22 source records](Am-Law-100.html)
 - [Oil-and-gas bankruptcy legal work and royalty claims](../sources/oil-gas-bankruptcy-legal-labor/README.md) — SEC-hosted court filings for Rex, Chesapeake, Gulfport and a Sanchez ruling: zero-distribution classes, preserved royalty claims, debtor-lawyer successes and evidence needed to establish actual payments.
 - [Workplace safety: worker protection or loss control?](workplace-safety-worker-protection-or-loss-control.md) — hazard prevention versus recordability, claims cost, fault attribution, litigation exposure, and employer defense.
 - [Access to law and class](access-to-law-and-class.md) — the distance between jurisprudence and the ordinary person who cannot afford to make a legal right operational.

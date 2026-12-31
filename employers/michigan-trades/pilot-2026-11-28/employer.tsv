@@ -1,0 +1,17 @@
+employer_id	advertiser_or_business	location_label	profile_note	source_id	blackball_issue
+watson	Watson Engineering	Taylor	Prototype and production metal fabrication. Taylor lists quality, machining, materials and sales functions.	watson-site	207
+globe	Globe Tech LLC	Plymouth	Metal stamping, fabrication and automation for automotive and defense markets. The job and corporate contacts give different street addresses.	globe-about	210
+lincoln	Lincoln Electric	Plymouth	Manufacturing function assembles control panels for industrial equipment.	lincoln	200
+cbre	CBRE	Romulus	Global Workplace Solutions services a retailer’s automated distribution equipment. Customer identity unresolved.	cbre-workhands	196
+trusted	Trusted Heating & Cooling Solutions	Ann Arbor and Pinckney headings	Residential and commercial field service. The page repeats the M-36 address under different place names. Dispatch base unresolved.	trusted	208
+um	University of Michigan	Ann Arbor	Campus Maintenance Services has separate east and west listings. Michigan Medicine lists hospital electrical maintenance.	um-trades-index	195
+canton	Benjamin Franklin Plumbing of Canton	Canton	Local plumbing franchise serves homes and businesses. The employing legal name remains open.	canton-ad	208
+valvoline	Valvoline Instant Oil Change	Ann Arbor	Lohr Road service center performs preventive maintenance. Legal operator unresolved.	valvoline-mirror	208
+belle	Belle Tire	Ann Arbor	Washtenaw Avenue shop installs and services tires.	belle	208
+victory	Victory Automotive Group / Honda Audi Porsche Volkswagen Ann Arbor	Ann Arbor	Group and store names both appear in the Honda service posting.	honda	208
+detroit	City of Detroit	Detroit	DDOT maintains transit vehicles. General Services maintains a separate municipal fleet.	detroit-ddot	208
+jobot	Jobot	Livonia listing	Recruiter for an unnamed Ford dealership. End employer and exact shop are unresolved.	livonia-flat	208
+hte	Heat Treat Equipment	Canton	Used and refurbished industrial heat-treatment equipment and installation services. Wage listing requires recovery.	hte-site	207
+pollard	Pollard Banknote	Ypsilanti	Lottery ticket manufacturing. A 2024 company release links the Michigan Lottery to the Ypsilanti plant.	pollard	209
+liebherr	Liebherr-Aerospace Saline	Saline	Component overhaul, repair, materials, technical support and logistics. Site-level defense assignments remain unresolved.	liebherr	209
+fritz	Fritz Enterprises, Inc.	Van Buren, Michigan	Welding and fabricator supervision at the same Van Buren shop. Steel-mill services and metal recycling at the company level. Sources and other divisional locations in weld_company_source.	fritz-about	https://github.com/bl4ckb4ll/blackball/issues/212

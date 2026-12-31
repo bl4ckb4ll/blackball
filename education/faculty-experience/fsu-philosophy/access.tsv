@@ -1,0 +1,31 @@
+date	access_id	surface	operation	address_or_request	result
+2026-11-28	ph-open-cv	web_reader	open	https://david-mcnaughton.com/cv/	readable_rendered_cv
+2026-11-28	ph-open-bio	web_reader	open	https://philosophy.fsu.edu/person/david-mcnaughton	readable_university_profile
+2026-11-28	ph-open-phi3670	web_reader	open	https://philosophy.fsu.edu/sites/g/files/imported/storage/original/application/9069e23b480dab77c016dcf0d4789cae.pdf	reader_reported_404
+2026-11-28	ph-open-phi3700	web_reader	open	https://philosophy.fsu.edu/sites/g/files/imported/storage/original/application/6bada3c0d1243a63cf917563d5d03e18.pdf	reader_reported_404
+2026-11-28	ph-open-about	web_reader	open	https://david-mcnaughton.com/about/	readable_author_about
+2026-11-28	ph-psyll-1	github_contents	read	bl4ckb4ll/syllabus@main:README.md	file_read
+2026-11-28	ph-psyll-2	github_contents	read	bl4ckb4ll/syllabus@main:AGENTS.md	file_read
+2026-11-28	ph-psyll-3	github_contents	read	bl4ckb4ll/syllabus@main:STYLE.md	reported_404
+2026-11-28	ph-psyll2-1	github_contents	read	bl4ckb4ll/syllabus@main:coverage/README.md	file_read
+2026-11-28	ph-psyll2-2	github_contents	read	bl4ckb4ll/syllabus@main:coverage/course-evidence.tsv	reported_404
+2026-11-28	ph-psyll2-3	github_contents	read	bl4ckb4ll/syllabus@main:syllabi	directory_requires_listing
+2026-11-28	ph-psyll2-4	github_contents	read	bl4ckb4ll/syllabus@main:course information	directory_requires_listing
+2026-11-28	ph-psyll2-5	github_contents	read	bl4ckb4ll/syllabus@main:parsers/README.md	file_read
+2026-11-28	ph-psyll3-1	github_contents	read	bl4ckb4ll/syllabus@main:coverage/course-instances.tsv	file_read
+2026-11-28	ph-psyll3-2	github_contents	read	bl4ckb4ll/syllabus@main:coverage/source-rechecks.tsv	file_read
+2026-11-28	ph-psyll3-3	github_contents	read	bl4ckb4ll/syllabus@main:coverage/snapshots.tsv	file_read
+2026-11-28	ph-psyll4-1	github_contents	read	bl4ckb4ll/syllabus@0f7f611f67f691e524e6f9ff98a48ba8e7db1214:George Sher – Moral Philosophy Selected Readings.md	file_read
+2026-11-28	ph-psyll4-2	github_contents	read	bl4ckb4ll/syllabus@0f7f611f67f691e524e6f9ff98a48ba8e7db1214:Louis P. Pojman – Philosophy of Religion An Anthology.md	file_read
+2026-11-28	ph-batch-pdf-1	web_reader	open_in_search_batch	https://philosophy.fsu.edu/sites/g/files/imported/storage/original/application/9069e23b480dab77c016dcf0d4789cae.pdf	error_returned_in_batch
+2026-11-28	ph-batch-pdf-2	web_reader	open_in_search_batch	https://philosophy.fsu.edu/sites/g/files/imported/storage/original/application/6bada3c0d1243a63cf917563d5d03e18.pdf	error_returned_in_batch
+2026-11-28	ph-publisher-routledge	web_reader	open	https://www.routledge.com/Forgiveness-1st-Edition/Garrard-McNaughton/p/book/9781315710228	reader_reported_403_after_index_hit
+2026-11-28	ph-publisher-oup-biography	web_reader	open	https://academic.oup.com/edited-volume/34449/chapter-abstract/292288083	redirect_not_accessible_after_index_hit
+2026-11-28	ph-cv-find-sermons	web_reader	find	https://david-mcnaughton.com/cv/ | Sermons	matching_cv_section_rendered
+2026-11-28	ph-cv-find-fifteen	web_reader	find	https://david-mcnaughton.com/cv/ | Fifteen	matching_cv_section_rendered
+2026-11-28	ph-oup-sermons-click	web_reader	follow_cv_link	https://global.oup.com/academic/product/joseph-butler-fifteen-sermons-and-other-writings-on-ethics-9780199657551?cc=us&lang=en	bot_check_page
+2026-11-28	ph-oup-analogy-click	web_reader	follow_cv_link	https://global.oup.com/academic/product/joseph-butler-the-analogy-of-religion-9780198785873?cc=gb&lang=en&q=McNaughton	bot_check_page
+2026-11-28	ph-bset-open	web_reader	open	https://www.bset.org.uk/previous-conferences	readable_organization_conference_archive
+2026-11-28	ph-bset-find	web_reader	find	https://www.bset.org.uk/previous-conferences | 1995	no_matching_1995_found_in_displayed_text
+2026-11-28	ph-cv-find-bset	web_reader	find	https://david-mcnaughton.com/cv/ | British Society	matching_cv_section_rendered
+2026-11-28	ph-cv-open-consultancy	web_reader	open	https://david-mcnaughton.com/cv/ | lines around 303	editorial_and_consultancy_sections_rendered

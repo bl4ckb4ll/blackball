@@ -15,6 +15,10 @@ Do not stop at "X was rich" or "Y was a patron."
 
 Likewise, do not assume that discovering an ugly upstream mechanism invalidates the art, mathematics, translation, or scholarship. The object is causal reconstruction, not contamination by association.
 
+## What becomes worth trying?
+
+The [history of ambition](ambition/README.md) follows two decisions that can become invisible in accounts of achievement. What did students find worth spending an afternoon on when the household could spare their wages? How did a prospective writer acquire time, a subject, and his first readers? The [source records](ambition/sources.tsv) include contrasting accounts from workers and households.
+
 ## Why dedications matter
 
 Early books often state the relationship openly. A work may begin by addressing a prince, duke, cardinal, king, grand duke, or other patron. Such dedications are not all equivalent: some acknowledge actual support, some seek future favor, some flatter a sovereign who authorized publication, and some are conventional rhetoric.

@@ -1,0 +1,16 @@
+page	institution	source_url	fetched_utc	html_sha256	status
+web-columbia	Columbia University	https://www.biochem.cuimc.columbia.edu/research-labs	2026-12-28T22:10:20.255Z	f77774f2a2880fef17710ee6ebebe79dc6648b674a9824823531c26ad8dbe26d	retrieved
+web-denver	University of Colorado Denver	https://clas.ucdenver.edu/chemistry/biochemistry-research-groups	2026-12-28T22:10:23.203Z	1a2765cc4710db11ae859c45dfdf1b1b65fed07ae95c63069a2df9ab19e1ccd1	retrieved
+web-indiana	Indiana University Bloomington	https://www.chem.indiana.edu/undergraduate/opportunities/open-research-labs/	2026-12-28T22:10:16.909Z	e9a7896518e7d536891efde9cacfeef75cd186b7d213951eb9836c39d4124371	retrieved
+web-ithaca	Ithaca College	https://www.ithaca.edu/academics/school-humanities-and-sciences/chemistry/student-faculty-research/faculty-research-labs	2026-12-28T22:10:22.186Z	378c7496e6957eb0c39b2bde6ad00c4155da974c7ab93d2a9a482958df3f9031	retrieved
+web-ku	University of Kansas	https://adamsinstitute.ku.edu/research-groups	2026-12-28T22:10:28.049Z	3995c05b5fd17c034b75565b68574f978b85c4cf298dcdd87ccbcbef29ccfee7	retrieved
+web-miami	University of Miami	https://chemistry.as.miami.edu/research-groups/index.html	2026-12-28T22:10:15.355Z	d1892fbc1d161b28f3786e9fba7f0e146c84f5203ee721358a05c946d44f2800	retrieved
+web-missouri	University of Missouri	https://chemistry.missouri.edu/undergrad/research-opportunities	2026-12-28T22:10:14.576Z	9f37fbbe27abe36075f67452b43eafa3f6f7e10923236a9fb4fd8a44dee98efd	retrieved
+web-odu	Old Dominion University	https://www.odu.edu/chemistry/graduate-research	2026-12-28T22:10:27.997Z	994c53c084a2f0fdca7481059d7831937aa08627e82ea1568d6e9539b76ddaae	retrieved
+web-rochester-staff	University of Rochester	https://www.sas.rochester.edu/chm/people/group.html	2026-12-28T22:10:16.115Z	8e89289a67ebd99209a12389a14b25332d345f4d20ed74dc3597cfc97a5987de	retrieved
+web-sc	University of South Carolina	https://sc.edu/study/colleges_schools/chemistry_and_biochemistry/internal/research_groups/	2026-12-28T22:10:23.255Z	f5197e71ff7806b156b37516faef9cf187f549779a94c59934c2da01aa2d95f0	retrieved
+web-sjsu	San José State University	https://www.sjsu.edu/chemistry/research-groups/research-labs.php	2026-12-28T22:10:19.955Z	704f14da64120f4c573f8d9803638983bdf88101f4d5fc3e89c2e9d0fb12ccb2	retrieved
+web-tufts	Tufts University	https://chem.tufts.edu/research/research-labs	2026-12-28T22:10:19.031Z	a84deeabf5514122e2b746607e820afe7555a11bf9d93fcaa2c0de20f9f8587b	retrieved
+web-uic	University of Illinois Chicago	https://chicago.medicine.uic.edu/bmg/bmg-research/labs/	2026-12-28T22:10:22.250Z	1f0284bd8095d1db2c93b04d2fe8078d88a1c1b76fe1a6f913b6bc8167bdb5c7	retrieved
+web-umass	University of Massachusetts Amherst	https://www.umass.edu/chemistry/research	2026-12-28T22:10:26.283Z	35e875ca733b4a421a087accb071b2f1133f63772b781fade1f0780b718bc661	retrieved
+web-wlu	Washington and Lee University	https://www.wlu.edu/chemistry-and-biochemistry-department/research-groups	2026-12-28T22:10:23.555Z	aa224265cf7cfdeb228a0e1cf104f8fd001c6bf9c17c31b652a62812191a52d3	retrieved

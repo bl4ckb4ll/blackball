@@ -107,6 +107,10 @@ Use the [Sharlet / Dartmouth dossier](../jeff-sharlet-dartmouth-finance-consulti
 
 This is a one-institution, one-period case. It bears directly on recruiting-channel and occupational-allocation mechanisms but does not by itself establish a general causal theory of elite higher education or class reproduction.
 
+### Chris Voss and the purchase of professional instruction
+
+The [Voss case](../../education/chris-voss-expert-performance-and-customer-outcomes.md) applies these distinctions to a narrower educational purchase: negotiation instruction sold through a veteran practitioner's performance. It separates the reported classroom agreement, subsequent commercial consequences, a novice's acquired skill, and the customer's return. Its [evidence record](../../sources/chris-voss/never-split-the-difference/README.md) preserves favorable studies, competing professional reasoning, seller claims, unsuccessful searches for the original exercise, and a comparison with the MIT tour's teaching and evaluation materials. The separate worker-perspective annotation remains outside that comparison.
+
 ### Next source families to build
 
 - histories of university business schools and management professionalization;
