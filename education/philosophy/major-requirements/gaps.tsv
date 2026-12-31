@@ -1,0 +1,40 @@
+unitid	institution	state	domain	first2024	second2024	first2025	second2025	status	context	state_page
+101693	University of Mobile	AL	umobile.edu	3		0		first	No rule located	east-south-central.md#alabama
+107141	John Brown University	AR	jbu.edu	1		4		first	No rule located	west-south-central.md#arkansas
+114813	Fresno Pacific University	CA	fresno.edu	0	1	2		first	No rule located	pacific.md#california
+129525	University of Hartford	CT	hartford.edu	2	1	0		first	Admissions	new-england.md#connecticut
+131159	American University	DC	american.edu	4	4	13	5	first	Course description	south-atlantic.md#district-of-columbia
+136330	Palm Beach Atlantic University	FL	pba.edu	2		3		first	No rule located	south-atlantic.md#florida
+153825	Loras College	IA	loras.edu	4	3	2	1	first	No rule located	west-north-central.md#iowa
+153834	Luther College	IA	luther.edu	1	1			first	No rule located	west-north-central.md#iowa
+149505	Trinity Christian College	IL	trnty.edu	1		0		first	No rule located	east-north-central.md#illinois
+490805	Purdue University Northwest	IN	pnw.edu	1		2		first	No rule located	east-north-central.md#indiana
+156286	Bellarmine University	KY	bellarmine.edu	0		1	3	first	No rule located	east-south-central.md#kentucky
+165024	Bridgewater State University	MA	bridgew.edu	2		5		first	Honors entry	new-england.md#massachusetts
+166018	Hampshire College	MA	hampshire.edu	1		3		first	Closure plan / Field of study	new-england.md#massachusetts
+168281	Wheaton College (Massachusetts)	MA	wheatoncollege.edu	6	1	3	3	first	Campus identity	new-england.md#massachusetts
+163462	Mount St. Mary's University	MD	msmary.edu	2	2	1		first	Sample sequence	south-atlantic.md#maryland
+173665	Hamline University	MN	hamline.edu	2	1	2		first	No rule located	west-north-central.md#minnesota
+174817	Saint Mary's University of Minnesota	MN	smumn.edu	3		9		first	No rule located	west-north-central.md#minnesota
+175078	Southwest Minnesota State University	MN	smsu.edu	0	1	2		first	No rule located	west-north-central.md#minnesota
+177065	Columbia College	MO	ccis.edu	1		0		first	No rule located	west-north-central.md#missouri
+198385	Davidson College	NC	davidson.edu	8	3	6	2	first	No rule located	south-atlantic.md#north-carolina
+191931	Iona University	NY	iona.edu	1	1	2	1	first	No rule located	middle-atlantic.md#new-york
+193584	Nazareth University	NY	www2.naz.edu	1		1		first	No rule located	middle-atlantic.md#new-york
+196246	State University of New York at Plattsburgh	NY	plattsburgh.edu	0	1	0		second_only	No rule located	middle-atlantic.md#new-york
+203775	Malone University	OH	malone.edu	0	1			second_only	No rule located	east-north-central.md#ohio
+204635	Ohio Northern University	OH	onu.edu	1	2	1		first	No rule located	east-north-central.md#ohio
+210571	Albright College	PA	albright.edu	0	2	1	1	first	Teach-out	middle-atlantic.md#pennsylvania
+498562	Commonwealth University of Pennsylvania	PA	commonwealthu.edu	1	1	0	1	first	No rule located	middle-atlantic.md#pennsylvania
+210739	DeSales University	PA	desales.edu	0		1	2	first	No rule located	middle-atlantic.md#pennsylvania
+479956	Pennsylvania State University-World Campus	PA	worldcampus.psu.edu	0		1		first	No rule located	middle-atlantic.md#pennsylvania
+498571	Pennsylvania Western University	PA	pennwest.edu	0		1		first	No rule located	middle-atlantic.md#pennsylvania
+216667	Washington & Jefferson College	PA	washjeff.edu	2		3	1	first	No rule located	middle-atlantic.md#pennsylvania
+218070	Furman University	SC	furman.edu	4	8	8	12	first	No rule located	south-atlantic.md#south-carolina
+219471	University of South Dakota	SD	usd.edu	2	1	2	1	first	No rule located	west-north-central.md#south-dakota
+219709	Belmont University	TN	belmont.edu	4	1	5	1	first	No rule located	east-south-central.md#tennessee
+219976	Lipscomb University	TN	lipscomb.edu	3	1	6		first	No rule located	east-south-central.md#tennessee
+225432	University of Houston-Downtown	TX	uhd.edu	7		6		first	Sample sequence	west-south-central.md#texas
+233718	Sweet Briar College	VA	sbc.edu	0	2	1	1	first	Program listing	south-atlantic.md#virginia
+234173	Virginia Wesleyan University	VA	vwu.edu	0		1	1	first	Transfer advice	south-atlantic.md#virginia
+230816	Bennington College	VT	bennington.edu	3		0	2	first	College requirements / Individual plan	new-england.md#vermont
