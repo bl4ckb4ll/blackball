@@ -12,24 +12,24 @@ A college guide can tell you how many students are first in their family. Katy�
 
 ## The fourteen
 
-The British *Up* films began with fourteen seven-year-olds in 1964. Each row below opens one life from *Seven Up!* through the final *70 Up* in 2026. Try stopping at 21 or 28 before reading on.
+The British *Up* films began with fourteen seven-year-olds in 1964. Open a name for a chapter or use the last column to follow the films from *Seven Up!* through *70 Up* in 2026. Try stopping at 21 or 28 before reading on.
 
-| Person | A question to follow |
-| --- | --- |
-| [Bruce Balden](people.md#bruce-balden) | What could an Oxford maths graduate change in one classroom? |
-| [Tony Walker](people.md#tony-walker) | What did he study every day? |
-| [Paul Kligerman](people.md#paul-kligerman) | What did university mean in this family? |
-| [Symon Basterfield](people.md#symon-basterfield) | How did a job he thought he would leave become one he wanted to keep? |
-| [Jackie Bassett](people.md#jackie-bassett) | Who decided which questions she was worth asking? |
-| [Sue Davis](people.md#sue-davis) | Who runs a university course? |
-| [Lynn Johnson](people.md#lynn-johnson) | Where did the books go when the van stopped coming? |
-| [Suzy Lusk](people.md#suzy-lusk) | What part of her upbringing did she want to pass on? |
-| [Andrew Brackfield](people.md#andrew-brackfield) | How exact was the famous prediction? |
-| [John Brisby](people.md#john-brisby) | Which part of the route to Oxford was missing from the film? |
-| [Charles Furneaux](people.md#charles-furneaux) | Who put the three boys together? |
-| [Neil Hughes](people.md#neil-hughes) | Did becoming a councillor count as success to him? |
-| [Peter Davies](people.md#peter-davies) | Why did he stop teaching and why did he stop filming? |
-| [Nick Hitchon](people.md#nick-hitchon) | Was the professor’s original experiment a success? |
+| Chapter | A question to follow | Film by film |
+| --- | --- | --- |
+| [Bruce Balden](bruce.md) | What could an Oxford maths graduate change in one classroom? | [Timeline](people.md#bruce-balden) |
+| [Tony Walker](tony.md) | What did he study every day? | [Timeline](people.md#tony-walker) |
+| [Paul Kligerman](paul.md) | What did university mean in this family? | [Timeline](people.md#paul-kligerman) |
+| [Symon Basterfield](symon.md) | How did a job he thought he would leave become one he wanted to keep? | [Timeline](people.md#symon-basterfield) |
+| [Jackie Bassett](jackie.md) | Who decided which questions she was worth asking? | [Timeline](people.md#jackie-bassett) |
+| [Sue Davis](sue.md) | Who runs a university course? | [Timeline](people.md#sue-davis) |
+| [Lynn Johnson](lynn.md) | Where did the books go when the van stopped coming? | [Timeline](people.md#lynn-johnson) |
+| [Suzy Lusk](suzy.md) | What part of her upbringing did she want to pass on? | [Timeline](people.md#suzy-lusk) |
+| [Andrew Brackfield](andrew.md) | How exact was the famous prediction? | [Timeline](people.md#andrew-brackfield) |
+| [John Brisby](john.md) | Which part of the route to Oxford was missing from the film? | [Timeline](people.md#john-brisby) |
+| [Charles Furneaux](charles.md) | Who put the three boys together? | [Timeline](people.md#charles-furneaux) |
+| [Neil Hughes](neil.md) | Did becoming a councillor count as success to him? | [Timeline](people.md#neil-hughes) |
+| [Peter Davies](peter.md) | Why did he stop teaching and why did he stop filming? | [Timeline](people.md#peter-davies) |
+| [Nick Hitchon](nick.md) | Was the professor’s original experiment a success? | [Timeline](people.md#nick-hitchon) |
 
 ## Whose discipline gets counted?
 
@@ -59,7 +59,7 @@ The [140 entries](observations.tsv) pair each participant with each installment.
 
 The [source register](sources.tsv) distinguishes unofficial transcripts and captions, interviews, production notes, reports and criticism. For a line of dialogue, use the scene cues to check the film. These notes draw on text sources and programme listings, without a complete viewing of the series. The earliest rows often use replays. The last rows distinguish reports of the finale from interviews given around its release.
 
-A repeated clip is one observation. [Andrew’s regret about missing school events](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) is already in *63 Up*. [Lynn’s answer about whether it was worth it](https://www.stockq.org/moviescript/0/49-up.php) appears in *49 Up* before [the account of losing her job](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html). The narrators put Nick’s change of research direction [by 49](https://www.stockq.org/moviescript/0/49-up.php) and later [by 42](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html). Nick describes arriving at it gradually. Neither recap dates the last experiment.
+A repeated clip is one observation. [Tony and Debbie had already helped their son qualify at 56](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html). [At 63](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) the film replays that success alongside Tony’s account of losing income. [Andrew’s regret about missing school events](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html) is in *63 Up*. He had [wished for more time at home by 49](https://www.stockq.org/moviescript/0/49-up.php). [Lynn’s answer about whether it was worth it](https://www.stockq.org/moviescript/0/49-up.php) appears in *49 Up* before [the account of losing her job](https://www.subtitlecat.com/subs/1713/56.up.2012.dvdrip.xvid-wide.cd2.html). The narrators put Nick’s change of research direction [by 49](https://www.stockq.org/moviescript/0/49-up.php) and later [by 42](https://www.subtitlecat.com/subs/152/63%20Up%20part1_track3_eng.html). Nick describes arriving at it gradually. Neither recap dates the last experiment.
 
 The producers chose the children for contrast. [Peter Davies](https://cranthorpemillner.com/70-up-r-peter-davies-on-the-final-conclusion-to-the-7-up-documentary/) points to the four girls, the single nonwhite boy and the stereotypes imposed on them. [Neil](https://www.theguardian.com/tv-and-radio/2026/sep/07/seminal-series-ends-six-decades-70-up) points out that the programme itself supplied money and friends. Use these lives to identify what to investigate in [class and career inheritance](../../llm/questions/professional-class-career-inheritance.md). Estimating how often it happens calls for a defined population and comparable follow-up.
 

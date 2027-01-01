@@ -16,7 +16,7 @@ The next question is about jobs. Bruce would like to make maps. He likes the tho
 
 Bruce went into insurance. At [28](https://www.stockq.org/moviescript/0/28-up.php) he recalls a shortage of maths teachers, a call the day after he met the school and a classroom within five weeks. In [the later interview](https://www.tes.com/magazine/archive/take-life-and-divide-seven) he remembers barely being interviewed. Even the duration of his City job differs between accounts. The [28 narration](https://www.stockq.org/moviescript/0/28-up.php) says three years and the [63 recap](https://www.subtitlecat.com/subs/152/63%20Up%20part2_track3_eng.html) says one. The order is clear.
 
-In *28 Up* the Oxford proof cuts to counting up to 25. Soon two imaginary cab businesses have profits of £2 and £0. Bruce asks one pupil to explain the difference to Abdul. The school was [Tony Walker’s](people.md#tony-walker). In the preceding sequence Tony has explained what it meant to ride against Lester Piggott and finish last.
+In *28 Up* the Oxford proof cuts to counting up to 25. Soon two imaginary cab businesses have profits of £2 and £0. Bruce asks one pupil to explain the difference to Abdul. The school was [Tony Walker’s](tony.md). In the preceding sequence Tony has explained what it meant to ride against Lester Piggott and finish last.
 
 The interviewer lists Bruce’s preparatory school, public school, Oxford, council flat and East End classroom. Does he feel disappointed? Bruce says no. The work is difficult and he enjoys getting it right. He also says he had an excellent education and thinks the schools that gave it to him help perpetuate class divisions. In this exchange the English *public school* is a fee-paying school. Bruce’s East End job was at a state school.
 
@@ -30,7 +30,7 @@ Read [what he told Harvey McGavin that year](https://www.tes.com/magazine/archiv
 
 The same interview preserves an encounter at Old Street station. Some former pupils had thrown gravel at him. On the platform a stranger recognised him and told him his son had just started university. In the boy’s first week Bruce had called a piece of work **“university material.”** The father said the boy had gone home excited and begun telling his friends he would go.
 
-This is Bruce reporting what a father told him. The son does not speak in this account. We cannot tell what he would have done otherwise. What the father noticed was a change in what his son told his friends he expected to do. [Andrew](people.md#andrew-brackfield) could already do that at seven.
+This is Bruce reporting what a father told him. The son does not speak in this account. We cannot tell what he would have done otherwise. What the father noticed was a change in what his son told his friends he expected to do. [Andrew](andrew.md) could already do that at seven.
 
 ## Back at the first school
 
@@ -44,16 +44,16 @@ To investigate class power, follow the teaching hours. Which school could recrui
 
 The captions garble the coefficients. Here is the mathematics reconstructed so the argument can be checked independently. The side of a regular heptagon on a unit circle determines the number $x=2\cos(2\pi/7)$, since the square of the side is $2-x$. Group the six nontrivial seventh roots of unity into three conjugate pairs. Their sums are $x$, $x^2-2$ and $x^3-3x$. Adding the remaining root, 1, gives zero. Thus
 
-$
+$$
 x^3+x^2-2x-1=0.
-$
+$$
 
 Put $x=t+2$, the substitution in [the clip replayed at 28](https://www.stockq.org/moviescript/0/28-up.php). The polynomial becomes
 
-$
+$$
 t^3+7t^2+14t+7.
-$
+$$
 
 Seven divides every coefficient below the leading term, and 49 does not divide the constant. Eisenstein’s criterion gives irreducibility over the rationals. Consequently $x$ has degree three. Straightedge and compass constructions from a unit length give a tower of extensions of degree one or two, so the degree of any length obtained divides a power of two. Three cannot.
 
-[All ten entries for Bruce](people.md#bruce-balden) · [Neil on the spare bed](people.md#neil-hughes) · [Back to the fourteen](README.md)
+[All ten entries for Bruce](people.md#bruce-balden) · [Neil on the spare bed](neil.md#a-spare-bed-in-london) · [Back to the fourteen](README.md)
