@@ -392,6 +392,8 @@ UNITID 166018 · First major · **Rule still missing**
 
 [Closure plan](<https://www.hampshire.edu/offices/office-president/closure-information/general-questions>) · [Field of study](<https://www.hampshire.edu/academics/areas-of-study/philosophy>) · [Earlier notes](context.tsv)
 
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#hampshire)
+
 ### Harvard University
 
 UNITID 166027 · First major · Direct evidence
@@ -402,6 +404,13 @@ UNITID 166027 · First major · Direct evidence
 
 - **Requirements** · 11 courses (44 credits). Four areas with C− or better by the end of the first senior term, PHIL 97 and 98, and five more philosophy courses. At most four courses numbered below 91. No thesis or general examination on this route.
 - **Limits** · The director can exceptionally approve a 100-level replacement for PHIL 98. The stated years for tutorials describe usual timing. Honors has separate requirements. The college handbook confirms both tutorials. <https://handbook.college.harvard.edu/sites/g/files/omnuum5551/files/2026-03/Fields%20of%20Concentration.pdf#page=210>
+
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/harvard.md)
+
+- [PHIL 159 · Epistemology · Fall 2025](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil159-2025-syllabus-revised_3.pdf>) · Selim Berker · [Distribution · 2021–22](<https://philosophy.fas.harvard.edu/sites/g/files/omnuum4436/files/phildept/files/list_of_past_philosophy_courses.pdf#page=3>) · [44 entries and 6 tasks](../2027-01-01/harvard.md#harvard-159-f25)
+- [PHIL 164 · Metaphysics · Fall 2023](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil164-2023-syllabus-revised5.pdf>) · Selim Berker · [Elective · undated](<https://philosophy.fas.harvard.edu/concentration>) · [28 entries and 6 tasks](../2027-01-01/harvard.md#harvard-164-f23)
+- [PHIL 169 · Nozick’s Philosophical Explanations · Spring 2024](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf>) · Selim Berker · [Distribution · Spring 2024](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf>) · [12 entries and 3 tasks](../2027-01-01/harvard.md#harvard-169-s24)
+- [PHIL 173 · Metaethics · Fall 2022](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil173-2022-syllabus.pdf>) · Selim Berker · [Distribution · 2022–23](<https://philosophy.fas.harvard.edu/sites/g/files/omnuum4436/files/phildept/files/list_of_past_philosophy_courses.pdf#page=1>) · [41 entries and 6 tasks](../2027-01-01/harvard.md#harvard-173-f22)
 
 ### Massachusetts College of Liberal Arts
 
@@ -816,6 +825,8 @@ UNITID 230816 · First major · **Rule still missing**
 
 - **What the source establishes** · Areas of Study appear on transcripts and are reported under federal CIP codes. Bennington removed primary and supporting designations in 2026. Each BA student develops a Plan with faculty.
 - **Limits** · The BA requires an approved Plan and annual field work (<https://www.bennington.edu/academics/advising/requirements-graduation>). Some disciplines previously prescribed courses. A 2024–25 philosophy-specific rule remains unverified.
+
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#bennington)
 
 ### Middlebury College
 

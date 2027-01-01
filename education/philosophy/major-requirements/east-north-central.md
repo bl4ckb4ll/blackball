@@ -884,6 +884,22 @@ UNITID 171100 · First major · Direct evidence
 - **Level** · Three 400-level courses besides capstone.
 - **Finish** · PHL 492 or PHL 499 with prior written approval.
 
+**Earlier catalog** · [2019–20, requirements 3a](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) lists five options for the first group, three for reasoning and four credits for PHL 330. Item (5) allows 454 or 499 with prior written approval. Check the separate Tier II writing rule before substituting 454.
+
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/msu.md)
+
+- [PHL 101 · Introduction to Philosophy · Spring 2020](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-101-SS20-Lambert-syllabus.pdf>) · Eric Lambert · [Elective · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [25 entries and 5 tasks](../2027-01-01/msu.md#msu-101-s20)
+- [PHL 130 · Logic and Reasoning · Fall 2019](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-130-FS19-ORourke-syllabus.pdf>) · Michael O’Rourke · [Choice · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [7 entries and 3 tasks](../2027-01-01/msu.md#msu-130-f19)
+- [PHL 210 · Ancient Greek Philosophy · Fall 2018](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-210-FS18-Katz-syllabus.pdf>) · Emily Katz · [Choice · undated](<https://reg.msu.edu/academicprograms/ProgramDetail.aspx?Program=PHILOS_BA1>) · [34 entries and 3 tasks](../2027-01-01/msu.md#msu-210-f18)
+- [PHL 213 · Africana Philosophy · Spring 2020](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-213-SS20-McClendon-syllabus.pdf>) · John H. McClendon III · [Choice · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [13 entries and 3 tasks](../2027-01-01/msu.md#msu-213-s20)
+- [PHL 330 · Formal Reasoning · Spring 2018](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2019/12/PHL_330_-_SS18_-_Godden_syllabus.pdf>) · David Godden · [Choice · undated](<https://reg.msu.edu/academicprograms/ProgramDetail.aspx?Program=PHILOS_BA1>) · [24 entries and 8 tasks](../2027-01-01/msu.md#msu-330-s18)
+- [PHL 342 · Environmental Ethics · Fall 2019](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-342-FS19-Douglas-syllabus.pdf>) · Heather Douglas · [Choice · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [39 entries and 5 tasks](../2027-01-01/msu.md#msu-342-f19)
+- [PHL 344 · Ethical Issues in Health Care · Fall 2022](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2022/10/Ethical-Issues-in-Health-Care-Fall-2022-M-Dean.pdf>) · Megan Dean · [Choice · undated](<https://reg.msu.edu/academicprograms/ProgramDetail.aspx?Program=PHILOS_BA1>) · [21 entries and 5 tasks](../2027-01-01/msu.md#msu-344-f22)
+- [PHL 380 · Nature of Science · Spring 2020](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2021/03/PHL-380-SS20-Kendig-syllabus.pdf>) · Catherine Kendig · [Choice · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [30 entries and 4 tasks](../2027-01-01/msu.md#msu-380-s20)
+- [PHL 410 · Socrates and Plato · Spring 2020](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-410-SS20-Katz-syllabus.pdf>) · Emily Katz · [Elective · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [23 entries and 6 tasks](../2027-01-01/msu.md#msu-410-s20)
+- [PHL 411 · Aristotle’s De Anima and Nicomachean Ethics · Spring 2019](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-411-SS19-Katz-syllabus.pdf>) · Emily Katz · [Elective · undated](<https://reg.msu.edu/academicprograms/ProgramDetail.aspx?Program=PHILOS_BA1>) · [24 entries and 6 tasks](../2027-01-01/msu.md#msu-411-s19)
+- [PHL 480 · Philosophy of Science · Fall 2019](<https://philosophy.msu.edu/wp-content/uploads/sites/2/sites/42/2020/03/PHL-480-FS19-Kendig-syllabus.pdf>) · Catherine Kendig · [Elective · 2019–20](<https://reg.msu.edu/Read/AcadPrograms/2019-20/13al.pdf#page=37>) · [22 entries and 4 tasks](../2027-01-01/msu.md#msu-480-f19)
+
 ### Northern Michigan University
 
 UNITID 171456 · First major · Direct evidence

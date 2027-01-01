@@ -37,12 +37,12 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 110592	California State University-Los Angeles	CA	first	history	direct	../readings/programs.tsv	California State University-Los Angeles	13		14		pacific.md#california	0
 110608	California State University-Northridge	CA	first	outline	direct	../curricula/majors.tsv	California State University, Northridge	20	3	17	3	pacific.md#california	0
 110617	California State University-Sacramento	CA	first	history	direct	../readings/programs.tsv	California State University-Sacramento	11		20		pacific.md#california	2
-110635	University of California-Berkeley	CA	first	outline	direct	../curricula/majors.tsv	University of California, Berkeley	87	4	74	7	pacific.md#california	0
+110635	University of California-Berkeley	CA	first	outline	direct	../curricula/majors.tsv	University of California, Berkeley	87	4	74	7	pacific.md#california	4
 110644	University of California-Davis	CA	first	outline	direct	../curricula/majors.tsv	University of California, Davis	46	9	55	19	pacific.md#california	0
 110653	University of California-Irvine	CA	first	outline	direct	../curricula/majors.tsv	University of California, Irvine	39	3	42	6	pacific.md#california	0
 110662	University of California-Los Angeles	CA	first	outline	direct	../curricula/majors.tsv	University of California, Los Angeles	105	14	110	4	pacific.md#california	0
 110671	University of California-Riverside	CA	first	outline	direct	../curricula/majors.tsv	University of California, Riverside	24	2	42	1	pacific.md#california	0
-110680	University of California-San Diego	CA	first	outline	direct	../curricula/majors.tsv	University of California, San Diego	18	7	17	7	pacific.md#california	0
+110680	University of California-San Diego	CA	first	outline	direct	../curricula/majors.tsv	University of California, San Diego	18	7	17	7	pacific.md#california	17
 110705	University of California-Santa Barbara	CA	first	history	direct	../readings/programs.tsv	University of California-Santa Barbara	84	9	72	9	pacific.md#california	0
 110714	University of California-Santa Cruz	CA	first	outline	direct	../curricula/majors.tsv	University of California, Santa Cruz	40	9	43	6	pacific.md#california	0
 111948	Chapman University	CA	first	extension	direct	majors.tsv	111948	19	3	8	4	pacific.md#california	0
@@ -111,7 +111,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 133951	Florida International University	FL	first	history	direct	../readings/programs.tsv	Florida International University	17	9	18	6	south-atlantic.md#florida	5
 134079	Florida Southern College	FL	first	outline	direct	../curricula/majors.tsv	Florida Southern College	4		0	2	south-atlantic.md#florida	0
 134097	Florida State University	FL	first	history	direct	../readings/programs.tsv	Florida State University	22	10	19	5	south-atlantic.md#florida	1
-134130	University of Florida	FL	first	history	direct	../readings/programs.tsv	University of Florida	38	9	35	5	south-atlantic.md#florida	0
+134130	University of Florida	FL	first	history	direct	../readings/programs.tsv	University of Florida	38	9	35	5	south-atlantic.md#florida	8
 134945	Jacksonville University	FL	first	extension	direct	majors.tsv	134945	0	1	1		south-atlantic.md#florida	0
 135726	University of Miami	FL	first	outline	direct	../curricula/majors.tsv	University of Miami	5	10	6	5	south-atlantic.md#florida	0
 136172	University of North Florida	FL	first	history	direct	../readings/programs.tsv	University of North Florida	11	1	7	3	south-atlantic.md#florida	0
@@ -266,7 +266,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 165671	Emmanuel College	MA	first	outline	direct	../curricula/majors.tsv	Emmanuel College	1	1	2		new-england.md#massachusetts	0
 165936	Gordon College	MA	first	extension	direct	majors.tsv	165936	0	3	6		new-england.md#massachusetts	0
 166018	Hampshire College	MA	first	missing	none	gaps.tsv	166018	1		3		new-england.md#massachusetts	0
-166027	Harvard University	MA	first	review	direct	review.tsv	166027	20	11	29	22	new-england.md#massachusetts	0
+166027	Harvard University	MA	first	review	direct	review.tsv	166027	20	11	29	22	new-england.md#massachusetts	4
 166124	College of the Holy Cross	MA	first	history	direct	../readings/programs.tsv	College of the Holy Cross	6	2	8	1	new-england.md#massachusetts	0
 166513	University of Massachusetts-Lowell	MA	first	outline	direct	../curricula/majors.tsv	University of Massachusetts Lowell	5	1	9	4	new-england.md#massachusetts	0
 166629	University of Massachusetts-Amherst	MA	first	history	direct	../readings/programs.tsv	University of Massachusetts-Amherst	21	9	11	8	new-england.md#massachusetts	4
@@ -301,7 +301,7 @@ unitid	institution	state	status	origin	support	table	lookup	first2024	second2024
 170301	Hope College	MI	first	history	direct	../readings/programs.tsv	Hope College	7	9	2	6	east-north-central.md#michigan	0
 170532	Kalamazoo College	MI	first	outline	direct	../curricula/majors.tsv	Kalamazoo College	5		1	2	east-north-central.md#michigan	0
 170976	University of Michigan-Ann Arbor	MI	first	history	direct	../readings/programs.tsv	University of Michigan-Ann Arbor	36	15	32	22	east-north-central.md#michigan	3
-171100	Michigan State University	MI	first	outline	direct	../curricula/majors.tsv	Michigan State University	1	1	9		east-north-central.md#michigan	0
+171100	Michigan State University	MI	first	outline	direct	../curricula/majors.tsv	Michigan State University	1	1	9		east-north-central.md#michigan	11
 171137	University of Michigan-Dearborn	MI	first	outline	direct	../curricula/majors.tsv	University of Michigan–Dearborn	5	1	6	1	east-north-central.md#michigan	0
 171146	University of Michigan-Flint	MI	first	twelve	direct	../../majors/majors.tsv	171146	1		2		east-north-central.md#michigan	0
 171456	Northern Michigan University	MI	first	outline	direct	../curricula/majors.tsv	Northern Michigan University	1	3	1	2	east-north-central.md#michigan	0

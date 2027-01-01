@@ -1513,6 +1513,8 @@ UNITID 479956 · First major · **Rule still missing**
 - **What the source establishes** · The BA bulletin permits a start at any Penn State campus but identifies University Park as the finishing campus.
 - **Limits** · The BS also ends at University Park (<https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/philosophy-bs/philosophy-bs_contacttext.pdf#page=1>). Neither bulletin identifies a World Campus completion route.
 
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#world-campus)
+
 ### Pennsylvania Western University
 
 UNITID 498571 · First major · Direct evidence

@@ -527,6 +527,15 @@ UNITID 110635 · First major · Direct evidence
 - **Level** · At least two upper-division electives.
 - **Notes** · One approved outside elective allowed.
 
+**Later check** · The [department table](https://philosophy.berkeley.edu/undergraduate/overview) inspected January 1 also lists 106 and 109 for ethics, 154 for the second history choice, 148 with 122 in group A and 126 with 125 in group B. The earlier outline above and the online table are both undated. The difference alone cannot date a change in policy.
+
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/berkeley.md)
+
+- [PHIL 25B · Modern Philosophy · Summer 2024](<https://philosophy.berkeley.edu/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdlVGIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f01983a5b5488085cb3a7ebbfcac3496897de15c/Phil%2025%20syllabus%20%28Summer%202024%29.pdf>) · Scott Casleton · [Prescribed · undated](<https://philosophy.berkeley.edu/undergraduate/overview>) · [27 entries and 6 tasks](../2027-01-01/berkeley.md#berkeley-25b-su24)
+- [PHIL 104 · Ethical Theories · Spring 2007](<https://www.ocf.berkeley.edu/~ngkolodny/S07Phil104.htm>) · Niko Kolodny · [Choice · undated](<https://philosophy.berkeley.edu/undergraduate/overview>) · [24 entries and 5 tasks](../2027-01-01/berkeley.md#berkeley-104-s07)
+- [PHIL 108 · Contemporary Ethical Issues · Spring 2014](<https://www.ocf.berkeley.edu/~ngkolodny/14SPhil108.htm>) · Niko Kolodny · [Choice · undated](<https://philosophy.berkeley.edu/undergraduate/overview>) · [27 entries and 5 tasks](../2027-01-01/berkeley.md#berkeley-108-s14)
+- [PHIL 114 · History of Political Philosophy · Spring 2012](<https://www.ocf.berkeley.edu/~ngkolodny/12SPhil114.htm>) · Niko Kolodny · [Choice · undated](<https://philosophy.berkeley.edu/undergraduate/overview>) · [40 entries and 5 tasks](../2027-01-01/berkeley.md#berkeley-114-s12)
+
 ### University of California-Davis
 
 UNITID 110644 · First major · Direct evidence
@@ -600,6 +609,26 @@ UNITID 110680 · First major · Direct evidence
 - **Choices** · One each from 160/161/166/167 (moral or political), 130/131/132/134/136 (metaphysics and epistemology), 145/146/147/149/150/151/152 (science). Fill remaining seven courses.
 - **Level** · 12 at 100+, up to two approved related outside courses. Exclude 191–199.
 - **Notes** · Areas of emphasis optional.
+
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/ucsd.md)
+
+- [PHIL 10 · Introduction to Logic · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Shields_Christopher_FA24_Phil_10_Introduction_to_Logic.pdf>) · Christopher Shields · [Prescribed · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [10 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-10-f24)
+- [PHIL 33 · Philosophy between Reason and Despair · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/Tolley_Clinton_SP25_Phil%2033_Phil%20Between%20Reason%20and%20Despair.pdf>) · Clinton Tolley · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [18 entries and 6 tasks](../2027-01-01/ucsd.md#ucsd-33-s25)
+- [PHIL 102 · Hellenistic Philosophy · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/Johnson_Monte_SP25_Phil%20102_Hellenistic%20Philosophy.pdf>) · Monte Johnson · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [2 entries and 8 tasks](../2027-01-01/ucsd.md#ucsd-102-s25)
+- [PHIL 107 · Hegel: The Science of Logic · Winter 2025](<https://philosophy.ucsd.edu/_files/courses/25winter/Tolley_Clinton_WI25_Phil%20107_Hegel.pdf>) · Clinton Tolley · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [22 entries and 6 tasks](../2027-01-01/ucsd.md#ucsd-107-w25)
+- [PHIL 110 · History of Philosophy: Ancient · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Phil%20110%20Shields%20Christopher>) · Christopher Shields · [Prescribed · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [14 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-110-f24)
+- [PHIL 111 · History of Philosophy: Early Modern · Winter 2025](<https://philosophy.ucsd.edu/_files/courses/25winter/Watkins_Eric_WI25_Phil%20111_History_of_Phil_Early_Modern.pdf>) · Eric Watkins · [Prescribed · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [27 entries and 21 tasks](../2027-01-01/ucsd.md#ucsd-111-w25)
+- [PHIL 112 · History of Philosophy: Late Modern · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/Hardimon_Michael_SP25_Phil%20112_History%20of%20Phil%20Late%20Modern.pdf>) · Michael Hardimon · [Prescribed · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [27 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-112-s25)
+- [PHIL 120 · Symbolic Logic · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Chen-Keming_Eddy_FA24_Phil_120_Symbolic-Logic.pdf>) · Eddy Keming Chen · [Prescribed · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [25 entries and 3 tasks](../2027-01-01/ucsd.md#ucsd-120-f24)
+- [PHIL 125 · Probability and Decision Theory · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/Carr_Jennifer_SP25_Phil%20125_Probability%20and%20Decision%20Theory.pdf>) · Jennifer Carr · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [16 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-125-s25)
+- [PHIL 130 · Metaphysics · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Kocurek_Arc_FA24_Phil_130_Metaphysics.pdf>) · Arc Kocurek · [Choice · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [18 entries and 3 tasks](../2027-01-01/ucsd.md#ucsd-130-f24)
+- [PHIL 132 · Epistemology · Winter 2025](<https://philosophy.ucsd.edu/_files/courses/25winter/Sher_Gila_WI_25_Phil%20132_Epistemology.pdf>) · Gila Sher · [Choice · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [25 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-132-w25)
+- [PHIL 137 · Moral Psychology · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Fulkerson_Matthew_Phil_137_Moral_Psychology.pdf>) · Matthew Fulkerson · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [18 entries and 3 tasks](../2027-01-01/ucsd.md#ucsd-137-f24)
+- [PHIL 145 · Philosophy of Science · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/McKenzie_Kerry_SP25_Phil%20145_Philosophy%20of%20Science.pdf>) · Kerry McKenzie · [Choice · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [17 entries and 3 tasks](../2027-01-01/ucsd.md#ucsd-145-s25)
+- [PHIL 160 · Ethical Theory · Spring 2025](<https://philosophy.ucsd.edu/_files/courses/25spring/Yuan_Yuan_SP25_Phil%20160_Ethical%20Theory.pdf>) · Yuan Yuan · [Choice · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [21 entries and 4 tasks](../2027-01-01/ucsd.md#ucsd-160-s25)
+- [PHIL 167 · Contemporary Political Philosophy · Winter 2025](<https://philosophy.ucsd.edu/_files/courses/25winter/Lamey_Andy_WI25_Phil%20167_Contemporary%20Political%20Phil.pdf>) · Andy Lamey · [Choice · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [21 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-167-w25)
+- [PHIL 169 · Feminism & Philosophy · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Lamey_Andy_FA24_Phil_169_Feminism__Philosophy.pdf>) · Andy Lamey · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [23 entries and 4 tasks](../2027-01-01/ucsd.md#ucsd-169-f24)
+- [PHIL 181 · Existentialism · Fall 2024](<https://philosophy.ucsd.edu/_files/courses/24fall/Hardimon_Michael_FA24_Phil_181_Existentialism.pdf>) · Michael Hardimon · [Elective · 2024–25](<https://catalog.ucsd.edu/archive/2024-25/curric/PHIL-ug.html>) · [20 entries and 2 tasks](../2027-01-01/ucsd.md#ucsd-181-f24)
 
 ### University of California-Santa Barbara
 

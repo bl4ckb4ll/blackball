@@ -2,6 +2,8 @@
 
 [Find a college](#find-a-college) · [Read five student arguments](karp-002.md) · [Follow the North Texas BA through 18 syllabi](../2026-12-30/north-texas.md) · [Download the index](coverage.tsv) · [Review 65 source checks](review.md)
 
+[What would I read and hand in?](../2027-01-01/README.md) · 44 syllabi · 1,051 reading and viewing entries · 194 tasks · [Why three cases remain open](../2027-01-01/open-cases.md)
+
 At [Coe College](<https://www.coe.edu/application/files/6417/8656/6206/Academic_Catalog_2026-27_ACCESS.pdf#page=177>) a student can finish the nine courses listed for credit and still need to pass **a zero-credit colloquium**, PHL-490. That means submitting 10–15 pages of finished work and presenting it to students and faculty. A junior with enough preparation can do it a year early. See the 2026–27 catalog under Philosophy Major and the description of PHL-490.
 
 At [Rockhurst](<https://www.rockhurst.edu/philosophy/program-guide>) the course a student took at the beginning changes what happens at the end. In the basic track, the philosophy Cornerstone counts for two of the 21 upper-level hours. A one-hour capstone completes that part of the major and satisfies the oral examination. Students who skipped the Cornerstone take an extra elective. They still have to discuss a philosophical work with an examiner. The oral exam itself earns zero credits.
@@ -100,7 +102,7 @@ The [federal reporting frame](../curricula/frame.tsv) covers bachelor’s comple
 
 ## From a course number to a classroom
 
-The state pages link **241 course documents at 59 schools**. The [earlier course inventory](../readings/README.md) contributes 223 dated offerings at 58 schools in this frame. The other 18 come from [North Texas](../2026-12-30/classes.md). A document count of zero means this index links no dated course document there. No conclusion about the school’s public holdings follows.
+The state pages link **285 course documents at 64 schools**. The [earlier course inventory](../readings/README.md) contributes 223 dated offerings at 58 schools in this frame. [North Texas](../2026-12-30/classes.md) adds 18. [Five more schools](../2027-01-01/README.md) add 44. Match their [courses](../2027-01-01/courses.tsv) to the [degree rules](../2027-01-01/matches.tsv) by `key` and to this index by `school` and `institution`. A document count of zero means this index links no dated course document there. No conclusion about the school’s public holdings follows.
 
 For the earlier inventory, use the [school index](../curricula/index.tsv) to join `school` to the primary row of [inventory.tsv](../readings/inventory.tsv). Match `document` to [documents.tsv](../readings/documents.tsv) and keep `kind=offering`. The [code matches](../readings/matches.tsv) displayed here for 47 documents use the prescribed, choose-one, distribution and elective categories. The adjacent link opens the catalog rule. A course number can match across different years. That alone cannot tell a reader which texts every student read. The North Texas pages have their [own crosswalk](../2026-12-30/matches.tsv).
 

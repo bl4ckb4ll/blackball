@@ -358,6 +358,17 @@ UNITID 134130 · First major · Direct evidence
 
 - **Prescribed** · PHH 3100, PHH 3400, PHI 3130, PHI 3650. Ancient, modern, symbolic logic and moral philosophy. One further core course is either PHI 3300 or PHI 3500.
 
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/uf.md)
+
+- [PHH 3100 · Ancient Greek Philosophy · Fall 2024](<https://phil.ufl.edu/wp-content/uploads/sites/145/2024/08/PHH-3100-Ancient-Philosophy.pdf>) · Jan Maximilian Robitzsch · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [27 entries and 3 tasks](../2027-01-01/uf.md#uf-3100-f24)
+- [PHI 3130 · Symbolic Logic · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHI3130-BORGES.pdf>) · Rodrigo Borges · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [22 entries and 3 tasks](../2027-01-01/uf.md#uf-3130-s26)
+- [PHI 3300 · Theory of Knowledge · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3300-SIMPSON.pdf>) · James Simpson · [Choice · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [47 entries and 4 tasks](../2027-01-01/uf.md#uf-3300-f25)
+- [PHH 3400 · Modern Philosophy · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHH3400-GOLDHABER.pdf>) · Chuck Goldhaber · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [42 entries and 3 tasks](../2027-01-01/uf.md#uf-3400-s26g)
+- [PHH 3400 · Modern Philosophy · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHH3400-RICK.pdf>) · Jon Rick · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [28 entries and 3 tasks](../2027-01-01/uf.md#uf-3400-s26r)
+- [PHI 3500 · Metaphysics · Fall 2023](<https://phil.ufl.edu/wp-content/uploads/sites/145/2023/08/PHI3500F23.pdf>) · J. Biro · [Choice · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [18 entries and 3 tasks](../2027-01-01/uf.md#uf-3500-f23)
+- [PHI 3650 · Moral Philosophy · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3650-AHLBERG.pdf>) · Jaime Ahlberg · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [14 entries and 3 tasks](../2027-01-01/uf.md#uf-3650-f25a)
+- [PHI 3650 · Moral Philosophy · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3650-GARDNER.pdf-.pdf>) · Molly Gardner · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [24 entries and 3 tasks](../2027-01-01/uf.md#uf-3650-f25g)
+
 ### University of Miami
 
 UNITID 135726 · First major · Direct evidence
