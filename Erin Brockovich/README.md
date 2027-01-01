@@ -32,6 +32,7 @@ A graduate can be highly paid and still have traveled very far from the reason l
 
 ## Folder map
 
+- [If it takes an A to pass, say so before I enroll](cooley.md) Why did a federal judge bring up Cooley’s rank when deciding what applicants could believe about jobs? [The twelve graduates](cooley-graduates.tsv) · [Evidence](cooley-evidence.tsv)
 - [Law-school competition and gamesmanship](law-school-competition-and-gamesmanship.md) — recurring deception and sabotage, the distinction between documented incidents, cultural prevalence, and an exact population rate, and Granfield’s larger victory-over-right-and-wrong account.
 - [Law-school socialization research map](law-school-socialization-research-map.md) — Granfield, Sheldon and Krieger, and Bliss on values, well-being, recruiting, identity, and public-interest drift.
 - [Anh Do — *The Happiest Refugee*](anh-do-the-happiest-refugee.md) — poor-family economic pressure, the school-produced doctor-or-lawyer funnel, dislike of competitive legal education, and an exceptional exit.
