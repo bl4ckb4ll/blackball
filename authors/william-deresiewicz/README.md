@@ -6,6 +6,8 @@ A polemic about elite American higher education and the students produced by its
 
 The book moves from the student type (“sheep”), to the problem of building a self, to what colleges and teachers should be for, and finally to the elite university as a mechanism of social reproduction and hereditary meritocracy.
 
+[Non-school intelligence](../../education/non-school-intelligence.md) compares the Yale student’s question that gave the book its title with 50 Cent’s description of businesspeople copying their peers. Where does the analytical work happen when Eminem finds a rhyme for *orange*?
+
 ### Internet Archive
 
 - Exact item: https://archive.org/details/excellentsheepmi0000dere_p7j3

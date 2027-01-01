@@ -312,6 +312,7 @@ Do not attribute to Friedman the paraphrase “that's just the way it is” unle
 These are not statistical evidence. They are compact cultural representations of mechanisms the research can test.
 
 - **William Deresiewicz, *Excellent Sheep*** — source of “bionic hamsters”; elite résumé arms race, credentialism, conformity, and hyper-achievement.
+- [Non-school intelligence](../education/non-school-intelligence.md) — Eminem on *orange*, 50 Cent on record sales and the student who gave *Excellent Sheep* its title.
 - **Bobbie Gentry, “Fancy”** — poverty, female appearance/sexuality, class mobility, powerful men, and the desperation behind using the resources available to escape deprivation. Reba McEntire's later recording made the song especially prominent in country music.
 - **Billie Holiday and Arthur Herzog Jr., “God Bless the Child”** — possession of resources as self-reinforcing independence; useful for the “them that's got” / cumulative-advantage theme.
 - **“Summertime” from *Porgy and Bess*** — the famous image of a child protected by a rich father and good-looking mother; useful as a cultural shorthand for inherited family position.
