@@ -1,0 +1,1617 @@
+year	id	school	city	state	domain	cip	field	first	second
+2024	100751	The University of Alabama	Tuscaloosa	AL	ua.edu	05.0103	Asian Studies/Civilization	0	
+2024	100751	The University of Alabama	Tuscaloosa	AL	ua.edu	05.0107	Latin American Studies	0	
+2024	104151	Arizona State University Campus Immersion	Tempe	AZ	asu.edu	05.0103	Asian Studies/Civilization	3	
+2024	104151	Arizona State University Campus Immersion	Tempe	AZ	asu.edu	05.0107	Latin American Studies	2	
+2024	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0104	East Asian Studies	16	5
+2024	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0107	Latin American Studies	1	4
+2024	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0108	Near and Middle Eastern Studies	4	3
+2024	110538	California State University-Chico	Chico	CA	csuchico.edu	05.0103	Asian Studies/Civilization	3	2
+2024	110538	California State University-Chico	Chico	CA	csuchico.edu	05.0107	Latin American Studies	3	7
+2024	110547	California State University-Dominguez Hills	Carson	CA	csudh.edu	05.0103	Asian Studies/Civilization	1	
+2024	110556	California State University-Fresno	Fresno	CA	fresnostate.edu	05.0107	Latin American Studies	2	
+2024	110565	California State University-Fullerton	Fullerton	CA	fullerton.edu	05.0106	European Studies/Civilization	0	
+2024	110565	California State University-Fullerton	Fullerton	CA	fullerton.edu	05.0107	Latin American Studies	0	
+2024	110574	California State University-East Bay	Hayward	CA	csueastbay.edu	05.0107	Latin American Studies	0	
+2024	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0103	Asian Studies/Civilization	11	4
+2024	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0104	East Asian Studies	1	1
+2024	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0106	European Studies/Civilization	0	
+2024	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0126	Italian Studies	0	
+2024	110592	California State University-Los Angeles	Los Angeles	CA	calstatela.edu	05.0107	Latin American Studies	1	1
+2024	110608	California State University-Northridge	Northridge	CA	csun.edu	05.0107	Latin American Studies	3	5
+2024	110617	California State University-Sacramento	Sacramento	CA	csus.edu	05.0103	Asian Studies/Civilization	12	
+2024	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0103	Asian Studies/Civilization	3	1
+2024	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0107	Latin American Studies	0	
+2024	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	110644	University of California-Davis	Davis	CA	ucdavis.edu	05.0104	East Asian Studies	6	2
+2024	110644	University of California-Davis	Davis	CA	ucdavis.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0104	East Asian Studies	8	2
+2024	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0106	European Studies/Civilization	0	1
+2024	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0123	Chinese Studies	1	
+2024	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0125	German Studies	0	
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0103	Asian Studies/Civilization	23	1
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0104	East Asian Studies	1	
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0106	European Studies/Civilization	1	
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0107	Latin American Studies	1	
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0108	Near and Middle Eastern Studies	6	3
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0110	Russian Studies	3	2
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0111	Scandinavian Studies	0	
+2024	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0113	Southeast Asian Studies	0	
+2024	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0103	Asian Studies/Civilization	2	
+2024	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0107	Latin American Studies	2	1
+2024	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0110	Russian Studies	2	
+2024	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0125	German Studies	0	
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0105	Russian, Central European, East European and Eurasian Studies	2	1
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0107	Latin American Studies	4	2
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0110	Russian Studies	0	
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0123	Chinese Studies	1	1
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0125	German Studies	0	1
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0126	Italian Studies	0	
+2024	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0127	Japanese Studies	7	6
+2024	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0103	Asian Studies/Civilization	5	1
+2024	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0108	Near and Middle Eastern Studies	2	
+2024	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0110	Russian Studies	0	1
+2024	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0126	Italian Studies	1	2
+2024	110714	University of California-Santa Cruz	Santa Cruz	CA	ucsc.edu	05.0125	German Studies	0	
+2024	110714	University of California-Santa Cruz	Santa Cruz	CA	ucsc.edu	05.0126	Italian Studies	0	
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0103	Asian Studies/Civilization	0	1
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0107	Latin American Studies	0	
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0110	Russian Studies	0	
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0125	German Studies	2	
+2024	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0126	Italian Studies	1	
+2024	115409	Harvey Mudd College	Claremont	CA	hmc.edu	05.0125	German Studies	0	1
+2024	117140	University of La Verne	La Verne	CA	laverne.edu	05.0124	French Studies	0	
+2024	117140	University of La Verne	La Verne	CA	laverne.edu	05.0130	Spanish and Iberian Studies	2	
+2024	117946	Loyola Marymount University	Los Angeles	CA	lmu.edu	05.0103	Asian Studies/Civilization	2	1
+2024	120254	Occidental College	Los Angeles	CA	oxy.edu	05.0104	East Asian Studies	2	
+2024	120883	University of the Pacific	Stockton	CA	pacific.edu	05.0103	Asian Studies/Civilization	0	
+2024	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0103	Asian Studies/Civilization	0	
+2024	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0106	European Studies/Civilization	2	
+2024	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0107	Latin American Studies	0	
+2024	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0103	Asian Studies/Civilization	0	
+2024	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0107	Latin American Studies	1	
+2024	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	121345	Pomona College	Claremont	CA	pomona.edu	05.0103	Asian Studies/Civilization	1	2
+2024	121345	Pomona College	Claremont	CA	pomona.edu	05.0107	Latin American Studies	0	1
+2024	121345	Pomona College	Claremont	CA	pomona.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	121345	Pomona College	Claremont	CA	pomona.edu	05.0110	Russian Studies	0	1
+2024	121345	Pomona College	Claremont	CA	pomona.edu	05.0125	German Studies	2	
+2024	121691	University of Redlands	Redlands	CA	redlands.edu	05.0103	Asian Studies/Civilization	1	1
+2024	121691	University of Redlands	Redlands	CA	redlands.edu	05.0107	Latin American Studies	0	
+2024	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0103	Asian Studies/Civilization	0	
+2024	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2024	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0106	European Studies/Civilization	0	
+2024	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0107	Latin American Studies	2	
+2024	122436	University of San Diego	San Diego	CA	sandiego.edu	05.0126	Italian Studies	0	3
+2024	122612	University of San Francisco	San Francisco	CA	usfca.edu	05.0103	Asian Studies/Civilization	1	2
+2024	122612	University of San Francisco	San Francisco	CA	usfca.edu	05.0107	Latin American Studies	1	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0103	Asian Studies/Civilization	0	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0106	European Studies/Civilization	0	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0107	Latin American Studies	0	1
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0110	Russian Studies	1	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0124	French Studies	1	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0125	German Studies	0	
+2024	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0126	Italian Studies	0	1
+2024	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0104	East Asian Studies	0	
+2024	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0106	European Studies/Civilization	0	
+2024	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0107	Latin American Studies	1	
+2024	123961	University of Southern California	Los Angeles	CA	usc.edu	05.0104	East Asian Studies	6	2
+2024	123961	University of Southern California	Los Angeles	CA	usc.edu	05.0108	Near and Middle Eastern Studies	2	
+2024	126614	University of Colorado Boulder	Boulder	CO	colorado.edu	05.0103	Asian Studies/Civilization	4	1
+2024	126614	University of Colorado Boulder	Boulder	CO	colorado.edu	05.0110	Russian Studies	1	6
+2024	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0101	African Studies	0	
+2024	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0103	Asian Studies/Civilization	0	
+2024	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	
+2024	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0124	French Studies	2	
+2024	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0126	Italian Studies	0	1
+2024	127741	University of Northern Colorado	Greeley	CO	unco.edu	05.0103	Asian Studies/Civilization	4	
+2024	127741	University of Northern Colorado	Greeley	CO	unco.edu	05.0106	European Studies/Civilization	1	
+2024	128902	Connecticut College	New London	CT	conncoll.edu	05.0101	African Studies	0	2
+2024	128902	Connecticut College	New London	CT	conncoll.edu	05.0104	East Asian Studies	3	
+2024	128902	Connecticut College	New London	CT	conncoll.edu	05.0107	Latin American Studies	0	1
+2024	128902	Connecticut College	New London	CT	conncoll.edu	05.0126	Italian Studies	2	2
+2024	129020	University of Connecticut	Storrs	CT	uconn.edu	05.0107	Latin American Studies	0	1
+2024	130590	Trinity College	Hartford	CT	trincoll.edu	05.0101	African Studies	0	
+2024	130590	Trinity College	Hartford	CT	trincoll.edu	05.0103	Asian Studies/Civilization	0	
+2024	130590	Trinity College	Hartford	CT	trincoll.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	1
+2024	130590	Trinity College	Hartford	CT	trincoll.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	130590	Trinity College	Hartford	CT	trincoll.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0104	East Asian Studies	10	8
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0107	Latin American Studies	2	2
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0110	Russian Studies	2	1
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0112	South Asian Studies	0	1
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0124	French Studies	6	5
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0125	German Studies	0	3
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0126	Italian Studies	1	2
+2024	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0130	Spanish and Iberian Studies	6	7
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0101	African Studies	3	
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0104	East Asian Studies	1	9
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0107	Latin American Studies	4	1
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0108	Near and Middle Eastern Studies	0	4
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0110	Russian Studies	0	
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0112	South Asian Studies	0	
+2024	130794	Yale University	New Haven	CT	yale.edu	05.0125	German Studies	0	4
+2024	130943	University of Delaware	Newark	DE	udel.edu	05.0103	Asian Studies/Civilization	4	4
+2024	130943	University of Delaware	Newark	DE	udel.edu	05.0106	European Studies/Civilization	0	2
+2024	130943	University of Delaware	Newark	DE	udel.edu	05.0107	Latin American Studies	0	
+2024	131159	American University	Washington	DC	american.edu	05.0103	Asian Studies/Civilization	1	2
+2024	131159	American University	Washington	DC	american.edu	05.0107	Latin American Studies	2	
+2024	131159	American University	Washington	DC	american.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	131159	American University	Washington	DC	american.edu	05.0110	Russian Studies	2	
+2024	131159	American University	Washington	DC	american.edu	05.0124	French Studies	0	
+2024	131159	American University	Washington	DC	american.edu	05.0125	German Studies	1	2
+2024	131283	The Catholic University of America	Washington	DC	catholic.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	131283	The Catholic University of America	Washington	DC	catholic.edu	05.0126	Italian Studies	1	
+2024	131469	George Washington University	Washington	DC	gwu.edu	05.0101	African Studies	3	2
+2024	131520	Howard University	Washington	DC	howard.edu	05.0101	African Studies	3	
+2024	132903	University of Central Florida	Orlando	FL	ucf.edu	05.0107	Latin American Studies	0	
+2024	133492	Eckerd College	Saint Petersburg	FL	eckerd.edu	05.0104	East Asian Studies	0	1
+2024	133951	Florida International University	Miami	FL	fiu.edu	05.0103	Asian Studies/Civilization	33	2
+2024	133951	Florida International University	Miami	FL	fiu.edu	05.0134	Latin American and Caribbean Studies	4	2
+2024	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0103	Asian Studies/Civilization	3	
+2024	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	
+2024	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0108	Near and Middle Eastern Studies	3	1
+2024	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0134	Latin American and Caribbean Studies	0	2
+2024	134130	University of Florida	Gainesville	FL	ufl.edu	05.0103	Asian Studies/Civilization	0	
+2024	135726	University of Miami	Coral Gables	FL	miami.edu	05.0107	Latin American Studies	2	
+2024	136172	University of North Florida	Jacksonville	FL	unf.edu	05.0124	French Studies	3	3
+2024	136950	Rollins College	Winter Park	FL	rollins.edu	05.0103	Asian Studies/Civilization	1	1
+2024	136950	Rollins College	Winter Park	FL	rollins.edu	05.0134	Latin American and Caribbean Studies	0	2
+2024	137546	Stetson University	DeLand	FL	stetson.edu	05.0105	Russian, Central European, East European and Eurasian Studies	3	1
+2024	138600	Agnes Scott College	Decatur	GA	agnesscott.edu	05.0101	African Studies	2	1
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0101	African Studies	1	1
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0104	East Asian Studies	2	5
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0107	Latin American Studies	1	1
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0108	Near and Middle Eastern Studies	1	2
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0110	Russian Studies	2	
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0124	French Studies	0	5
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0125	German Studies	0	4
+2024	139658	Emory University	Atlanta	GA	emory.edu	05.0126	Italian Studies	0	2
+2024	139959	University of Georgia	Athens	GA	uga.edu	05.0134	Latin American and Caribbean Studies	0	2
+2024	140553	Morehouse College	Atlanta	GA	morehouse.edu	05.0101	African Studies	3	
+2024	140553	Morehouse College	Atlanta	GA	morehouse.edu	05.0123	Chinese Studies	0	1
+2024	141565	University of Hawaii at Hilo	Hilo	HI	hilo.hawaii.edu	05.0127	Japanese Studies	5	
+2024	141574	University of Hawaii at Manoa	Honolulu	HI	manoa.hawaii.edu	05.0103	Asian Studies/Civilization	10	
+2024	141574	University of Hawaii at Manoa	Honolulu	HI	manoa.hawaii.edu	05.0109	Pacific Area/Pacific Rim Studies	0	
+2024	142285	University of Idaho	Moscow	ID	uidaho.edu	05.0107	Latin American Studies	0	1
+2024	143084	Augustana College	Rock Island	IL	augustana.edu	05.0101	African Studies	0	
+2024	143084	Augustana College	Rock Island	IL	augustana.edu	05.0103	Asian Studies/Civilization	1	
+2024	143358	Bradley University	Peoria	IL	bradley.edu	05.0124	French Studies	1	
+2024	144050	University of Chicago	Chicago	IL	uchicago.edu	05.0101	African Studies	4	9
+2024	144050	University of Chicago	Chicago	IL	uchicago.edu	05.0107	Latin American Studies	0	7
+2024	144740	DePaul University	Chicago	IL	depaul.edu	05.0104	East Asian Studies	0	
+2024	144740	DePaul University	Chicago	IL	depaul.edu	05.0107	Latin American Studies	1	
+2024	144740	DePaul University	Chicago	IL	depaul.edu	05.0123	Chinese Studies	0	1
+2024	144740	DePaul University	Chicago	IL	depaul.edu	05.0127	Japanese Studies	2	1
+2024	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0103	Asian Studies/Civilization	2	1
+2024	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0107	Latin American Studies	5	2
+2024	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0125	German Studies	0	
+2024	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0104	East Asian Studies	7	1
+2024	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0107	Latin American Studies	1	
+2024	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0110	Russian Studies	0	
+2024	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0125	German Studies	2	3
+2024	145813	Illinois State University	Normal	IL	illinoisstate.edu	05.0106	European Studies/Civilization	0	1
+2024	146427	Knox College	Galesburg	IL	knox.edu	05.0103	Asian Studies/Civilization	2	
+2024	146427	Knox College	Galesburg	IL	knox.edu	05.0107	Latin American Studies	0	1
+2024	146481	Lake Forest College	Lake Forest	IL	lakeforest.edu	05.0103	Asian Studies/Civilization	2	2
+2024	146481	Lake Forest College	Lake Forest	IL	lakeforest.edu	05.0107	Latin American Studies	0	2
+2024	146719	Loyola University Chicago	Chicago	IL	luc.edu	05.0101	African Studies	0	
+2024	146719	Loyola University Chicago	Chicago	IL	luc.edu	05.0126	Italian Studies	4	2
+2024	147660	North Central College	Naperville	IL	northcentralcollege.edu	05.0104	East Asian Studies	1	2
+2024	147660	North Central College	Naperville	IL	northcentralcollege.edu	05.0124	French Studies	0	1
+2024	147679	North Park University	Chicago	IL	northpark.edu	05.0111	Scandinavian Studies	0	
+2024	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0101	African Studies	0	
+2024	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0103	Asian Studies/Civilization	0	
+2024	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0106	European Studies/Civilization	0	
+2024	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0108	Near and Middle Eastern Studies	2	
+2024	148016	Principia College	Elsah	IL	principiacollege.edu	05.0107	Latin American Studies	1	
+2024	148016	Principia College	Elsah	IL	principiacollege.edu	05.0124	French Studies	0	
+2024	149781	Wheaton College	Wheaton	IL	wheaton.edu	05.0107	Latin American Studies	3	1
+2024	150400	DePauw University	Greencastle	IN	depauw.edu	05.0103	Asian Studies/Civilization	0	1
+2024	150455	Earlham College	Richmond	IN	earlham.edu	05.0127	Japanese Studies	2	1
+2024	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0104	East Asian Studies	3	
+2024	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0112	South Asian Studies	1	
+2024	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0120	Ural-Altaic and Central Asian Studies	1	1
+2024	152080	University of Notre Dame	Notre Dame	IN	nd.edu	05.0103	Asian Studies/Civilization	0	
+2024	152080	University of Notre Dame	Notre Dame	IN	nd.edu	05.0110	Russian Studies	0	
+2024	152600	Valparaiso University	Valparaiso	IN	valpo.edu	05.0104	East Asian Studies	1	1
+2024	152673	Wabash College	Crawfordsville	IN	wabash.edu	05.0130	Spanish and Iberian Studies	0	
+2024	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0103	Asian Studies/Civilization	0	1
+2024	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0124	French Studies	0	
+2024	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0130	Spanish and Iberian Studies	0	
+2024	153162	Cornell College	Mount Vernon	IA	cornellcollege.edu	05.0107	Latin American Studies	0	1
+2024	153603	Iowa State University	Ames	IA	iastate.edu	05.0110	Russian Studies	0	
+2024	153658	University of Iowa	Iowa City	IA	uiowa.edu	05.0103	Asian Studies/Civilization	4	7
+2024	154235	Saint Ambrose University	Davenport	IA	sau.edu	05.0106	European Studies/Civilization	0	
+2024	154235	Saint Ambrose University	Davenport	IA	sau.edu	05.0107	Latin American Studies	0	
+2024	155317	University of Kansas	Lawrence	KS	ku.edu	05.0101	African Studies	2	1
+2024	155317	University of Kansas	Lawrence	KS	ku.edu	05.0110	Russian Studies	0	1
+2024	155317	University of Kansas	Lawrence	KS	ku.edu	05.0125	German Studies	1	4
+2024	156295	Berea College	Berea	KY	berea.edu	05.0103	Asian Studies/Civilization	4	2
+2024	156745	Georgetown College	Georgetown	KY	georgetowncollege.edu	05.0106	European Studies/Civilization	0	
+2024	157289	University of Louisville	Louisville	KY	louisville.edu	05.0103	Asian Studies/Civilization	1	1
+2024	157289	University of Louisville	Louisville	KY	louisville.edu	05.0107	Latin American Studies	1	2
+2024	157951	Western Kentucky University	Bowling Green	KY	wku.edu	05.0103	Asian Studies/Civilization	2	2
+2024	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0101	African Studies	2	4
+2024	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0103	Asian Studies/Civilization	1	1
+2024	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0107	Latin American Studies	3	4
+2024	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0123	Chinese Studies	0	
+2024	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0127	Japanese Studies	0	
+2024	160977	Bates College	Lewiston	ME	bates.edu	05.0104	East Asian Studies	1	1
+2024	160977	Bates College	Lewiston	ME	bates.edu	05.0106	European Studies/Civilization	0	2
+2024	160977	Bates College	Lewiston	ME	bates.edu	05.0107	Latin American Studies	1	1
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0101	African Studies	7	
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0103	Asian Studies/Civilization	5	7
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0107	Latin American Studies	5	4
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0124	French Studies	6	4
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0126	Italian Studies	2	1
+2024	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0130	Spanish and Iberian Studies	2	7
+2024	161086	Colby College	Waterville	ME	colby.edu	05.0104	East Asian Studies	5	4
+2024	161086	Colby College	Waterville	ME	colby.edu	05.0107	Latin American Studies	1	1
+2024	161086	Colby College	Waterville	ME	colby.edu	05.0110	Russian Studies	0	2
+2024	162654	Goucher College	Baltimore	MD	goucher.edu	05.0106	European Studies/Civilization	0	
+2024	162760	Hood College	Frederick	MD	hood.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	162928	Johns Hopkins University	Baltimore	MD	jhu.edu	05.0104	East Asian Studies	2	3
+2024	162928	Johns Hopkins University	Baltimore	MD	jhu.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	163204	University of Maryland Global Campus	Adelphi	MD	umgc.edu	05.0103	Asian Studies/Civilization	49	
+2024	163268	University of Maryland-Baltimore County	Baltimore	MD	umbc.edu	05.0103	Asian Studies/Civilization	3	2
+2024	163286	University of Maryland-College Park	College Park	MD	umd.edu	05.0110	Russian Studies	0	
+2024	163912	St. Mary's College of Maryland	St. Mary's City	MD	smcm.edu	05.0103	Asian Studies/Civilization	1	
+2024	164155	United States Naval Academy	Annapolis	MD	usna.edu	05.0103	Asian Studies/Civilization	7	
+2024	164155	United States Naval Academy	Annapolis	MD	usna.edu	05.0108	Near and Middle Eastern Studies	9	
+2024	164270	McDaniel College	Westminster	MD	mcdaniel.edu	05.0103	Asian Studies/Civilization	0	
+2024	164270	McDaniel College	Westminster	MD	mcdaniel.edu	05.0108	Near and Middle Eastern Studies	4	
+2024	164465	Amherst College	Amherst	MA	amherst.edu	05.0103	Asian Studies/Civilization	7	
+2024	164465	Amherst College	Amherst	MA	amherst.edu	05.0106	European Studies/Civilization	1	2
+2024	164465	Amherst College	Amherst	MA	amherst.edu	05.0107	Latin American Studies	1	
+2024	164562	Assumption University	Worcester	MA	assumption.edu	05.0107	Latin American Studies	0	
+2024	164924	Boston College	Chestnut Hill	MA	bc.edu	05.0110	Russian Studies	2	1
+2024	164988	Boston University	Boston	MA	bu.edu	05.0103	Asian Studies/Civilization	1	
+2024	164988	Boston University	Boston	MA	bu.edu	05.0106	European Studies/Civilization	1	
+2024	164988	Boston University	Boston	MA	bu.edu	05.0107	Latin American Studies	0	1
+2024	164988	Boston University	Boston	MA	bu.edu	05.0108	Near and Middle Eastern Studies	0	3
+2024	164988	Boston University	Boston	MA	bu.edu	05.0126	Italian Studies	0	
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0104	East Asian Studies	4	5
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0106	European Studies/Civilization	0	1
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0107	Latin American Studies	2	1
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0108	Near and Middle Eastern Studies	6	2
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0110	Russian Studies	1	
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0124	French Studies	0	2
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0125	German Studies	0	
+2024	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0130	Spanish and Iberian Studies	1	3
+2024	165334	Clark University	Worcester	MA	clarku.edu	05.0103	Asian Studies/Civilization	2	3
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0101	African Studies	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0103	Asian Studies/Civilization	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0104	East Asian Studies	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0106	European Studies/Civilization	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0107	Latin American Studies	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0112	South Asian Studies	0	
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0104	East Asian Studies	5	14
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0108	Near and Middle Eastern Studies	4	4
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0110	Russian Studies	0	
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0112	South Asian Studies	1	1
+2024	166027	Harvard University	Cambridge	MA	harvard.edu	05.0119	Caribbean Studies	0	
+2024	166124	College of the Holy Cross	Worcester	MA	holycross.edu	05.0103	Asian Studies/Civilization	2	3
+2024	166629	University of Massachusetts-Amherst	Amherst	MA	umass.edu	05.0105	Russian, Central European, East European and Eurasian Studies	3	1
+2024	166629	University of Massachusetts-Amherst	Amherst	MA	umass.edu	05.0108	Near and Middle Eastern Studies	1	3
+2024	166638	University of Massachusetts-Boston	Boston	MA	umb.edu	05.0103	Asian Studies/Civilization	4	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0103	Asian Studies/Civilization	0	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0104	East Asian Studies	7	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0110	Russian Studies	1	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0112	South Asian Studies	0	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0125	German Studies	0	
+2024	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	167358	Northeastern University	Boston	MA	northeastern.edu	05.0103	Asian Studies/Civilization	0	
+2024	167783	Simmons University	Boston	MA	simmons.edu	05.0101	African Studies	0	2
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0103	Asian Studies/Civilization	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0104	East Asian Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0106	European Studies/Civilization	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0107	Latin American Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0110	Russian Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0123	Chinese Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0124	French Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0125	German Studies	0	
+2024	167792	Bard College at Simon's Rock	Great Barrington	MA	simons-rock.edu	05.0130	Spanish and Iberian Studies	0	
+2024	167835	Smith College	Northampton	MA	smith.edu	05.0105	Russian, Central European, East European and Eurasian Studies	5	2
+2024	167835	Smith College	Northampton	MA	smith.edu	05.0107	Latin American Studies	2	2
+2024	167835	Smith College	Northampton	MA	smith.edu	05.0108	Near and Middle Eastern Studies	4	2
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0103	Asian Studies/Civilization	0	
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	1
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0107	Latin American Studies	1	
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0124	French Studies	1	3
+2024	168148	Tufts University	Medford	MA	tufts.edu	05.0125	German Studies	0	
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0104	East Asian Studies	0	
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0107	Latin American Studies	1	1
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0108	Near and Middle Eastern Studies	4	2
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0110	Russian Studies	1	
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0112	South Asian Studies	0	1
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0124	French Studies	0	
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0125	German Studies	0	1
+2024	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0126	Italian Studies	1	3
+2024	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0103	Asian Studies/Civilization	0	
+2024	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0110	Russian Studies	0	
+2024	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0124	French Studies	2	
+2024	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0125	German Studies	0	1
+2024	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0126	Italian Studies	0	3
+2024	168342	Williams College	Williamstown	MA	williams.edu	05.0108	Near and Middle Eastern Studies	4	
+2024	168528	Adrian College	Adrian	MI	adrian.edu	05.0127	Japanese Studies	0	
+2024	168546	Albion College	Albion	MI	albion.edu	05.0107	Latin American Studies	0	1
+2024	169080	Calvin University	Grand Rapids	MI	calvin.edu	05.0103	Asian Studies/Civilization	2	2
+2024	170286	Hillsdale College	Hillsdale	MI	hillsdale.edu	05.0106	European Studies/Civilization	0	
+2024	170301	Hope College	Holland	MI	hope.edu	05.0123	Chinese Studies	0	2
+2024	170301	Hope College	Holland	MI	hope.edu	05.0127	Japanese Studies	1	3
+2024	170532	Kalamazoo College	Kalamazoo	MI	kzoo.edu	05.0104	East Asian Studies	4	2
+2024	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0103	Asian Studies/Civilization	17	7
+2024	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0108	Near and Middle Eastern Studies	1	3
+2024	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0110	Russian Studies	0	
+2024	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0114	Western European Studies	0	
+2024	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0134	Latin American and Caribbean Studies	0	1
+2024	171456	Northern Michigan University	Marquette	MI	nmu.edu	05.0125	German Studies	1	1
+2024	171571	Oakland University	Rochester Hills	MI	oakland.edu	05.0107	Latin American Studies	0	
+2024	171571	Oakland University	Rochester Hills	MI	oakland.edu	05.0123	Chinese Studies	0	1
+2024	172644	Wayne State University	Detroit	MI	wayne.edu	05.0104	East Asian Studies	6	1
+2024	173258	Carleton College	Northfield	MN	carleton.edu	05.0103	Asian Studies/Civilization	0	1
+2024	173258	Carleton College	Northfield	MN	carleton.edu	05.0107	Latin American Studies	0	
+2024	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0110	Russian Studies	1	
+2024	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0111	Scandinavian Studies	3	
+2024	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0134	Latin American and Caribbean Studies	3	
+2024	173665	Hamline University	Saint Paul	MN	hamline.edu	05.0104	East Asian Studies	0	
+2024	173902	Macalester College	Saint Paul	MN	macalester.edu	05.0103	Asian Studies/Civilization	3	3
+2024	173902	Macalester College	Saint Paul	MN	macalester.edu	05.0107	Latin American Studies	1	1
+2024	173920	Minnesota State University-Mankato	Mankato	MN	mnsu.edu	05.0111	Scandinavian Studies	1	
+2024	174233	University of Minnesota-Duluth	Duluth	MN	d.umn.edu	05.0123	Chinese Studies	2	2
+2024	174251	University of Minnesota-Morris	Morris	MN	morris.umn.edu	05.0107	Latin American Studies	0	
+2024	174358	Minnesota State University Moorhead	Moorhead	MN	mnstate.edu	05.0104	East Asian Studies	1	
+2024	174747	College of Saint Benedict	Saint Joseph	MN	csbsju.edu	05.0103	Asian Studies/Civilization	0	
+2024	174747	College of Saint Benedict	Saint Joseph	MN	csbsju.edu	05.0106	European Studies/Civilization	0	
+2024	174792	Saint Johns University	Collegeville	MN	csbsju.edu	05.0103	Asian Studies/Civilization	0	
+2024	174792	Saint Johns University	Collegeville	MN	csbsju.edu	05.0106	European Studies/Civilization	0	
+2024	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0103	Asian Studies/Civilization	7	6
+2024	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0107	Latin American Studies	0	
+2024	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0110	Russian Studies	0	2
+2024	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0111	Scandinavian Studies	0	
+2024	175980	Millsaps College	Jackson	MS	millsaps.edu	05.0106	European Studies/Civilization	0	
+2024	175980	Millsaps College	Jackson	MS	millsaps.edu	05.0107	Latin American Studies	0	
+2024	179159	Saint Louis University	Saint Louis	MO	slu.edu	05.0123	Chinese Studies	0	1
+2024	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0104	East Asian Studies	1	
+2024	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0107	Latin American Studies	5	1
+2024	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	180489	The University of Montana	Missoula	MT	umt.edu	05.0103	Asian Studies/Civilization	0	1
+2024	180489	The University of Montana	Missoula	MT	umt.edu	05.0104	East Asian Studies	0	1
+2024	181394	University of Nebraska at Omaha	Omaha	NE	unomaha.edu	05.0107	Latin American Studies	2	6
+2024	181464	University of Nebraska-Lincoln	Lincoln	NE	unl.edu	05.0107	Latin American Studies	0	
+2024	182281	University of Nevada-Las Vegas	Las Vegas	NV	unlv.edu	05.0103	Asian Studies/Civilization	5	
+2024	182281	University of Nevada-Las Vegas	Las Vegas	NV	unlv.edu	05.0107	Latin American Studies	1	
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0103	Asian Studies/Civilization	11	1
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0107	Latin American Studies	0	
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0108	Near and Middle Eastern Studies	1	2
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0110	Russian Studies	5	1
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0124	French Studies	0	1
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0126	Italian Studies	0	
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0130	Spanish and Iberian Studies	0	
+2024	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0134	Latin American and Caribbean Studies	4	
+2024	183239	Saint Anselm College	Manchester	NH	anselm.edu	05.0125	German Studies	0	1
+2024	184348	Drew University	Madison	NJ	drew.edu	05.0123	Chinese Studies	0	
+2024	184782	Rowan University	Glassboro	NJ	rowan.edu	05.0101	African Studies	3	
+2024	185262	Kean University	Union	NJ	kean.edu	05.0103	Asian Studies/Civilization	0	
+2024	186131	Princeton University	Princeton	NJ	princeton.edu	05.0104	East Asian Studies	9	
+2024	186131	Princeton University	Princeton	NJ	princeton.edu	05.0108	Near and Middle Eastern Studies	5	
+2024	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0104	East Asian Studies	4	
+2024	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0106	European Studies/Civilization	0	
+2024	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0107	Latin American Studies	0	
+2024	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0110	Russian Studies	0	
+2024	186432	Saint Peter's University	Jersey City	NJ	saintpeters.edu	05.0103	Asian Studies/Civilization	0	
+2024	186432	Saint Peter's University	Jersey City	NJ	saintpeters.edu	05.0107	Latin American Studies	0	
+2024	186584	Seton Hall University	South Orange	NJ	shu.edu	05.0103	Asian Studies/Civilization	0	2
+2024	186584	Seton Hall University	South Orange	NJ	shu.edu	05.0107	Latin American Studies	0	
+2024	187444	William Paterson University of New Jersey	Wayne	NJ	wpunj.edu	05.0103	Asian Studies/Civilization	2	
+2024	187444	William Paterson University of New Jersey	Wayne	NJ	wpunj.edu	05.0107	Latin American Studies	0	
+2024	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0103	Asian Studies/Civilization	0	
+2024	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0104	East Asian Studies	6	1
+2024	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0106	European Studies/Civilization	0	
+2024	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0107	Latin American Studies	0	2
+2024	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0110	Russian Studies	0	
+2024	188429	Adelphi University	Garden City	NY	adelphi.edu	05.0107	Latin American Studies	1	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0101	African Studies	3	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0103	Asian Studies/Civilization	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0106	European Studies/Civilization	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0107	Latin American Studies	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0110	Russian Studies	2	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0118	Slavic Studies	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0124	French Studies	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0125	German Studies	0	
+2024	189097	Barnard College	New York	NY	barnard.edu	05.0130	Spanish and Iberian Studies	0	
+2024	190099	Colgate University	Hamilton	NY	colgate.edu	05.0103	Asian Studies/Civilization	0	2
+2024	190099	Colgate University	Hamilton	NY	colgate.edu	05.0105	Russian, Central European, East European and Eurasian Studies	5	3
+2024	190099	Colgate University	Hamilton	NY	colgate.edu	05.0108	Near and Middle Eastern Studies	1	4
+2024	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0101	African Studies	0	
+2024	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0104	East Asian Studies	16	25
+2024	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0107	Latin American Studies	2	6
+2024	190415	Cornell University	Ithaca	NY	cornell.edu	05.0103	Asian Studies/Civilization	5	4
+2024	190415	Cornell University	Ithaca	NY	cornell.edu	05.0104	East Asian Studies	0	
+2024	190415	Cornell University	Ithaca	NY	cornell.edu	05.0108	Near and Middle Eastern Studies	1	1
+2024	190415	Cornell University	Ithaca	NY	cornell.edu	05.0125	German Studies	0	1
+2024	190549	CUNY Brooklyn College	Brooklyn	NY	brooklyn.edu	05.0119	Caribbean Studies	0	
+2024	190558	College of Staten Island CUNY	Staten Island	NY	csi.cuny.edu	05.0126	Italian Studies	1	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0104	East Asian Studies	0	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0107	Latin American Studies	0	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0119	Caribbean Studies	0	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0126	Italian Studies	0	
+2024	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	190594	CUNY Hunter College	New York	NY	hunter.cuny.edu	05.0107	Latin American Studies	0	1
+2024	190600	CUNY John Jay College of Criminal Justice	New York	NY	jjay.cuny.edu	05.0107	Latin American Studies	0	
+2024	190637	CUNY Lehman College	Bronx	NY	lehman.edu	05.0107	Latin American Studies	0	
+2024	190637	CUNY Lehman College	Bronx	NY	lehman.edu	05.0126	Italian Studies	0	
+2024	190637	CUNY Lehman College	Bronx	NY	lehman.edu	05.0134	Latin American and Caribbean Studies	5	2
+2024	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0101	African Studies	0	
+2024	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0104	East Asian Studies	5	
+2024	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0107	Latin American Studies	0	2
+2024	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0108	Near and Middle Eastern Studies	4	
+2024	191241	Fordham University	Bronx	NY	fordham.edu	05.0107	Latin American Studies	0	8
+2024	191241	Fordham University	Bronx	NY	fordham.edu	05.0108	Near and Middle Eastern Studies	1	2
+2024	191241	Fordham University	Bronx	NY	fordham.edu	05.0114	Western European Studies	2	4
+2024	191241	Fordham University	Bronx	NY	fordham.edu	05.0123	Chinese Studies	1	3
+2024	191241	Fordham University	Bronx	NY	fordham.edu	05.0124	French Studies	0	5
+2024	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0103	Asian Studies/Civilization	1	
+2024	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0110	Russian Studies	1	
+2024	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0125	German Studies	3	
+2024	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0101	African Studies	2	1
+2024	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0103	Asian Studies/Civilization	2	1
+2024	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0106	European Studies/Civilization	0	
+2024	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0107	Latin American Studies	0	2
+2024	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0110	Russian Studies	0	
+2024	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0101	African Studies	0	
+2024	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0103	Asian Studies/Civilization	0	
+2024	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0104	East Asian Studies	0	
+2024	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0127	Japanese Studies	0	
+2024	193584	Nazareth University	Rochester	NY	www2.naz.edu	05.0103	Asian Studies/Civilization	0	
+2024	193900	New York University	New York	NY	nyu.edu	05.0104	East Asian Studies	9	7
+2024	193900	New York University	New York	NY	nyu.edu	05.0106	European Studies/Civilization	1	2
+2024	193900	New York University	New York	NY	nyu.edu	05.0107	Latin American Studies	1	2
+2024	193900	New York University	New York	NY	nyu.edu	05.0108	Near and Middle Eastern Studies	1	1
+2024	194310	Pace University	New York	NY	pace.edu	05.0103	Asian Studies/Civilization	2	
+2024	194310	Pace University	New York	NY	pace.edu	05.0107	Latin American Studies	1	
+2024	195030	University of Rochester	Rochester	NY	rochester.edu	05.0104	East Asian Studies	0	
+2024	195030	University of Rochester	Rochester	NY	rochester.edu	05.0110	Russian Studies	2	
+2024	195216	St Lawrence University	Canton	NY	stlawu.edu	05.0101	African Studies	1	
+2024	195216	St Lawrence University	Canton	NY	stlawu.edu	05.0115	Canadian Studies	0	
+2024	195526	Skidmore College	Saratoga Springs	NY	skidmore.edu	05.0103	Asian Studies/Civilization	1	1
+2024	195526	Skidmore College	Saratoga Springs	NY	skidmore.edu	05.0124	French Studies	0	
+2024	195809	St. John's University-New York	Queens	NY	stjohns.edu	05.0103	Asian Studies/Civilization	2	
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0103	Asian Studies/Civilization	0	
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0104	East Asian Studies	4	4
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0107	Latin American Studies	0	
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0110	Russian Studies	0	
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0123	Chinese Studies	1	
+2024	196060	University at Albany	Albany	NY	albany.edu	05.0134	Latin American and Caribbean Studies	2	4
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0103	Asian Studies/Civilization	0	1
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0107	Latin American Studies	1	1
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0110	Russian Studies	0	2
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0123	Chinese Studies	0	
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0127	Japanese Studies	0	
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0128	Korean Studies	0	
+2024	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	196088	University at Buffalo	Buffalo	NY	buffalo.edu	05.0103	Asian Studies/Civilization	6	2
+2024	196097	Stony Brook University	Stony Brook	NY	stonybrook.edu	05.0103	Asian Studies/Civilization	5	3
+2024	196176	State University of New York at New Paltz	New Paltz	NY	newpaltz.edu	05.0103	Asian Studies/Civilization	4	
+2024	196176	State University of New York at New Paltz	New Paltz	NY	newpaltz.edu	05.0134	Latin American and Caribbean Studies	1	2
+2024	196185	SUNY Oneonta	Oneonta	NY	suny.oneonta.edu	05.0124	French Studies	2	
+2024	196219	SUNY at Purchase College	Purchase	NY	purchase.edu	05.0107	Latin American Studies	0	
+2024	196246	State University of New York at Plattsburgh	Plattsburgh	NY	plattsburgh.edu	05.0107	Latin American Studies	0	1
+2024	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0107	Latin American Studies	0	
+2024	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0110	Russian Studies	0	
+2024	196866	Union College	Schenectady	NY	union.edu	05.0101	African Studies	2	
+2024	196866	Union College	Schenectady	NY	union.edu	05.0103	Asian Studies/Civilization	0	1
+2024	196866	Union College	Schenectady	NY	union.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	3
+2024	196866	Union College	Schenectady	NY	union.edu	05.0134	Latin American and Caribbean Studies	0	1
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0101	African Studies	1	
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0104	East Asian Studies	0	
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0106	European Studies/Civilization	2	
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0107	Latin American Studies	0	
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0108	Near and Middle Eastern Studies	5	
+2024	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0110	Russian Studies	1	
+2024	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0101	African Studies	1	
+2024	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0103	Asian Studies/Civilization	1	
+2024	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0107	Latin American Studies	1	1
+2024	198385	Davidson College	Davidson	NC	davidson.edu	05.0101	African Studies	1	1
+2024	198385	Davidson College	Davidson	NC	davidson.edu	05.0104	East Asian Studies	1	3
+2024	198385	Davidson College	Davidson	NC	davidson.edu	05.0107	Latin American Studies	1	1
+2024	198385	Davidson College	Davidson	NC	davidson.edu	05.0110	Russian Studies	0	4
+2024	198385	Davidson College	Davidson	NC	davidson.edu	05.0125	German Studies	0	4
+2024	198419	Duke University	Durham	NC	duke.edu	05.0101	African Studies	5	1
+2024	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0103	Asian Studies/Civilization	13	20
+2024	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0106	European Studies/Civilization	5	4
+2024	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0107	Latin American Studies	1	2
+2024	199139	University of North Carolina at Charlotte	Charlotte	NC	charlotte.edu	05.0107	Latin American Studies	0	1
+2024	199847	Wake Forest University	Winston-Salem	NC	wfu.edu	05.0124	French Studies	2	10
+2024	199847	Wake Forest University	Winston-Salem	NC	wfu.edu	05.0125	German Studies	0	
+2024	200280	University of North Dakota	Grand Forks	ND	und.edu	05.0123	Chinese Studies	1	
+2024	201441	Bowling Green State University-Main Campus	Bowling Green	OH	bgsu.edu	05.0103	Asian Studies/Civilization	8	
+2024	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0103	Asian Studies/Civilization	1	
+2024	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0124	French Studies	1	
+2024	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0127	Japanese Studies	1	1
+2024	201885	University of Cincinnati-Main Campus	Cincinnati	OH	uc.edu	05.0103	Asian Studies/Civilization	2	
+2024	201885	University of Cincinnati-Main Campus	Cincinnati	OH	uc.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	202523	Denison University	Granville	OH	denison.edu	05.0104	East Asian Studies	3	
+2024	203845	Marietta College	Marietta	OH	marietta.edu	05.0103	Asian Studies/Civilization	0	
+2024	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0104	East Asian Studies	5	2
+2024	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0105	Russian, Central European, East European and Eurasian Studies	2	2
+2024	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0107	Latin American Studies	1	3
+2024	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0126	Italian Studies	1	2
+2024	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0104	East Asian Studies	10	3
+2024	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0107	Latin American Studies	0	2
+2024	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0110	Russian Studies	0	2
+2024	204796	Ohio State University-Main Campus	Columbus	OH	osu.edu	05.0124	French Studies	1	1
+2024	204796	Ohio State University-Main Campus	Columbus	OH	osu.edu	05.0126	Italian Studies	0	1
+2024	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0101	African Studies	0	
+2024	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2024	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2024	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0107	Latin American Studies	0	
+2024	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0101	African Studies	0	
+2024	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2024	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2024	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0107	Latin American Studies	0	
+2024	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0101	African Studies	0	
+2024	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2024	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2024	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0107	Latin American Studies	0	
+2024	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0101	African Studies	0	
+2024	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2024	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2024	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0107	Latin American Studies	0	
+2024	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0101	African Studies	0	1
+2024	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0103	Asian Studies/Civilization	3	
+2024	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0106	European Studies/Civilization	3	
+2024	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0107	Latin American Studies	0	1
+2024	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0101	African Studies	0	
+2024	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2024	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2024	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0107	Latin American Studies	0	
+2024	204909	Ohio Wesleyan University	Delaware	OH	owu.edu	05.0104	East Asian Studies	2	1
+2024	204909	Ohio Wesleyan University	Delaware	OH	owu.edu	05.0107	Latin American Studies	0	
+2024	206084	University of Toledo	Toledo	OH	utoledo.edu	05.0103	Asian Studies/Civilization	1	
+2024	206525	Wittenberg University	Springfield	OH	wittenberg.edu	05.0104	East Asian Studies	0	
+2024	206525	Wittenberg University	Springfield	OH	wittenberg.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2024	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0104	East Asian Studies	1	1
+2024	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0110	Russian Studies	1	
+2024	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0123	Chinese Studies	2	
+2024	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0124	French Studies	2	5
+2024	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0125	German Studies	0	
+2024	209056	Lewis & Clark College	Portland	OR	lclark.edu	05.0103	Asian Studies/Civilization	1	
+2024	209065	Linfield University	McMinnville	OR	linfield.edu	05.0124	French Studies	0	
+2024	209065	Linfield University	McMinnville	OR	linfield.edu	05.0127	Japanese Studies	0	
+2024	209065	Linfield University	McMinnville	OR	linfield.edu	05.0134	Latin American and Caribbean Studies	1	
+2024	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0103	Asian Studies/Civilization	8	1
+2024	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0107	Latin American Studies	1	1
+2024	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0110	Russian Studies	0	2
+2024	209825	University of Portland	Portland	OR	up.edu	05.0124	French Studies	0	3
+2024	209825	University of Portland	Portland	OR	up.edu	05.0125	German Studies	0	1
+2024	210401	Willamette University	Salem	OR	willamette.edu	05.0103	Asian Studies/Civilization	0	
+2024	210401	Willamette University	Salem	OR	willamette.edu	05.0107	Latin American Studies	0	
+2024	210401	Willamette University	Salem	OR	willamette.edu	05.0123	Chinese Studies	0	
+2024	210401	Willamette University	Salem	OR	willamette.edu	05.0127	Japanese Studies	0	4
+2024	210571	Albright College	Reading	PA	albright.edu	05.0107	Latin American Studies	0	
+2024	211088	Arcadia University	Glenside	PA	arcadia.edu	05.0124	French Studies	1	
+2024	211088	Arcadia University	Glenside	PA	arcadia.edu	05.0126	Italian Studies	0	
+2024	211273	Bryn Mawr College	Bryn Mawr	PA	brynmawr.edu	05.0104	East Asian Studies	5	
+2024	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0101	African Studies	2	
+2024	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0104	East Asian Studies	3	
+2024	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0107	Latin American Studies	0	
+2024	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0126	Italian Studies	4	6
+2024	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0101	African Studies	0	
+2024	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2024	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0110	Russian Studies	0	
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0101	African Studies	2	1
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0104	East Asian Studies	1	
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0107	Latin American Studies	1	2
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0108	Near and Middle Eastern Studies	0	2
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0126	Italian Studies	4	
+2024	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0130	Spanish and Iberian Studies	10	3
+2024	212106	Duquesne University	Pittsburgh	PA	duq.edu	05.0101	African Studies	0	
+2024	212197	Elizabethtown College	Elizabethtown	PA	etown.edu	05.0103	Asian Studies/Civilization	1	
+2024	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0101	African Studies	2	1
+2024	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0125	German Studies	0	
+2024	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0126	Italian Studies	0	1
+2024	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0107	Latin American Studies	0	1
+2024	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0123	Chinese Studies	3	
+2024	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0126	Italian Studies	0	
+2024	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0127	Japanese Studies	2	
+2024	212911	Haverford College	Haverford	PA	haverford.edu	05.0104	East Asian Studies	0	
+2024	212911	Haverford College	Haverford	PA	haverford.edu	05.0107	Latin American Studies	1	
+2024	213020	Indiana University of Pennsylvania-Main Campus	Indiana	PA	iup.edu	05.0103	Asian Studies/Civilization	0	
+2024	213321	King's College	Wilkes-Barre	PA	kings.edu	05.0107	Latin American Studies	0	
+2024	213349	Kutztown University of Pennsylvania	Kutztown	PA	kutztown.edu	05.0125	German Studies	3	
+2024	213385	Lafayette College	Easton	PA	lafayette.edu	05.0101	African Studies	1	2
+2024	213385	Lafayette College	Easton	PA	lafayette.edu	05.0103	Asian Studies/Civilization	1	1
+2024	213385	Lafayette College	Easton	PA	lafayette.edu	05.0110	Russian Studies	0	
+2024	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0101	African Studies	3	2
+2024	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0103	Asian Studies/Civilization	1	
+2024	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0107	Latin American Studies	1	
+2024	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0110	Russian Studies	0	
+2024	213598	Lincoln University	Lincoln University	PA	lincoln.edu	05.0101	African Studies	4	2
+2024	213987	Mercyhurst University	Erie	PA	mercyhurst.edu	05.0110	Russian Studies	0	
+2024	214157	Moravian University	Bethlehem	PA	moravian.edu	05.0124	French Studies	0	
+2024	214157	Moravian University	Bethlehem	PA	moravian.edu	05.0125	German Studies	0	
+2024	214175	Muhlenberg College	Allentown	PA	muhlenberg.edu	05.0110	Russian Studies	1	
+2024	214175	Muhlenberg College	Allentown	PA	muhlenberg.edu	05.0124	French Studies	1	2
+2024	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0103	Asian Studies/Civilization	5	
+2024	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0107	Latin American Studies	0	
+2024	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0108	Near and Middle Eastern Studies	1	
+2024	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0104	East Asian Studies	0	
+2024	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0107	Latin American Studies	0	
+2024	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0108	Near and Middle Eastern Studies	1	2
+2024	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0112	South Asian Studies	1	1
+2024	215293	University of Pittsburgh-Pittsburgh Campus	Pittsburgh	PA	pitt.edu	05.0125	German Studies	0	
+2024	215770	Saint Joseph's University - Philadelphia	Philadelphia	PA	sju.edu	05.0103	Asian Studies/Civilization	0	1
+2024	215770	Saint Joseph's University - Philadelphia	Philadelphia	PA	sju.edu	05.0126	Italian Studies	0	
+2024	215929	University of Scranton	Scranton	PA	scranton.edu	05.0107	Latin American Studies	0	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0101	African Studies	1	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0103	Asian Studies/Civilization	2	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0107	Latin American Studies	0	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0108	Near and Middle Eastern Studies	0	1
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0110	Russian Studies	0	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0124	French Studies	0	
+2024	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0125	German Studies	2	
+2024	216339	Temple University	Philadelphia	PA	temple.edu	05.0103	Asian Studies/Civilization	2	
+2024	216339	Temple University	Philadelphia	PA	temple.edu	05.0107	Latin American Studies	1	
+2024	216339	Temple University	Philadelphia	PA	temple.edu	05.0125	German Studies	0	
+2024	216339	Temple University	Philadelphia	PA	temple.edu	05.0126	Italian Studies	0	
+2024	216524	Ursinus College	Collegeville	PA	ursinus.edu	05.0104	East Asian Studies	0	1
+2024	217156	Brown University	Providence	RI	brown.edu	05.0101	African Studies	4	5
+2024	217156	Brown University	Providence	RI	brown.edu	05.0104	East Asian Studies	9	18
+2024	217156	Brown University	Providence	RI	brown.edu	05.0108	Near and Middle Eastern Studies	5	3
+2024	217156	Brown University	Providence	RI	brown.edu	05.0112	South Asian Studies	0	
+2024	217156	Brown University	Providence	RI	brown.edu	05.0118	Slavic Studies	1	6
+2024	217156	Brown University	Providence	RI	brown.edu	05.0124	French Studies	4	4
+2024	217156	Brown University	Providence	RI	brown.edu	05.0125	German Studies	4	
+2024	217156	Brown University	Providence	RI	brown.edu	05.0126	Italian Studies	0	
+2024	217156	Brown University	Providence	RI	brown.edu	05.0134	Latin American and Caribbean Studies	1	2
+2024	217420	Rhode Island College	Providence	RI	ric.edu	05.0107	Latin American Studies	0	
+2024	217420	Rhode Island College	Providence	RI	ric.edu	05.0124	French Studies	0	
+2024	217819	College of Charleston	Charleston	SC	charleston.edu	05.0125	German Studies	1	4
+2024	217819	College of Charleston	Charleston	SC	charleston.edu	05.0134	Latin American and Caribbean Studies	0	
+2024	217925	Columbia International University	Columbia	SC	ciu.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0101	African Studies	0	3
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0103	Asian Studies/Civilization	2	6
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0107	Latin American Studies	0	
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0123	Chinese Studies	3	1
+2024	218070	Furman University	Greenville	SC	furman.edu	05.0127	Japanese Studies	3	7
+2024	218663	University of South Carolina-Columbia	Columbia	SC	sc.edu	05.0123	Chinese Studies	3	1
+2024	219709	Belmont University	Nashville	TN	belmont.edu	05.0103	Asian Studies/Civilization	0	
+2024	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0104	East Asian Studies	0	2
+2024	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0107	Latin American Studies	1	3
+2024	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0110	Russian Studies	1	
+2024	221519	The University of the South	Sewanee	TN	sewanee.edu	05.0103	Asian Studies/Civilization	0	
+2024	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0103	Asian Studies/Civilization	5	2
+2024	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0106	European Studies/Civilization	0	2
+2024	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0107	Latin American Studies	1	1
+2024	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0125	German Studies	3	5
+2024	222983	Austin College	Sherman	TX	austincollege.edu	05.0104	East Asian Studies	0	1
+2024	223232	Baylor University	Waco	TX	baylor.edu	05.0103	Asian Studies/Civilization	1	
+2024	223232	Baylor University	Waco	TX	baylor.edu	05.0107	Latin American Studies	0	
+2024	223232	Baylor University	Waco	TX	baylor.edu	05.0118	Slavic Studies	0	2
+2024	225511	University of Houston	Houston	TX	uh.edu	05.0123	Chinese Studies	6	2
+2024	227216	University of North Texas	Denton	TX	unt.edu	05.0107	Latin American Studies	6	
+2024	227757	Rice University	Houston	TX	rice.edu	05.0103	Asian Studies/Civilization	1	5
+2024	227757	Rice University	Houston	TX	rice.edu	05.0106	European Studies/Civilization	0	
+2024	227757	Rice University	Houston	TX	rice.edu	05.0107	Latin American Studies	2	4
+2024	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0107	Latin American Studies	0	
+2024	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0124	French Studies	1	
+2024	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0126	Italian Studies	0	
+2024	228343	Southwestern University	Georgetown	TX	southwestern.edu	05.0107	Latin American Studies	1	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0103	Asian Studies/Civilization	15	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0106	European Studies/Civilization	1	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0107	Latin American Studies	1	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0108	Near and Middle Eastern Studies	4	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0110	Russian Studies	3	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0124	French Studies	12	
+2024	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0126	Italian Studies	3	
+2024	228787	The University of Texas at Dallas	Richardson	TX	utdallas.edu	05.0107	Latin American Studies	2	
+2024	228875	Texas Christian University	Fort Worth	TX	tcu.edu	05.0107	Latin American Studies	2	
+2024	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0104	East Asian Studies	1	
+2024	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0106	European Studies/Civilization	0	
+2024	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0107	Latin American Studies	0	
+2024	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0134	Latin American and Caribbean Studies	2	
+2024	230038	Brigham Young University	Provo	UT	byu.edu	05.0103	Asian Studies/Civilization	7	
+2024	230038	Brigham Young University	Provo	UT	byu.edu	05.0106	European Studies/Civilization	11	
+2024	230038	Brigham Young University	Provo	UT	byu.edu	05.0107	Latin American Studies	7	
+2024	230038	Brigham Young University	Provo	UT	byu.edu	05.0125	German Studies	0	11
+2024	230038	Brigham Young University	Provo	UT	byu.edu	05.0126	Italian Studies	0	3
+2024	230047	Brigham Young University-Hawaii	Laie	HI	byuh.edu	05.0109	Pacific Area/Pacific Rim Studies	4	2
+2024	230728	Utah State University	Logan	UT	usu.edu	05.0103	Asian Studies/Civilization	3	
+2024	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0103	Asian Studies/Civilization	3	
+2024	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0107	Latin American Studies	7	
+2024	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0108	Near and Middle Eastern Studies	5	
+2024	230807	Westminster University	Salt Lake City	UT	westminstercollege.edu	05.0107	Latin American Studies	0	
+2024	230816	Bennington College	Bennington	VT	bennington.edu	05.0101	African Studies	0	
+2024	230816	Bennington College	Bennington	VT	bennington.edu	05.0103	Asian Studies/Civilization	0	1
+2024	230816	Bennington College	Bennington	VT	bennington.edu	05.0107	Latin American Studies	0	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0101	African Studies	0	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0104	East Asian Studies	2	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0106	European Studies/Civilization	3	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0107	Latin American Studies	1	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0110	Russian Studies	2	
+2024	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0112	South Asian Studies	0	
+2024	231174	University of Vermont	Burlington	VT	uvm.edu	05.0103	Asian Studies/Civilization	0	
+2024	231174	University of Vermont	Burlington	VT	uvm.edu	05.0106	European Studies/Civilization	0	
+2024	231174	University of Vermont	Burlington	VT	uvm.edu	05.0110	Russian Studies	0	
+2024	231174	University of Vermont	Burlington	VT	uvm.edu	05.0126	Italian Studies	0	
+2024	231174	University of Vermont	Burlington	VT	uvm.edu	05.0134	Latin American and Caribbean Studies	2	
+2024	231624	William & Mary	Williamsburg	VA	wm.edu	05.0123	Chinese Studies	2	8
+2024	232025	Emory & Henry University	Emory	VA	emoryhenry.edu	05.0124	French Studies	0	
+2024	232025	Emory & Henry University	Emory	VA	emoryhenry.edu	05.0130	Spanish and Iberian Studies	0	2
+2024	232186	George Mason University	Fairfax	VA	gmu.edu	05.0110	Russian Studies	1	7
+2024	232609	University of Lynchburg	Lynchburg	VA	lynchburg.edu	05.0101	African Studies	1	
+2024	232982	Old Dominion University	Norfolk	VA	odu.edu	05.0103	Asian Studies/Civilization	5	
+2024	233295	Randolph-Macon College	Ashland	VA	rmc.edu	05.0103	Asian Studies/Civilization	5	3
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0103	Asian Studies/Civilization	0	
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0108	Near and Middle Eastern Studies	0	3
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0110	Russian Studies	0	2
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0123	Chinese Studies	0	2
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0125	German Studies	0	2
+2024	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0126	Italian Studies	0	1
+2024	234207	Washington and Lee University	Lexington	VA	wlu.edu	05.0110	Russian Studies	0	
+2024	234827	Central Washington University	Ellensburg	WA	cwu.edu	05.0109	Pacific Area/Pacific Rim Studies	1	1
+2024	235316	Gonzaga University	Spokane	WA	gonzaga.edu	05.0103	Asian Studies/Civilization	1	
+2024	235316	Gonzaga University	Spokane	WA	gonzaga.edu	05.0106	European Studies/Civilization	0	
+2024	235316	Gonzaga University	Spokane	WA	gonzaga.edu	05.0107	Latin American Studies	0	
+2024	236230	Pacific Lutheran University	Tacoma	WA	plu.edu	05.0111	Scandinavian Studies	2	
+2024	236577	Seattle Pacific University	Seattle	WA	spu.edu	05.0103	Asian Studies/Civilization	1	
+2024	236577	Seattle Pacific University	Seattle	WA	spu.edu	05.0124	French Studies	3	
+2024	236595	Seattle University	Seattle	WA	seattleu.edu	05.0103	Asian Studies/Civilization	0	1
+2024	236939	Washington State University	Pullman	WA	wsu.edu	05.0103	Asian Studies/Civilization	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0103	Asian Studies/Civilization	11	2
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0104	East Asian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0106	European Studies/Civilization	3	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0107	Latin American Studies	5	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0108	Near and Middle Eastern Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0110	Russian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0111	Scandinavian Studies	1	5
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0112	South Asian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0113	Southeast Asian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0115	Canadian Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0123	Chinese Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0125	German Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0127	Japanese Studies	0	
+2024	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0128	Korean Studies	0	
+2024	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0104	East Asian Studies	3	1
+2024	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0107	Latin American Studies	2	3
+2024	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0115	Canadian Studies	0	
+2024	237057	Whitman College	Walla Walla	WA	whitman.edu	05.0103	Asian Studies/Civilization	0	
+2024	238193	Alverno College	Milwaukee	WI	alverno.edu	05.0107	Latin American Studies	0	
+2024	238476	Carthage College	Kenosha	WI	carthage.edu	05.0103	Asian Studies/Civilization	1	1
+2024	239017	Lawrence University	Appleton	WI	lawrence.edu	05.0104	East Asian Studies	2	
+2024	239017	Lawrence University	Appleton	WI	lawrence.edu	05.0110	Russian Studies	2	2
+2024	239105	Marquette University	Milwaukee	WI	marquette.edu	05.0107	Latin American Studies	0	1
+2024	239105	Marquette University	Milwaukee	WI	marquette.edu	05.0108	Near and Middle Eastern Studies	0	2
+2024	240189	University of Wisconsin-Whitewater	Whitewater	WI	uww.edu	05.0127	Japanese Studies	2	
+2024	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	uwec.edu	05.0107	Latin American Studies	2	3
+2024	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	uwosh.edu	05.0127	Japanese Studies	1	
+2024	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0111	Scandinavian Studies	1	3
+2024	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0112	South Asian Studies	11	5
+2024	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0134	Latin American and Caribbean Studies	3	2
+2024	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	uwm.edu	05.0134	Latin American and Caribbean Studies	2	1
+2024	240754	University of Guam	Mangilao	GU	uog.edu	05.0109	Pacific Area/Pacific Rim Studies	5	
+2024	240754	University of Guam	Mangilao	GU	uog.edu	05.0127	Japanese Studies	1	
+2024	243744	Stanford University	Stanford	CA	stanford.edu	05.0104	East Asian Studies	7	
+2024	243780	Purdue University-Main Campus	West Lafayette	IN	purdue.edu	05.0103	Asian Studies/Civilization	6	
+2024	243780	Purdue University-Main Campus	West Lafayette	IN	purdue.edu	05.0126	Italian Studies	0	
+2024	377564	University of Washington-Tacoma Campus	Tacoma	WA	tacoma.uw.edu	05.0103	Asian Studies/Civilization	0	
+2024	482680	University of North Georgia	Dahlonega	GA	ung.edu	05.0104	East Asian Studies	8	
+2024	486840	Kennesaw State University	Kennesaw	GA	kennesaw.edu	05.0101	African Studies	11	
+2024	486840	Kennesaw State University	Kennesaw	GA	kennesaw.edu	05.0103	Asian Studies/Civilization	14	
+2025	100751	The University of Alabama	Tuscaloosa	AL	ua.edu	05.0103	Asian Studies/Civilization	0	
+2025	100751	The University of Alabama	Tuscaloosa	AL	ua.edu	05.0107	Latin American Studies	0	
+2025	104151	Arizona State University Campus Immersion	Tempe	AZ	asu.edu	05.0103	Asian Studies/Civilization	6	
+2025	104151	Arizona State University Campus Immersion	Tempe	AZ	asu.edu	05.0107	Latin American Studies	1	
+2025	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0104	East Asian Studies	14	9
+2025	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0107	Latin American Studies	1	
+2025	104179	University of Arizona	Tucson	AZ	arizona.edu	05.0108	Near and Middle Eastern Studies	1	2
+2025	110538	California State University-Chico	Chico	CA	csuchico.edu	05.0103	Asian Studies/Civilization	2	2
+2025	110538	California State University-Chico	Chico	CA	csuchico.edu	05.0107	Latin American Studies	2	11
+2025	110547	California State University-Dominguez Hills	Carson	CA	csudh.edu	05.0103	Asian Studies/Civilization	2	
+2025	110556	California State University-Fresno	Fresno	CA	fresnostate.edu	05.0107	Latin American Studies	0	1
+2025	110565	California State University-Fullerton	Fullerton	CA	fullerton.edu	05.0106	European Studies/Civilization	0	
+2025	110565	California State University-Fullerton	Fullerton	CA	fullerton.edu	05.0107	Latin American Studies	0	
+2025	110574	California State University-East Bay	Hayward	CA	csueastbay.edu	05.0107	Latin American Studies	0	1
+2025	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0103	Asian Studies/Civilization	2	1
+2025	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0104	East Asian Studies	3	1
+2025	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0106	European Studies/Civilization	0	
+2025	110583	California State University-Long Beach	Long Beach	CA	csulb.edu	05.0126	Italian Studies	2	
+2025	110592	California State University-Los Angeles	Los Angeles	CA	calstatela.edu	05.0107	Latin American Studies	3	
+2025	110608	California State University-Northridge	Northridge	CA	csun.edu	05.0107	Latin American Studies	0	2
+2025	110617	California State University-Sacramento	Sacramento	CA	csus.edu	05.0103	Asian Studies/Civilization	16	2
+2025	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0103	Asian Studies/Civilization	6	2
+2025	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0104	East Asian Studies	3	
+2025	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0107	Latin American Studies	0	
+2025	110635	University of California-Berkeley	Berkeley	CA	berkeley.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	110644	University of California-Davis	Davis	CA	ucdavis.edu	05.0104	East Asian Studies	4	1
+2025	110644	University of California-Davis	Davis	CA	ucdavis.edu	05.0108	Near and Middle Eastern Studies	1	1
+2025	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0104	East Asian Studies	11	2
+2025	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0106	European Studies/Civilization	1	
+2025	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0123	Chinese Studies	4	
+2025	110653	University of California-Irvine	Irvine	CA	uci.edu	05.0125	German Studies	0	
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0103	Asian Studies/Civilization	14	2
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0104	East Asian Studies	0	
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0106	European Studies/Civilization	1	
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0107	Latin American Studies	2	
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0108	Near and Middle Eastern Studies	2	1
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0110	Russian Studies	1	1
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0111	Scandinavian Studies	4	1
+2025	110662	University of California-Los Angeles	Los Angeles	CA	ucla.edu	05.0113	Southeast Asian Studies	1	
+2025	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0103	Asian Studies/Civilization	3	
+2025	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0107	Latin American Studies	3	
+2025	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0108	Near and Middle Eastern Studies	0	1
+2025	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0110	Russian Studies	0	1
+2025	110671	University of California-Riverside	Riverside	CA	ucr.edu	05.0125	German Studies	0	
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	1
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0107	Latin American Studies	5	2
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0110	Russian Studies	0	
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0123	Chinese Studies	2	3
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0125	German Studies	0	
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0126	Italian Studies	0	
+2025	110680	University of California-San Diego	La Jolla	CA	ucsd.edu	05.0127	Japanese Studies	5	12
+2025	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0103	Asian Studies/Civilization	6	
+2025	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0110	Russian Studies	0	1
+2025	110705	University of California-Santa Barbara	Santa Barbara	CA	ucsb.edu	05.0126	Italian Studies	2	2
+2025	110714	University of California-Santa Cruz	Santa Cruz	CA	ucsc.edu	05.0125	German Studies	0	
+2025	110714	University of California-Santa Cruz	Santa Cruz	CA	ucsc.edu	05.0126	Italian Studies	0	
+2025	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0103	Asian Studies/Civilization	0	1
+2025	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	112260	Claremont McKenna College	Claremont	CA	cmc.edu	05.0110	Russian Studies	1	
+2025	117140	University of La Verne	La Verne	CA	laverne.edu	05.0124	French Studies	0	
+2025	117140	University of La Verne	La Verne	CA	laverne.edu	05.0130	Spanish and Iberian Studies	0	
+2025	117946	Loyola Marymount University	Los Angeles	CA	lmu.edu	05.0103	Asian Studies/Civilization	1	3
+2025	120254	Occidental College	Los Angeles	CA	oxy.edu	05.0103	Asian Studies/Civilization	2	
+2025	120254	Occidental College	Los Angeles	CA	oxy.edu	05.0104	East Asian Studies	2	1
+2025	120883	University of the Pacific	Stockton	CA	pacific.edu	05.0103	Asian Studies/Civilization	0	
+2025	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0103	Asian Studies/Civilization	0	
+2025	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0106	European Studies/Civilization	1	
+2025	121150	Pepperdine University	Malibu	CA	pepperdine.edu	05.0107	Latin American Studies	0	
+2025	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0103	Asian Studies/Civilization	0	
+2025	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0107	Latin American Studies	0	
+2025	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	121257	Pitzer College	Claremont	CA	pitzer.edu	05.0124	French Studies	0	1
+2025	121345	Pomona College	Claremont	CA	pomona.edu	05.0103	Asian Studies/Civilization	1	
+2025	121345	Pomona College	Claremont	CA	pomona.edu	05.0107	Latin American Studies	2	
+2025	121345	Pomona College	Claremont	CA	pomona.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	121345	Pomona College	Claremont	CA	pomona.edu	05.0110	Russian Studies	0	1
+2025	121345	Pomona College	Claremont	CA	pomona.edu	05.0125	German Studies	0	
+2025	121691	University of Redlands	Redlands	CA	redlands.edu	05.0103	Asian Studies/Civilization	3	2
+2025	121691	University of Redlands	Redlands	CA	redlands.edu	05.0107	Latin American Studies	0	
+2025	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0103	Asian Studies/Civilization	3	
+2025	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0106	European Studies/Civilization	2	
+2025	122409	San Diego State University	San Diego	CA	sdsu.edu	05.0107	Latin American Studies	0	1
+2025	122436	University of San Diego	San Diego	CA	sandiego.edu	05.0126	Italian Studies	0	3
+2025	122612	University of San Francisco	San Francisco	CA	usfca.edu	05.0103	Asian Studies/Civilization	4	1
+2025	122612	University of San Francisco	San Francisco	CA	usfca.edu	05.0107	Latin American Studies	0	
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0103	Asian Studies/Civilization	0	
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0106	European Studies/Civilization	0	
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0107	Latin American Studies	1	3
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0110	Russian Studies	0	1
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0124	French Studies	1	2
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0125	German Studies	0	2
+2025	123165	Scripps College	Claremont	CA	scrippscollege.edu	05.0126	Italian Studies	0	
+2025	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0104	East Asian Studies	0	
+2025	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0106	European Studies/Civilization	0	
+2025	123554	Saint Mary's College of California	Moraga	CA	stmarys-ca.edu	05.0107	Latin American Studies	0	
+2025	123961	University of Southern California	Los Angeles	CA	usc.edu	05.0104	East Asian Studies	4	
+2025	123961	University of Southern California	Los Angeles	CA	usc.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	126614	University of Colorado Boulder	Boulder	CO	colorado.edu	05.0103	Asian Studies/Civilization	1	3
+2025	126614	University of Colorado Boulder	Boulder	CO	colorado.edu	05.0110	Russian Studies	3	4
+2025	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0101	African Studies	0	
+2025	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0103	Asian Studies/Civilization	0	2
+2025	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0124	French Studies	1	1
+2025	126678	Colorado College	Colorado Springs	CO	coloradocollege.edu	05.0126	Italian Studies	1	
+2025	127741	University of Northern Colorado	Greeley	CO	unco.edu	05.0103	Asian Studies/Civilization	1	
+2025	127741	University of Northern Colorado	Greeley	CO	unco.edu	05.0106	European Studies/Civilization	0	
+2025	128902	Connecticut College	New London	CT	conncoll.edu	05.0101	African Studies	1	
+2025	128902	Connecticut College	New London	CT	conncoll.edu	05.0104	East Asian Studies	4	1
+2025	128902	Connecticut College	New London	CT	conncoll.edu	05.0107	Latin American Studies	1	2
+2025	128902	Connecticut College	New London	CT	conncoll.edu	05.0126	Italian Studies	1	1
+2025	129020	University of Connecticut	Storrs	CT	uconn.edu	05.0107	Latin American Studies	0	1
+2025	130590	Trinity College	Hartford	CT	trincoll.edu	05.0101	African Studies	0	
+2025	130590	Trinity College	Hartford	CT	trincoll.edu	05.0103	Asian Studies/Civilization	1	
+2025	130590	Trinity College	Hartford	CT	trincoll.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	130590	Trinity College	Hartford	CT	trincoll.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	130590	Trinity College	Hartford	CT	trincoll.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0104	East Asian Studies	14	11
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0107	Latin American Studies	3	7
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0110	Russian Studies	6	1
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0112	South Asian Studies	0	1
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0124	French Studies	10	7
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0125	German Studies	0	6
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0126	Italian Studies	7	4
+2025	130697	Wesleyan University	Middletown	CT	wesleyan.edu	05.0130	Spanish and Iberian Studies	10	7
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0101	African Studies	1	
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0104	East Asian Studies	6	6
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0107	Latin American Studies	2	1
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0108	Near and Middle Eastern Studies	0	2
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0110	Russian Studies	2	4
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0112	South Asian Studies	0	1
+2025	130794	Yale University	New Haven	CT	yale.edu	05.0125	German Studies	0	
+2025	130943	University of Delaware	Newark	DE	udel.edu	05.0103	Asian Studies/Civilization	5	7
+2025	130943	University of Delaware	Newark	DE	udel.edu	05.0106	European Studies/Civilization	0	3
+2025	130943	University of Delaware	Newark	DE	udel.edu	05.0107	Latin American Studies	0	4
+2025	131159	American University	Washington	DC	american.edu	05.0103	Asian Studies/Civilization	2	1
+2025	131159	American University	Washington	DC	american.edu	05.0107	Latin American Studies	0	
+2025	131159	American University	Washington	DC	american.edu	05.0108	Near and Middle Eastern Studies	2	
+2025	131159	American University	Washington	DC	american.edu	05.0110	Russian Studies	0	2
+2025	131159	American University	Washington	DC	american.edu	05.0124	French Studies	0	3
+2025	131159	American University	Washington	DC	american.edu	05.0125	German Studies	0	2
+2025	131283	The Catholic University of America	Washington	DC	catholic.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	131283	The Catholic University of America	Washington	DC	catholic.edu	05.0126	Italian Studies	0	
+2025	131450	Gallaudet University	Washington	DC	gallaudet.edu	05.0107	Latin American Studies	1	
+2025	131496	Georgetown University	Washington	DC	georgetown.edu	05.0104	East Asian Studies	0	
+2025	131520	Howard University	Washington	DC	howard.edu	05.0101	African Studies	0	
+2025	132903	University of Central Florida	Orlando	FL	ucf.edu	05.0107	Latin American Studies	3	
+2025	133492	Eckerd College	Saint Petersburg	FL	eckerd.edu	05.0104	East Asian Studies	0	
+2025	133951	Florida International University	Miami	FL	fiu.edu	05.0103	Asian Studies/Civilization	23	
+2025	133951	Florida International University	Miami	FL	fiu.edu	05.0134	Latin American and Caribbean Studies	1	
+2025	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0103	Asian Studies/Civilization	0	
+2025	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	
+2025	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0108	Near and Middle Eastern Studies	2	1
+2025	134097	Florida State University	Tallahassee	FL	fsu.edu	05.0134	Latin American and Caribbean Studies	2	
+2025	134130	University of Florida	Gainesville	FL	ufl.edu	05.0103	Asian Studies/Civilization	0	
+2025	135726	University of Miami	Coral Gables	FL	miami.edu	05.0107	Latin American Studies	0	1
+2025	136172	University of North Florida	Jacksonville	FL	unf.edu	05.0124	French Studies	3	1
+2025	136950	Rollins College	Winter Park	FL	rollins.edu	05.0103	Asian Studies/Civilization	0	
+2025	136950	Rollins College	Winter Park	FL	rollins.edu	05.0134	Latin American and Caribbean Studies	1	
+2025	137546	Stetson University	DeLand	FL	stetson.edu	05.0105	Russian, Central European, East European and Eurasian Studies	2	
+2025	138600	Agnes Scott College	Decatur	GA	agnesscott.edu	05.0101	African Studies	0	1
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0101	African Studies	0	1
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0104	East Asian Studies	1	2
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0107	Latin American Studies	2	1
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0108	Near and Middle Eastern Studies	1	2
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0110	Russian Studies	0	1
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0124	French Studies	2	10
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0125	German Studies	1	4
+2025	139658	Emory University	Atlanta	GA	emory.edu	05.0126	Italian Studies	0	2
+2025	139959	University of Georgia	Athens	GA	uga.edu	05.0134	Latin American and Caribbean Studies	1	
+2025	140553	Morehouse College	Atlanta	GA	morehouse.edu	05.0101	African Studies	0	
+2025	140553	Morehouse College	Atlanta	GA	morehouse.edu	05.0123	Chinese Studies	1	
+2025	141565	University of Hawaii at Hilo	Hilo	HI	hilo.hawaii.edu	05.0127	Japanese Studies	9	
+2025	141574	University of Hawaii at Manoa	Honolulu	HI	manoa.hawaii.edu	05.0103	Asian Studies/Civilization	4	
+2025	141574	University of Hawaii at Manoa	Honolulu	HI	manoa.hawaii.edu	05.0109	Pacific Area/Pacific Rim Studies	4	
+2025	142285	University of Idaho	Moscow	ID	uidaho.edu	05.0107	Latin American Studies	0	
+2025	143084	Augustana College	Rock Island	IL	augustana.edu	05.0101	African Studies	0	
+2025	143084	Augustana College	Rock Island	IL	augustana.edu	05.0103	Asian Studies/Civilization	4	3
+2025	143358	Bradley University	Peoria	IL	bradley.edu	05.0124	French Studies	1	
+2025	144050	University of Chicago	Chicago	IL	uchicago.edu	05.0101	African Studies	5	2
+2025	144050	University of Chicago	Chicago	IL	uchicago.edu	05.0107	Latin American Studies	3	1
+2025	144740	DePaul University	Chicago	IL	depaul.edu	05.0104	East Asian Studies	0	
+2025	144740	DePaul University	Chicago	IL	depaul.edu	05.0107	Latin American Studies	3	
+2025	144740	DePaul University	Chicago	IL	depaul.edu	05.0123	Chinese Studies	1	1
+2025	144740	DePaul University	Chicago	IL	depaul.edu	05.0127	Japanese Studies	2	
+2025	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0103	Asian Studies/Civilization	1	4
+2025	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0107	Latin American Studies	2	6
+2025	145600	University of Illinois Chicago	Chicago	IL	uic.edu	05.0125	German Studies	0	
+2025	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0104	East Asian Studies	5	2
+2025	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0107	Latin American Studies	0	1
+2025	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0110	Russian Studies	0	
+2025	145637	University of Illinois Urbana-Champaign	Champaign	IL	illinois.edu	05.0125	German Studies	1	1
+2025	145813	Illinois State University	Normal	IL	illinoisstate.edu	05.0106	European Studies/Civilization	0	
+2025	146427	Knox College	Galesburg	IL	knox.edu	05.0103	Asian Studies/Civilization	3	
+2025	146427	Knox College	Galesburg	IL	knox.edu	05.0107	Latin American Studies	0	
+2025	146481	Lake Forest College	Lake Forest	IL	lakeforest.edu	05.0103	Asian Studies/Civilization	2	1
+2025	146481	Lake Forest College	Lake Forest	IL	lakeforest.edu	05.0107	Latin American Studies	1	1
+2025	146719	Loyola University Chicago	Chicago	IL	luc.edu	05.0101	African Studies	0	
+2025	146719	Loyola University Chicago	Chicago	IL	luc.edu	05.0126	Italian Studies	3	2
+2025	147660	North Central College	Naperville	IL	northcentralcollege.edu	05.0104	East Asian Studies	1	
+2025	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0101	African Studies	0	
+2025	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0103	Asian Studies/Civilization	0	
+2025	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0106	European Studies/Civilization	0	
+2025	147767	Northwestern University	Evanston	IL	northwestern.edu	05.0108	Near and Middle Eastern Studies	1	2
+2025	149781	Wheaton College	Wheaton	IL	wheaton.edu	05.0107	Latin American Studies	1	2
+2025	150400	DePauw University	Greencastle	IN	depauw.edu	05.0103	Asian Studies/Civilization	2	1
+2025	150455	Earlham College	Richmond	IN	earlham.edu	05.0127	Japanese Studies	4	
+2025	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0104	East Asian Studies	4	
+2025	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0112	South Asian Studies	0	
+2025	151351	Indiana University-Bloomington	Bloomington	IN	bloomington.iu.edu	05.0120	Ural-Altaic and Central Asian Studies	3	
+2025	152080	University of Notre Dame	Notre Dame	IN	nd.edu	05.0103	Asian Studies/Civilization	0	4
+2025	152080	University of Notre Dame	Notre Dame	IN	nd.edu	05.0110	Russian Studies	0	
+2025	152673	Wabash College	Crawfordsville	IN	wabash.edu	05.0130	Spanish and Iberian Studies	1	1
+2025	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0103	Asian Studies/Civilization	0	1
+2025	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0124	French Studies	0	
+2025	153144	Coe College	Cedar Rapids	IA	coe.edu	05.0130	Spanish and Iberian Studies	0	
+2025	153162	Cornell College	Mount Vernon	IA	cornellcollege.edu	05.0107	Latin American Studies	0	1
+2025	153658	University of Iowa	Iowa City	IA	uiowa.edu	05.0103	Asian Studies/Civilization	11	2
+2025	154235	Saint Ambrose University	Davenport	IA	sau.edu	05.0106	European Studies/Civilization	0	
+2025	154235	Saint Ambrose University	Davenport	IA	sau.edu	05.0107	Latin American Studies	0	
+2025	155317	University of Kansas	Lawrence	KS	ku.edu	05.0101	African Studies	3	
+2025	155317	University of Kansas	Lawrence	KS	ku.edu	05.0125	German Studies	0	1
+2025	156295	Berea College	Berea	KY	berea.edu	05.0103	Asian Studies/Civilization	6	
+2025	156745	Georgetown College	Georgetown	KY	georgetowncollege.edu	05.0106	European Studies/Civilization	0	
+2025	157289	University of Louisville	Louisville	KY	louisville.edu	05.0103	Asian Studies/Civilization	2	
+2025	157289	University of Louisville	Louisville	KY	louisville.edu	05.0107	Latin American Studies	1	
+2025	157951	Western Kentucky University	Bowling Green	KY	wku.edu	05.0103	Asian Studies/Civilization	1	5
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0101	African Studies	0	3
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0103	Asian Studies/Civilization	2	
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0107	Latin American Studies	6	7
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0108	Near and Middle Eastern Studies	0	2
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0123	Chinese Studies	0	
+2025	160755	Tulane University of Louisiana	New Orleans	LA	tulane.edu	05.0127	Japanese Studies	0	
+2025	160977	Bates College	Lewiston	ME	bates.edu	05.0104	East Asian Studies	0	2
+2025	160977	Bates College	Lewiston	ME	bates.edu	05.0106	European Studies/Civilization	1	2
+2025	160977	Bates College	Lewiston	ME	bates.edu	05.0107	Latin American Studies	1	
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0101	African Studies	7	3
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0103	Asian Studies/Civilization	4	1
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0107	Latin American Studies	2	4
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0124	French Studies	4	8
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0126	Italian Studies	1	
+2025	161004	Bowdoin College	Brunswick	ME	bowdoin.edu	05.0130	Spanish and Iberian Studies	5	11
+2025	161086	Colby College	Waterville	ME	colby.edu	05.0104	East Asian Studies	1	2
+2025	161086	Colby College	Waterville	ME	colby.edu	05.0107	Latin American Studies	2	
+2025	161086	Colby College	Waterville	ME	colby.edu	05.0110	Russian Studies	0	3
+2025	162654	Goucher College	Baltimore	MD	goucher.edu	05.0106	European Studies/Civilization	0	
+2025	162760	Hood College	Frederick	MD	hood.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	162928	Johns Hopkins University	Baltimore	MD	jhu.edu	05.0104	East Asian Studies	1	7
+2025	162928	Johns Hopkins University	Baltimore	MD	jhu.edu	05.0108	Near and Middle Eastern Studies	1	2
+2025	163204	University of Maryland Global Campus	Adelphi	MD	umgc.edu	05.0103	Asian Studies/Civilization	52	
+2025	163268	University of Maryland-Baltimore County	Baltimore	MD	umbc.edu	05.0103	Asian Studies/Civilization	3	1
+2025	163286	University of Maryland-College Park	College Park	MD	umd.edu	05.0110	Russian Studies	0	
+2025	163912	St. Mary's College of Maryland	St. Mary's City	MD	smcm.edu	05.0103	Asian Studies/Civilization	1	1
+2025	164155	United States Naval Academy	Annapolis	MD	usna.edu	05.0103	Asian Studies/Civilization	21	
+2025	164155	United States Naval Academy	Annapolis	MD	usna.edu	05.0108	Near and Middle Eastern Studies	9	
+2025	164270	McDaniel College	Westminster	MD	mcdaniel.edu	05.0103	Asian Studies/Civilization	0	
+2025	164270	McDaniel College	Westminster	MD	mcdaniel.edu	05.0108	Near and Middle Eastern Studies	0	1
+2025	164465	Amherst College	Amherst	MA	amherst.edu	05.0103	Asian Studies/Civilization	7	1
+2025	164465	Amherst College	Amherst	MA	amherst.edu	05.0106	European Studies/Civilization	3	1
+2025	164465	Amherst College	Amherst	MA	amherst.edu	05.0107	Latin American Studies	3	3
+2025	164562	Assumption University	Worcester	MA	assumption.edu	05.0107	Latin American Studies	0	
+2025	164924	Boston College	Chestnut Hill	MA	bc.edu	05.0110	Russian Studies	0	
+2025	164988	Boston University	Boston	MA	bu.edu	05.0103	Asian Studies/Civilization	1	
+2025	164988	Boston University	Boston	MA	bu.edu	05.0106	European Studies/Civilization	1	
+2025	164988	Boston University	Boston	MA	bu.edu	05.0107	Latin American Studies	0	
+2025	164988	Boston University	Boston	MA	bu.edu	05.0108	Near and Middle Eastern Studies	3	1
+2025	164988	Boston University	Boston	MA	bu.edu	05.0126	Italian Studies	0	
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0104	East Asian Studies	4	4
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0106	European Studies/Civilization	0	2
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0107	Latin American Studies	1	2
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0108	Near and Middle Eastern Studies	5	2
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0110	Russian Studies	2	
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0124	French Studies	3	1
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0125	German Studies	0	
+2025	165015	Brandeis University	Waltham	MA	brandeis.edu	05.0130	Spanish and Iberian Studies	2	1
+2025	165334	Clark University	Worcester	MA	clarku.edu	05.0103	Asian Studies/Civilization	0	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0101	African Studies	1	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0103	Asian Studies/Civilization	0	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0104	East Asian Studies	0	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0106	European Studies/Civilization	0	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0107	Latin American Studies	2	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	166018	Hampshire College	Amherst	MA	hampshire.edu	05.0112	South Asian Studies	0	
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0104	East Asian Studies	6	7
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0108	Near and Middle Eastern Studies	6	6
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0110	Russian Studies	0	
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0112	South Asian Studies	1	2
+2025	166027	Harvard University	Cambridge	MA	harvard.edu	05.0119	Caribbean Studies	0	
+2025	166124	College of the Holy Cross	Worcester	MA	holycross.edu	05.0103	Asian Studies/Civilization	1	
+2025	166629	University of Massachusetts-Amherst	Amherst	MA	umass.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	1
+2025	166629	University of Massachusetts-Amherst	Amherst	MA	umass.edu	05.0108	Near and Middle Eastern Studies	0	1
+2025	166638	University of Massachusetts-Boston	Boston	MA	umb.edu	05.0103	Asian Studies/Civilization	5	
+2025	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0104	East Asian Studies	6	2
+2025	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0110	Russian Studies	1	3
+2025	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0112	South Asian Studies	0	
+2025	166939	Mount Holyoke College	South Hadley	MA	mtholyoke.edu	05.0125	German Studies	2	
+2025	167358	Northeastern University	Boston	MA	northeastern.edu	05.0103	Asian Studies/Civilization	0	
+2025	167783	Simmons University	Boston	MA	simmons.edu	05.0101	African Studies	1	2
+2025	167783	Simmons University	Boston	MA	simmons.edu	05.0104	East Asian Studies	1	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0103	Asian Studies/Civilization	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0104	East Asian Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0106	European Studies/Civilization	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0107	Latin American Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0110	Russian Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0123	Chinese Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0124	French Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0125	German Studies	0	
+2025	167792	Simon's Rock at Bard College	Barrytown	NY	simons-rock.edu	05.0130	Spanish and Iberian Studies	0	
+2025	167835	Smith College	Northampton	MA	smith.edu	05.0105	Russian, Central European, East European and Eurasian Studies	7	
+2025	167835	Smith College	Northampton	MA	smith.edu	05.0107	Latin American Studies	3	1
+2025	167835	Smith College	Northampton	MA	smith.edu	05.0108	Near and Middle Eastern Studies	3	1
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0103	Asian Studies/Civilization	0	
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0105	Russian, Central European, East European and Eurasian Studies	1	1
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0107	Latin American Studies	1	1
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0108	Near and Middle Eastern Studies	0	3
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0124	French Studies	1	10
+2025	168148	Tufts University	Medford	MA	tufts.edu	05.0125	German Studies	0	2
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0104	East Asian Studies	1	1
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0107	Latin American Studies	3	2
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0108	Near and Middle Eastern Studies	1	1
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0110	Russian Studies	0	1
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0112	South Asian Studies	0	
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0124	French Studies	1	
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0125	German Studies	0	1
+2025	168218	Wellesley College	Wellesley	MA	wellesley.edu	05.0126	Italian Studies	0	1
+2025	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0103	Asian Studies/Civilization	0	
+2025	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0110	Russian Studies	0	
+2025	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0124	French Studies	0	1
+2025	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0125	German Studies	4	
+2025	168281	Wheaton College (Massachusetts)	Norton	MA	wheatoncollege.edu	05.0126	Italian Studies	1	3
+2025	168342	Williams College	Williamstown	MA	williams.edu	05.0108	Near and Middle Eastern Studies	5	
+2025	168528	Adrian College	Adrian	MI	adrian.edu	05.0127	Japanese Studies	3	3
+2025	168546	Albion College	Albion	MI	albion.edu	05.0107	Latin American Studies	0	
+2025	169080	Calvin University	Grand Rapids	MI	calvin.edu	05.0103	Asian Studies/Civilization	0	
+2025	170301	Hope College	Holland	MI	hope.edu	05.0123	Chinese Studies	1	1
+2025	170301	Hope College	Holland	MI	hope.edu	05.0127	Japanese Studies	1	6
+2025	170532	Kalamazoo College	Kalamazoo	MI	kzoo.edu	05.0104	East Asian Studies	1	
+2025	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0103	Asian Studies/Civilization	21	6
+2025	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0110	Russian Studies	0	1
+2025	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0114	Western European Studies	0	
+2025	170976	University of Michigan-Ann Arbor	Ann Arbor	MI	umich.edu	05.0134	Latin American and Caribbean Studies	0	2
+2025	171456	Northern Michigan University	Marquette	MI	nmu.edu	05.0125	German Studies	2	
+2025	171571	Oakland University	Rochester Hills	MI	oakland.edu	05.0107	Latin American Studies	0	
+2025	171571	Oakland University	Rochester Hills	MI	oakland.edu	05.0123	Chinese Studies	0	
+2025	172644	Wayne State University	Detroit	MI	wayne.edu	05.0104	East Asian Studies	4	2
+2025	173258	Carleton College	Northfield	MN	carleton.edu	05.0103	Asian Studies/Civilization	0	1
+2025	173258	Carleton College	Northfield	MN	carleton.edu	05.0107	Latin American Studies	1	2
+2025	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0110	Russian Studies	0	
+2025	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0111	Scandinavian Studies	6	
+2025	173647	Gustavus Adolphus College	Saint Peter	MN	gustavus.edu	05.0134	Latin American and Caribbean Studies	6	
+2025	173902	Macalester College	Saint Paul	MN	macalester.edu	05.0103	Asian Studies/Civilization	1	2
+2025	173902	Macalester College	Saint Paul	MN	macalester.edu	05.0107	Latin American Studies	1	6
+2025	173920	Minnesota State University-Mankato	Mankato	MN	mnsu.edu	05.0111	Scandinavian Studies	3	
+2025	174233	University of Minnesota-Duluth	Duluth	MN	d.umn.edu	05.0123	Chinese Studies	1	
+2025	174251	University of Minnesota-Morris	Morris	MN	morris.umn.edu	05.0107	Latin American Studies	0	
+2025	174358	Minnesota State University Moorhead	Moorhead	MN	mnstate.edu	05.0104	East Asian Studies	0	
+2025	174747	College of Saint Benedict	Saint Joseph	MN	csbsju.edu	05.0103	Asian Studies/Civilization	0	
+2025	174747	College of Saint Benedict	Saint Joseph	MN	csbsju.edu	05.0106	European Studies/Civilization	0	
+2025	174792	Saint Johns University	Collegeville	MN	csbsju.edu	05.0103	Asian Studies/Civilization	0	
+2025	174792	Saint Johns University	Collegeville	MN	csbsju.edu	05.0106	European Studies/Civilization	0	
+2025	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0103	Asian Studies/Civilization	7	6
+2025	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0107	Latin American Studies	0	
+2025	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0110	Russian Studies	1	2
+2025	174844	St Olaf College	Northfield	MN	wp.stolaf.edu	05.0111	Scandinavian Studies	0	
+2025	175980	Millsaps College	Jackson	MS	millsaps.edu	05.0106	European Studies/Civilization	0	
+2025	175980	Millsaps College	Jackson	MS	millsaps.edu	05.0107	Latin American Studies	0	
+2025	179159	Saint Louis University	Saint Louis	MO	slu.edu	05.0123	Chinese Studies	1	
+2025	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0104	East Asian Studies	0	
+2025	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0107	Latin American Studies	3	1
+2025	179867	Washington University in St Louis	St. Louis	MO	washu.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	180489	The University of Montana	Missoula	MT	umt.edu	05.0103	Asian Studies/Civilization	1	1
+2025	180489	The University of Montana	Missoula	MT	umt.edu	05.0104	East Asian Studies	1	
+2025	181394	University of Nebraska at Omaha	Omaha	NE	unomaha.edu	05.0107	Latin American Studies	3	3
+2025	182281	University of Nevada-Las Vegas	Las Vegas	NV	unlv.edu	05.0103	Asian Studies/Civilization	1	
+2025	182281	University of Nevada-Las Vegas	Las Vegas	NV	unlv.edu	05.0107	Latin American Studies	0	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0103	Asian Studies/Civilization	17	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0107	Latin American Studies	0	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0108	Near and Middle Eastern Studies	8	1
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0110	Russian Studies	4	1
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0124	French Studies	0	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0126	Italian Studies	0	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0130	Spanish and Iberian Studies	0	
+2025	182670	Dartmouth College	Hanover	NH	dartmouth.edu	05.0134	Latin American and Caribbean Studies	9	2
+2025	183239	Saint Anselm College	Manchester	NH	anselm.edu	05.0125	German Studies	0	
+2025	184348	Drew University	Madison	NJ	drew.edu	05.0123	Chinese Studies	0	
+2025	184782	Rowan University	Glassboro	NJ	rowan.edu	05.0101	African Studies	5	
+2025	185262	Kean University	Union	NJ	kean.edu	05.0103	Asian Studies/Civilization	0	
+2025	186131	Princeton University	Princeton	NJ	princeton.edu	05.0104	East Asian Studies	4	
+2025	186131	Princeton University	Princeton	NJ	princeton.edu	05.0108	Near and Middle Eastern Studies	4	
+2025	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0104	East Asian Studies	2	
+2025	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0106	European Studies/Civilization	0	
+2025	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0107	Latin American Studies	0	
+2025	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	186380	Rutgers University-New Brunswick	New Brunswick	NJ	newbrunswick.rutgers.edu	05.0110	Russian Studies	0	
+2025	186432	Saint Peter's University	Jersey City	NJ	saintpeters.edu	05.0103	Asian Studies/Civilization	0	
+2025	186432	Saint Peter's University	Jersey City	NJ	saintpeters.edu	05.0107	Latin American Studies	0	
+2025	186584	Seton Hall University	South Orange	NJ	shu.edu	05.0103	Asian Studies/Civilization	0	3
+2025	186584	Seton Hall University	South Orange	NJ	shu.edu	05.0107	Latin American Studies	0	
+2025	187444	William Paterson University of New Jersey	Wayne	NJ	wpunj.edu	05.0103	Asian Studies/Civilization	0	
+2025	187444	William Paterson University of New Jersey	Wayne	NJ	wpunj.edu	05.0107	Latin American Studies	0	
+2025	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0103	Asian Studies/Civilization	0	
+2025	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0104	East Asian Studies	7	2
+2025	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0106	European Studies/Civilization	0	
+2025	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0107	Latin American Studies	0	
+2025	187985	University of New Mexico-Main Campus	Albuquerque	NM	unm.edu	05.0110	Russian Studies	0	
+2025	188429	Adelphi University	Garden City	NY	adelphi.edu	05.0107	Latin American Studies	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0101	African Studies	4	1
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0103	Asian Studies/Civilization	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0106	European Studies/Civilization	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0107	Latin American Studies	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0110	Russian Studies	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0118	Slavic Studies	0	1
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0124	French Studies	1	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0125	German Studies	0	
+2025	189097	Barnard College	New York	NY	barnard.edu	05.0130	Spanish and Iberian Studies	0	
+2025	190099	Colgate University	Hamilton	NY	colgate.edu	05.0103	Asian Studies/Civilization	4	1
+2025	190099	Colgate University	Hamilton	NY	colgate.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	2
+2025	190099	Colgate University	Hamilton	NY	colgate.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0101	African Studies	0	
+2025	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0104	East Asian Studies	12	10
+2025	190150	Columbia University in the City of New York	New York	NY	columbia.edu	05.0107	Latin American Studies	0	3
+2025	190415	Cornell University	Ithaca	NY	cornell.edu	05.0103	Asian Studies/Civilization	7	9
+2025	190415	Cornell University	Ithaca	NY	cornell.edu	05.0104	East Asian Studies	0	
+2025	190415	Cornell University	Ithaca	NY	cornell.edu	05.0108	Near and Middle Eastern Studies	3	3
+2025	190415	Cornell University	Ithaca	NY	cornell.edu	05.0125	German Studies	0	3
+2025	190549	CUNY Brooklyn College	Brooklyn	NY	brooklyn.edu	05.0119	Caribbean Studies	0	1
+2025	190558	College of Staten Island CUNY	Staten Island	NY	csi.cuny.edu	05.0126	Italian Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0104	East Asian Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0107	Latin American Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0119	Caribbean Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0126	Italian Studies	0	
+2025	190576	CUNY Graduate School and University Center	New York	NY	gc.cuny.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	190594	CUNY Hunter College	New York	NY	hunter.cuny.edu	05.0107	Latin American Studies	2	
+2025	190600	CUNY John Jay College of Criminal Justice	New York	NY	jjay.cuny.edu	05.0107	Latin American Studies	4	1
+2025	190637	CUNY Lehman College	Bronx	NY	lehman.edu	05.0126	Italian Studies	0	
+2025	190637	CUNY Lehman College	Bronx	NY	lehman.edu	05.0134	Latin American and Caribbean Studies	0	1
+2025	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0104	East Asian Studies	4	1
+2025	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0107	Latin American Studies	1	3
+2025	190664	CUNY Queens College	Queens	NY	qc.cuny.edu	05.0108	Near and Middle Eastern Studies	2	1
+2025	191241	Fordham University	Bronx	NY	fordham.edu	05.0107	Latin American Studies	2	4
+2025	191241	Fordham University	Bronx	NY	fordham.edu	05.0108	Near and Middle Eastern Studies	1	1
+2025	191241	Fordham University	Bronx	NY	fordham.edu	05.0114	Western European Studies	1	9
+2025	191241	Fordham University	Bronx	NY	fordham.edu	05.0123	Chinese Studies	0	1
+2025	191241	Fordham University	Bronx	NY	fordham.edu	05.0124	French Studies	1	17
+2025	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0103	Asian Studies/Civilization	0	
+2025	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0110	Russian Studies	0	1
+2025	191515	Hamilton College	Clinton	NY	hamilton.edu	05.0125	German Studies	0	2
+2025	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0101	African Studies	1	1
+2025	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0103	Asian Studies/Civilization	2	3
+2025	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0106	European Studies/Civilization	0	
+2025	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0107	Latin American Studies	0	2
+2025	191630	Hobart William Smith Colleges	Geneva	NY	hws.edu	05.0110	Russian Studies	0	
+2025	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0101	African Studies	0	
+2025	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0103	Asian Studies/Civilization	0	
+2025	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0104	East Asian Studies	0	
+2025	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0127	Japanese Studies	1	
+2025	191649	Hofstra University	Hempstead	NY	hofstra.edu	05.0134	Latin American and Caribbean Studies	0	1
+2025	193584	Nazareth University	Rochester	NY	www2.naz.edu	05.0103	Asian Studies/Civilization	0	
+2025	193900	New York University	New York	NY	nyu.edu	05.0104	East Asian Studies	8	2
+2025	193900	New York University	New York	NY	nyu.edu	05.0106	European Studies/Civilization	1	1
+2025	193900	New York University	New York	NY	nyu.edu	05.0107	Latin American Studies	1	2
+2025	193900	New York University	New York	NY	nyu.edu	05.0108	Near and Middle Eastern Studies	2	3
+2025	194310	Pace University	New York	NY	pace.edu	05.0103	Asian Studies/Civilization	1	
+2025	194310	Pace University	New York	NY	pace.edu	05.0107	Latin American Studies	0	
+2025	195030	University of Rochester	Rochester	NY	rochester.edu	05.0104	East Asian Studies	3	
+2025	195030	University of Rochester	Rochester	NY	rochester.edu	05.0110	Russian Studies	1	
+2025	195216	St Lawrence University	Canton	NY	stlawu.edu	05.0101	African Studies	0	
+2025	195216	St Lawrence University	Canton	NY	stlawu.edu	05.0115	Canadian Studies	0	
+2025	195526	Skidmore College	Saratoga Springs	NY	skidmore.edu	05.0103	Asian Studies/Civilization	1	
+2025	195526	Skidmore College	Saratoga Springs	NY	skidmore.edu	05.0124	French Studies	0	
+2025	195809	St. John's University-New York	Queens	NY	stjohns.edu	05.0103	Asian Studies/Civilization	0	
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0103	Asian Studies/Civilization	0	
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0104	East Asian Studies	5	5
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0107	Latin American Studies	0	
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0110	Russian Studies	0	
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0123	Chinese Studies	0	
+2025	196060	University at Albany	Albany	NY	albany.edu	05.0134	Latin American and Caribbean Studies	1	
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0103	Asian Studies/Civilization	4	3
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0107	Latin American Studies	3	5
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0108	Near and Middle Eastern Studies	0	1
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0110	Russian Studies	0	
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0123	Chinese Studies	0	
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0127	Japanese Studies	0	
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0128	Korean Studies	0	
+2025	196079	Binghamton University	Vestal	NY	binghamton.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	196088	University at Buffalo	Buffalo	NY	buffalo.edu	05.0103	Asian Studies/Civilization	1	
+2025	196097	Stony Brook University	Stony Brook	NY	stonybrook.edu	05.0103	Asian Studies/Civilization	12	4
+2025	196176	State University of New York at New Paltz	New Paltz	NY	newpaltz.edu	05.0103	Asian Studies/Civilization	7	1
+2025	196176	State University of New York at New Paltz	New Paltz	NY	newpaltz.edu	05.0134	Latin American and Caribbean Studies	2	2
+2025	196185	SUNY Oneonta	Oneonta	NY	suny.oneonta.edu	05.0124	French Studies	0	3
+2025	196219	SUNY at Purchase College	Purchase	NY	purchase.edu	05.0107	Latin American Studies	0	1
+2025	196246	State University of New York at Plattsburgh	Plattsburgh	NY	plattsburgh.edu	05.0107	Latin American Studies	0	2
+2025	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0107	Latin American Studies	0	1
+2025	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0108	Near and Middle Eastern Studies	0	2
+2025	196413	Syracuse University	Syracuse	NY	syracuse.edu	05.0110	Russian Studies	0	
+2025	196866	Union College	Schenectady	NY	union.edu	05.0101	African Studies	1	
+2025	196866	Union College	Schenectady	NY	union.edu	05.0103	Asian Studies/Civilization	1	
+2025	196866	Union College	Schenectady	NY	union.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	1
+2025	196866	Union College	Schenectady	NY	union.edu	05.0134	Latin American and Caribbean Studies	0	2
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0101	African Studies	0	
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0104	East Asian Studies	0	
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0106	European Studies/Civilization	2	
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0107	Latin American Studies	4	
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	197036	United States Military Academy	West  Point	NY	westpoint.edu	05.0110	Russian Studies	1	
+2025	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0101	African Studies	1	1
+2025	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0103	Asian Studies/Civilization	1	2
+2025	197133	Vassar College	Poughkeepsie	NY	vassar.edu	05.0107	Latin American Studies	0	2
+2025	198385	Davidson College	Davidson	NC	davidson.edu	05.0101	African Studies	4	4
+2025	198385	Davidson College	Davidson	NC	davidson.edu	05.0104	East Asian Studies	2	1
+2025	198385	Davidson College	Davidson	NC	davidson.edu	05.0107	Latin American Studies	0	
+2025	198385	Davidson College	Davidson	NC	davidson.edu	05.0110	Russian Studies	0	
+2025	198385	Davidson College	Davidson	NC	davidson.edu	05.0125	German Studies	1	2
+2025	198419	Duke University	Durham	NC	duke.edu	05.0101	African Studies	7	3
+2025	198419	Duke University	Durham	NC	duke.edu	05.0124	French Studies	0	
+2025	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0103	Asian Studies/Civilization	10	19
+2025	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0106	European Studies/Civilization	1	6
+2025	199120	University of North Carolina at Chapel Hill	Chapel Hill	NC	unc.edu	05.0107	Latin American Studies	1	1
+2025	199139	University of North Carolina at Charlotte	Charlotte	NC	charlotte.edu	05.0107	Latin American Studies	1	6
+2025	199847	Wake Forest University	Winston-Salem	NC	wfu.edu	05.0124	French Studies	2	1
+2025	199847	Wake Forest University	Winston-Salem	NC	wfu.edu	05.0125	German Studies	0	
+2025	200280	University of North Dakota	Grand Forks	ND	und.edu	05.0123	Chinese Studies	0	
+2025	201441	Bowling Green State University-Main Campus	Bowling Green	OH	bgsu.edu	05.0103	Asian Studies/Civilization	2	
+2025	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0103	Asian Studies/Civilization	2	1
+2025	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0124	French Studies	0	
+2025	201645	Case Western Reserve University	Cleveland	OH	case.edu	05.0127	Japanese Studies	1	1
+2025	201885	University of Cincinnati-Main Campus	Cincinnati	OH	uc.edu	05.0103	Asian Studies/Civilization	0	1
+2025	201885	University of Cincinnati-Main Campus	Cincinnati	OH	uc.edu	05.0134	Latin American and Caribbean Studies	2	
+2025	202523	Denison University	Granville	OH	denison.edu	05.0104	East Asian Studies	1	1
+2025	203368	John Carroll University	University Heights	OH	jcu.edu	05.0126	Italian Studies	0	2
+2025	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0104	East Asian Studies	12	6
+2025	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0105	Russian, Central European, East European and Eurasian Studies	2	1
+2025	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0107	Latin American Studies	0	1
+2025	204024	Miami University-Oxford	Oxford	OH	miamioh.edu	05.0126	Italian Studies	3	5
+2025	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0104	East Asian Studies	10	8
+2025	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0107	Latin American Studies	1	3
+2025	204501	Oberlin College	Oberlin	OH	oberlin.edu	05.0110	Russian Studies	4	
+2025	204796	Ohio State University-Main Campus	Columbus	OH	osu.edu	05.0124	French Studies	2	3
+2025	204796	Ohio State University-Main Campus	Columbus	OH	osu.edu	05.0126	Italian Studies	0	
+2025	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0101	African Studies	0	
+2025	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2025	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2025	204802	Ohio University-Eastern Campus	Saint Clairsville	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0101	African Studies	0	
+2025	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2025	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2025	204820	Ohio University-Chillicothe Campus	Chillicothe	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0101	African Studies	0	
+2025	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2025	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2025	204839	Ohio University-Southern Campus	Ironton	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0101	African Studies	0	
+2025	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2025	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2025	204848	Ohio University-Lancaster Campus	Lancaster	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0101	African Studies	0	
+2025	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0103	Asian Studies/Civilization	3	1
+2025	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0106	European Studies/Civilization	1	
+2025	204857	Ohio University-Main Campus	Athens	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0101	African Studies	0	
+2025	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0103	Asian Studies/Civilization	0	
+2025	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0106	European Studies/Civilization	0	
+2025	204866	Ohio University-Zanesville Campus	Zanesville	OH	ohio.edu	05.0107	Latin American Studies	0	
+2025	204909	Ohio Wesleyan University	Delaware	OH	owu.edu	05.0104	East Asian Studies	0	
+2025	204909	Ohio Wesleyan University	Delaware	OH	owu.edu	05.0107	Latin American Studies	0	
+2025	206084	University of Toledo	Toledo	OH	utoledo.edu	05.0103	Asian Studies/Civilization	2	
+2025	206525	Wittenberg University	Springfield	OH	wittenberg.edu	05.0104	East Asian Studies	1	
+2025	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0104	East Asian Studies	0	1
+2025	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0110	Russian Studies	1	
+2025	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0123	Chinese Studies	0	2
+2025	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0124	French Studies	4	2
+2025	206589	The College of Wooster	Wooster	OH	wooster.edu	05.0125	German Studies	1	
+2025	209056	Lewis & Clark College	Portland	OR	lclark.edu	05.0103	Asian Studies/Civilization	2	
+2025	209065	Linfield University	McMinnville	OR	linfield.edu	05.0124	French Studies	0	
+2025	209065	Linfield University	McMinnville	OR	linfield.edu	05.0127	Japanese Studies	0	
+2025	209065	Linfield University	McMinnville	OR	linfield.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0103	Asian Studies/Civilization	2	2
+2025	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0107	Latin American Studies	1	1
+2025	209551	University of Oregon	Eugene	OR	uoregon.edu	05.0110	Russian Studies	1	
+2025	209825	University of Portland	Portland	OR	up.edu	05.0124	French Studies	0	3
+2025	209825	University of Portland	Portland	OR	up.edu	05.0125	German Studies	1	2
+2025	210401	Willamette University	Salem	OR	willamette.edu	05.0103	Asian Studies/Civilization	0	
+2025	210401	Willamette University	Salem	OR	willamette.edu	05.0107	Latin American Studies	0	
+2025	210401	Willamette University	Salem	OR	willamette.edu	05.0123	Chinese Studies	0	
+2025	210401	Willamette University	Salem	OR	willamette.edu	05.0127	Japanese Studies	6	4
+2025	210571	Albright College	Reading	PA	albright.edu	05.0107	Latin American Studies	0	
+2025	211088	Arcadia University	Glenside	PA	arcadia.edu	05.0124	French Studies	1	1
+2025	211088	Arcadia University	Glenside	PA	arcadia.edu	05.0126	Italian Studies	1	
+2025	211273	Bryn Mawr College	Bryn Mawr	PA	brynmawr.edu	05.0104	East Asian Studies	3	
+2025	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0101	African Studies	0	1
+2025	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0104	East Asian Studies	4	
+2025	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0107	Latin American Studies	0	1
+2025	211291	Bucknell University	Lewisburg	PA	bucknell.edu	05.0126	Italian Studies	1	6
+2025	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0101	African Studies	0	
+2025	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0108	Near and Middle Eastern Studies	0	1
+2025	211440	Carnegie Mellon University	Pittsburgh	PA	cmu.edu	05.0110	Russian Studies	0	
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0101	African Studies	3	
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0104	East Asian Studies	1	
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0107	Latin American Studies	2	3
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0108	Near and Middle Eastern Studies	2	
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0126	Italian Studies	4	
+2025	212009	Dickinson College	Carlisle	PA	dickinson.edu	05.0130	Spanish and Iberian Studies	18	3
+2025	212106	Duquesne University	Pittsburgh	PA	duq.edu	05.0101	African Studies	0	
+2025	212197	Elizabethtown College	Elizabethtown	PA	etown.edu	05.0103	Asian Studies/Civilization	0	
+2025	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0101	African Studies	2	1
+2025	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0125	German Studies	0	
+2025	212577	Franklin and Marshall College	Lancaster	PA	fandm.edu	05.0126	Italian Studies	0	2
+2025	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0107	Latin American Studies	2	
+2025	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0123	Chinese Studies	0	
+2025	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0126	Italian Studies	1	1
+2025	212674	Gettysburg College	Gettysburg	PA	gettysburg.edu	05.0127	Japanese Studies	2	1
+2025	212911	Haverford College	Haverford	PA	haverford.edu	05.0104	East Asian Studies	0	
+2025	212911	Haverford College	Haverford	PA	haverford.edu	05.0107	Latin American Studies	0	
+2025	213020	Indiana University of Pennsylvania	Indiana	PA	iup.edu	05.0103	Asian Studies/Civilization	2	1
+2025	213321	King's College	Wilkes-Barre	PA	kings.edu	05.0107	Latin American Studies	0	
+2025	213349	Kutztown University of Pennsylvania	Kutztown	PA	kutztown.edu	05.0125	German Studies	0	
+2025	213385	Lafayette College	Easton	PA	lafayette.edu	05.0101	African Studies	0	
+2025	213385	Lafayette College	Easton	PA	lafayette.edu	05.0103	Asian Studies/Civilization	1	
+2025	213385	Lafayette College	Easton	PA	lafayette.edu	05.0110	Russian Studies	0	1
+2025	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0101	African Studies	1	1
+2025	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0103	Asian Studies/Civilization	0	
+2025	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0107	Latin American Studies	0	
+2025	213543	Lehigh University	Bethlehem	PA	lehigh.edu	05.0110	Russian Studies	0	
+2025	213598	Lincoln University	Lincoln University	PA	lincoln.edu	05.0101	African Studies	1	1
+2025	213987	Mercyhurst University	Erie	PA	mercyhurst.edu	05.0110	Russian Studies	0	
+2025	214157	Moravian University	Bethlehem	PA	moravian.edu	05.0124	French Studies	1	
+2025	214157	Moravian University	Bethlehem	PA	moravian.edu	05.0125	German Studies	0	
+2025	214175	Muhlenberg College	Allentown	PA	muhlenberg.edu	05.0110	Russian Studies	0	
+2025	214175	Muhlenberg College	Allentown	PA	muhlenberg.edu	05.0124	French Studies	0	2
+2025	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0103	Asian Studies/Civilization	8	
+2025	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0107	Latin American Studies	0	
+2025	214777	Pennsylvania State University-Main Campus	University Park	PA	psu.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0104	East Asian Studies	0	
+2025	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0107	Latin American Studies	0	1
+2025	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0108	Near and Middle Eastern Studies	0	4
+2025	215062	University of Pennsylvania	Philadelphia	PA	upenn.edu	05.0112	South Asian Studies	0	1
+2025	215293	University of Pittsburgh-Pittsburgh Campus	Pittsburgh	PA	pitt.edu	05.0125	German Studies	0	
+2025	215770	Saint Joseph's University - Philadelphia	Philadelphia	PA	sju.edu	05.0103	Asian Studies/Civilization	0	
+2025	215770	Saint Joseph's University - Philadelphia	Philadelphia	PA	sju.edu	05.0126	Italian Studies	0	
+2025	215929	University of Scranton	Scranton	PA	scranton.edu	05.0107	Latin American Studies	0	
+2025	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0103	Asian Studies/Civilization	0	1
+2025	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0107	Latin American Studies	0	
+2025	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0108	Near and Middle Eastern Studies	1	
+2025	216287	Swarthmore College	Swarthmore	PA	swarthmore.edu	05.0125	German Studies	0	3
+2025	216339	Temple University	Philadelphia	PA	temple.edu	05.0125	German Studies	0	
+2025	216339	Temple University	Philadelphia	PA	temple.edu	05.0126	Italian Studies	0	
+2025	216524	Ursinus College	Collegeville	PA	ursinus.edu	05.0104	East Asian Studies	0	
+2025	217156	Brown University	Providence	RI	brown.edu	05.0101	African Studies	6	7
+2025	217156	Brown University	Providence	RI	brown.edu	05.0104	East Asian Studies	8	5
+2025	217156	Brown University	Providence	RI	brown.edu	05.0108	Near and Middle Eastern Studies	4	2
+2025	217156	Brown University	Providence	RI	brown.edu	05.0112	South Asian Studies	0	
+2025	217156	Brown University	Providence	RI	brown.edu	05.0118	Slavic Studies	5	4
+2025	217156	Brown University	Providence	RI	brown.edu	05.0124	French Studies	1	4
+2025	217156	Brown University	Providence	RI	brown.edu	05.0125	German Studies	1	1
+2025	217156	Brown University	Providence	RI	brown.edu	05.0126	Italian Studies	0	2
+2025	217156	Brown University	Providence	RI	brown.edu	05.0134	Latin American and Caribbean Studies	4	8
+2025	217420	Rhode Island College	Providence	RI	ric.edu	05.0107	Latin American Studies	0	
+2025	217420	Rhode Island College	Providence	RI	ric.edu	05.0124	French Studies	0	
+2025	217819	College of Charleston	Charleston	SC	charleston.edu	05.0125	German Studies	6	7
+2025	217819	College of Charleston	Charleston	SC	charleston.edu	05.0134	Latin American and Caribbean Studies	0	2
+2025	217873	Claflin University	Orangeburg	SC	claflin.edu	05.0101	African Studies	0	
+2025	217925	Columbia International University	Columbia	SC	ciu.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0101	African Studies	0	2
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0103	Asian Studies/Civilization	4	3
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0107	Latin American Studies	0	
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0123	Chinese Studies	0	
+2025	218070	Furman University	Greenville	SC	furman.edu	05.0127	Japanese Studies	5	3
+2025	218663	University of South Carolina-Columbia	Columbia	SC	sc.edu	05.0123	Chinese Studies	0	
+2025	219709	Belmont University	Nashville	TN	belmont.edu	05.0103	Asian Studies/Civilization	2	
+2025	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0104	East Asian Studies	2	4
+2025	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0107	Latin American Studies	1	1
+2025	221351	Rhodes College	Memphis	TN	rhodes.edu	05.0110	Russian Studies	1	2
+2025	221519	The University of the South	Sewanee	TN	sewanee.edu	05.0103	Asian Studies/Civilization	2	
+2025	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0103	Asian Studies/Civilization	7	
+2025	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0106	European Studies/Civilization	3	
+2025	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0107	Latin American Studies	1	
+2025	221999	Vanderbilt University	Nashville	TN	vanderbilt.edu	05.0125	German Studies	3	1
+2025	222983	Austin College	Sherman	TX	austincollege.edu	05.0104	East Asian Studies	2	2
+2025	223232	Baylor University	Waco	TX	baylor.edu	05.0103	Asian Studies/Civilization	3	2
+2025	223232	Baylor University	Waco	TX	baylor.edu	05.0107	Latin American Studies	0	
+2025	223232	Baylor University	Waco	TX	baylor.edu	05.0118	Slavic Studies	0	1
+2025	225511	University of Houston	Houston	TX	uh.edu	05.0123	Chinese Studies	5	
+2025	227216	University of North Texas	Denton	TX	unt.edu	05.0107	Latin American Studies	1	
+2025	227757	Rice University	Houston	TX	rice.edu	05.0103	Asian Studies/Civilization	12	10
+2025	227757	Rice University	Houston	TX	rice.edu	05.0106	European Studies/Civilization	0	1
+2025	227757	Rice University	Houston	TX	rice.edu	05.0107	Latin American Studies	1	5
+2025	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0107	Latin American Studies	0	
+2025	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0124	French Studies	2	
+2025	228246	Southern Methodist University	Dallas	TX	smu.edu	05.0126	Italian Studies	0	
+2025	228343	Southwestern University	Georgetown	TX	southwestern.edu	05.0107	Latin American Studies	0	1
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0103	Asian Studies/Civilization	7	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0106	European Studies/Civilization	2	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0107	Latin American Studies	3	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0108	Near and Middle Eastern Studies	5	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0110	Russian Studies	3	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0124	French Studies	9	
+2025	228778	The University of Texas at Austin	Austin	TX	utexas.edu	05.0126	Italian Studies	6	
+2025	228787	The University of Texas at Dallas	Richardson	TX	utdallas.edu	05.0107	Latin American Studies	2	
+2025	228875	Texas Christian University	Fort Worth	TX	tcu.edu	05.0107	Latin American Studies	0	
+2025	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0104	East Asian Studies	1	
+2025	229267	Trinity University	San Antonio	TX	new.trinity.edu	05.0134	Latin American and Caribbean Studies	1	1
+2025	230038	Brigham Young University	Provo	UT	byu.edu	05.0103	Asian Studies/Civilization	4	
+2025	230038	Brigham Young University	Provo	UT	byu.edu	05.0106	European Studies/Civilization	8	
+2025	230038	Brigham Young University	Provo	UT	byu.edu	05.0107	Latin American Studies	8	
+2025	230038	Brigham Young University	Provo	UT	byu.edu	05.0125	German Studies	0	7
+2025	230038	Brigham Young University	Provo	UT	byu.edu	05.0126	Italian Studies	0	1
+2025	230047	Brigham Young University-Hawaii	Laie	HI	byuh.edu	05.0109	Pacific Area/Pacific Rim Studies	8	
+2025	230728	Utah State University	Logan	UT	usu.edu	05.0103	Asian Studies/Civilization	5	
+2025	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0103	Asian Studies/Civilization	2	
+2025	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0107	Latin American Studies	6	
+2025	230764	University of Utah	Salt Lake City	UT	utah.edu	05.0108	Near and Middle Eastern Studies	4	
+2025	230807	Westminster University	Salt Lake City	UT	westminsteru.edu	05.0107	Latin American Studies	0	
+2025	230816	Bennington College	Bennington	VT	bennington.edu	05.0101	African Studies	0	
+2025	230816	Bennington College	Bennington	VT	bennington.edu	05.0103	Asian Studies/Civilization	0	
+2025	230816	Bennington College	Bennington	VT	bennington.edu	05.0107	Latin American Studies	0	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0101	African Studies	1	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0104	East Asian Studies	4	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0106	European Studies/Civilization	3	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0107	Latin American Studies	3	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0110	Russian Studies	1	
+2025	230959	Middlebury College	Middlebury	VT	middlebury.edu	05.0112	South Asian Studies	1	
+2025	231174	University of Vermont	Burlington	VT	uvm.edu	05.0106	European Studies/Civilization	0	
+2025	231174	University of Vermont	Burlington	VT	uvm.edu	05.0110	Russian Studies	1	
+2025	231174	University of Vermont	Burlington	VT	uvm.edu	05.0126	Italian Studies	0	
+2025	231174	University of Vermont	Burlington	VT	uvm.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	231624	William & Mary	Williamsburg	VA	wm.edu	05.0123	Chinese Studies	4	8
+2025	232025	Emory & Henry University	Emory	VA	emoryhenry.edu	05.0124	French Studies	0	
+2025	232025	Emory & Henry University	Emory	VA	emoryhenry.edu	05.0130	Spanish and Iberian Studies	6	3
+2025	232186	George Mason University	Fairfax	VA	gmu.edu	05.0110	Russian Studies	4	
+2025	232609	University of Lynchburg	Lynchburg	VA	lynchburg.edu	05.0101	African Studies	0	
+2025	232982	Old Dominion University	Norfolk	VA	odu.edu	05.0103	Asian Studies/Civilization	2	1
+2025	233295	Randolph-Macon College	Ashland	VA	rmc.edu	05.0103	Asian Studies/Civilization	4	1
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0103	Asian Studies/Civilization	0	
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0108	Near and Middle Eastern Studies	0	2
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0110	Russian Studies	2	5
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0123	Chinese Studies	0	2
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0125	German Studies	1	2
+2025	233374	University of Richmond	University of Richmond	VA	richmond.edu	05.0126	Italian Studies	1	1
+2025	234207	Washington and Lee University	Lexington	VA	wlu.edu	05.0110	Russian Studies	1	3
+2025	234827	Central Washington University	Ellensburg	WA	cwu.edu	05.0109	Pacific Area/Pacific Rim Studies	2	1
+2025	236230	Pacific Lutheran University	Tacoma	WA	plu.edu	05.0123	Chinese Studies	0	2
+2025	236577	Seattle Pacific University	Seattle	WA	spu.edu	05.0103	Asian Studies/Civilization	1	
+2025	236577	Seattle Pacific University	Seattle	WA	spu.edu	05.0124	French Studies	1	
+2025	236577	Seattle Pacific University	Seattle	WA	spu.edu	05.0130	Spanish and Iberian Studies	1	
+2025	236595	Seattle University	Seattle	WA	seattleu.edu	05.0103	Asian Studies/Civilization	2	
+2025	236939	Washington State University	Pullman	WA	wsu.edu	05.0103	Asian Studies/Civilization	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0103	Asian Studies/Civilization	5	3
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0104	East Asian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0105	Russian, Central European, East European and Eurasian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0106	European Studies/Civilization	3	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0107	Latin American Studies	2	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0108	Near and Middle Eastern Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0110	Russian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0111	Scandinavian Studies	1	1
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0112	South Asian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0113	Southeast Asian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0115	Canadian Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0123	Chinese Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0125	German Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0127	Japanese Studies	0	
+2025	236948	University of Washington-Seattle Campus	Seattle	WA	washington.edu	05.0128	Korean Studies	0	
+2025	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0104	East Asian Studies	5	2
+2025	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0107	Latin American Studies	1	1
+2025	237011	Western Washington University	Bellingham	WA	wwu.edu	05.0115	Canadian Studies	2	1
+2025	237057	Whitman College	Walla Walla	WA	whitman.edu	05.0103	Asian Studies/Civilization	0	1
+2025	238476	Carthage College	Kenosha	WI	carthage.edu	05.0103	Asian Studies/Civilization	2	1
+2025	239017	Lawrence University	Appleton	WI	lawrence.edu	05.0104	East Asian Studies	3	
+2025	239017	Lawrence University	Appleton	WI	lawrence.edu	05.0110	Russian Studies	1	1
+2025	239105	Marquette University	Milwaukee	WI	marquette.edu	05.0107	Latin American Studies	0	
+2025	239105	Marquette University	Milwaukee	WI	marquette.edu	05.0108	Near and Middle Eastern Studies	0	4
+2025	240189	University of Wisconsin-Whitewater	Whitewater	WI	uww.edu	05.0127	Japanese Studies	1	2
+2025	240268	University of Wisconsin-Eau Claire	Eau Claire	WI	uwec.edu	05.0107	Latin American Studies	3	4
+2025	240365	University of Wisconsin-Oshkosh	Oshkosh	WI	uwosh.edu	05.0127	Japanese Studies	7	
+2025	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0111	Scandinavian Studies	2	3
+2025	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0112	South Asian Studies	5	9
+2025	240444	University of Wisconsin-Madison	Madison	WI	wisc.edu	05.0134	Latin American and Caribbean Studies	3	2
+2025	240453	University of Wisconsin-Milwaukee	Milwaukee	WI	uwm.edu	05.0134	Latin American and Caribbean Studies	0	
+2025	240754	University of Guam	Mangilao	GU	uog.edu	05.0109	Pacific Area/Pacific Rim Studies	4	
+2025	240754	University of Guam	Mangilao	GU	uog.edu	05.0127	Japanese Studies	0	
+2025	243744	Stanford University	Stanford	CA	stanford.edu	05.0104	East Asian Studies	1	
+2025	243780	Purdue University-Main Campus	West Lafayette	IN	purdue.edu	05.0103	Asian Studies/Civilization	12	
+2025	243780	Purdue University-Main Campus	West Lafayette	IN	purdue.edu	05.0126	Italian Studies	1	
+2025	377564	University of Washington-Tacoma Campus	Tacoma	WA	tacoma.uw.edu	05.0103	Asian Studies/Civilization	0	
+2025	482680	University of North Georgia	Dahlonega	GA	ung.edu	05.0104	East Asian Studies	11	
+2025	486840	Kennesaw State University	Kennesaw	GA	kennesaw.edu	05.0101	African Studies	7	
+2025	486840	Kennesaw State University	Kennesaw	GA	kennesaw.edu	05.0103	Asian Studies/Civilization	12	
