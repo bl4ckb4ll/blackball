@@ -24,4 +24,6 @@ On [page vii of her 2017 PhD dissertation in education](https://escholarship.org
 
 In a [2021 interview with UC Santa Barbara](https://education.ucsb.edu/about/news-press/ggse-news/alumna-veronica-fematt-improves-the-education-pipeline-bipoc-students), Fematt recalls nearly leaving school and attending a continuation high school where she felt the staff treated students as statistics. She went on to community college. Her dissertation studied how transfer students adjusted academically and socially.
 
+[Non-school intelligence](../../../education/non-school-intelligence.md) · Eminem, 50 Cent and *Excellent Sheep*. Would Biggie’s answer have been any worse if he’d gone on to collect garbage?
+
 [Education](../../../education/README.md) · [Blackball source dossiers](../../../README.md#source-dossiers)
