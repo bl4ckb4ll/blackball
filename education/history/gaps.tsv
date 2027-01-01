@@ -1,21 +1,7 @@
 unitid	school	state	prior_rule	related_route	prior_path	prior_sections	prior_readings	prior_assigned
-204705	Ohio State University-Newark Campus	OH	missing		osu-newark-history-samples	1	15	15
-204680	Ohio State University-Mansfield Campus	OH	missing		osu-mansfield-history-samples	1	13	13
-219471	University of South Dakota	SD	missing		usouthdakota-history-samples	1	10	10
-204671	Ohio State University-Lima Campus	OH	missing		osu-lima-history-samples	4	8	8
-131159	American University	DC	missing		american-history-samples	1	7	7
-178615	Truman State University	MO	missing		truman-history-samples	2	12	6
-196149	State University of New York at Cortland	NY	missing	dual	cortland-history-samples	3	6	6
-230603	Southern Utah University	UT	missing		suu-history-samples	4	5	4
-121309	Point Loma Nazarene University	CA	missing		plnu-history-samples	2	3	3
-151324	Indiana State University	IN	missing		indianastate-history-samples	2	2	2
-178387	Missouri Western State University	MO	missing		mwsu-history-samples	1	2	2
-179566	Missouri State University-Springfield	MO	missing		mostate-history-samples	1	2	2
-204699	Ohio State University-Marion Campus	OH	missing		osu-marion-history-samples	2	8	1
-110574	California State University-East Bay	CA	missing		eastbay-history-samples	1	2	1
 162007	Bowie State University	MD	missing	joint	bowiestate-history-samples	1	2	1
 139755	Georgia Institute of Technology-Main Campus	GA	missing	interdisciplinary	gatech-history-samples	1	1	1
-141486	Chaminade University of Honolulu	HI	missing		chaminade-history-samples	1	1	1
+141486	Chaminade University of Honolulu	HI	missing	joint	chaminade-history-samples	1	1	1
 100724	Alabama State University	AL	missing			0	0	0
 100812	Athens State University	AL	missing			0	0	0
 100830	Auburn University at Montgomery	AL	missing			0	0	0

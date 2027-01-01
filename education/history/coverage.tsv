@@ -1,136 +1,150 @@
 unitid	school	state	prior_rule	scope	edition	prior_path	prior_sections	prior_readings	prior_assigned	sections_reviewed_for_role	courses	text_rows	tasks
-100663	University of Alabama at Birmingham	AL	missing	history	undated		0	0	0	0	0	0	0
-101480	Jacksonville State University	AL	missing	history	undated		0	0	0	0	0	0	0
-101879	University of North Alabama	AL	missing	history	undated		0	0	0	0	0	0	0
-110510	California State University-San Bernardino	CA	missing	history	undated		0	0	0	0	0	0	0
-110592	California State University-Los Angeles	CA	missing	history	undated	calstatela-history-samples	1	1	1	0	0	0	0
-110680	University of California-San Diego	CA	missing	history	undated		0	0	0	0	0	0	0
+100663	University of Alabama at Birmingham	AL	missing	history	2024–25		0	0	0	0	0	0	0
+101480	Jacksonville State University	AL	missing	history	2026–27		0	0	0	0	0	0	0
+101879	University of North Alabama	AL	missing	history	2026–27		0	0	0	0	0	0	0
+110510	California State University-San Bernardino	CA	missing	history	2026–27		0	0	0	0	0	0	0
+110574	California State University-East Bay	CA	missing	history	2026–27	eastbay-history-samples	1	2	1	1	0	0	0
+110592	California State University-Los Angeles	CA	missing	history	Fall 2019	calstatela-history-samples	1	1	1	1	0	0	0
+110680	University of California-San Diego	CA	missing	history	2025–26		0	0	0	0	0	0	0
 111948	Chapman University	CA	missing	history	2024 brochure by filename		0	0	0	0	0	0	0
-121345	Pomona College	CA	missing	history	undated		0	0	0	0	0	0	0
-121691	University of Redlands	CA	missing	history	undated		0	0	0	0	0	0	0
-122436	University of San Diego	CA	missing	history	undated		0	0	0	0	0	0	0
+121309	Point Loma Nazarene University	CA	missing	history	2021–22	plnu-history-samples	2	3	3	2	0	0	0
+121345	Pomona College	CA	missing	history	2026–27		0	0	0	0	0	0	0
+121691	University of Redlands	CA	missing	history	2023–24		0	0	0	0	0	0	0
+122436	University of San Diego	CA	missing	history	2025–26		0	0	0	0	0	0	0
 122597	San Francisco State University	CA	missing	history	2025–26		0	0	0	0	0	0	0
-122755	San Jose State University	CA	missing	history	2026 department sheet by filename	sjsu-history-samples	1	1	1	0	0	0	0
-125727	Westmont College	CA	missing	history	undated	westmont-history-samples	1	2	1	0	0	0	0
-129242	Fairfield University	CT	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
-130226	Quinnipiac University	CT	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
-130590	Trinity College	CT	missing	history	Undated web catalog	trincoll-history-samples	1	3	0	0	0	0	0
-131469	George Washington University	DC	missing	history	Undated bulletin PDF		0	0	0	0	0	0	0
-133951	Florida International University	FL	missing	history	undated	fiu-history-samples	62	105	80	56	0	0	0
-135726	University of Miami	FL	missing	history	undated		0	0	0	0	0	0	0
-139144	Berry College	GA	missing	history	2011–13	berry-history-samples	1	5	5	0	0	0	0
+122755	San Jose State University	CA	missing	history	2026 department sheet by filename	sjsu-history-samples	1	1	1	1	0	0	0
+125727	Westmont College	CA	missing	history	2026–27	westmont-history-samples	1	2	1	1	0	0	0
+129242	Fairfield University	CT	missing	history	2026–27		0	0	0	0	0	0	0
+130226	Quinnipiac University	CT	missing	history	2022–23		0	0	0	0	0	0	0
+130590	Trinity College	CT	missing	history	2025–26	trincoll-history-samples	1	3	0	1	0	0	0
+131159	American University	DC	missing	history	2026–27	american-history-samples	1	7	7	1	1	8	5
+131469	George Washington University	DC	missing	history	2026–27 provisional		0	0	0	0	0	0	0
+133951	Florida International University	FL	missing	history	2026–27	fiu-history-samples	62	105	80	62	0	0	0
+135726	University of Miami	FL	missing	history	2026–27		0	0	0	0	0	0	0
+139144	Berry College	GA	missing	history	2011–13	berry-history-samples	1	5	5	1	0	0	0
 139366	Columbus State University	GA	missing	history	2026–27		0	0	0	0	0	0	0
-139755	Georgia Institute of Technology-Main Campus	GA	missing	interdisciplinary	2025–26	gatech-history-samples	1	1	1	0	0	0	0
-141325	Wesleyan College	GA	missing	history	2018–19	wesleyanga-history-samples	1	1	1	0	0	0	0
-142276	Idaho State University	ID	missing	history	undated		0	0	0	0	0	0	0
-142285	University of Idaho	ID	missing	history	undated	uidaho-history-samples	2	6	6	2	0	0	0
-144351	Concordia University-Chicago	IL	missing	history	undated		0	0	0	0	0	0	0
-144740	DePaul University	IL	missing	history	undated		0	0	0	0	0	0	0
+139755	Georgia Institute of Technology-Main Campus	GA	missing	interdisciplinary	2025–26	gatech-history-samples	1	1	1	1	0	0	0
+141325	Wesleyan College	GA	missing	history	2018–19	wesleyanga-history-samples	1	1	1	1	0	0	0
+141486	Chaminade University of Honolulu	HI	missing	joint	2024–25	chaminade-history-samples	1	1	1	1	0	0	0
+142276	Idaho State University	ID	missing	history	2026–27		0	0	0	0	0	0	0
+142285	University of Idaho	ID	missing	history	2026–27	uidaho-history-samples	2	6	6	2	0	0	0
+144351	Concordia University-Chicago	IL	missing	history	2026–27		0	0	0	0	0	0	0
+144740	DePaul University	IL	missing	history	2026–27		0	0	0	0	0	0	0
 145637	University of Illinois Urbana-Champaign	IL	missing	history	June 2026		0	0	0	0	0	0	0
-148654	University of Illinois Springfield	IL	missing	history	undated		0	0	0	0	0	0	0
+148654	University of Illinois Springfield	IL	missing	history	2026–27		0	0	0	0	0	0	0
 149222	Southern Illinois University-Carbondale	IL	missing	history	2026–27		0	0	0	0	0	0	0
-150163	Butler University	IN	missing	history	undated		0	0	0	0	0	0	0
+150163	Butler University	IN	missing	history	2022–23		0	0	0	0	0	0	0
+151324	Indiana State University	IN	missing	history	2024–25	indianastate-history-samples	2	2	2	2	2	1	3
 151351	Indiana University-Bloomington	IN	missing	history	2026–27		0	0	0	0	0	0	0
-152080	University of Notre Dame	IN	missing	history	undated		0	0	0	0	0	0	0
-153603	Iowa State University	IA	missing	history	undated		0	0	0	0	0	0	0
-154712	Benedictine College	KS	missing	history	undated		0	0	0	0	0	0	0
+152080	University of Notre Dame	IN	missing	history	2026–27		0	0	0	0	0	0	0
+153603	Iowa State University	IA	missing	history	2025–26		0	0	0	0	0	0	0
+154712	Benedictine College	KS	missing	history	2023–24		0	0	0	0	0	0	0
 156082	Washburn University	KS	missing	history	2025–26		0	0	0	0	0	0	0
-156620	Eastern Kentucky University	KY	missing	history	undated		0	0	0	0	0	0	0
+156620	Eastern Kentucky University	KY	missing	history	2024–25		0	0	0	0	0	0	0
 157216	Lindsey Wilson University	KY	missing	history	2026–27	lindsey-history-samples	1	1	1	1	0	0	0
 160755	Tulane University of Louisiana	LA	missing	history	2026–27		0	0	0	0	0	0	0
-161086	Colby College	ME	missing	history	Undated checklist, class of 2026 onward		0	0	0	0	0	0	0
-162007	Bowie State University	MD	missing	joint	Undated department page	bowiestate-history-samples	1	2	1	0	0	0	0
-164076	Towson University	MD	missing	history	Undated department checklist		0	0	0	0	0	0	0
-164465	Amherst College	MA	missing	history	Undated department page, current rules		0	0	0	0	0	0	0
-164924	Boston College	MA	missing	history	Undated web catalog, class of 2029 onward		0	0	0	0	0	0	0
-167358	Northeastern University	MA	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
+161086	Colby College	ME	missing	history	2023–24		0	0	0	0	0	0	0
+162007	Bowie State University	MD	missing	joint	2013–14	bowiestate-history-samples	1	2	1	1	0	0	0
+164076	Towson University	MD	missing	history	2026–27		0	0	0	0	0	0	0
+164465	Amherst College	MA	missing	history	Fall 2025 entrants onward		0	0	0	0	0	0	0
+164924	Boston College	MA	missing	history	2025–26, class of 2029 onward		0	0	0	0	0	0	0
+167358	Northeastern University	MA	missing	history	2026–27		0	0	0	0	0	0	0
 168218	Wellesley College	MA	missing	history	2026–27		0	0	0	0	0	0	0
-168263	Westfield State University	MA	missing	history	Undated department page	westfield-history-samples	1	4	4	0	0	0	0
-168740	Andrews University	MI	missing	history	2023–24	andrews-history-samples	1	1	1	0	0	0	0
+168263	Westfield State University	MA	missing	history	2026–27	westfield-history-samples	1	4	4	1	0	0	0
+168740	Andrews University	MI	missing	history	2023–24	andrews-history-samples	1	1	1	1	0	0	0
 170082	Grand Valley State University	MI	missing	history	2026–27		0	0	0	0	0	0	0
-170301	Hope College	MI	missing	history	undated	hope-history-samples	1	2	2	0	0	0	0
+170301	Hope College	MI	missing	history	2026–27	hope-history-samples	1	2	2	1	0	0	0
 170532	Kalamazoo College	MI	missing	history	2025–26		0	0	0	0	0	0	0
-171100	Michigan State University	MI	missing	history	undated		0	0	0	0	0	0	0
-172644	Wayne State University	MI	missing	history	undated		0	0	0	0	0	0	0
-172699	Western Michigan University	MI	missing	history	Spring 2025	wmich-history-samples	1	3	3	0	0	0	0
+171100	Michigan State University	MI	missing	history	2024–25		0	0	0	0	0	0	0
+172644	Wayne State University	MI	missing	history	2026–27		0	0	0	0	0	0	0
+172699	Western Michigan University	MI	missing	history	Spring 2025	wmich-history-samples	1	3	3	1	0	0	0
 173142	Bethany Lutheran College	MN	missing	history	2022–23	blc-history-samples	1	3	2	1	0	0	0
 173258	Carleton College	MN	missing	history	2024–25		0	0	0	0	0	0	0
-173300	Concordia College at Moorhead	MN	missing	history	undated		0	0	0	0	0	0	0
+173300	Concordia College at Moorhead	MN	missing	history	2026–27		0	0	0	0	0	0	0
 173920	Minnesota State University-Mankato	MN	missing	history	2021–22		0	0	0	0	0	0	0
-174233	University of Minnesota-Duluth	MN	missing	history	undated	umduluth-history-samples	1	4	4	0	0	0	0
-174844	St Olaf College	MN	missing	history	undated		0	0	0	0	0	0	0
-175856	Jackson State University	MS	missing	history	2025–26	jsums-history-samples	1	1	1	0	0	0	0
-176080	Mississippi State University	MS	missing	history	undated		0	0	0	0	0	0	0
-177214	Drury University	MO	missing	history	undated		0	0	0	0	0	0	0
-178411	Missouri University of Science and Technology	MO	missing	history	undated		0	0	0	0	0	0	0
+174233	University of Minnesota-Duluth	MN	missing	history	Fall 2026 program update	umduluth-history-samples	1	4	4	1	0	0	0
+174844	St Olaf College	MN	missing	history	2026–27		0	0	0	0	0	0	0
+175856	Jackson State University	MS	missing	history	2025–26	jsums-history-samples	1	1	1	1	0	0	0
+176080	Mississippi State University	MS	missing	history	2026–27		0	0	0	0	0	0	0
+177214	Drury University	MO	missing	history	2024–25		0	0	0	0	0	0	0
+178387	Missouri Western State University	MO	missing	history	2016–17	mwsu-history-samples	1	2	2	1	1	1	3
+178411	Missouri University of Science and Technology	MO	missing	history	2026–27		0	0	0	0	0	0	0
+178615	Truman State University	MO	missing	history	2026–27	truman-history-samples	2	12	6	2	2	1	7
+179566	Missouri State University-Springfield	MO	missing	history	2024–25	mostate-history-samples	1	2	2	1	0	0	0
 179867	Washington University in St Louis	MO	missing	history	2025–26		0	0	0	0	0	0	0
-181215	University of Nebraska at Kearney	NE	missing	history	undated		0	0	0	0	0	0	0
-181394	University of Nebraska at Omaha	NE	missing	history	undated		0	0	0	0	0	0	0
-183062	Keene State College	NH	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
+181215	University of Nebraska at Kearney	NE	missing	history	2026–27		0	0	0	0	0	0	0
+181394	University of Nebraska at Omaha	NE	missing	history	2026–27		0	0	0	0	0	0	0
+183062	Keene State College	NH	missing	history	2026–27		0	0	0	0	0	0	0
 185572	Monmouth University	NJ	missing	history	2025–26		0	0	0	0	0	0	0
-186380	Rutgers University-New Brunswick	NJ	missing	history	2024–25	rutgers-nb-history-samples	1	5	5	0	0	0	0
-186399	Rutgers University-Newark	NJ	missing	history	Undated department page	rutgers-newark-history-samples	1	4	4	0	0	0	0
-187444	William Paterson University of New Jersey	NJ	missing	history	Fall 2011 entrants	wpunj-history-samples	1	1	0	0	0	0	0
-190691	CUNY York College	NY	missing	history	Undated web catalog	york-cuny-history-samples	1	3	3	0	0	0	0
-192703	Manhattan University	NY	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
-193900	New York University	NY	missing	history	Undated bulletin PDF		0	0	0	0	0	0	0
-196149	State University of New York at Cortland	NY	missing	dual	Undated department page	cortland-history-samples	3	6	6	0	0	0	0
+186380	Rutgers University-New Brunswick	NJ	missing	history	2024–25	rutgers-nb-history-samples	1	5	5	1	0	0	0
+186399	Rutgers University-Newark	NJ	missing	history	2026–27	rutgers-newark-history-samples	1	4	4	1	0	0	0
+187444	William Paterson University of New Jersey	NJ	missing	history	Fall 2011 entrants	wpunj-history-samples	1	1	0	1	0	0	0
+190691	CUNY York College	NY	missing	history	2026–27	york-cuny-history-samples	1	3	3	1	0	0	0
+192703	Manhattan University	NY	missing	history	2026–27		0	0	0	0	0	0	0
+193900	New York University	NY	missing	history	2026–27		0	0	0	0	0	0	0
+196149	State University of New York at Cortland	NY	missing	history	2026–27	cortland-history-samples	3	6	6	3	0	0	0
 197133	Vassar College	NY	missing	history	2023–24 department handbook		0	0	0	0	0	0	0
-197708	Yeshiva University	NY	missing	history	2024–26, catalog addendum	yeshiva-history-samples	1	3	3	0	0	0	0
+197708	Yeshiva University	NY	missing	history	2024–26, catalog addendum	yeshiva-history-samples	1	3	3	1	0	0	0
 198419	Duke University	NC	missing	history	2026–27		0	0	0	0	0	0	0
-198543	Fayetteville State University	NC	missing	history	2015–16	uncfsu-history-samples	6	6	0	4	0	0	0
-199120	University of North Carolina at Chapel Hill	NC	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
-200253	Minot State University	ND	missing	history	undated		0	0	0	0	0	0	0
-200332	North Dakota State University-Main Campus	ND	missing	history	undated		0	0	0	0	0	0	0
-201645	Case Western Reserve University	OH	missing	history	undated		0	0	0	0	0	0	0
-202523	Denison University	OH	missing	history	undated		0	0	0	0	0	0	0
-204796	Ohio State University-Main Campus	OH	missing	history	2026–27	osu-history-samples	33	183	93	7	7	37	32
-206084	University of Toledo	OH	missing	history	undated	utoledo-history-samples	19	43	40	1	0	0	0
-206604	Wright State University-Main Campus	OH	missing	history	undated	wright-history-samples	13	32	22	7	0	0	0
-209056	Lewis & Clark College	OR	missing	history	undated	lclark-history-samples	1	5	5	0	0	0	0
-209542	Oregon State University	OR	missing	history	undated		0	0	0	0	0	0	0
+198543	Fayetteville State University	NC	missing	history	2015–16	uncfsu-history-samples	6	6	0	6	0	0	0
+199120	University of North Carolina at Chapel Hill	NC	missing	history	2026–27		0	0	0	0	0	0	0
+200253	Minot State University	ND	missing	history	2026–27		0	0	0	0	0	0	0
+200332	North Dakota State University-Main Campus	ND	missing	history	2026–27		0	0	0	0	0	0	0
+201645	Case Western Reserve University	OH	missing	history	2026–27		0	0	0	0	0	0	0
+202523	Denison University	OH	missing	history	2026–27		0	0	0	0	0	0	0
+204671	Ohio State University-Lima Campus	OH	missing	history	2026–27	osu-lima-history-samples	4	8	8	4	4	12	15
+204680	Ohio State University-Mansfield Campus	OH	missing	history	2026–27	osu-mansfield-history-samples	1	13	13	1	1	13	4
+204699	Ohio State University-Marion Campus	OH	missing	history	2026–27	osu-marion-history-samples	2	8	1	2	2	1	9
+204705	Ohio State University-Newark Campus	OH	missing	history	2026–27	osu-newark-history-samples	1	15	15	1	1	17	5
+204796	Ohio State University-Main Campus	OH	missing	history	2026–27	osu-history-samples	33	183	93	33	7	37	32
+206084	University of Toledo	OH	missing	history	2026–27	utoledo-history-samples	19	43	40	19	0	0	0
+206604	Wright State University-Main Campus	OH	missing	history	2026–27	wright-history-samples	13	32	22	13	0	0	0
+209056	Lewis & Clark College	OR	missing	history	2026–27	lclark-history-samples	1	5	5	1	0	0	0
+209542	Oregon State University	OR	missing	history	2026–27		0	0	0	0	0	0	0
 209807	Portland State University	OR	missing	history	2026–27	pdx-history-samples	2	7	7	2	2	14	10
-212911	Haverford College	PA	missing	history	Undated department page		0	0	0	0	0	0	0
+212911	Haverford College	PA	missing	history	2026–27		0	0	0	0	0	0	0
 213321	King's College	PA	missing	history	2026–27	kingspa-history-samples	1	4	2	1	0	0	0
 213543	Lehigh University	PA	missing	history	2026–27		0	0	0	0	0	0	0
-213996	Messiah University	PA	plan	history	2026–27	messiah-history-samples	4	30	30	1	1	4	8
-214801	Pennsylvania State University-Penn State Abington	PA	missing	history	Undated bulletin PDF		0	0	0	0	0	0	0
-217156	Brown University	RI	missing	history	Undated department sheet, class of 2015.5 onward		0	0	0	0	0	0	0
-217819	College of Charleston	SC	missing	history	2014–15	charleston-history-samples	1	4	4	0	0	0	0
+213996	Messiah University	PA	plan	history	2026–27	messiah-history-samples	4	30	30	4	1	4	8
+214801	Pennsylvania State University-Penn State Abington	PA	missing	history	2026–27		0	0	0	0	0	0	0
+217156	Brown University	RI	missing	history	2026–27		0	0	0	0	0	0	0
+217819	College of Charleston	SC	missing	history	2014–15	charleston-history-samples	1	4	4	1	0	0	0
 217882	Clemson University	SC	missing	history	2022–23		0	0	0	0	0	0	0
 218964	Winthrop University	SC	missing	history	2026–27		0	0	0	0	0	0	0
-218973	Wofford College	SC	missing	history	undated		0	0	0	0	0	0	0
+218973	Wofford College	SC	missing	history	2026–27		0	0	0	0	0	0	0
 219259	Northern State University	SD	missing	history	November 2025 request reproducing catalog rules	northernstate-history-samples	1	2	2	1	0	0	0
-221519	The University of the South	TN	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
-225432	University of Houston-Downtown	TX	missing	history	undated	uhd-history-samples	43	125	106	4	0	0	0
-226833	Midwestern State University	TX	missing	history	undated	msutexas-history-samples	1	1	1	0	0	0	0
-227216	University of North Texas	TX	missing	history	undated	unt-history-samples	3	6	0	0	0	0	0
+219471	University of South Dakota	SD	missing	history	2026–27	usouthdakota-history-samples	1	10	10	1	1	48	26
+221519	The University of the South	TN	missing	history	2026–27		0	0	0	0	0	0	0
+225432	University of Houston-Downtown	TX	missing	history	2026–27	uhd-history-samples	43	125	106	43	0	0	0
+226833	Midwestern State University	TX	missing	history	October 2023 approval	msutexas-history-samples	1	1	1	1	0	0	0
+227216	University of North Texas	TX	missing	history	2025–26	unt-history-samples	3	6	0	3	0	0	0
 227526	Prairie View A & M University	TX	missing	history	2024–25		0	0	0	0	0	0	0
-228149	St. Mary's University	TX	missing	history	undated		0	0	0	0	0	0	0
-228246	Southern Methodist University	TX	missing	history	undated	smu-history-samples	1	3	3	0	0	0	0
-228431	Stephen F Austin State University	TX	missing	history	2017–18	sfasu-history-samples	3	6	6	0	0	0	0
-228501	Sul Ross State University	TX	missing	history	2021–22	sulross-history-samples	2	3	1	0	0	0	0
+228149	St. Mary's University	TX	missing	history	2026–27		0	0	0	0	0	0	0
+228246	Southern Methodist University	TX	missing	history	2026–27	smu-history-samples	1	3	3	1	0	0	0
+228431	Stephen F Austin State University	TX	missing	history	2017–18	sfasu-history-samples	3	6	6	3	0	0	0
+228501	Sul Ross State University	TX	missing	history	2021–22	sulross-history-samples	2	3	1	2	0	0	0
 228529	Tarleton State University	TX	missing	history	2026–27		0	0	0	0	0	0	0
 228769	The University of Texas at Arlington	TX	missing	history	2024–25		0	0	0	0	0	0	0
-228796	The University of Texas at El Paso	TX	missing	history	undated	utep-history-samples	1	1	1	0	0	0	0
+228796	The University of Texas at El Paso	TX	missing	history	2026–27	utep-history-samples	1	1	1	1	0	0	0
 228802	The University of Texas at Tyler	TX	missing	history	2025–26	uttyler-history-samples	1	1	1	1	0	0	0
-229027	The University of Texas at San Antonio	TX	missing	history	undated		0	0	0	0	0	0	0
-229179	Texas Woman's University	TX	missing	history	undated		0	0	0	0	0	0	0
-230728	Utah State University	UT	missing	history	undated	usu-history-samples	1	2	2	0	0	0	0
-231174	University of Vermont	VT	missing	history	Undated catalog PDF		0	0	0	0	0	0	0
+229027	The University of Texas at San Antonio	TX	missing	history	2026–28		0	0	0	0	0	0	0
+229179	Texas Woman's University	TX	missing	history	2026–27		0	0	0	0	0	0	0
+230603	Southern Utah University	UT	missing	history	2026–27	suu-history-samples	4	5	4	4	1	2	4
+230728	Utah State University	UT	missing	history	2026–27	usu-history-samples	1	2	2	1	0	0	0
+231174	University of Vermont	VT	missing	history	2026–27		0	0	0	0	0	0	0
 232566	Longwood University	VA	missing	history	2015–16	longwood-history-samples	1	3	3	1	2	10	16
-232672	Mary Baldwin University	VA	missing	history	Undated web catalog	marybaldwin-history-samples	1	5	5	0	0	0	0
-232937	Norfolk State University	VA	missing	history	Undated catalog PDF	nsu-history-samples	1	1	0	1	0	0	0
-235097	Eastern Washington University	WA	missing	history	undated		0	0	0	0	0	0	0
-236328	University of Puget Sound	WA	missing	history	undated		0	0	0	0	0	0	0
+232672	Mary Baldwin University	VA	missing	history	2025–26	marybaldwin-history-samples	1	5	5	1	0	0	0
+232937	Norfolk State University	VA	missing	history	2025–26	nsu-history-samples	1	1	0	1	0	0	0
+235097	Eastern Washington University	WA	missing	history	2026–27		0	0	0	0	0	0	0
+236328	University of Puget Sound	WA	missing	history	2026–27		0	0	0	0	0	0	0
 237899	West Virginia State University	WV	missing	history	2024–25		0	0	0	0	0	0	0
 240268	University of Wisconsin-Eau Claire	WI	missing	history	2025–26		0	0	0	0	0	0	0
-240277	University of Wisconsin-Green Bay	WI	missing	history	undated		0	0	0	0	0	0	0
-240329	University of Wisconsin-La Crosse	WI	missing	history	undated		0	0	0	0	0	0	0
+240277	University of Wisconsin-Green Bay	WI	missing	history	2026–27		0	0	0	0	0	0	0
+240329	University of Wisconsin-La Crosse	WI	missing	history	2025–26		0	0	0	0	0	0	0
 240426	University of Wisconsin-Superior	WI	missing	history	2026–28		0	0	0	0	0	0	0
-240462	University of Wisconsin-Platteville	WI	missing	history	undated		0	0	0	0	0	0	0
-243780	Purdue University-Main Campus	IN	missing	history	undated	purdue-history-samples	3	6	6	0	0	0	0
-377564	University of Washington-Tacoma Campus	WA	missing	history	undated		0	0	0	0	0	0	0
-433660	Florida Gulf Coast University	FL	missing	history	2025–26	fgcu-history-samples	18	25	2	0	0	0	0
-459949	Texas A&M University-San Antonio	TX	missing	history	2025–26	tamusa-history-samples	1	3	3	0	0	0	0
+240462	University of Wisconsin-Platteville	WI	missing	history	2026–27		0	0	0	0	0	0	0
+243780	Purdue University-Main Campus	IN	missing	history	2024–25	purdue-history-samples	3	6	6	3	0	0	0
+377564	University of Washington-Tacoma Campus	WA	missing	history	2024–25		0	0	0	0	0	0	0
+433660	Florida Gulf Coast University	FL	missing	history	2025–26	fgcu-history-samples	18	25	2	18	0	0	0
+459949	Texas A&M University-San Antonio	TX	missing	history	2025–26	tamusa-history-samples	1	3	3	1	0	0	0
 484905	University of North Texas at Dallas	TX	missing	history	2023–24	untdallas-history-samples	1	2	2	1	0	0	0
