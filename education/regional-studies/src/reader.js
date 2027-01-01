@@ -16,7 +16,7 @@ const terms=s=>norm(s).split(' ');
 const unique=xs=>[...new Set(xs)].sort((x,y)=>x.localeCompare(y));
 const split=v=>v?v.split('|'):[];
 const pageSize=25;
-let active='compare', choice='anna',limit=pageSize;
+let active='compare', choice='incense',limit=pageSize;
 let courseKey='';
 const filter={q:'',region:'',field:'',school:'',option:''};
 const directory={q:'',state:'',field:'',coverage:''};
@@ -31,6 +31,7 @@ const courseReviews=index(data.reviews.filter(r=>r.type==='course'),'key');
 const newCourses=new Set([...courseReviews.values()].filter(r=>r.edition==='2027-01-01').map(r=>r.key));
 const evidence=index(data.selections,'reading');
 const previous=p=>data.followUp.find(r=>r.school===p.school&&r.program===p.program&&r.level===p.level);
+const gapHistory=p=>data.revisited.find(r=>r.school===p.school&&r.program===p.program&&r.level===p.level);
 const hasTitle=new Set(data.readings.map(r=>r.course));
 const hasWork=new Set(data.tasks.map(t=>t.course));
 const programsFor=id=>data.paths.filter(p=>split(p.courses).includes(id));
@@ -142,7 +143,7 @@ function compare(){
  <select class="narrow" id="compare-list" aria-label="Choose a comparison">${options(list.map((q,j)=>[q.key,`${j+1} / ${list.length}　${q.label}`]),choice,'Choose a comparison')}</select>
  <p class="over">${esc(row.label)}</p><h2>${esc(row.title)}</h2><p class="intro">${esc(row.note)}</p>
  ${['east-asia','turkey','iran','romania'].includes(choice)?singleCourse(cMap.get([...sections.keys()][0]),[...sections.values()][0]):'<div class="spread">'+body.join("")+"</div>"}
- <div class="actions direction"><button data-recent="1">${newCourses.size} new courses</button>${focus.includes(row.label)?`<button data-place="${esc(row.label)}">Programs · ${esc(row.label)}</button>`:''}<button class="go" data-choice="${next.key}">${esc(next.label)} →</button></div>
+ <div class="actions direction"><button data-recent="1">${newCourses.size} January 1 courses</button>${focus.includes(row.label)?`<button data-place="${esc(row.label)}">Programs · ${esc(row.label)}</button>`:''}<button class="go" data-choice="${next.key}">${esc(next.label)} →</button></div>
  </section></div>`;
  el('#compare-list').onchange=e=>{if(e.target.value){choice=e.target.value;compare()}else e.target.value=choice};
 }
@@ -154,7 +155,7 @@ function workSheet(c){
      <span class="small">${link(t.locator,t.source)}</span></div>`).join('')}</details>`;
 }
 function courseSheet(c,shown,open){
- return `<details class="course" ${open?'open':''}><summary><div><span class="over">${esc(c.region)} · ${esc(c.code)}</span><span class="big">${esc(c.course)}</span><span class="school">${esc(short(c.school))} · ${esc(c.term)}</span><span class="small">${esc(c.program)}　<span class="chip">${!c.items.length?'Project only':shown.length===c.items.length?countLabel(shown.length,'reading'):shown.length+' of '+c.items.length+' readings'}</span></span></div></summary><div class="unit"><p class="blurb">${esc(c.rule)}</p>${courseSources(c)}
+ return `<details class="course" ${open?'open':''}><summary><div><span class="over">${esc(c.region)} · ${esc(c.code)}</span><span class="big">${esc(c.course)}</span><span class="school">${esc(short(c.school))} · ${esc(c.term)}</span><span class="small">${esc(c.program)}　<span class="chip">${!c.items.length?'Work only':shown.length===c.items.length?countLabel(shown.length,'reading'):shown.length+' of '+c.items.length+' readings'}</span></span></div></summary><div class="unit"><p class="blurb">${esc(c.rule)}</p>${courseSources(c)}
  ${workSheet(c)}
  ${shown.length!==c.items.length?`<p class="bar"><button class="link" data-course="${esc(c.id)}">Show all ${c.items.length} readings for this course</button></p>`:''}
  <div class="bar">${shown.map(r=>entry(r,true)).join('')}</div></div></details>`;
@@ -181,7 +182,7 @@ function credential(p){
 }
 function track(p){
   const items=split(p.courses).map(id=>cMap.get(id));
-  const links=items.map(c=>`<button class="link" data-course="${esc(c.id)}">${esc(c.code)} · ${esc(c.course)} (${esc(c.term)})${hasTitle.has(c.id)?'':' · Project only'} →</button>`).join('');
+  const links=items.map(c=>`<button class="link" data-course="${esc(c.id)}">${esc(c.code)} · ${esc(c.course)} (${esc(c.term)})${hasTitle.has(c.id)?'':' · Work only'} →</button>`).join('');
   const response=docs.get(p.url.split('#')[0])?.response;
   return `<article class="track"><div><div class="over">${esc(p.region)} · ${esc(p.level)}</div>
   <h3>${esc(p.program)}</h3><div class="school">${esc(short(p.school))}</div>
@@ -195,7 +196,7 @@ function paths(){
   <div class="controls">${searchField(f.q,'Place, program, school or course')}
   ${dropdown('region','Place',unique(data.paths.map(p=>p.region)),f.region,'All places')}
   ${dropdown('level','Program type',[['Major','Majors and tracks'],['Minor','Minors'],['Certificate','Certificates'],['Historical','Historical programs'],['Other','Other options and study abroad']],f.level,'All programs')}
-  ${dropdown('coverage','Evidence',[['previous','December 19 gaps (33)'],['lists','With named materials'],['tasks','With student work'],['gaps','No named materials'],['rules','Program rules only']],f.coverage,'All evidence','long')}
+  ${dropdown('coverage','Evidence',[['revisited','Previous 60 gaps'],['recovered','Newly found titles'],['previous','December 19 gaps (33)'],['lists','With named materials'],['tasks','With student work'],['gaps','No named materials'],['work','Student work without titles'],['rules','Program rules only']],f.coverage,'All evidence','long')}
   </div><div id="results"></div>`;
   setupControls(f,showPaths);showPaths();
 }
@@ -203,12 +204,13 @@ function showPaths(){
   const f=programFilters;
   const found=data.paths.filter(p=>{
     if(f.region&&f.region!==p.region||f.level&&f.level!==credential(p))return false;
-    if(f.coverage&&!({previous:!!previous(p),lists:hasList(p),tasks:hasTask(p),gaps:!hasList(p),rules:!p.courses})[f.coverage])return false;
+    if(f.coverage&&!({revisited:!!gapHistory(p),recovered:!!gapHistory(p)&&hasList(p),work:hasTask(p)&&!hasList(p),previous:!!previous(p),lists:hasList(p),tasks:hasTask(p),gaps:!hasList(p),rules:!p.courses})[f.coverage])return false;
     const haystack=norm([p.region,p.program,p.school,p.level,p.note,aliases(p.region),...split(p.courses).map(id=>cMap.get(id).code+' '+cMap.get(id).course)].join(' '));
     return terms(f.q).every(t=>haystack.includes(t));
   }).sort((a,b)=>Number(!!b.courses)-Number(!!a.courses)||a.region.localeCompare(b.region)||a.school.localeCompare(b.school));
   document.querySelectorAll('[data-place]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.place===f.region));
-  el('#results').innerHTML=`<div class="actions"><span aria-live="polite">${countLabel(found.length,'program')} · ${found.filter(hasList).length} with named materials · ${found.filter(hasTask).length} with student work</span>${resetButton()}</div>${found.map(track).join('')||'<p class="empty">No programs match these filters.</p>'}`;
+  const comparing=['recovered','revisited'].includes(f.coverage);
+  el('#results').innerHTML=`${comparing?'<p class="small blurb">These programs had no named works in the first January 1 release. A single course example is enough to appear under newly found titles. Check each course for dates and eligibility.</p>':''}<div class="actions"><span aria-live="polite">${countLabel(found.length,'program')} · ${found.filter(hasList).length} with named materials · ${found.filter(hasTask).length} with student work</span>${resetButton()}</div>${found.map(track).join('')||'<p class="empty">No programs match these filters.</p>'}`;
 }
 
 function courses(){
@@ -293,7 +295,7 @@ function sources(){
  main.innerHTML=`<h2>What the records show</h2><p class="intro">A program rule tells you which classes can count. A course document tells you what one instructor listed or assigned. Different terms may use different books.</p>
  <div class="grid"><section><h3>What counts as a reading?</h3>
  <p>Each entry records a work or selection in a particular course. The same title can recur in different translations. Subjects describe the reading and reflect editorial judgment. Use the combined filter to see courses with at least one reading tagged in each of history, philosophy and literature.</p>
- <p>The index covers ${data.paths.length} programs and tracks. The December 19 gaps filter follows the same 33 programs across editions. ${data.paths.filter(hasList).length} have at least one named work. Three more have project details alone. Open Student work in a course for assignments, assessments and their sources. A date shared by a task and a reading does not establish that the task uses that text.</p>
+ <p>The index covers ${data.paths.length} programs and tracks. Two filters track the 33 December 19 gaps and the 60 gaps from the first January 1 release. ${data.paths.filter(hasList).length} have at least one named work. ${data.paths.filter(p=>hasTask(p)&&!hasList(p)).length} more have student work without titles. Open Student work in a course for assignments, assessments and their sources. A date shared by a task and a reading does not establish that the task uses that text.</p>
  <p>The December 31 and January 1 selections distinguish required, scheduled, listed and optional works. The label belongs to the source shown. The UCLA proposal and Berkeley’s Armenian lesson plan document teaching plans. Their use in class is unconfirmed. One Illinois essay documents one student’s reading. A Japanese elective can count toward the Berkeley Tibetan minor, whose Tibetan core reading lists are still missing. Warsaw’s 2026L semester is spring 2027.</p>
  <p>Ohio State’s submitted Ukrainian syllabus gives a proposed schedule. Johns Hopkins lists a planned spring 2027 class. Princeton’s NES 247 supplies 15 sample readings. Columbia’s two courses share one tentative schedule. The Spring 2019 Pittsburgh syllabus lists three required collections and 26 stories on a fall calendar. The individual story dates remain uncertain. Eight entries in Utah’s HIST 1310 come from a combined list of required and suggested readings. Villanova’s booklets describe planned readings. Undated synopses and earlier copies are labeled. School and course links appear with each list.</p></section>
  <section><h3>Following a book across courses</h3><p>${prior.size} regional records connect to ${hMap.size} entries from the earlier ${link('history collection','https://github.com/bl4ckb4ll/syllabus/blob/19b1045c8e0aa8df5f1428590a86d317c10a16c0/planning/2026-12-18-history/README.md')}. Check the portion, language and term in each entry. Several history records cover only part of a work.</p>

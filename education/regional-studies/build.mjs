@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions'];
+const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions','revisited'];
 export function load(){
   return {...Object.fromEntries(files.map(k=>[k,table('data/'+k)])),
     followUp:table('data/follow-up'),reviews:table('sources/reviews'),selections:table('data/selection-status'),
@@ -82,10 +82,10 @@ export function verify(d){
   for(const c of courses.values())assert.equal(attached.has(c.id),!!c.program_url,c.id);
   assert.deepEqual([...courses.values()].filter(c=>!c.program_url).map(c=>c.id),['iu-inner-asia']);
   const named=new Set(d.readings.map(b=>b.course));
-  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),['dickinson-easn480','dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22']);
-  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,96);
-  assert.equal(new Set(d.tasks.map(t=>t.course)).size,53);
-  assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,53);
+  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),["az-eas499","brandeis-hisp165b","byu-chin342","byu-germ400r","byu-las495","byu-port351","columbia-eaas3901","dart-ascl8007","dickinson-easn480","dickinson-easn490","iu-ukr223-s24","ksu-asia3306","ksu-blck4499","nyu-east-honors","oberlin-lats400","uiuc-ukr113-f22","yale-afst4491","yale-rsee-essay"]);
+  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,136);
+  assert.equal(new Set(d.tasks.map(t=>t.course)).size,74);
+  assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,58);
   const previous=new Set();
   assert.equal(d.followUp.length,33);
   for(const f of d.followUp){
@@ -96,10 +96,24 @@ export function verify(d){
     assert.equal(f.evidence,p.courses.split('|').some(id=>named.has(id))?'named materials':p.courses?'project only':'program only');
   }
   const {gaps,directory}=coverage(d);
+  const cohort=new Set();
+  for(const f of d.revisited){
+    const p=d.paths.find(p=>p.school===f.school&&p.level===f.level&&p.program===f.program);
+    assert(p&&!cohort.has(p),f.program);
+    cohort.add(p);
+    assert.deepEqual([f.region,f.courses,f.url],[p.region,p.courses,p.url]);
+    assert(['project only','program only'].includes(f.before));
+    const gap=gaps.find(g=>g.school===p.school&&g.program===p.program&&g.level===p.level);
+    assert.equal(f.now,gap?.evidence??'named materials',f.program);
+  }
+  assert.equal(cohort.size,60);
+  assert.equal(d.revisited.filter(f=>f.before==='project only').length,3);
+  assert.equal(d.revisited.filter(f=>f.now==='named materials').length,15);
+  assert.equal(d.revisited.filter(f=>f.now==='work only').length,5);
   assert.deepEqual(gaps,table('data/gaps'));
   assert.deepEqual(directory,table('data/directory'));
-  assert.equal(gaps.length,60);
-  assert.equal(directory.filter(i=>i.programs==='0').length,272);
+  assert.equal(gaps.length,71);
+  assert.equal(directory.filter(i=>i.programs==='0').length,267);
   for(const r of d.context){
     assert(docs.has(url(r.url).href.split('#')[0]));
     assert(d.courses.some(c=>c.code.startsWith(r.prefix)));
@@ -185,11 +199,11 @@ export function verify(d){
     assert(host===r.domain||host.endsWith('.'+r.domain));
   }
   for(const row of d.ipeds)url(row.url);
-  for(const [name,n] of Object.entries({courses:189,readings:2322,phone:2,read:193,comparisons:33,history:43,overlaps:37,archive:250,paths:156,tasks:159,selections:1240,institutions:61}))assert.equal(d[name].length,n,name);
+  for(const [name,n] of Object.entries({courses:233,readings:2400,phone:2,read:193,comparisons:37,history:43,overlaps:37,archive:250,paths:207,tasks:190,selections:1318,institutions:66}))assert.equal(d[name].length,n,name);
   assert.equal(programs.size,325);
-  assert.equal(latest.size,96);
-  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,10);
-  assert.equal(d.paths.filter(p=>p.courses).length,99);
+  assert.equal(latest.size,140);
+  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,54);
+  assert.equal(d.paths.filter(p=>p.courses).length,152);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Sample list').length,15);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Mixed reading list').length,8);
 }

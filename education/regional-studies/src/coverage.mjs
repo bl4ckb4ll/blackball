@@ -13,7 +13,7 @@ export function coverage({readings,tasks,paths,institutions,programs,courses}){
     const ids=p.courses.split('|').filter(Boolean);
     if(ids.some(id=>titles.has(id)))continue;
     gaps.push({region:p.region,school:p.school,program:p.program,level:p.level,
-      evidence:ids.some(id=>work.has(id))?'project only':'program only',
+      evidence:ids.some(id=>work.has(id))?'work only':'program only',
       courses:ids.join('|'),url:p.url});
   }
   const directory=[];
