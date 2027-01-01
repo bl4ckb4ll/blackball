@@ -16,7 +16,7 @@ const terms=s=>norm(s).split(' ');
 const unique=xs=>[...new Set(xs)].sort((x,y)=>x.localeCompare(y));
 const split=v=>v?v.split('|'):[];
 const pageSize=25;
-let active='compare', choice='indian',limit=pageSize;
+let active='compare', choice='samarkand',limit=pageSize;
 let courseKey='';
 const filter={q:'',region:'',field:'',school:'',option:''};
 const directory={q:'',state:'',field:'',coverage:''};
@@ -34,6 +34,7 @@ const previous=p=>data.followUp.find(r=>r.school===p.school&&r.program===p.progr
 const samePath=(p,r)=>r.school===p.school&&r.program===p.program&&r.level===p.level;
 const gapHistory=p=>data.revisited.find(r=>samePath(p,r));
 const followUpGap=p=>data.recovery.find(r=>samePath(p,r));
+const remainingGap=p=>data.remaining.find(r=>samePath(p,r));
 const peopleFor=p=>data.thinkers.filter(r=>samePath(p,r));
 const hasTitle=new Set(data.readings.map(r=>r.course));
 const hasWork=new Set(data.tasks.map(t=>t.course));
@@ -145,23 +146,38 @@ function compare(){
  main.innerHTML=`<div class="compare"><aside><div class="over">Reading comparisons</div>${list.map((q,j)=>`<button class="${q===row?'current':''}" data-choice="${q.key}"><span>${String(j+1).padStart(2,'0')}</span>${esc(q.label)}</button>`).join('')}</aside><section>
  <select class="narrow" id="compare-list" aria-label="Choose a comparison">${options(list.map((q,j)=>[q.key,`${j+1} / ${list.length}　${q.label}`]),choice,'Choose a comparison')}</select>
  <p class="over">${esc(row.label)}</p><h2>${esc(row.title)}</h2><p class="intro">${esc(row.note)}</p>
- ${['east-asia','turkey','iran','romania'].includes(choice)?singleCourse(cMap.get([...sections.keys()][0]),[...sections.values()][0]):'<div class="spread">'+body.join("")+"</div>"}
+ ${['east-asia','turkey','iran','romania','samarkand'].includes(choice)?singleCourse(cMap.get([...sections.keys()][0]),[...sections.values()][0]):'<div class="spread">'+body.join("")+"</div>"}
  <div class="actions direction"><button data-recent="1">${newCourses.size} January 1 courses</button>${focus.includes(row.label)?`<button data-place="${esc(row.label)}">Programs · ${esc(row.label)}</button>`:''}<button class="go" data-choice="${next.key}">${esc(next.label)} →</button></div>
  </section></div>`;
  el('#compare-list').onchange=e=>{if(e.target.value){choice=e.target.value;compare()}else e.target.value=choice};
 }
+function readingsForTask(t){
+  return data.taskReadings.filter(r=>r.course===t.course&&r.label===t.label)
+    .map(r=>`<p class="small">${esc(r.basis)} · <button class="link" data-assigned="${esc(r.reading)}">${esc(rMap.get(r.reading).title)} →</button></p>`).join('');
+}
 function workSheet(c){
   if(!c.work.length)return '';
-  return `<details class="related work" ${filter.option==='tasks'||!c.items.length?'open':''}>
+  return `<details class="related work" ${['tasks','linked'].includes(filter.option)||!c.items.length?'open':''}>
   <summary>Student work (${c.work.length})</summary>${c.work.map(t=>
     `<div class="reading"><b>${esc(t.label)}</b><p class="portion">${esc(t.work)}</p>
-     <span class="small">${link(t.locator,t.source)}</span></div>`).join('')}</details>`;
+     <span class="small">${link(t.locator,t.source)}</span>${readingsForTask(t)}</div>`).join('')}</details>`;
 }
 function courseSheet(c,shown,open){
- return `<details class="course" ${open?'open':''}><summary><div><span class="over">${esc(c.region)} · ${esc(c.code)}</span><span class="big">${esc(c.course)}</span><span class="school">${esc(short(c.school))} · ${esc(c.term)}</span><span class="small">${esc(c.program)}　<span class="chip">${!c.items.length?'Work only':shown.length===c.items.length?countLabel(shown.length,'reading'):shown.length+' of '+c.items.length+' readings'}</span></span></div></summary><div class="unit"><p class="blurb">${esc(c.rule)}</p>${courseSources(c)}
+ return `<details class="course" data-reading-count="${shown.length}" ${open?'open':''}><summary><div><span class="over">${esc(c.region)} · ${esc(c.code)}</span><span class="big">${esc(c.course)}</span><span class="school">${esc(short(c.school))} · ${esc(c.term)}</span><span class="small">${esc(c.program)}　<span class="chip">${!c.items.length?'Work only':shown.length===c.items.length?countLabel(shown.length,'reading'):shown.length+' of '+c.items.length+' readings'}</span></span></div></summary>${open?courseBody(c,shown):''}</details>`;
+}
+function courseBody(c,shown){
+ return `<div class="unit"><p class="blurb">${esc(c.rule)}</p>${courseSources(c)}
  ${workSheet(c)}
  ${shown.length!==c.items.length?`<p class="bar"><button class="link" data-course="${esc(c.id)}">Show all ${c.items.length} readings for this course</button></p>`:''}
- <div class="bar">${shown.map(r=>entry(r,true)).join('')}</div></div></details>`;
+ <div class="bar">${shown.map(r=>entry(r,true)).join('')}</div></div>`;
+}
+function deferCourse(sheet,[course,shown]){
+  // Render the matching work only while its course is open.
+  sheet.addEventListener('toggle',()=>{
+    const body=sheet.querySelector('.unit');
+    if(!sheet.open)body?.remove();
+    else if(!body)sheet.insertAdjacentHTML('beforeend',courseBody(course,shown));
+  });
 }
 function setupControls(obj,render){
  Object.keys(obj).forEach(k=>{const t=el('#'+k);t.addEventListener(k==='q'?'input':'change',()=>{if(obj===filter)courseKey='';obj[k]=t.value;limit=pageSize;render()})});
@@ -214,7 +230,7 @@ function paths(){
   <div class="controls">${searchField(f.q,'Place, program, author, title or course')}
   ${dropdown('region','Place',unique(data.paths.map(p=>p.region)),f.region,'All places')}
   ${dropdown('level','Program type',[['Major','Majors and tracks'],['Minor','Minors'],['Certificate','Certificates'],['Historical','Historical programs'],['Other','Other options and study abroad']],f.level,'All programs')}
-  ${dropdown('coverage','Evidence',[['thinkers','People named without titles'],['recovery','Previous 71 gaps'],['found','Titles found among the 71'],['revisited','First 60 gaps'],['recovered','Titles found among the 60'],['previous','December 19 gaps (33)'],['lists','With named materials'],['tasks','With student work'],['gaps','No named materials'],['work','Student work without titles'],['rules','No titles or student work']],f.coverage,'All evidence','long')}
+  ${dropdown('coverage','Evidence',[['remaining','Previous 52 gaps'],['located','Titles found among the 52'],['thinkers','People named without titles'],['recovery','Previous 71 gaps'],['found','Titles found among the 71'],['revisited','First 60 gaps'],['recovered','Titles found among the 60'],['previous','December 19 gaps (33)'],['lists','With named materials'],['tasks','With student work'],['gaps','No named materials'],['work','Student work without titles'],['rules','No titles or student work']],f.coverage,'All evidence','long')}
   </div><div id="results"></div>`;
   setupControls(f,showPaths);showPaths();
 }
@@ -223,13 +239,13 @@ function showPaths(){
   const f=programFilters;
   const found=data.paths.filter(p=>{
     if(f.region&&f.region!==p.region||f.level&&f.level!==credential(p))return false;
-    if(f.coverage&&!({thinkers:!!peopleFor(p).length,recovery:!!followUpGap(p),found:!!followUpGap(p)&&hasList(p),revisited:!!gapHistory(p),recovered:!!gapHistory(p)&&hasList(p),work:hasTask(p)&&!hasList(p),previous:!!previous(p),lists:hasList(p),tasks:hasTask(p),gaps:!hasList(p),rules:!p.courses})[f.coverage])return false;
+    if(f.coverage&&!({remaining:!!remainingGap(p),located:!!remainingGap(p)&&hasList(p),thinkers:!!peopleFor(p).length,recovery:!!followUpGap(p),found:!!followUpGap(p)&&hasList(p),revisited:!!gapHistory(p),recovered:!!gapHistory(p)&&hasList(p),work:hasTask(p)&&!hasList(p),previous:!!previous(p),lists:hasList(p),tasks:hasTask(p),gaps:!hasList(p),rules:!p.courses})[f.coverage])return false;
     const haystack=norm([p.region,p.program,p.school,p.level,p.note,aliases(p.region),...peopleFor(p).map(r=>[r.names,r.course,r.code].join(' ')),...split(p.courses).map(id=>programTitles.get(id))].join(' '));
     return terms(f.q).every(t=>haystack.includes(t));
   }).sort((a,b)=>Number(!!b.courses)-Number(!!a.courses)||a.region.localeCompare(b.region)||a.school.localeCompare(b.school));
   document.querySelectorAll('[data-place]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.place===f.region));
-  const edition=['recovered','revisited'].includes(f.coverage)?'first January 1 release':['recovery','found'].includes(f.coverage)?'January 1 follow-up':'';
-  el('#results').innerHTML=`${edition?'<p class="small blurb">These programs had no named works in the '+edition+'. A single course example is enough to count. Check each course for dates and eligibility.</p>':''}<div class="actions"><span aria-live="polite">${countLabel(found.length,'program')} · ${found.filter(hasList).length} with named materials · ${found.filter(hasTask).length} with student work</span>${resetButton()}</div>${found.map(track).join('')||'<p class="empty">No programs match these filters.</p>'}`;
+  const edition=['remaining','located'].includes(f.coverage)?'the January 1 index with 52 gaps':['recovered','revisited'].includes(f.coverage)?'the first January 1 release':['recovery','found'].includes(f.coverage)?'the January 1 follow-up':'';
+  el('#results').innerHTML=`${edition?'<p class="small blurb">These programs lacked titles in '+edition+'. A single course example is enough to count. Check each course for dates and eligibility.</p>':''}<div class="actions"><span aria-live="polite">${countLabel(found.length,'program')} · ${found.filter(hasList).length} with named materials · ${found.filter(hasTask).length} with student work</span>${resetButton()}</div>${found.map(track).join('')||'<p class="empty">No programs match these filters.</p>'}`;
 }
 
 function courses(){
@@ -238,7 +254,7 @@ function courses(){
  ${dropdown('region','Region',unique(data.courses.map(c=>c.region)),filter.region,'All regions')}
  ${dropdown('field','Reading subject',unique(data.readings.map(r=>r.field)),filter.field,'All subjects')}
  ${dropdown('school','School',unique(names),filter.school,'All schools','long')}
- ${dropdown('option','Show', [['new','January 1 additions'],['december','December 31 additions'],['tasks','With student work'],['required','Marked required'],['scheduled','Marked scheduled'],['earlier','December 19 additions'],['crawl','Recovered from Common Crawl'],['all3','History, philosophy and literature together'],['history','Also in history'],['text','Online texts and alternate editions'],['phone','SMS reader editions'],['ba','Bachelor’s programs'],['cert','Certificates'],['minor','Minors'],['syllabus','Syllabi and schedules'],['sample','Sample lists only'],['mixed','Mixed reading lists']],filter.option,'All reading records','long')}
+ ${dropdown('option','Show', [['new','January 1 additions'],['december','December 31 additions'],['tasks','With student work'],['linked','Tasks linked to readings'],['required','Marked required'],['scheduled','Marked scheduled'],['earlier','December 19 additions'],['crawl','Recovered from Common Crawl'],['all3','History, philosophy and literature together'],['history','Also in history'],['text','Online texts and alternate editions'],['phone','SMS reader editions'],['ba','Bachelor’s programs'],['cert','Certificates'],['minor','Minors'],['syllabus','Syllabi and schedules'],['sample','Sample lists only'],['mixed','Mixed reading lists']],filter.option,'All reading records','long')}
  </div><div id="results"></div>`;
  setupControls(filter,showCourses);showCourses();
 }
@@ -251,7 +267,7 @@ function showCourses(){
     const group=f.option;
     if(group&&!['required','scheduled','history','phone','text'].includes(group)){
       const levels=c.programs.map(credential);
-      if(!({new:newCourses.has(c.id),december:courseReviews.get(c.id)?.edition==='2026-12-31',earlier:additions.has(c.id),tasks:c.work.length,
+      if(!({new:newCourses.has(c.id),december:courseReviews.get(c.id)?.edition==='2026-12-31',earlier:additions.has(c.id),tasks:c.work.length,linked:data.taskReadings.some(t=>t.course===c.id),
         crawl:!!additions.get(c.id)?.capture,cert:levels.includes('Certificate'),minor:levels.includes('Minor'),
         ba:levels.includes('Major'),all3:threeFields(c),syllabus:/syllabus|schedule/i.test(c.kind),
         sample:c.kind==='Sample list',mixed:c.kind==='Mixed reading list'})[group])continue;
@@ -272,6 +288,7 @@ function showCourses(){
   const count=matches.reduce((n,[,bs])=>n+bs.length,0);
   el('#results').innerHTML=`<div class="actions"><span aria-live="polite">${countLabel(matches.length,'course')} · ${countLabel(count,'reading record')} · ${countLabel(matches.reduce((n,[c])=>n+c.work.length,0),'task')}</span>${resetButton()}</div>
   ${f.option==='all3'?'<p class="small blurb">Each course has at least one history, philosophy and literature reading in this sample. The subject filter narrows the readings shown.</p>':''}${!matches.length?'<p class="empty">No courses match these filters.</p>':matches.map(([c,bs])=>courseSheet(c,bs,matches.length===1||count<=10)).join('')}`;
+  el('#results').querySelectorAll('details.course').forEach((sheet,i)=>deferCourse(sheet,matches[i]));
 }
 function schoolCard(s,rows){
   const years=['2024','2025'];
@@ -314,7 +331,7 @@ function sources(){
  main.innerHTML=`<h2>What the records show</h2><p class="intro">A program rule tells you which classes can count. A course document tells you what one instructor listed or assigned. Different terms may use different books.</p>
  <div class="grid"><section><h3>What counts as a reading?</h3>
  <p>Each entry records a work or selection in a particular course. The same title can recur in different translations. Subjects describe the reading and reflect editorial judgment. Use the combined filter to see courses with at least one reading tagged in each of history, philosophy and literature.</p>
- <p>The index covers ${data.paths.length} programs and tracks. Compare the 33 December 19 gaps and the two January 1 groups of 60 and 71. Programs also lets you look up thinkers named without a text. Links to other schools keep their readings separate. ${data.paths.filter(hasList).length} have at least one named work. ${data.paths.filter(p=>hasTask(p)&&!hasList(p)).length} more have student work without titles. Open Student work in a course for assignments, assessments and their sources. A date shared by a task and a reading does not establish that the task uses that text.</p>
+ <p>The index covers ${data.paths.length} programs and tracks. Compare the 33 December 19 gaps and the January 1 groups of 60, 71 and 52. Programs also lets you look up thinkers named without a text. Links to other schools keep their readings separate. ${data.paths.filter(hasList).length} have at least one named work. ${data.paths.filter(p=>hasTask(p)&&!hasList(p)).length} more have student work without titles. Open Student work in a course for assignments, assessments and their sources. Use Tasks linked to readings for a small set of verified examples. The links preserve choices such as two books out of three. A date shared by a task and a reading does not establish that the task uses that text.</p>
  <p>The December 31 and January 1 selections distinguish required, scheduled, listed and optional works. The label belongs to the source shown. The UCLA proposal and Berkeley’s Armenian lesson plan document teaching plans. Their use in class is unconfirmed. One Illinois essay documents one student’s reading. A Japanese elective can count toward the Berkeley Tibetan minor, whose Tibetan core reading lists are still missing. Warsaw’s 2026L semester is spring 2027.</p>
  <p>Ohio State’s submitted Ukrainian syllabus gives a proposed schedule. Johns Hopkins lists a planned spring 2027 class. Princeton’s NES 247 supplies 15 sample readings. Columbia’s two courses share one tentative schedule. The Spring 2019 Pittsburgh syllabus lists three required collections and 26 stories on a fall calendar. The individual story dates remain uncertain. Eight entries in Utah’s HIST 1310 come from a combined list of required and suggested readings. Villanova’s booklets describe planned readings. Undated synopses and earlier copies are labeled. School and course links appear with each list.</p></section>
  <section><h3>Following a book across courses</h3><p>${prior.size} regional records connect to ${hMap.size} entries from the earlier ${link('history collection','https://github.com/bl4ckb4ll/syllabus/blob/19b1045c8e0aa8df5f1428590a86d317c10a16c0/planning/2026-12-18-history/README.md')}. Check the portion, language and term in each entry. Several history records cover only part of a work.</p>
@@ -335,6 +352,17 @@ document.addEventListener('click',event=>{
   const d=b.dataset;
   if(d.tab)show(d.tab);
   else if(d.choice){choice=d.choice;show('compare')}
+  else if(d.assigned){
+    reset(filter);
+    courseKey=rMap.get(d.assigned).course;
+    filter.option='linked';
+    show('courses');
+    const target=el('[data-reading="'+d.assigned+'"]');
+    target.tabIndex=-1;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'center'});
+    return;
+  }
   else if(d.other){
     reset(filter);
     const book=rMap.get(d.other);

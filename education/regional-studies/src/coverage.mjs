@@ -30,9 +30,26 @@ export function coverage({readings,tasks,paths,institutions,programs,courses}){
   }
   return {gaps,directory};
 }
+// Refresh the comparison columns without reselecting the original cohorts.
+export function refresh(rows,paths,gaps){
+  const key=p=>JSON.stringify([p.school,p.program,p.level]);
+  const byPath=new Map(paths.map(p=>[key(p),p]));
+  const missing=new Map(gaps.map(g=>[key(g),g.evidence]));
+  return rows.map(row=>{
+    const p=byPath.get(key(row));
+    if(!p)throw Error('Missing historical program '+key(row));
+    const status=missing.get(key(row))??'named materials';
+    const field='before' in row?'now':'evidence';
+    return {...row,region:p.region,[field]:status,courses:p.courses,url:p.url};
+  });
+}
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const data=Object.fromEntries(['readings','tasks','paths','institutions','programs','courses'].map(k=>[k,table('data/'+k)]));
-  for(const [name,rows] of Object.entries(coverage(data))){
+  const output=coverage(data);
+  for(const name of ['follow-up','revisited','recovery','remaining']){
+    output[name]=refresh(table('data/'+name),data.paths,output.gaps);
+  }
+  for(const [name,rows] of Object.entries(output)){
     write('data/'+name,Object.keys(rows[0]),rows.map(r=>Object.values(r)));
   }
 }

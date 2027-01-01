@@ -6,10 +6,10 @@ import fs from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions','revisited','recovery','thinkers'];
+const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions','revisited','recovery','remaining','thinkers'];
 export function load(){
   return {...Object.fromEntries(files.map(k=>[k,table('data/'+k)])),
-    followUp:table('data/follow-up'),reviews:table('sources/reviews'),selections:table('data/selection-status'),
+    taskReadings:table('data/task-readings'),followUp:table('data/follow-up'),reviews:table('sources/reviews'),selections:table('data/selection-status'),
     texts:table("sources/open-links"),leads:table('sources/leads'),documents:table('sources/documents'),ipeds:table('sources/ipeds-sources')};
 }
 function url(s){
@@ -55,6 +55,16 @@ export function verify(d){
     const main=url(courses.get(t.course).source).href.split('#')[0];
     assert(source===main||d.reviews.some(r=>r.type==='assignment'&&r.key===t.course&&r.url===t.source),t.course);
   }
+  // A task may specify several alternatives. The course and task label must
+  // resolve uniquely even if another campus uses an identical assignment title.
+  const links=new Set();
+  for(const t of d.taskReadings){
+    const key=JSON.stringify([t.course,t.label,t.reading]);
+    assert(!links.has(key)&&t.basis,key);
+    links.add(key);
+    assert.equal(books.get(t.reading)?.course,t.course,'Reading from another course '+key);
+    assert.equal(d.tasks.filter(a=>a.course===t.course&&a.label===t.label).length,1,'Unresolved assignment '+key);
+  }
   for(const s of schools.values()){
     assert(d.paths.some(p=>p.school===s.school));
     if(s.unitid)assert(programs.has(s.unitid));
@@ -82,9 +92,9 @@ export function verify(d){
   for(const c of courses.values())assert.equal(attached.has(c.id),!!c.program_url,c.id);
   assert.deepEqual([...courses.values()].filter(c=>!c.program_url).map(c=>c.id),['iu-inner-asia']);
   const named=new Set(d.readings.map(b=>b.course));
-  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),["az-eas499","berkeley-ukraini100","berkeley-ukraini160","brandeis-hisp165b","byu-chin342","byu-germ400r","byu-las495","byu-port351","columbia-eaas3901","dart-ascl8007","dickinson-easn480","dickinson-easn490","iu-ukr223-s23","iu-ukr223-s24","ksu-asia3306","ksu-blck4499","luc-litr200-s19","nyu-east-honors","oberlin-lats400","pitt-hun0104","pitt-hun1615","ucla-span150-w27","uic-pol201-s26","uiuc-ukr113-f22","umich-slavic312-f17","yale-afst4491","yale-rsee-essay","yale-russ1500"]);
-  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,156);
-  assert.equal(new Set(d.tasks.map(t=>t.course)).size,97);
+  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),["az-eas499","berkeley-ukraini100","berkeley-ukraini160","brandeis-hisp165b","byu-chin342","byu-germ343-f04","byu-germ400r","byu-las495","byu-port351","ccsu-pol125","columbia-eaas3901","dart-ascl8007","dickinson-easn480","dickinson-easn490","dickinson-jpns231-f26","dickinson-jpns360-f26","iowa-chin3201","iu-afri-l232","iu-afri-x473","iu-folk-e303","iu-pol364","iu-pols-y338-s22","iu-slavt499-pol","iu-ukr223-s23","iu-ukr223-s24","ksu-asia3306","ksu-blck3390-24","ksu-blck3440-25","ksu-blck4499","ksu-engl3500-w01-f23","ksu-fren3303","ksu-fren3304","ksu-fren3305","ksu-isd3398","ksu-ital3303","ksu-ital3304","ksu-japn3200","ksu-japn3303","ksu-japn3304","ksu-kor3303","ksu-kor3304","ksu-lals3770","ksu-port3304","ksu-span3398","ksu-wlc3309","ku-port347","ku-port365","luc-litr200-s19","miami-chi257","nyu-east-honors","oberlin-lats400","pitt-hun0104","pitt-hun1615","rice-asia305","rice-asia337","rice-asia356","rice-asia357","rice-asia377","rice-asia495","rochester-intr221-s23","uci-eas150-f26","uci-eas155-w27","uci-eas190-f24","uci-eas190-f25","ucla-span150-w27","uic-lith230-0911","uic-lith410-0911","uic-pol201-s26","uic-pol203-s27","uiuc-ukr113-f22","umass-span320","umd-pers311","umd-pers385","umd-pers386","umd-pers406","umgc-astd370","umich-slavic312-f17","umn-ger3520-f07","umn-hist3729-22","umsv-fili340","ung-chin1001-1002","ung-japn1001-1002","unl-czec361","unl-czec396","unl-glst214-f21","unr-usac-basque-s27","unr-usac-dance-s27","vanderbilt-hart2155w-f26","vanderbilt-hart2815","vanderbilt-hart2815w-f24","vanderbilt-japn2232-f24","vanderbilt-japn3302","vanderbilt-kor-f24","yale-afst4491","yale-rsee-essay","yale-rsee3120","yale-russ1500"]);
+  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,173);
+  assert.equal(new Set(d.tasks.map(t=>t.course)).size,191);
   assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,58);
   const previous=new Set();
   assert.equal(d.followUp.length,33);
@@ -113,8 +123,10 @@ export function verify(d){
     assert.equal(rows.filter(f=>f.now==='work only').length,withWorkOnly);
   }
   // First January 1 edition (f59c9ef) and follow-up (460aee1).
-  checkEarlier(d.revisited,'391b4af8b108e556d4615eca388efa0ebe0d4f1b773fcddf1dd457b8d5b606d1',26,8);
-  checkEarlier(d.recovery,'3cc59f6f8c588164d40b1d00fb36fe830008ad2c47fa8e2ec14f91af14f6812c',19,12);
+  checkEarlier(d.revisited,'391b4af8b108e556d4615eca388efa0ebe0d4f1b773fcddf1dd457b8d5b606d1',38,20);
+  checkEarlier(d.recovery,'3cc59f6f8c588164d40b1d00fb36fe830008ad2c47fa8e2ec14f91af14f6812c',36,33);
+  // Remaining 52 programs at 7a365d9, before this review.
+  checkEarlier(d.remaining,'64486fdc57f5b0bf3a1c0ad528a65f5ae3130649a6bfea8cd5fdb3d1a87a089b',17,33);
   const leads=new Set();
   for(const lead of d.thinkers){
     const key=pathKey(lead)+' · '+lead.code;
@@ -131,11 +143,11 @@ export function verify(d){
       assert.notEqual(courses.get(book.course).school,lead.school,'Expected a separate institution');
     }
   }
-  assert.equal(leads.size,8);
+  assert.equal(leads.size,9);
   for(const r of d.reviews.filter(r=>r.type==='people'))assert(leads.has(r.key),r.key);
   assert.deepEqual(gaps,table('data/gaps'));
   assert.deepEqual(directory,table('data/directory'));
-  assert.equal(gaps.length,52);
+  assert.equal(gaps.length,35);
   assert.equal(directory.filter(i=>i.programs==='0').length,267);
   for(const r of d.context){
     assert(docs.has(url(r.url).href.split('#')[0]));
@@ -222,11 +234,11 @@ export function verify(d){
     assert(host===r.domain||host.endsWith('.'+r.domain));
   }
   for(const row of d.ipeds)url(row.url);
-  for(const [name,n] of Object.entries({courses:270,readings:2517,phone:2,read:193,comparisons:41,history:43,overlaps:37,archive:250,paths:208,tasks:231,selections:1435,institutions:66}))assert.equal(d[name].length,n,name);
+  for(const [name,n] of Object.entries({taskReadings:9,courses:370,readings:2690,phone:2,read:193,comparisons:45,history:43,overlaps:37,archive:250,paths:208,tasks:363,selections:1608,institutions:66}))assert.equal(d[name].length,n,name);
   assert.equal(programs.size,325);
-  assert.equal(latest.size,177);
-  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,91);
-  assert.equal(d.paths.filter(p=>p.courses).length,168);
+  assert.equal(latest.size,277);
+  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,191);
+  assert.equal(d.paths.filter(p=>p.courses).length,206);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Sample list').length,15);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Mixed reading list').length,8);
 }
