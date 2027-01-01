@@ -346,6 +346,66 @@ Choose the unit exam or one of these five topics. Topics 1–3 require both a fo
 
 ## Reed
 
+### America After the Fall · Junior Seminar · Spring 2008
+
+English 301 · [Laura Leibman](../professors/by-name/laura-leibman.md) · [Syllabus](https://people.reed.edu/~leibman/ENG301Syllabus.pdf)
+
+The five groups rotate. Each student writes one précis, one close reading and one comparison. Page 11 connects two of those exercises to the junior exam. The times there govern practice essays. The weekdays and dates printed for final uploads on p. 8 disagree.
+
+**[Argument and critique](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=8)** · At least 24 hours before the group’s meeting · 1 page
+
+Post one précis on Moodle. Give the argument in a short paragraph and use a longer one to judge it. Each group has a separate date.
+
+- **Group 1 · Feb 14**  Reconstruct and assess either Bloom on poetic influence or Spengemann on Milton’s American poem.
+- **Group 2 · Feb 21**  What does Fish argue about Milton and the Muse? Give the argument and assess it.
+- **Group 3 · Feb 26**  Explain Lewalski’s argument about idolatry and say where it succeeds or fails.
+- **Group 4 · Feb 28**  Summarize and evaluate Froula’s argument about Eve reading Milton.
+- **Group 5 · Mar 4**  Choose one side of the exchange between Pechter and Froula. Reconstruct and critique the argument.
+
+**[Timed close reading](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=11)** · 24 hours before the assigned session · 1 hour to prepare and 1 hour to type
+
+Groups 2, 3, 4, 5 and 1 respectively take Bradstreet on Mar 6, Taylor on Mar 25, Wheatley on Apr 3, Dickinson on Apr 15 and Whitman on Apr 24.
+
+How does the form of one poem from your day’s assignment bear on what it says? Use at least four features of the writing to make a single argument.
+
+**[Timed comparison](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=11)** · 24 hours before the assigned session · 1 hour to prepare and 1 hour to type
+
+Groups 4, 5, 1, 2 and 3 respectively take Bradstreet, Taylor, Wheatley, Dickinson and Whitman on the same dates as the close readings. A passage from Milton must be under 100 lines.
+
+Compare a poem or excerpt from this meeting with a short poem from an earlier class or a passage of Paradise Lost. Use details from both to develop one or two formal or thematic points.
+
+**[Building the bibliography](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=2)** · Fridays, final selection by 5 pm in week 5 · 50–100 articles, then 25 articles or chapters
+
+Your group determines the poet. Keep separate individual lists and a common page for the group.
+
+- **Search**  Arrange books and articles by decade. Search MLA by subject and request missing items. What trends do you see after checking at least two years of American Literary Scholarship per decade from 1963?
+- **Selection**  Select 25 items across time and kinds of criticism. If you narrow the search, how will you keep the earliest decades represented?
+- **Group**  Set one or two articles for the class. Which one to three poems should everyone revisit to make sense of the criticism?
+
+**[Annotated bibliography](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=4)** · Friday in each listed week · 25 entries, précis at most 1 page each
+
+Post entries 1–5, 6–12, 13–20 and 21–25 in four batches. Chronological order is optional.
+
+For each item supply an MLA entry, classify the kind of criticism and summarize the argument.
+
+**[Critical history](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=6)** · Group by week 11 Friday noon, full draft by week 12 Friday noon · 10–15 double-spaced pages
+
+Form a group of three or four students writing about different poets. Send the complete draft to the instructor and the group.
+
+Introduce your bibliography with an account of how criticism of your poet changed. What explains the changes or the persistence of a way of reading?
+
+**[Peer review](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=7)** · Friday noon · Length unspecified
+
+Discuss drafts and send comments to the group and instructor through Moodle.
+
+Check the citations and summaries. Which period or approach is missing? Does the essay explain how the scholarship has changed?
+
+**[Final paper and group introduction](https://people.reed.edu/~leibman/ENG301Syllabus.pdf#page=8)** · 5 pm both times. Printed May 10 and May 11 with inconsistent weekdays. · 3 pages for the group introduction
+
+Upload the individual paper with its bibliography. Share the collection of final essays on the group page and send it to Leibman.
+
+What trends emerge across your poets, and where do their critical histories diverge? Write the introduction together.
+
 ### Introduction to the Humanities · Fall 2025
 
 HUM 110 · [Ariadna Garcia-Bryce](../professors/by-name/ariadna-garcia-bryce.md) (chair), multiple lecturers · [Syllabus](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html)
@@ -843,6 +903,49 @@ Deliver the speech in a small group. The schedule gives three models for the Oct
 What would you tell a graduating class about meaning or purpose in life? Write your own address drawing on readings you value, themes connecting several meetings or philosophical research of your own.
 
 ## Bryn Mawr
+
+### History in Public: Race, Gender, and Campus Memory · Spring 2016
+
+HIST B303 · [Monica L. Mercado](../professors/by-name/monica-l-mercado.md) · [Syllabus](https://historyinpublic.blogs.brynmawr.edu/files/2016/01/HistoryinPublic2016syllabus-2-29-16.pdf) · [Reading list](https://historyinpublic.blogs.brynmawr.edu/reading-list/)
+
+The February 29 revision assigns weights on p. 3. Its dates for seniors and the assignment page disagree. The catalog lists this topic under B303. This is a Praxis I course, distinct from the senior requirement HIST B398.
+
+**[Participation and public writing](https://historyinpublic.blogs.brynmawr.edu/files/2016/01/HistoryinPublic2016syllabus-2-29-16.pdf#page=3)** · Ongoing, table starts weekly posts Feb 2 · Length unspecified
+
+Participation and blog work carry 15% each. The prose says blogging starts in week 2. A public pseudonym is permitted.
+
+- **Meetings**  Discuss the readings and take part in workshops and visits.
+- **Blog**  Post on the class site and respond to classmates throughout the term.
+
+**[Archive visit](https://historyinpublic.blogs.brynmawr.edu/assignments/)** · Feb 12 at noon · 2–3 pages
+
+10%. Consider Bryn Mawr, the Library Company of Philadelphia or the Wilcox Archives. The prompt quotes Karen Gracy. The schedule supplies other readings.
+
+How did the setting and the people working there shape your encounter with the materials? Use evidence from one or more visits.
+
+**[Campus survey](https://historyinpublic.blogs.brynmawr.edu/assignments/)** · Mar 18 at noon · List plus 2–3 pages
+
+10%. The sheet gives 5–10 as the range after the words “at least”. Identify sites, dates, makers and past and present uses where possible. Record questions where the evidence runs out.
+
+Inventory the traces of college history you can see on campus. Choose one and explain the story it tells. What did you notice while looking?
+
+**[Proposal topic and bibliography](https://historyinpublic.blogs.brynmawr.edu/assignments/)** · Apr 8 at noon · 1 page plus bibliography
+
+10%. Discuss the final format with Mercado in late April.
+
+What campus history would you investigate for a public audience? Outline the project and identify sources.
+
+**[Friday Finds](https://historyinpublic.blogs.brynmawr.edu/files/2016/01/HistoryinPublic2016syllabus-2-29-16.pdf#page=2)** · Apr 29 at 2:30 pm · Length unspecified
+
+15%. All students must participate. Plan in April for the Special Collections public program.
+
+Design and present a public session together using the work of the class.
+
+**[Public history proposal](https://historyinpublic.blogs.brynmawr.edu/assignments/)** · May 13 at 12:30 pm. Senior dates conflict between May 7 and May 9, both 5 pm. · 10–12 pages, format negotiable
+
+25%. Use original research and compare class readings. The published instructions disagree on the senior deadline.
+
+Propose an on-campus or online project. What historical question warrants it, what might the evidence look like, and how does the proposal engage scholarship on archives or public history?
 
 ### Changing Our Story: Shifting Identities, Altering Environments · Fall 2016
 

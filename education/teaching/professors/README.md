@@ -8,7 +8,7 @@ Who thought up that assignment? Open a name to read about the teacher’s own wo
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y) · [Z](#z)
 
-380 names · 489 course records · 8,386 reading entries · 698 questions and tasks
+381 names · 491 course records · 8,412 reading entries · 719 questions and tasks
 
 A joint course appears under each named instructor and counts once above. Records include samples, versions and class materials. A question can be one choice on a paper. A zero means we have no entry here. [Sources, name matches and coverage](sources.md) · [By college](../liberal-arts/prompts.md)
 
@@ -269,7 +269,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Joy Laine](by-name/joy-laine.md) | Macalester College | 1 | 26 | 0 |
 | [Carol Lasser](by-name/carol-lasser.md) | Oberlin College | 2 | 8 | 8 |
 | [Jiří Lebl](by-name/jiri-lebl.md) | Teaching statement | 0 | 0 | 0 |
-| [Laura Arnold Leibman](by-name/laura-leibman.md) / Laura Leibman | Reed College | 1 | 10 | 4 |
+| [Laura Arnold Leibman](by-name/laura-leibman.md) / Laura Leibman | Reed College | 2 | 24 | 18 |
 | [Xinda Lian](by-name/xinda-lian.md) | Denison University | 1 | 8 | 4 |
 | [Kristin Lindgren](by-name/kristin-lindgren.md) | Haverford College | 1 | 9 | 5 |
 | [Chun-Hung Liu](by-name/chun-hung-liu.md) | Texas A&amp;M | 2 | 0 | 0 |
@@ -297,6 +297,7 @@ A joint course appears under each named instructor and counts once above. Record
 | [Hernán Medina-Botero](by-name/hernan-medina-botero.md) | Georgia Institute of Technology-Main Campus | 1 | 8 | 0 |
 | [David Mehrle](by-name/david-mehrle.md) | Teaching statement | 0 | 0 | 0 |
 | [Carol Mejia-LaPerle](by-name/carol-mejia-laperle.md) | Wright State University-Main Campus | 1 | 4 | 1 |
+| [Monica L. Mercado](by-name/monica-l-mercado.md) | Bryn Mawr College | 1 | 12 | 7 |
 | [Rileigh K. Merritt-Dietz](by-name/rileigh-k-merritt-dietz.md) | University of North Florida | 1 | 14 | 1 |
 | [Marie Meyer](by-name/marie-meyer.md) | Teaching statement | 0 | 0 | 0 |
 | [Diane Michelfelder](by-name/diane-michelfelder.md) | Macalester College | 1 | 24 | 0 |
