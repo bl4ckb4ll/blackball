@@ -56,7 +56,7 @@ That’s one transfer the company chose to write up. Back on the solar farm, the
 
 ---
 
-[Who dug the trenches at the Beta Hillcrest solar substation?](../connections.md#who-poured-the-concrete) The same contractor worked on coaster foundations at Cedar Point.
+[Who dug the trenches at the Beta Hillcrest solar substation?](../connections.md#who-poured-the-concrete) The same contractor worked on coaster foundations at Cedar Point. [How did a second group of electricians get onto the Hillcrest job?](../great-lakes-construction.md#hillcrest-solar)
 
 ### What the ads leave open
 

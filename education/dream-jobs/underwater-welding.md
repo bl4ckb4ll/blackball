@@ -43,6 +43,8 @@ Dylan Harrell liked changing thruster blades. Somebody had to swim the tools out
 
 ## Who gets the radio
 
+[An Ohio agreement puts the diver on the regular crew between diving operations](great-lakes-hiring.md#pile-drivers-and-carpenters). The accounts below describe other jobs.
+
 Working Underwater follows the crew to a fuel terminal in Baltimore. Between the first visit and the return for their straps, the narrator hands down a drill, goes in to nail plywood and later tends another diver. On a separate pier job he talks through a cut. The projecting steel has to come off before the extractor can grip the pile.
 
 | Video and source | Where to start |

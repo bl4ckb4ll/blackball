@@ -1,0 +1,83 @@
+# Who gets the next call at Great Lakes Construction?
+
+[Great Lakes workers and projects](great-lakes-construction.md) · [Pile drivers](#pile-drivers-and-carpenters) · [Operators](#the-operators-place-on-the-list) · [Millwrights](#who-gives-the-millwright-orders) · [Laborers and cement masons](#can-you-afford-to-stay) · [Between jobs](#what-people-did-when-work-stopped) · [Evidence](connections.tsv)
+
+Jim Fox described two ways of getting someone to a Great Lakes job.
+
+* The pile drivers were already on Lakefront West. On [that Cleveland road job](https://www.constructionequipmentguide.com/final-phase-of-project-to-include-21-day-bridge-rebuild/27090), weekly scheduling let them move to the adjoining contract when the first one ran out of pile work.
+* When he needed an equipment operator, Fox could [call the Local 18 dispatcher](https://oe18.org/wp-content/uploads/2020/04/Great-Lakes-Construction.pdf#page=1) and specify the qualifications. The local sent someone. He could fill the position without advertising it or interviewing candidates.
+
+One account concerns a crew transfer. The other describes hiring through the union. A third possibility is a **recall**. A former employer asks for a particular person back after a layoff. The distinction changes what paperwork to look for, who else gets a chance at the work and sometimes what happens to a worker’s place in line.
+
+## Getting in
+
+[Great Lakes sponsors apprentices](https://www.greatlakesway.com/apprenticeships/) and describes paid work alongside classes. Its list includes carpenters, cement masons, finishers, laborers, millwrights, operating engineers, pile drivers and Teamsters. The [contractor directory](https://contractorsassistance.org/member-directory/caa/member/175) associates the company with Operating Engineers 18, Laborers 310 and 758, Cement Masons 404, and carpenters, millwrights and pile drivers under the Indiana/Kentucky/Ohio council. There’s evidence for at least one other local. [Local 860’s own paper](https://www.laborers860.com/wp-content/uploads/2017/02/860_Spring_09_Proof.pdf#page=19) put apprentice **Langston Martin** at Great Lakes in spring 2009. He had completed classes at the statewide training center and taken more at the union hall.
+
+**Lorena Moreno** got [a Great Lakes offer after an on-site interview](https://jobcorpsnews.org/cleveland/cleveland-job-corps-enters-northeast-ohio-carpenters-apprenticeship-contest) at the Northeast Ohio carpentry apprenticeship contest in 2018. Cleveland Job Corps students helped set up work areas alongside instructors and fourth-year apprentices. The report stops short of Moreno’s first paycheck. Great Lakes also [advertised directly for experienced bridge carpenters](https://www.greatlakesway.com/job-opportunities-2/) who belonged to the union or would join. Experience forming concrete at a water plant could count. The ad describes a normal 40-hour week. It gives no annual minimum.
+
+For an example of who gets considered before a job starts, [Ohio’s transportation department required 10,000 training hours](https://newenglandconstruction.news/CON/article/07E3DFF0-cleveland-s-opportunity-corridor-project-bolsters-economic-activity-and-involvement-of-new-workers-and-subcontractors) on Section 2 of Cleveland’s Opportunity Corridor, the Great Lakes/GPD design-build section. Residents of wards 4, 5 and 6 could qualify. The hours included professional work as well as the trades. Section 3 went to Kokosing with Michael Baker International. Its separate targets and reported hours can’t tell us how many trainees Great Lakes retained.
+
+## Pile drivers and carpenters
+
+[Central Midwest Carpenters](https://www.cmwcarpenters.com/faqs/) tells laid-off members to contact their representative immediately and register for work. Calls or texts can go to members of a particular local with the skills needed elsewhere. Members can also phone contractors that have signed an agreement or find work through people they know. [Local 1090](https://www.cmwcarpenters.com/local/1090/) represents both millwrights and pile drivers. Its name on a directory page cannot establish who supplied a particular ride crew.
+
+The provisions below describe covered work. To apply one to a worker, identify the employer, trade, site, dates and agreement for that work package. Great Lakes’ [statement that it uses union labor](https://www.greatlakesway.com/100-union-contractor/) alone won’t do it. The later agreements also cannot establish how Fox staffed the 2010s road job.
+
+The [Northern Ohio heavy-highway agreement, May 2023 through April 2028](https://www.ceacisp.org/sites/default/files/2024-04/Northern%20Ohio%20HH%20CBA%20%20-%20Amendment%201.pdf#page=13) includes Erie County. Its scope covers deep foundations, distinguishes power site work from building construction and expressly includes solar and wind farms. Millwright work has separate agreements. See the opening scope clauses and §§2.1, 3.3–3.11.
+
+| On covered work | What the agreement provides |
+| --- | --- |
+| A contractor needs more people (§§8.1–8.3) | Local hiring has priority, subject to exceptions. The contractor can request a registered worker by name in writing. If the union can’t supply qualified people within 48 hours, excluding weekends and holidays, the contractor can hire elsewhere and must report the names and hire dates. |
+| A job ends or work runs short (§§8.2, 9.6, 11.8) | The contractor can move members among jobs within the specified jurisdiction. A union transfer to another employer requires both contractor and worker consent. During a temporary shortage the steward goes last and comes back first. For termination the agreement specifies an hour’s notice and sets conditions for paying on the next payroll. |
+| A crane drives or extracts piling (§§12.1E, 12.2G) | At least two journeyman pile drivers and a foreman on that crew. A pile driver works detached controls. Controls attached to the crane belong to an operating engineer. The 904 piles on Siren’s Curse can’t be converted to a headcount. |
+| A diver comes out of the water (§12.3B) | On this marine work a diver joins the regular crew between diving operations. Compare [what divers actually did on deck elsewhere](underwater-welding.md#who-gets-the-radio). |
+
+## The operator’s place on the list
+
+[Local 18’s answers to members](https://oe18.org/members/member-faq/) include a question from someone expecting to go back to the **same company next year**. The union still says to register. Otherwise it can’t confirm out-of-work status to the unemployment office. Registration is in one district at a time. A member can exclude counties in writing. The local tells members to notify the district within 24 hours of a direct recall. In [July 2021](https://oe18.org/wp-content/uploads/2021/12/JULY-2021-BUCKEYE-WEB.pdf#page=1) it reported apprentices using layoffs to complete required training hours while some members were getting their first calls in a long time.
+
+The [Ohio Contractors Association agreement with Local 18](https://www.ohiocontractors.org/ItemDetail?Category=AGREE&iProductCode=27OPAGREE) runs from May 2024 through April 2027. [Article III, printed pp. 14–19](https://fliphtml5.com/yrwbg/OCA-2024-2027-Final-Agreement-protected/) spells out how the list can work.
+
+* **Still on payroll.** A transfer between projects within Local 18 territory requires the employer to notify the district the worker leaves (§21I).
+* **Off payroll.** One route to rehire by name requires work for that employer in the jurisdiction in the preceding 24 months, 24 months’ residence in Ohio or a contiguous county, and registration in district groups A–E. The request goes through the district (§21I). Meeting those conditions doesn’t guarantee a call.
+* **Waiting.** Applicants confirm availability within 30 days of registration or renewal. The second consecutive refusal drops the applicant to the bottom of the group. A missed contact alone doesn’t count as a refusal. A request for a special skill can move the first person with that skill ahead of others (§21E–F, K).
+* **A short assignment.** Ordinarily, employment ending before 31 accumulated working days restores the previous place. One-day jobs don’t count toward 31. Relief work, quitting and failing to show have special rules (§21E).
+* **Short Term Job Group.** This is a separate arrangement for Group A eligible applicants and fourth-year apprentices needing time to qualify for unemployment benefits. The limits are two days a week and eight a month. This work cannot generate recall rights or lead to transfer to another project under the arrangement (§24).
+
+[Local 18’s business manager wrote in February 2022](https://oe18.org/wp-content/uploads/2022/02/2022-02-FEB-IUOE-WEB.pdf#page=3) that most operators experienced annual layoffs. He recommended being able to run several machines. Bowman appears on an excavator and a compactor in the [Dean Road captions](great-lakes-construction.md). We don’t know whether versatility got him the job.
+
+## Who gives the millwright orders?
+
+For work covered by the [2023–27 Northeast Ohio building agreement, Article XXVI, D–H](https://cleveland.bldgtrades.org/sites/default/files/2024-04/IKORCC%20NEO%20Building%202023%20-%20Amendment%201.pdf#page=32), a millwright crew has at most one working foreman and six journeymen. With three or more working foremen supervising one contractor’s millwright job, a working general foreman takes management instructions and passes them to the working foremen. They direct the millwrights. The 40-hour guarantee for a working foreman depends on the job continuing Monday through Friday.
+
+The [2026–31 northwest Ohio agreement with Local 1090, §§10 and 25–27](https://carpenterslocal351.com/data/CBA%20MW-Contract%20May%201%202026%20-%20April%2030%202031.pdf#page=5) shows where to look for dates. The contractor may hire directly or request journeymen. The new hire must tell the union the contractor, site and hire date within 24 hours. At layoff or discharge the contractor sends names, dates and reasons in writing. **Sandusky County** is on that agreement’s list. The **city of Sandusky** is in [Erie County](https://www.eriecounty.oh.gov/AboutErieCounty.aspx). This agreement supplies no evidence of a Cedar Point dispatch in 2024.
+
+## Can you afford to stay?
+
+For **laborers**, [Ohio’s 2025–28 highway agreement, §§18–22](https://www.ohldc.com/wp-content/uploads/2026/02/4869A-Highway-Agreement.pdf#page=20) starts with an offer and acceptance of a transfer and proof of good standing. A local contractor can recall eligible people who worked for it within the preceding year and must get at least half its additional help through the local. The home office or a qualifying regional or division office established for at least a year determines which jurisdiction counts as local.
+
+Under the general traveling-contractor provision, staffing starts with a transfer, one local hire and two more transfers. After that it’s two hires through the local per transfer. The next paragraphs give separate sequences and county exceptions. Water and sewer work, for example, starts with two transfers and then a local hire where that rule applies. A single contractor can arrive with some of its crew and meet the rest on site.
+
+For **cement masons**, the [Ohio Contractors Association text, §§74, 76–77](https://plastererscementmasons109.com/wp-content/uploads/2025/05/OCA-agreement-2025-2028.pdf#page=25) addresses a contractor stopping concrete work for more than two days and leaving masons idle. They may request discharge, settle pay under §74 and seek work elsewhere. Someone away from home paying room and board can request release for lack of work when the hours won’t justify staying. Great Lakes’ Chris Stutz appears on the [bargaining committee](https://plastererscementmasons109.com/wp-content/uploads/2025/05/OCA-agreement-2025-2028.pdf#page=29). The cover gives 2025–28 but §91 prints April 30, 2025. The discrepancy leaves the term to be confirmed for any particular job.
+
+## What people did when work stopped
+
+| Record | What happened next |
+| --- | --- |
+| Great Lakes · a separation | In [*Hank v. Great Lakes Construction*, pp. 2–3](https://www.opn.ca6.uscourts.gov/opinions.pdf/19a0535n-06.pdf#page=2), a Local 18 sandblaster who began in October 2007 signed a January 2016 agreement after a dispute. He received unemployment benefits, gave up recall and agreed not to reapply. Here a layoff ended employment with the firm permanently. This was an individual settlement. |
+| Great Lakes · winter work and classes | [Crews poured a Cincinnati I-471 bridge deck in January](https://www.greatlakesway.com/wp-content/uploads/0317-191-GLWAY-Newsletter-Spring-2025-lo.pdf#page=1) after a fire. [The company later reported nearly 300 winter training participants](https://www.greatlakesway.com/wp-content/uploads/0317-197-GLWAY-Newsletter-Spring-2026-lo.pdf#page=3). The accounts don’t identify who was on layoff or who was paid for class. For field maintenance technicians, [Local 18’s permanent shop provisions, Exhibit D §5, p. 75](https://fliphtml5.com/yrwbg/OCA-2024-2027-Final-Agreement-protected/) contemplate temporary shop work from November 1 through May 1 at the shop rate with master-agreement benefits. No individual assignment follows from this clause. |
+| Local 18 · another wind contractor | [January 2020](https://oe18.org/wp-content/uploads/2020/11/JAN-2020-BUCKEYE-WEB.pdf#page=10). White Construction crews at Scioto Ridge were on winter layoff after backfilling 75 turbine foundations. [June](https://oe18.org/wp-content/uploads/2020/05/JUNE-2020-BUCKEYE-WEB.pdf#page=10). Tower crews were working. [August](https://oe18.org/wp-content/uploads/2020/09/AUG-2020-BUCKEYE-WEB.pdf#page=12). Olen Troyer was unloading components with a crane. The project restarted. The reports do not identify Troyer among those laid off. |
+| Local 860 · another bridge contractor | [Stephanie Cochran](https://www.ohiolaborers.com/wp-content/uploads/2018/02/Fall-2013.pdf#page=9) worked on bridge painting and demolition for Cosmos Industrial. Laid off in mid-November, she took two classes at the Drexel J. Thrash Training Center and signed up for six more. She met other laborers there. We have no figure for her winter income. |
+| Ohio laborer · a call declined | [Dan Russell](https://www.ohiolaborers.com/wp-content/uploads/2018/02/Summer2013.pdf#page=6) finished a machine pit in Marion and was laid off for winter. In spring he declined the contractor’s offer to return below union scale. He said he’d seek work through the hall. The next job he describes was on a Kokosing pipe crew. On a short call with an unnamed employer, the foreman needed someone who could drive a dump truck. Russell could. He recalls staying eight years. |
+
+The [Ohio laborers’ apprenticeship program](https://oltapp.com/apprentice-qa/) tells apprentices to get on the out-of-work list immediately. The [district council](https://www.ohldc.com/oluy-feb-21/) flags a second problem with a long winter. The hours worked in the previous season may be too few to carry health coverage until employers start reporting hours again. We have no evidence that any of the workers above lost coverage.
+
+## Finding the missing summer
+
+The [spring 2025 Great Lakes newsletter](https://www.greatlakesway.com/wp-content/uploads/0317-191-GLWAY-Newsletter-Spring-2025-lo.pdf#page=3) identifies **486-23** as Top Thrill 2 (p. 4) and **555-24** as Siren’s Curse (p. 3). The same issue describes electronic timecards. The [2026 award listing](https://www.greatlakesway.com/awards-achievement/) records a craftsmanship award for Siren’s Curse. The [crew list published by the awards program](https://clevelandcraftsmanship.com/award-winners/craftsmanship-award-winners) reviewed here starts with 2025. A full 2026 citation may name the crew.
+
+For a worker willing to share an account, start with the last day on 486-23. **Who gave you your next reporting address?** Was the employer on the next pay stub the same? When did you first get paid for work there? Did you sign the list, take a different call, travel, go to class or wait? Ask separately about 555-24. A worker could have held several jobs before November or stayed with Great Lakes the whole time.
+
+With permission, compare a redacted crew list or timecard to a transfer notice, dispatch or recall and the next pay period. Record hours worked separately from travel expenses, benefits and any weeks without earnings. A blank between two project numbers alone establishes none of them.
+
+[Follow the workers and suppliers](great-lakes-construction.md) · [Connections and open questions](connections.tsv)

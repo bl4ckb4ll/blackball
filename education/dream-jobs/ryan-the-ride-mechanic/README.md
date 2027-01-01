@@ -524,7 +524,7 @@ A mechanic asks to trade assignments with Ryan. Ryan’s ride hardly ever breaks
 
 ## Ride updates and park news
 
-[Who built the foundations for Top Thrill 2?](../connections.md#who-poured-the-concrete) Follow the contractor to another Cedar Point coaster and three Ohio power projects.
+[Who built the foundations for Top Thrill 2?](../connections.md#who-poured-the-concrete) Follow the contractor to another Cedar Point coaster and three Ohio power projects. [What other jobs did Great Lakes have in Sandusky between the rides?](../great-lakes-construction.md#between-the-two-coasters)
 
 | Published | Title | Format | Length |
 | --- | --- | --- | ---: |
