@@ -1,43 +1,81 @@
 # Blackball · Area studies
 
-December 19, 2026. Institutional course evidence for [Blackball](https://github.com/bl4ckb4ll/blackball/tree/51159a6d14e3d03a498b300f65385f82f9b7cdf6/education). The first comparison follows a Harvard seminar through Safavid history, philosophy and poetry. The second compares a novel and a history of migration for a paper at UT Austin. The reader also compares course lists for Ukraine, Poland, Lithuania and the Near East.
+December 31, 2026
 
-## Coverage
+What did an intermediate Polish class do every other Friday? At Kansas, students discussed essays from *Shortcuts to Poland*. The instructor also assigned the book’s two quizzes and a 1,000-word reflection. [Her account](https://cte.ku.edu/vassileva-karagyozova/2019) explains the work. [The certificate](https://sges.ku.edu/certificates) counts PLSH 204 for three hours. [The BA](https://catalog.ku.edu/liberal-arts-sciences/slavic-languages-literature/ba/) treats it as preparation outside the 27 major hours.
 
-The **Programs** tab indexes 74 programs and tracks in 41 geographic groupings at 35 U.S. schools. The **Courses** tab contains reading lists associated with 41 programs at 21 schools. Of the 50 programs previously missing lists, 17 now have reading evidence. Four newly indexed programs have lists as well. The other 33 programs still have only catalog evidence. The sample includes degrees, tracks, minors and certificates. The Lithuanian minor at Illinois Chicago is historical.
+## Which gaps closed?
 
-| Course subject | Course lists | Reading records |
+The [December 19 collection](https://github.com/bl4ckb4ll/blackball/tree/1ba2d324ca02f2c97995c629014461a2391b7ec2/education/regional-studies) had 74 programs, including 33 with only catalog evidence. [Follow those same 33](data/follow-up.tsv) or choose **Programs → Evidence → December 19 gaps** in the reader.
+
+- **10 now have named materials.** These range from submitted UCLA syllabi to a proposed Armenian lesson at Berkeley. One Illinois essay shows what one student read. The Berkeley Tibetan minor has a Japanese elective with a syllabus. Its three Tibetan core courses still lack lists.
+- **Two have project evidence alone.** Illinois describes a creative final project. Indiana reports a project with students in Kyiv. Both remain in the reading gaps.
+- **21 still have only program rules.** These include the historical Lithuanian minor at Illinois Chicago and the Ukrainian programs at Berkeley and Michigan.
+
+Of 62 newly indexed programs, 32 have named materials and 30 have only rules. The [current gaps](data/gaps.tsv) therefore contain 53 entries, including the two projects. A named work can be one example, an elective or a prerequisite. It takes only one such link to leave that table. The course notes explain what each link proves.
+
+| Evidence | December 19 | December 31 |
 | --- | ---: | ---: |
-| Near East, including Middle Eastern Studies | 14 | 96 |
-| Ukraine | 7 | 65 |
-| Poland | 6 | 157 |
-| Lithuania | 7 | 50 |
-| Iran and the Persian-speaking world | 3 | 47 |
-| Turkey and the Ottoman Empire | 3 | 56 |
-| Other geographic fields | 53 | 611 |
-| All | 93 | 1,082 |
+| Institutions with program rules | 35 | 58 |
+| Programs, tracks, minors and other options | 74 | 136 |
+| Programs with at least one named work | 41 | 83 |
+| Courses with named works | 93 | 177 |
+| Reading and film entries | 1,082 | 2,285 |
+| Comparisons | 28 | 31 |
 
-The place filter under Programs follows the credential. Under Courses it follows the class topic or regional context. For example, UT Austin offered Russia and Ukraine in World History under a broader degree. Lithuanian students at Washington can count a Baltic course as an option. A title can recur across classes and languages. The 1,082 rows count course uses of readings, including individual selections and sample titles.
+The course index has **179 records**, including the two projects without titles. Twenty courses serve more than one program and each course appears once in the totals. The 1997 Indiana course on Chinese Inner Asia has no confirmed degree link. We recorded **153 assignments, activities and assessments across 50 courses**. A task and a reading on the same date need additional evidence to establish that the task uses the reading.
 
-This edition leaves out U.S. American Studies, Jewish Studies and Whiteness Studies. Native American and First Nations studies remain undecided. The earlier Hawaiian Studies sample is set aside as well. Latin America, the Caribbean, Canada and Mexico remain in scope. These decisions apply to programs. Works by any author on a course list are eligible.
+## Compare the coursework
 
-The earlier area studies reader had SHA-256 `069a8f1da0c1e58a8a7ef1c87f4a2b6aa80274ff045b7b75fcd4b36a3dc9a89b`. This edition retains all 621 reading IDs across 57 lists and adds 461 reading records across 36 lists. To isolate the additions choose **Courses → Show → New in this edition**. The separate **Recovered from Common Crawl** filter shows the four schedules found by scanning department sites. **data/additions.tsv** records new course IDs and the timestamps for those four captures.
+- **Mongolia.** [Indiana’s fall 2005 syllabus](https://exeas.weai.columbia.edu/downloads/syllabi/pdf/modern-mongolia.pdf) places Goldstein and Beall in a week on democratic transition. [SIT’s sample](https://studyabroad.sit.edu/wp-content/uploads/2019/09/2019SFA-MFR-ASIA3020.pdf#page=4) pairs the same book with *Wolf Totem* during a rural homestay.
+- **East Asia.** Compare Wesleyan’s CEAS 207 in [spring 2019](https://owaprod-pub.wesleyan.edu/reg/%21wesmaps_page.html?crse=015162&stuid=&term=1191) and [spring 2023](https://ordsprod-pub.wesleyan.edu/reg/%21wesmaps_page.html?crse=015162&facid=NONE&stuid=&term=1231). The first entry offers examples including a Korean memoir and a Mongolian film. The second names selections from four Chinese novels.
+- **Africa.** In [Florida’s fall 2021 AFH 2000](https://africa.ufl.edu/wp-content/uploads/sites/205/AFH-2000-Syllabus-F.2021.pdf), the *Homegoing* essay counted for 20%. The syllabus identifies the book and due date but leaves the prompt for later.
+
+The place under **Programs** follows the credential. Under **Courses** it follows the class topic or regional context. A work in two different classes counts twice. One selection can be a chapter, an excerpt, a film or a whole book.
+
+| Course subject | Courses | Readings and films | Tasks |
+| --- | ---: | ---: | ---: |
+| Near East | 24 | 357 | 10 |
+| Poland | 18 | 295 | 8 |
+| East Asia | 11 | 242 | 13 |
+| Lithuania | 16 | 228 | 0 |
+| Ukraine | 19 | 189 | 11 |
+| Central Europe | 4 | 144 | 15 |
+| Africa | 11 | 130 | 32 |
+| Mongolia | 13 | 106 | 39 |
+| Central and Eastern Europe | 1 | 26 | 4 |
+| Czechia | 2 | 4 | 6 |
+| All other subjects | 60 | 564 | 15 |
+| **Total** | **179** | **2,285** | **153** |
+
+## Where to look next
+
+[Campus coverage](data/directory.tsv) joins 50 of 325 US reporting institutions to at least one program, including 29 with named course materials. The other 275 have no indexed rules here. Among them, Dickinson, Brown and Bowdoin report the largest 2025 first-major counts across the selected fields. These are school-level leads. A single minor can put a campus on the map without explaining any particular federal completion category.
+
+[Institution matches](data/institutions.tsv) use the campus UNITID. Eight institutions, including Warsaw and Alberta, have no match in this selected US directory. The registry includes degrees, minors, certificates, historical rules and study abroad. It omits US American Studies, Jewish Studies and Whiteness Studies. Native American, First Nations and Hawaiian Studies remain outside this edition. Latin America, the Caribbean, Canada and Mexico remain in scope. These choices apply to programs. Authors and titles within a course stay eligible.
+
+## Check the evidence
+
+- [Programs](data/paths.tsv) link to [course documents](data/courses.tsv) by course ID. Check the term, document type and eligibility note. A course number can match across decades. A submitted syllabus can document a plan without establishing what a later class read. The [supporting sources](data/context.tsv) and [review log](sources/reviews.tsv) include additional rules, earlier versions and page or section references.
+- Of the 86 additional course records, 45 come from direct review and 41 adapt [Syllabus’s regional collection](https://github.com/bl4ckb4ll/syllabus/tree/f9e71225530fe46fe125520ed0c9384fb112df6a/reading-room/source/regional). These contribute 307 and 896 [reading entries](data/readings.tsv) respectively. The review log retains the Syllabus document hashes. Direct reviews give locators and may use indexed copies. They carry no new file digest.
+- [Selection status](data/selection-status.tsv) covers all 1,203 additions. The documents identify 222 required, 646 scheduled, 55 optional and 280 listed selections. Scheduled items appear in a teaching sequence. A listed item may be an example. These labels describe the document, including proposals. Earlier entries keep the qualifications in their portion and course notes.
+- [Student work](data/tasks.tsv) records expectations, grading and deadlines where available. Some rows group multiple quizzes or presentations. The 153 rows include two tasks added to a previously indexed class. [Comparisons](data/comparisons.tsv) select examples. [History overlaps](data/overlaps.tsv) preserve 37 earlier matches to 43 history entries.
+- [December 19 receipts](sources/documents.tsv) preserve checks of 186 URLs. In that pass, 65 yielded PDFs and 88 yielded HTML. The other 33 returned errors, redirects or interim responses, including 404s for two Pittsburgh Polish syllabi. Those receipts do not cover all 338 URLs in the combined register. Run `node src/check-sources.mjs fetch /absolute/cache` to write a separate recheck.tsv in an external cache. The script needs Poppler for PDFs. Use `offline` with a populated cache to check existing copies.
+- The [December 19 additions](data/additions.tsv) identify 461 entries across 36 course documents. The reader keeps their filter separate from **New in this edition**. To reproduce the earlier history links, pass the [pinned history data](https://github.com/bl4ckb4ll/syllabus/tree/19b1045c8e0aa8df5f1428590a86d317c10a16c0/reading-room/web/data) directory to `src/history.mjs`. A second argument of `candidates` shows possible matches.
 
 ## Rebuild the reader
 
-Node 22 or newer can build the HTML without a network connection. Run `node build.mjs Blackball-area-studies-expanded.html` from this directory. Expected SHA-256 is `c1a924fbad8c0d265b1fdd251532e42b6be539fc8f701512c63ea0d3212d16ba`. Font licenses are embedded and included under assets.
+From this directory, use Node 22 or newer. The build runs offline. Font licenses are embedded and included under assets. Regenerate the campus and gap tables with `node src/coverage.mjs` after editing evidence. The build checks both against the source tables.
 
-With Playwright installed and CHROMIUM pointing to Chromium, run `node src/ui.test.cjs Blackball-area-studies-expanded.html`. An optional second argument gives an existing screenshot directory. The offline tests used Chromium 158 at 320, 360 and 1280 CSS pixels, including dark mode, both sets of geographic filters, selections by course and subject, Cyrillic and accent-insensitive searches, comparison navigation and the school directory.
+```text
+node --test src/coverage.test.mjs
+node build.mjs Blackball-regional-studies.html
+node src/ui.test.cjs Blackball-regional-studies.html
+```
 
-## Read the tables
+The UI test needs Playwright. Set CHROMIUM to the Chromium executable if it differs from /usr/bin/chromium. An optional second argument gives a screenshot directory. The offline tests cover 320, 360 and 1280 CSS pixels, dark mode, regional filters, task searches, shared courses, the previous gaps, comparisons, accent-insensitive and Cyrillic searches, and campus navigation. The expected HTML SHA-256 is `77ab077a455d1647d1ce6427e853ddb2a3700c57c356ba69d1a0f380a2ade6ed`.
 
-* **data/paths.tsv** links a program to its school, credential, rules, source and course IDs. An empty course field means no reading list was collected for that program. **data/courses.tsv** gives term, course number, course source, possible place in the curriculum and uncertainty about eligibility. **data/context.tsv** adds supporting sources. Catalog dates can differ from teaching dates.
-* **data/readings.tsv** is a manually reviewed selection. Subjects are editorial. Check the portion field before interpreting a title. Of 93 lists, 58 are syllabi, one is a proposed syllabus, 12 are schedules and the others include booklets, descriptions and examples. Ohio State’s submitted Spring 2024 syllabus for SLAVIC 2345.20 appeared in a course proposal. It does not establish the readings used in Spring 2025. The indexed proposal now redirects to sign-in. Johns Hopkins lists one planned Spring 2027 class. Harvard concentration credit for ISLAMCIV 162 remains unconfirmed. Washington’s Danish major lists SCAND 232 when taken for DAN 490 credit. One Columbia document covers two tentative term schedules. Pittsburgh’s Spring 2019 cover lists three required volumes. A fall calendar supplies 26 individual story entries, with no confirmed dates for that spring. Princeton’s NES 247 lists 15 examples across offerings. Utah HIST 1310 mixes required and suggested readings. The course entries distinguish these cases.
-* **data/comparisons.tsv** selects examples for the 28 comparisons. **data/overlaps.tsv** connects 37 of the area records to 43 history entries. The selection checks work identity where possible and keeps the original translators and page ranges visible. **src/history.mjs** takes the path to the [pinned history data](https://github.com/bl4ckb4ll/syllabus/tree/19b1045c8e0aa8df5f1428590a86d317c10a16c0/reading-room/web/data). Use a second argument of `candidates` to see possible title matches. Omit it to rebuild the reviewed history subset.
-* **sources/documents.tsv** lists 186 distinct institutional source URLs, omitting fragments. A second direct request returned 65 PDFs and 88 HTML pages. The other 33 requests returned an interim response, redirect or error. Some pages were read from indexed public copies. In particular both Pittsburgh Polish syllabus URLs returned 404 on direct recheck. A successful response can also reflect a later revision.
-* **src/check-sources.mjs** accepts `fetch` or `offline` and an external cache directory. Poppler extracts text from PDFs. The script rewrites the receipt table. Preserve the original receipts when rechecking live pages. Offline mode cannot reconstruct a past error from an absent file. Document bodies stay outside the project.
-
-## Discovery and Common Crawl
+## December 19 discovery and Common Crawl
 
 The U.S. **Schools** tab uses 32 selected [NCES Area Studies](https://nces.ed.gov/ipeds/CipCode/cipdetail.aspx?cip=05.01&y=56) codes in **sources/codes.tsv**. Broad residual categories and U.S. fields are omitted. The importer selects level 5 in the 2024 revised and 2025 completion files. Of 325 institutions, 254 report first majors, 25 show awards only as second majors and 46 have zero counts. A blank means there was no corresponding row. Across the two years 832 institution and field pairs appear in 25 codes. A school’s presence establishes no particular correspondence between a catalog listing and a federal field.
 
@@ -65,6 +103,6 @@ The department scan uses the pinned index from the first command. It searches th
 
 ## Finding copies
 
-Each reading has an Archive.org search and an AbeBooks affiliate search. The 193 direct reading links use 137 destinations. Some are excerpts, alternative translations or original-language editions. Five returned 403 or 503 on recheck and carry warnings. **src/check-texts.mjs** refreshes **sources/open-links.tsv**. Of 250 reviewed Archive catalog matches by course use, 212 report restrictions and 38 have unverified access. A work can appear in a different edition or collection. Two selections match the SMS reader’s translations by Samuel Butler. The Iliad discussion concerns Book 23 and the Odyssey discussion concerns Book 8. Phone links prepare a reading request that starts at Book 1.
+Each reading has an Archive.org search and an AbeBooks affiliate search. The December 19 edition supplied the direct links and Archive matches. The 193 direct reading links use 137 destinations. Some are excerpts, alternative translations or original-language editions. Five returned 403 or 503 on recheck and carry warnings. **src/check-texts.mjs** refreshes **sources/open-links.tsv**. Of 250 reviewed Archive catalog matches by course use, 212 report restrictions and 38 have unverified access. A work can appear in a different edition or collection. Two selections match the SMS reader’s translations by Samuel Butler. The Iliad discussion concerns Book 23 and the Odyssey discussion concerns Book 8. Phone links prepare a reading request that starts at Book 1.
 
 **src/access.mjs** takes six arguments in order. Supply a mode, the [history checkout](https://github.com/bl4ckb4ll/syllabus/tree/19b1045c8e0aa8df5f1428590a86d317c10a16c0), an external cache directory, [SMS books.json](https://github.com/Ashtray-Archer/sms-book-reader/blob/169136b01f998f86db525acd6604bf8aac7d8860/cmd/remote-reader/books.json), [AZ bin/abe](https://github.com/Ashtray-Archer/az/blob/249c02b5669c1f6c9682fa5848b1b946e147a7ce/bin/abe) and a trusted Grease executable. Use absolute paths and make jq available. Mode `catalog` checks affiliate and phone links. Mode `offline` also checks cached Archive responses. Mode `fetch` fills missing responses. Search order follows the full reading table. New responses can change hashes and require review. External caches are omitted. No purchase or message was sent.

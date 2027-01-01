@@ -1,13 +1,15 @@
 import {table,index,read,pathTo} from './src/io.mjs';
+import {coverage} from './src/coverage.mjs';
 import {plan} from './src/discovery.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions'];
+const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions'];
 export function load(){
   return {...Object.fromEntries(files.map(k=>[k,table('data/'+k)])),
+    followUp:table('data/follow-up'),reviews:table('sources/reviews'),selections:table('data/selection-status'),
     texts:table("sources/open-links"),leads:table('sources/leads'),documents:table('sources/documents'),ipeds:table('sources/ipeds-sources')};
 }
 function url(s){
@@ -25,23 +27,75 @@ function verifyAffiliate(row,b){
 export function verify(d){
   const books=index(d.readings),courses=index(d.courses),past=index(d.history);
   const docs=index(d.documents,'url'),programs=new Set(d.programs.map(p=>p.id));
+  // The 186 Common Crawl receipts are a fixed historical sample. Later
+  // document reviews have their own locators and provenance.
+  const reviewed=new Set(docs.keys()),schools=index(d.institutions,'school');
+  for(const r of d.reviews){
+    assert(r.key&&r.locator&&['course','program','earlier rule','support'].includes(r.type));
+    assert(['review','syllabus','area-20261219'].includes(r.origin));
+    if(r.origin==='syllabus')assert.match(r.sha256,/^[a-f0-9]{64}$/);
+    else assert.equal(r.sha256,'');
+    if(r.type==='course')assert.equal(courses.get(r.key)?.source,r.url,r.key);
+    if(r.type==='support')assert(courses.has(r.key),r.key);
+    if(r.type==='program')assert(d.paths.some(p=>p.url===r.url&&[p.school,p.program,p.level].join(' · ')===r.key),r.key);
+    url(r.url);reviewed.add(r.url.split('#')[0]);
+  }
+  const latest=index(d.reviews.filter(r=>r.type==='course'),'key');
+  const status=index(d.selections,'reading');
+  for(const r of d.selections){
+    assert(latest.has(books.get(r.reading)?.course),r.reading);
+    assert(r.locator&&['listed','required','scheduled','optional'].includes(r.status));
+  }
+  for(const b of books.values())assert.equal(status.has(b.id),latest.has(b.course),b.id);
+  for(const t of d.tasks){
+    assert(t.label&&t.work&&t.locator);
+    assert.equal(url(t.source).href.split('#')[0],url(courses.get(t.course).source).href.split('#')[0],t.course);
+  }
+  for(const s of schools.values()){
+    assert(d.paths.some(p=>p.school===s.school));
+    if(s.unitid)assert(programs.has(s.unitid));
+  }
   for(const c of courses.values()){
-    for(const ref of [c.source,c.program_url]){url(ref);assert(docs.has(ref.split('#')[0]),ref)}
-    assert(!c.unitid||programs.has(c.unitid));
+    assert.equal(c.unitid,schools.get(c.school)?.unitid,c.id);
+    for(const ref of [c.source,c.program_url].filter(Boolean)){url(ref);assert(reviewed.has(ref.split('#')[0]),ref)}
+    assert.equal(!c.program_url,c.level==='Unverified');
     assert(!/^(United States|Pacific Islands)$/.test(c.region));
     assert(c.rule&&c.school&&c.term&&c.code&&c.program&&c.kind);
-    assert(d.readings.some(r=>r.course===c.id));
+    assert(d.readings.some(r=>r.course===c.id)||d.tasks.some(t=>t.course===c.id),c.id);
   }
-  const attached = new Set();
+  const attached=new Set(),credentials=new Set();
   for(const p of d.paths){
+    const key=[p.school,p.program,p.level].join(' · ');
+    assert(!credentials.has(key),key);credentials.add(key);
     assert(p.note&&p.region&&p.program&&p.level&&p.school);
-    assert(docs.has(url(p.url).href.split('#')[0]),p.url);
+    assert(schools.has(p.school));url(p.url);assert(reviewed.has(p.url.split('#')[0]),p.url);
+    if(p.courses)assert.equal(new Set(p.courses.split('|')).size,p.courses.split('|').length,p.program);
     if(p.courses)for(const id of p.courses.split('|')){
-      assert(!attached.has(id)&&courses.get(id)?.school===p.school,id);
+      assert.equal(courses.get(id)?.school,p.school,id);
       attached.add(id);
     }
   }
-  assert.equal(attached.size,courses.size);
+  for(const c of courses.values())assert.equal(attached.has(c.id),!!c.program_url,c.id);
+  assert.deepEqual([...courses.values()].filter(c=>!c.program_url).map(c=>c.id),['iu-inner-asia']);
+  const named=new Set(d.readings.map(b=>b.course));
+  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),['iu-ukr223-s24','uiuc-ukr113-f22']);
+  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,83);
+  assert.equal(new Set(d.tasks.map(t=>t.course)).size,50);
+  assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,50);
+  const previous=new Set();
+  assert.equal(d.followUp.length,33);
+  for(const f of d.followUp){
+    const p=d.paths.find(p=>p.school===f.school&&p.level===f.level&&p.program===f.program);
+    assert(p&&!previous.has(p)&&f.finding,f.program);
+    previous.add(p);
+    assert.deepEqual([f.region,f.courses,f.url],[p.region,p.courses,p.url]);
+    assert.equal(f.evidence,p.courses.split('|').some(id=>named.has(id))?'named materials':p.courses?'project only':'program only');
+  }
+  const {gaps,directory}=coverage(d);
+  assert.deepEqual(gaps,table('data/gaps'));
+  assert.deepEqual(directory,table('data/directory'));
+  assert.equal(gaps.length,53);
+  assert.equal(directory.filter(i=>i.programs==='0').length,275);
   for(const r of d.context){
     assert(docs.has(url(r.url).href.split('#')[0]));
     assert(d.courses.some(c=>c.code.startsWith(r.prefix)));
@@ -127,17 +181,17 @@ export function verify(d){
     assert(host===r.domain||host.endsWith('.'+r.domain));
   }
   for(const row of d.ipeds)url(row.url);
-  for(const [name,n] of Object.entries({courses:93,readings:1082,phone:2,read:193,comparisons:28,history:43,overlaps:37,archive:250,paths:74}))assert.equal(d[name].length,n,name);
+  for(const [name,n] of Object.entries({courses:179,readings:2285,phone:2,read:193,comparisons:31,history:43,overlaps:37,archive:250,paths:136,tasks:153,selections:1203,institutions:58}))assert.equal(d[name].length,n,name);
   assert.equal(programs.size,325);
-  assert.equal(new Set(d.paths.map(p=>p.school)).size,35);
-  assert.equal(d.paths.filter(p=>p.courses).length,41);
+  assert.equal(latest.size,86);
+  assert.equal(d.paths.filter(p=>p.courses).length,85);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Sample list').length,15);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Mixed reading list').length,8);
 }
 export function render(d){
   verify(d);
   const font=name=>fs.readFileSync(pathTo('assets/'+name+'.ttf')).toString('base64');
-  const summary=[d.paths.length+' programs',d.courses.length+' course lists',d.readings.length.toLocaleString('en-US')+' reading records'].join(' · ');
+  const summary=[d.paths.length+' programs and tracks',d.courses.length+' courses',d.readings.length.toLocaleString('en-US')+' readings and films',d.tasks.length+' tasks'].join(' · ');
   const vars={data:JSON.stringify(d).replaceAll('<','\\u003c'),summary,script:read('src/reader.js'),instrument:font('instrument'),dmsans:font('dmsans')};
   const licenses=['instrument','dmsans'].map(k=>read('assets/'+k+'-license.txt')).join('\n').replaceAll('--','—');
   return read('src/index.html').replace(/%%(\w+)%%/g,(_,k)=>vars[k]).replace('</head>',()=>'<!--\n'+licenses+'\n-->\n</head>');
