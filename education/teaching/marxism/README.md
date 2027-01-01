@@ -4,9 +4,9 @@
 
 Goucher College offered *Critical Methods* in spring 2014. Arnie Sanders put Hemingway’s “Cat in the Rain” on the [schedule](https://faculty.goucher.edu/eng215/syllabus_view.htm) twice in a week. First came psychoanalysis. For [the Marxist criticism essay](https://faculty.goucher.edu/eng215/working_with_marxist_criticism.htm), Sanders asked students to read the story together with the bullfight on the preceding pages. The [take-home final](https://faculty.goucher.edu/eng215/final_take_home_essay_exam.htm) asked which methods they would keep or discard, and why.
 
-[Compare the same texts across classes](compare.md) · [Browse by title](titles/README.md) · [Readings and films](readings.tsv) · [Student work](assignments.tsv) · [Sources and limits](sources.md)
+[How students learn dialectics](dialectics.md) · [Compare the same texts across classes](compare.md) · [Browse by title](titles/README.md) · [Readings and films](readings.tsv) · [Student work](assignments.tsv) · [Sources and limits](sources.md)
 
-Open a course title for the instructor, assigned pages and student work. The last column leads to the original document. A requirement here applies to students taking that particular class. These records do not establish who had to enroll.
+Open a course title for the instructor, assigned pages and student work. The last column leads to the original document. The listings distinguish offerings, drafts and undated materials. The [Michigan example](dialectics.md#who-takes-the-course-and-who-chooses-the-question) shows how to check who had to take a course and who could choose the essay question.
 
 ## Reading Marx and using his economics
 
@@ -16,6 +16,45 @@ Open a course title for the instructor, assigned pages and student work. The las
 | UT Austin · Fall 2011 | [Introduction to Marxian Economics](courses/texas-eco357k-2011.md) | Begin volume I with part VIII. At the end of term explain which ideas you took up or set aside. | [Syllabus](<https://la.utexas.edu/users/hcleaver/357k/357ksyllabus.html>) |
 | Saint Louis · Fall 2021 | [Marx’s Capital](courses/slu-pols4740-2021.md) | Turn weekly summaries of *Capital* into a paper. Graduate students also compare Marxist and mainstream accounts of a subject. | [Syllabus](<https://www.slu.edu/arts-and-sciences/political-science/academics/-pdf/pols4740_5740_marxs_capital_groff_fall2021.pdf>) |
 | Chicago · Autumn 2024 | [Reading Marx’s Capital: A Critique of Political Economy](courses/chicago-phil26425-2024.md) | Read *Wage Labor and Capital* before the first meeting. Bring volume I to every class. | [Description](<https://philosophy.uchicago.edu/node/10106>) |
+
+## From Hegel to Marx
+
+| Where and when | Course | What to look for | Source |
+| --- | --- | --- |
+| Western Kentucky · Spring 2008 | [History of Philosophy II: Modern and Contemporary](courses/wku-phil303-2008.md) | One review question asks what *Aufhebung* does in Hegel. Another offers a choice involving Marx’s theory of historical change. | [Draft exam review](<https://people.wku.edu/jan.garrett/303/303finrv.htm>) |
+| UT Austin · Fall 2016 | [The Bad Boys of Modern Thought: Power, Money, Sex!](courses/texas-cms367-2016.md) | Compare Hegel with Plato, then read Bertell Ollman on Marxist dialectics. | [Schedule](<https://utdirect.utexas.edu/apps/student/coursedocs/nlogon/download/6627762/#page=9>) |
+| NYU · Spring 2021 | [Theories of Recognition: Hegel and Marx](courses/nyu-philga2300-2021.md) | Move from recognition and the master-slave dialectic to Marx on alienation, exchange and wage labor. | [Seminar syllabus](<https://www.academia.edu/44992124/Grad_Seminar_Syllabus_Hegel_and_Marx_NYU_Spring_2021_>) |
+| Florida · Spring 2019 | [Being Dialectical: The (Re)turn to Hegel in Contemporary Theory](courses/florida-eng6077-2019.md) | Read Hegel’s preface, C. L. R. James’s *Notes on Dialectics* and Adorno’s lectures. Try the method on a building, film or text for one project option. | [Schedule](<https://english.ufl.edu/wp-content/uploads/sites/45/ENG-6077-13D2-13561-Wegner.pdf#page=5>) |
+| Chicago · Winter 2024 | [Classical Theory, Undergraduate](courses/chicago-soci20005-2024.md) | Read *The German Ideology* before the midterm. Return to Hegel and Marx through Simmel’s account of objects as relations. | [Schedule](<https://home.uchicago.edu/~jlmartin/Syllabi/Syllabus%20for%20Classical%20Theory%20Winter%202024.pdf#page=5>) |
+
+## Dialectical materialism and political change
+
+| Where and when | Course | What to look for | Source |
+| --- | --- | --- |
+| Portland State · Spring 2022 | [Marxist Political Economy](courses/pdx-ec345-2022.md) | Read *The German Ideology* alongside a discussion of Hegel. Engels’s *Dialectics of Nature* is optional. | [Schedule](<https://www.pdx.edu/economics/sites/economics.web.wdt.pdx.edu/files/2022-03/EC345_Hall_Sp22MPH.pdf#page=4>) |
+| UMass Amherst · Undated | [Marxian Economics](courses/umass-econ305-undated.md) | The opening module assigns Lenin on dialectics. It names G. A. Cohen for the paper on historical materialism. | [Module 1](<https://www.umass.edu/economics/economics-305-marxian-economics-umass-amherst>) |
+| Williams · Spring 2014 | [Introduction to Comparative Politics: Nationalism, Religion, and State Power](courses/williams-psci204-2014.md) | After reading about shantytowns, use Marx and Engels to classify the residents. What would that tell you about their politics? | [Questions](<https://political-science.williams.edu/files/Syllabus204.pdf#page=5>) |
+| Portland State · Winter 2016 | [Foundations of Sociology I](courses/portland-soc301-2016.md) | Choose three or four passages from the *Manifesto* for discussion. Where do the authors admire modern industry and where do they criticize it? | [Discussion sheet](<https://web.pdx.edu/~tothm/theory/Discussion%20Prompt%20-%20Marx.pdf#page=1>) |
+| Boston University · Fall 2014 | [China: From Revolution to Reform](courses/bu-ir370-2014.md) | Read Mao on practice and contradiction together. Return to the question of contradictions in the party’s dealings with intellectuals. | [Schedule](<https://www.bu.edu/pardeeschool/files/2009/08/Syllabi_Fall-2014_IR370_Fewsmith.pdf#page=5>) |
+| Peking University · 2016–17, term 3 | [Philosophy and Politics in New China](courses/pku-30340067-2017.md) | Follow the two Mao essays in separate meetings, then the 1963–65 controversy over “One Divides into Two.” | [Course outline](<https://elective.pku.edu.cn/elective2008/edu/pku/stu/elective/controller/courseDetail/getCourseDetail.do?course_seq_no=BZ1617330340067_10725&kclx=BK>) |
+
+## Negative dialectics and literary criticism
+
+| Where and when | Course | What to look for | Source |
+| --- | --- | --- |
+| Princeton · Fall 2025 | [Marxism and Form: How to Read Dialectically](courses/princeton-eng568-2025.md) | Read *Lord Jim* and return to it with Jameson and Wynter. Do the same with *The Woman Warrior* and a new group of critics. | [Schedule](<https://paulnadal.com/Paul-Nadal-ENG-568-Graduate-Seminar-Marxism-and-Form-How-To-Read>) |
+| Bard Berlin · Spring 2020 | [Theodor Adorno, Negative Dialectics](courses/bard-berlin-pl211-2020.md) | Follow thirteen meetings on one book, down to the pages on identity, negation and reification. | [Schedule](<https://tools.bard.edu/wwwmedia/files/441464/51/PL211%20Theodor%20Adorno_Negative%20Dialectics_Jan%20Voelker.pdf#page=3>) |
+| Oregon · Fall 2014 | [Adorno and Benjamin](courses/oregon-phil463-2014.md) | Explain a concept in a short commentary. For the undergraduate final paper, develop the explanation into an argument about its merits. | [Paper instructions](<https://profile.uoregon.edu/sites/default/files/PHIL_463_563_Adorno_and_Benjamin_update.pdf#page=1>) |
+| CUNY Graduate Center · Fall 2023 | [Adventures in Marxism](courses/cuny-hist72400-2023.md) | Read Marx on commodity fetishism with Lukács and Merleau-Ponty. The draft also prints Marx’s account of his dialectical method. | [Draft syllabus](<https://www.gc.cuny.edu/sites/default/files/2023-05/Wolin%20Syllabus_Hist72400%20Fall%202023.pdf>) |
+| Colorado College · Fall 2011, Block 3 | [Critical Theory](courses/colorado-ph342-2011.md) | Take turns writing reactions to parts of *Dialectic of Enlightenment*. Give reasons for the reaction and identify the pages. | [Draft syllabus](<https://personalwebs.coloradocollege.edu/~dmcennerney/courses/CC-PH342-1112-03-Critical.pdf>) |
+
+## Cities and nature
+
+| Where and when | Course | What to look for | Source |
+| --- | --- | --- |
+| Michigan · Fall 2026 | [Advanced Urban Theory](courses/michigan-urp700-2026.md) | Why build a city landscape only to tear it down? One essay option asks what Harvey’s answer means for a group such as neighborhood residents. | [Essay choices](<https://public.websites.umich.edu/~sdcamp/urp700/assignments2026.html>) |
+| Rutgers · Fall 2016 | [Urban Geography: Dis/Possession](courses/rutgers-geog516-2016.md) | Read Marx on enclosure, then consider whether dispossession continues as capital accumulates. Read Robinson alongside Pulido on the water crisis in Flint. | [Schedule](<https://geography.rutgers.edu/images/stories/syllabi/516_2016.pdf#page=4>) |
+| Michigan State · Fall 1999 | [Environmental Sociology](courses/msu-soc865-1999.md) | Read Levins and Lewontin on ecology and reductionism. Return to dialectics with James O’Connor and the instructor, Alan Rudy. | [Schedule](<https://www.ept.org.cddc.vt.edu/uploads/2/4/4/3/24435137/rudy_syllabus.pdf#page=4>) |
 
 ## Philosophy, politics and later Marxists
 
@@ -68,7 +107,7 @@ The [Communist Party USA’s 2023 teaching schedule](compare.md#who-constitutes-
 
 ## Coverage
 
-[**24 course documents at 20 institutions**](courses.tsv) · [**507 reading and media entries**](readings.tsv) · [**87 assignment records**](assignments.tsv) · [**301 links** between tasks and readings](assignment-readings.tsv)
+[**43 course documents at 32 institutions**](courses.tsv) · [**856 reading and media entries**](readings.tsv) · [**172 assignment records**](assignments.tsv) · [**433 links** between tasks and readings](assignment-readings.tsv)
 
 The selections include individual units in broader courses. Several meetings can use the same book. [How to tell a required text from a choice or a lecture example](sources.md).
 
