@@ -71,6 +71,8 @@ Blackball takes the side of people whose labor, knowledge, losses, and needs dis
 
 [Whose labor sustains intellectual authority?](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md) records the author's December 6 corrections and connects the project's educational, historical, and workplace evidence. Experience directs attention; records, testimony, and research make the resulting account inspectable. A paper is a source to assess, not the authority that brings a condition of life into existence. Selection and explanation are part of the factual work. An unresolved detail belongs to its particular claim and does not erase the documented account around it.
 
+[See the whole person](WHOSE-LABOR-SUSTAINS-INTELLECTUAL-AUTHORITY.md#see-the-whole-person) applies to administrators too. A dean can be responsible for a decision while someone else sets the terms. Blackball asks what choices were open, who would bear the consequences and what evidence would change our judgment.
+
 ## Audits
 
 - [September 1–7, 2026 conversation-to-repository forensic audit](audits/2026-09-01--07-conversation-repository/README.md) — all 131 project conversations visible at the Sep 7 20:22 UTC snapshot plus recovered outside-snapshot history mapped to a 109-item substantive ledger, graded by research quality and default-branch/PR/branch state without filling the identified gaps.
