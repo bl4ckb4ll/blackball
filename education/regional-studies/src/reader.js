@@ -16,7 +16,7 @@ const terms=s=>norm(s).split(' ');
 const unique=xs=>[...new Set(xs)].sort((x,y)=>x.localeCompare(y));
 const split=v=>v?v.split('|'):[];
 const pageSize=25;
-let active='compare', choice='nomads',limit=pageSize;
+let active='compare', choice='anna',limit=pageSize;
 let courseKey='';
 const filter={q:'',region:'',field:'',school:'',option:''};
 const directory={q:'',state:'',field:'',coverage:''};
@@ -27,7 +27,8 @@ const countLabel=(n,s)=>n+' '+s+(n===1?'':'s');
 const notePhone='https://github.com/Ashtray-Archer/sms-book-reader/blob/169136b01f998f86db525acd6604bf8aac7d8860/REMOTE_READER.md';
 const additions=index(data.additions);
 const linkChecks=index(data.texts,"url");
-const newCourses=index(data.reviews.filter(r=>r.type==='course'),'key');
+const courseReviews=index(data.reviews.filter(r=>r.type==='course'),'key');
+const newCourses=new Set([...courseReviews.values()].filter(r=>r.edition==='2027-01-01').map(r=>r.key));
 const evidence=index(data.selections,'reading');
 const previous=p=>data.followUp.find(r=>r.school===p.school&&r.program===p.program&&r.level===p.level);
 const hasTitle=new Set(data.readings.map(r=>r.course));
@@ -76,7 +77,7 @@ function warning(c){
 function courseSources(c){
   const extras=data.reviews.filter(r=>r.type==='support'&&r.key===c.id)
     .map((r,i)=>link('Supporting source '+(i+1),r.url));
-  const review=newCourses.get(c.id);
+  const review=courseReviews.get(c.id);
   const programs=programsFor(c.id);
   if(c.code==='HIEA 111')extras.push(link('Degree rules','https://catalogarchive.ucsd.edu/08-09/curric/JAPN.html'));
   if(c.code==='01:565:475')extras.push(link('Course listing','https://alc.rutgers.edu/course-links-hidden/296-01565475'));
@@ -216,7 +217,7 @@ function courses(){
  ${dropdown('region','Region',unique(data.courses.map(c=>c.region)),filter.region,'All regions')}
  ${dropdown('field','Reading subject',unique(data.readings.map(r=>r.field)),filter.field,'All subjects')}
  ${dropdown('school','School',unique(names),filter.school,'All schools','long')}
- ${dropdown('option','Show', [['new','New in this edition'],['tasks','With student work'],['required','Required in new documents'],['scheduled','Scheduled in new documents'],['earlier','December 19 additions'],['crawl','Recovered from Common Crawl'],['all3','History, philosophy and literature together'],['history','Also in history'],['text','Online texts and alternate editions'],['phone','SMS reader editions'],['ba','Bachelor’s programs'],['cert','Certificates'],['minor','Minors'],['syllabus','Syllabi and schedules'],['sample','Sample lists only'],['mixed','Mixed reading lists']],filter.option,'All reading records','long')}
+ ${dropdown('option','Show', [['new','January 1 additions'],['december','December 31 additions'],['tasks','With student work'],['required','Marked required'],['scheduled','Marked scheduled'],['earlier','December 19 additions'],['crawl','Recovered from Common Crawl'],['all3','History, philosophy and literature together'],['history','Also in history'],['text','Online texts and alternate editions'],['phone','SMS reader editions'],['ba','Bachelor’s programs'],['cert','Certificates'],['minor','Minors'],['syllabus','Syllabi and schedules'],['sample','Sample lists only'],['mixed','Mixed reading lists']],filter.option,'All reading records','long')}
  </div><div id="results"></div>`;
  setupControls(filter,showCourses);showCourses();
 }
@@ -229,7 +230,7 @@ function showCourses(){
     const group=f.option;
     if(group&&!['required','scheduled','history','phone','text'].includes(group)){
       const levels=c.programs.map(credential);
-      if(!({new:newCourses.has(c.id),earlier:additions.has(c.id),tasks:c.work.length,
+      if(!({new:newCourses.has(c.id),december:courseReviews.get(c.id)?.edition==='2026-12-31',earlier:additions.has(c.id),tasks:c.work.length,
         crawl:!!additions.get(c.id)?.capture,cert:levels.includes('Certificate'),minor:levels.includes('Minor'),
         ba:levels.includes('Major'),all3:threeFields(c),syllabus:/syllabus|schedule/i.test(c.kind),
         sample:c.kind==='Sample list',mixed:c.kind==='Mixed reading list'})[group])continue;
@@ -292,8 +293,8 @@ function sources(){
  main.innerHTML=`<h2>What the records show</h2><p class="intro">A program rule tells you which classes can count. A course document tells you what one instructor listed or assigned. Different terms may use different books.</p>
  <div class="grid"><section><h3>What counts as a reading?</h3>
  <p>Each entry records a work or selection in a particular course. The same title can recur in different translations. Subjects describe the reading and reflect editorial judgment. Use the combined filter to see courses with at least one reading tagged in each of history, philosophy and literature.</p>
- <p>The index covers ${data.paths.length} programs and tracks. The December 19 gaps filter follows the same 33 programs across both editions. ${data.paths.filter(hasList).length} have at least one named work. Two more have project details alone. Open Student work in a course for assignments, assessments and their sources. A date shared by a task and a reading does not establish that the task uses that text.</p>
- <p>New selections distinguish required, scheduled, listed and optional works. The label belongs to the source shown. The UCLA proposal and Berkeley’s Armenian lesson plan document teaching plans. Their use in class is unconfirmed. One Illinois essay documents one student’s reading. A Japanese elective can count toward the Berkeley Tibetan minor, whose Tibetan core reading lists are still missing. Warsaw’s 2026L semester is spring 2027.</p>
+ <p>The index covers ${data.paths.length} programs and tracks. The December 19 gaps filter follows the same 33 programs across editions. ${data.paths.filter(hasList).length} have at least one named work. Three more have project details alone. Open Student work in a course for assignments, assessments and their sources. A date shared by a task and a reading does not establish that the task uses that text.</p>
+ <p>The December 31 and January 1 selections distinguish required, scheduled, listed and optional works. The label belongs to the source shown. The UCLA proposal and Berkeley’s Armenian lesson plan document teaching plans. Their use in class is unconfirmed. One Illinois essay documents one student’s reading. A Japanese elective can count toward the Berkeley Tibetan minor, whose Tibetan core reading lists are still missing. Warsaw’s 2026L semester is spring 2027.</p>
  <p>Ohio State’s submitted Ukrainian syllabus gives a proposed schedule. Johns Hopkins lists a planned spring 2027 class. Princeton’s NES 247 supplies 15 sample readings. Columbia’s two courses share one tentative schedule. The Spring 2019 Pittsburgh syllabus lists three required collections and 26 stories on a fall calendar. The individual story dates remain uncertain. Eight entries in Utah’s HIST 1310 come from a combined list of required and suggested readings. Villanova’s booklets describe planned readings. Undated synopses and earlier copies are labeled. School and course links appear with each list.</p></section>
  <section><h3>Following a book across courses</h3><p>${prior.size} regional records connect to ${hMap.size} entries from the earlier ${link('history collection','https://github.com/bl4ckb4ll/syllabus/blob/19b1045c8e0aa8df5f1428590a86d317c10a16c0/planning/2026-12-18-history/README.md')}. Check the portion, language and term in each entry. Several history records cover only part of a work.</p>
  <p>Every reading has an Archive.org search and an AbeBooks affiliate search. Of ${scans.size} linked Archive catalog records counted by course use, ${data.archive.filter(r=>r.access==='Access restricted').length} report restrictions. Access to the others is unconfirmed.</p>

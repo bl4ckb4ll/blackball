@@ -99,7 +99,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 157951	Western Kentucky University	KY	wku.edu	1	0	0	0
 160755	Tulane University of Louisiana	LA	tulane.edu	8	0	0	0
 160977	Bates College	ME	bates.edu	2	0	0	0
-161004	Bowdoin College	ME	bowdoin.edu	23	0	0	0
+161004	Bowdoin College	ME	bowdoin.edu	23	9	3	0
 161086	Colby College	ME	colby.edu	3	0	0	0
 162654	Goucher College	MD	goucher.edu	0	0	0	0
 162760	Hood College	MD	hood.edu	0	0	0	0
@@ -239,7 +239,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 211273	Bryn Mawr College	PA	brynmawr.edu	3	0	0	0
 211291	Bucknell University	PA	bucknell.edu	5	0	0	0
 211440	Carnegie Mellon University	PA	cmu.edu	0	0	0	0
-212009	Dickinson College	PA	dickinson.edu	30	0	0	0
+212009	Dickinson College	PA	dickinson.edu	30	8	2	2
 212106	Duquesne University	PA	duq.edu	0	0	0	0
 212197	Elizabethtown College	PA	etown.edu	0	0	0	0
 212577	Franklin and Marshall College	PA	fandm.edu	2	0	0	0
@@ -262,7 +262,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 216287	Swarthmore College	PA	swarthmore.edu	1	0	0	0
 216339	Temple University	PA	temple.edu	0	0	0	0
 216524	Ursinus College	PA	ursinus.edu	0	0	0	0
-217156	Brown University	RI	brown.edu	29	0	0	0
+217156	Brown University	RI	brown.edu	29	3	3	1
 217420	Rhode Island College	RI	ric.edu	0	0	0	0
 217819	College of Charleston	SC	charleston.edu	6	0	0	0
 217873	Claflin University	SC	claflin.edu	0	0	0	0
