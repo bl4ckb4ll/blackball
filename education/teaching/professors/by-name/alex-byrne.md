@@ -8,7 +8,7 @@ When you hallucinate, is there something you’re seeing? Byrne studies percepti
 
 [philosophy.mit.edu](<https://philosophy.mit.edu/byrne/>)
 
-[What makes two surfaces the same color?](#works-what-makes-two-surfaces-the-same-color) · [What the students wrote](#works-what-the-students-wrote)
+[What makes two surfaces the same color?](#works-what-makes-two-surfaces-the-same-color) · [What students were asked to write](#works-what-students-were-asked-to-write)
 
 <a name="course-1"></a>
 
@@ -53,7 +53,7 @@ _These descriptions are outside the directory’s task count._
 - <a name="read-ph-c2cf2ba688693f2c6a47"></a>Nativism · scheduled · Spelke, Elizabeth, **Initial Knowledge: Six Suggestions**, Cognition 50, no. 1–3 (1994): 431–45 · [HTML line 99](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-6e54981fe461b1d65d9d"></a>Nativism · scheduled · Pinker, Steven, **Fifty Thousand Innate Concepts (And Other Radical Theories of Language and Thought)**, In The Stuff of Thought: Language as a Window into Human Nature. Viking, 2008. ISBN: 9780143114246 · [HTML line 100](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-216cbad14bbc59d34130"></a>Nativism · scheduled · Papert, Seymour, **Papert on Piaget**, Time (March 29, 1999): 105 · [HTML line 101](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
-- <a name="read-ph-7a9556705de2898d9c02"></a>Nativism · scheduled · Botvinick, Matthew and Jonathan Cohen, **Rubber Hands “Feel**, Touch that Eyes See.” Nature 391, (1998): 756 · [HTML line 102](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
+- <a name="read-ph-7a9556705de2898d9c02"></a>Nativism · scheduled · Botvinick, Matthew and Jonathan Cohen, **Rubber Hands “Feel” Touch that Eyes See**, Nature 391, (1998): 756 · [HTML line 102](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-26cc1171799757f592f7"></a>Nativism · scheduled · Held, Richard, **Plasticity in Sensory-Motor Systems**, Scientific American 213, no. 5 (1965): 84–94 · [HTML line 103](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-8075cd628d6279466b9a"></a>Nativism · scheduled · Held, Richard, **Visual-Haptic Mapping and the Origin of Cross-Modal Identity**, Optometry and Vision Science 86, no. 6 (2009): 595–8 · [HTML line 104](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-574aca5bc451f42e63a4"></a>Nativism · scheduled · Pulum, Geoffrey K. and Barbara C. Scholz, **Empirical Assessment of Stimulus Poverty Arguments**, The Linguistic Review 18, no. 1–2 (2002): 9–50 · [HTML line 105](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
@@ -128,9 +128,9 @@ See also [Massachusetts Institute of Technology · Intentionality](#read-ph-a460
 
 [Back to Alex Byrne](#profile)
 
-<a name="works-what-the-students-wrote"></a>
+<a name="works-what-students-were-asked-to-write"></a>
 
-## What the students wrote
+## What students were asked to write
 
 <a name="work-writing"></a>**A rewrite changes the grade** · The two argument analyses must total at least five pages. The three papers must total at least fifteen. Students rewrite either the first or second paper. The two grades for that paper are averaged. Papers count for 60% of the course grade, recitations and the final exam for 20% each. The course credits both instructors. The handouts carry no individual bylines.
 
@@ -160,7 +160,7 @@ See also [Massachusetts Institute of Technology · Mental Pictures and Cognitive
 
 See also [Massachusetts Institute of Technology · CONSPEC and CONLERN: A Two-Process Theory of Infant Face Recognition](#read-ph-5cd94cf25f9c0f7236a7) · [Which premise went unstated?](#work-pinker) · [A rewrite changes the grade](#work-writing)
 
-<a name="work-imagery"></a>**What does scanning a mental map show?** · Define Kosslyn’s depictive account precisely enough to distinguish it from a propositional account. Pick two or three of Pylyshyn’s strongest objections and assess Kosslyn’s reply. Discuss the map experiment and whether brain imaging bears on the dispute. Students may argue that the question itself needs sharpening.
+<a name="work-imagery"></a>**What does scanning a mental map show?** · Define Kosslyn’s depictive account precisely enough to distinguish it from a propositional account. Choose the two or three objections by Pylyshyn you consider most important and assess Kosslyn’s reply. Discuss the map experiment and the relevance of brain imaging. The handout refers to three assigned TCS pieces. Blackball can identify two articles from *Trends in Cognitive Sciences* under Perception. The 1978 map study appeared elsewhere.
 
 [24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, both paragraphs](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn04.pdf>)
 
@@ -173,5 +173,11 @@ See also [Massachusetts Institute of Technology · Return of the Mental Image: A
 [24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, Chalmers and Nagel](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn05.pdf>)
 
 See also [Massachusetts Institute of Technology · How can we Construct a Science of Consciousness?](#read-ph-cc0cddc3b1247f60f9c6) · [Massachusetts Institute of Technology · What is it Like to be a Bat?](#read-ph-b7399a5db39bfafc9e3b) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-guidelines"></a>**How should a writer support an attribution?** · Argue for a thesis and check that the author actually holds the view you attribute to them. Cite a page for a controversial point or a section for HTML. List unassigned texts you relied on in a bibliography.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, points 3, 4 and 6](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn06.pdf>)
+
+See also [A rewrite changes the grade](#work-writing) · [What does scanning a mental map show?](#work-imagery)
 
 [Back to Alex Byrne](#profile)

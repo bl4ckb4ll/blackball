@@ -288,9 +288,9 @@ See also [Orange In](#work-orange) · [A recipe asks something of its reader](#w
 
 [Stacie Cassarino · UCLA · dissertation · 2014, pp. 89–91, Eggs, excerpt p. 91](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=101>)
 
-See also [Watch Child move the pan](#work-screen) · [What a drawing can carry](#work-hands)
+See also [Two omelet methods on The French Chef](#work-screen) · [What a drawing can carry](#work-hands)
 
-<a name="work-screen"></a>**Watch Child move the pan** · PBS lists two methods and a tomato sauce. Blackball links this episode so you can compare watching a demonstration with reading instructions.
+<a name="work-screen"></a>**Two omelet methods on The French Chef** · PBS describes two ways to make an omelet and a tomato sauce. The page reported the video unavailable on January 1, 2027. Compare that brief description with the rehearsal Cassarino finds in Child’s written instructions.
 
 [The French Chef · PBS · video listing · The French Omlette (PBS spelling) · episode description](<https://www.pbs.org/video/the-french-omlette-llslnf/>)
 
@@ -669,6 +669,14 @@ See also [Two pieces due on September 12](#work-border-story) · [What does the 
 [Stacie Cassarino · Mount Holyoke College · syllabus · Weeks 11 and 13 · Prose Poems and Experimental Lyrics &amp; Soundscapes](<https://commons.mtholyoke.edu/creativewriting2024/syllabus/>)
 
 See also [S\*PeRM\*\*K\*T and Tender Buttons](#work-mullen) · [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor)
+
+<a name="work-smith-flash"></a>**Could the piece for revision be a page long?** · Cassarino asks for a flash essay on one encounter or subject, perhaps food, art or politics. The next instruction asks writers to choose a piece they care enough about to keep revising. A one-page flash essay qualifies. The schedule leaves open whether one piece could serve both purposes. Louie and Beard appear on that day’s reading list.
+
+> 1 topic/encounter of interest
+
+[Stacie Cassarino · Smith College · assignment brief · Fall 2023 · week 3, Thursday September 21, Writing Culture, Writing Due and Essay](<https://sites.smith.edu/eng125-03-f23/?page_id=16>)
+
+See also [Smith College · Eat, Memory](#read-smith-writing-2023-louie) · [Smith College · The Fourth State of Matter](#read-smith-writing-2023-beard)
 
 [Back to Stacie Cassarino](#profile)
 
