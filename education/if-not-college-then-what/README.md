@@ -60,6 +60,12 @@ Cases failing either condition may still supply useful curriculum advice, but th
 
 Until qualifying evidence appears, record the pathway as **not demonstrated**. Do not manufacture a numerical probability from absence of evidence.
 
+## What did learning to code pay?
+
+[Paul Ford spent twelve hours trying to get a $3,000 contract.](learn-to-code.md) His account follows the money from freelance work to running a company. Compare the [reasons people enrolled](learn-to-code.md#why-people-enrolled) with [what a bootcamp lottery changed](learn-to-code.md#who-got-paid-to-code) and [four years of income data](learn-to-code.md#what-changed-over-four-years).
+
+[Source records](coding-evidence.tsv) · [Earnings, employment and test estimates](coding-outcomes.tsv)
+
 ## Initial curriculum families
 
 The first sources repeatedly point toward a much broader curriculum than “learn one programming language.”
