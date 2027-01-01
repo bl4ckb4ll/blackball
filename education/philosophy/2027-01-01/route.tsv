@@ -1,0 +1,16 @@
+slot	area	key	code	term	role	upper_division	url
+1	Introductory logic	ucsd-10-f24	PHIL 10	Fall 2024	prescribed	0	https://philosophy.ucsd.edu/_files/courses/24fall/Shields_Christopher_FA24_Phil_10_Introduction_to_Logic.pdf
+2	Symbolic logic	ucsd-120-f24	PHIL 120	Fall 2024	prescribed	1	https://philosophy.ucsd.edu/_files/courses/24fall/Chen-Keming_Eddy_FA24_Phil_120_Symbolic-Logic.pdf
+3	Ancient	ucsd-110-f24	PHIL 110	Fall 2024	prescribed	1	https://philosophy.ucsd.edu/_files/courses/24fall/Phil%20110%20Shields%20Christopher
+4	Early modern	ucsd-111-w25	PHIL 111	Winter 2025	prescribed	1	https://philosophy.ucsd.edu/_files/courses/25winter/Watkins_Eric_WI25_Phil%20111_History_of_Phil_Early_Modern.pdf
+5	Late modern	ucsd-112-s25	PHIL 112	Spring 2025	prescribed	1	https://philosophy.ucsd.edu/_files/courses/25spring/Hardimon_Michael_SP25_Phil%20112_History%20of%20Phil%20Late%20Modern.pdf
+6	Moral and political	ucsd-160-s25	PHIL 160	Spring 2025	choice	1	https://philosophy.ucsd.edu/_files/courses/25spring/Yuan_Yuan_SP25_Phil%20160_Ethical%20Theory.pdf
+7	Metaphysics and epistemology	ucsd-130-f24	PHIL 130	Fall 2024	choice	1	https://philosophy.ucsd.edu/_files/courses/24fall/Kocurek_Arc_FA24_Phil_130_Metaphysics.pdf
+8	Philosophy of science	ucsd-145-s25	PHIL 145	Spring 2025	choice	1	https://philosophy.ucsd.edu/_files/courses/25spring/McKenzie_Kerry_SP25_Phil%20145_Philosophy%20of%20Science.pdf
+9	Additional course	ucsd-33-s25	PHIL 33	Spring 2025	elective	0	https://philosophy.ucsd.edu/_files/courses/25spring/Tolley_Clinton_SP25_Phil%2033_Phil%20Between%20Reason%20and%20Despair.pdf
+10	Additional course	ucsd-102-s25	PHIL 102	Spring 2025	elective	1	https://philosophy.ucsd.edu/_files/courses/25spring/Johnson_Monte_SP25_Phil%20102_Hellenistic%20Philosophy.pdf
+11	Additional course	ucsd-107-w25	PHIL 107	Winter 2025	elective	1	https://philosophy.ucsd.edu/_files/courses/25winter/Tolley_Clinton_WI25_Phil%20107_Hegel.pdf
+12	Additional course	ucsd-125-s25	PHIL 125	Spring 2025	elective	1	https://philosophy.ucsd.edu/_files/courses/25spring/Carr_Jennifer_SP25_Phil%20125_Probability%20and%20Decision%20Theory.pdf
+13	Additional course	ucsd-137-f24	PHIL 137	Fall 2024	elective	1	https://philosophy.ucsd.edu/_files/courses/24fall/Fulkerson_Matthew_Phil_137_Moral_Psychology.pdf
+14	Additional course	ucsd-169-f24	PHIL 169	Fall 2024	elective	1	https://philosophy.ucsd.edu/_files/courses/24fall/Lamey_Andy_FA24_Phil_169_Feminism__Philosophy.pdf
+15	Additional course	ucsd-181-f24	PHIL 181	Fall 2024	elective	1	https://philosophy.ucsd.edu/_files/courses/24fall/Hardimon_Michael_FA24_Phil_181_Existentialism.pdf

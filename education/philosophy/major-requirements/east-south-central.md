@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## Alabama
 
-6 direct · 0 indexed only · 1 unresolved
+7 direct · 0 indexed only · 0 unresolved
 
 ### Auburn University
 
@@ -72,7 +72,14 @@ UNITID 100706 · First major · Direct evidence
 
 ### University of Mobile
 
-UNITID 101693 · First major · **Rule still missing**
+UNITID 101693 · First major · Direct evidence
+
+**Philosophy BA, partial departmental list** · Undated
+
+[Philosophy Major for All Tracks, Major Courses tab](<https://umobile.edu/programs/philosophy/>)
+
+- **Requirements** · The Major Courses tab specifies PY 101 and PY electives, AR 310 or 311, EN 405 and 410, world or biblical languages and a required minor.
+- **Limits** · The separate Core Courses tab allows public speaking or introductory philosophy. The linked catalogue did not establish an edition, credit total, elective count or rule on overlap. <http://catalog.umobile.edu/preview_program.php?catoid=36&poid=7502&hl=%22Philosophy%22&returnto=search>
 
 ### University of South Alabama
 
@@ -89,7 +96,7 @@ UNITID 102094 · First major · Direct evidence
 
 ## Kentucky
 
-11 direct · 0 indexed only · 1 unresolved
+12 direct · 0 indexed only · 0 unresolved
 
 ### Asbury University
 
@@ -105,7 +112,14 @@ UNITID 156213 · First major · Direct evidence
 
 ### Bellarmine University
 
-UNITID 156286 · First major · **Rule still missing**
+UNITID 156286 · First major · Direct evidence
+
+**Historical BA, phaseout announced** · 2009–11
+
+[University Catalog, p. 279 (PDF p. 287), Requirements for a Major in Philosophy](<https://coursedog-static-public.s3.us-east-2.amazonaws.com/bellarmine_colleague_ethos/2009-11_Catalog_web%20%283%29.pdf#page=287>)
+
+- **Requirements** · 30–36 hours. PHIL 160 and 301, plus one each from 302 or 317, 310 or 350 or 413, 311 or 312, and 313 or 314. Twelve additional philosophy hours required, with six more permitted.
+- **Limits** · Bellarmine announced phaseout on March 22, 2023, with individual completion paths. The sequence on p. 280 is suggested. <https://www.bellarmine.edu/news/article/academic-restructuring-under-new-strategic-vision-ensures-bellarmine-is-positioned-to-meet-regional-workforce-needs.php>
 
 ### Berea College
 
@@ -246,7 +260,7 @@ UNITID 157289 · First major · Direct evidence
 
 ## Mississippi
 
-3 direct · 1 indexed only · 0 unresolved
+4 direct · 0 indexed only · 0 unresolved
 
 ### Millsaps College
 
@@ -274,15 +288,14 @@ UNITID 176080 · First major · Direct evidence
 
 ### University of Mississippi
 
-UNITID 176017 · First major · **Indexed excerpt only**
+UNITID 176017 · First major · Direct evidence
 
-**Philosophy BA, standard** · Spring 2024
+**Philosophy BA, standard option** · Spring 2024
 
-[Standard Option, Course Requirements, p. 1 · I. Logic, p. 1 · II. Epistemology and Metaphysics, p. 1](<https://catalog.olemiss.edu/2024/spring/liberal-arts/philosophy-religion/ba-phil/ba-phil-stem.pdf#page=1>)
+[Spring 2023–24, Standard Option, pp. 1–3](<https://catalog.olemiss.edu/2024/spring/liberal-arts/philosophy-religion/ba-phil/ba-phil-stem.pdf#page=1>)
 
-- **Prescribed** · Phil 499. Indexed source only. Required alongside at least one seminar at the 400 or 500 level within a 30-hour major.
-- **Choose one** · Phil 103, Phil 319. Indexed source only. Take three hours from the two logic options.
-- **Distribution** · Phil 322. Indexed source only. One example from the six-hour distribution list.
+- **Requirements** · 30 philosophy hours. Three in logic via PHIL 103 or 319 and at least six each in epistemology and metaphysics, value theory and history. Include PHIL 499 and a 400- or 500-level philosophy seminar. Minimum C in every course applied.
+- **Limits** · 120 hours for the degree. This rule belongs to the standard option.
 
 **Dated course documents**
 
@@ -310,7 +323,7 @@ UNITID 176372 · First major · Direct evidence
 
 ## Tennessee
 
-11 direct · 0 indexed only · 2 unresolved
+13 direct · 0 indexed only · 0 unresolved
 
 ### Austin Peay State University
 
@@ -327,7 +340,14 @@ UNITID 219602 · First major · Direct evidence
 
 ### Belmont University
 
-UNITID 219709 · First major · **Rule still missing**
+UNITID 219709 · First major · Direct evidence
+
+**Philosophy BA/BS** · 2026–27
+
+[Undergraduate Catalog, Philosophy, B.A./B.S., Major Requirements](<https://catalog.belmont.edu/preview_program.php?catoid=21&poid=6101&returnto=1170>)
+
+- **Requirements** · 30 major hours. PHI 3010, 3020, 3030 and 3040 cover ancient through contemporary philosophy. Take six hours each of philosophy electives, topical courses, and philosophers and movements. The first group also permits courses from the latter two lists.
+- **Limits** · The 128-hour degree includes an 18-hour minor and at least 53 hours of BELL Core. Overlapping lists do not establish double counting.
 
 ### Carson-Newman University
 
@@ -356,7 +376,14 @@ UNITID 220075 · First major · Direct evidence
 
 ### Lipscomb University
 
-UNITID 219976 · First major · **Rule still missing**
+UNITID 219976 · First major · Direct evidence
+
+**Philosophy BA or BS** · 2026–27
+
+[Undergraduate Catalog, Philosophy, B.A. or B.S., Total hours required through Choose three](<https://catalog.lipscomb.edu/preview_program.php?catoid=33&poid=11040&returnto=2731>)
+
+- **Requirements** · 30 hours. PL 1003 is the only entry in the opening one-course menu. The specified courses are PL 2013, 3213, 3223, 3433, 4013 and 4993. Choose three more from remaining PL courses or the listed related courses.
+- **Limits** · The related options include MA 2903 and EN 3203. The fall and spring labels describe offerings.
 
 ### Maryville College
 

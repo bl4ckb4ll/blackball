@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## Iowa
 
-14 direct · 0 indexed only · 2 unresolved
+16 direct · 0 indexed only · 0 unresolved
 
 ### Central College
 
@@ -110,11 +110,25 @@ UNITID 153603 · First major · Direct evidence
 
 ### Loras College
 
-UNITID 153825 · First major · **Rule still missing**
+UNITID 153825 · First major · Direct evidence
+
+**Philosophy BA** · 2026–27
+
+[Undergraduate Bulletin, Requirements for the major in Philosophy (B.A.)](<https://catalog.loras.edu/preview_program.php?catoid=15&poid=927&returnto=858>)
+
+- **Requirements** · 31 credits at C or above. L.PHI 150, 350, 301 and 331, three electives, two of 220, 221, 322 and 323, one course from the interdisciplinary list and L.PHI 490. The one-credit capstone includes a one-hour oral exam and a public defense of a portfolio paper.
+- **Limits** · Taking 110 or 150 before the history choices is recommended. The separate advice on preparing for graduate school adds no universal requirement.
 
 ### Luther College
 
-UNITID 153834 · First major · **Rule still missing**
+UNITID 153834 · First major · Direct evidence
+
+**Historical major, later minor only** · 2020–21
+
+[Academic Catalog, PDF p. 168, Philosophy, Required for a major](<https://coursedog-static-public.s3.us-east-2.amazonaws.com/luther/Luther_College_Academic_Catalog_2020_21.pdf#page=168>)
+
+- **Requirements** · Nine or more philosophy courses excluding the senior project. PHIL 110, 200, 220 and 485, either 120 or 320, and at least two additional courses numbered 300 or above. PHIL 485 satisfies writing.
+- **Limits** · The 2021–22 entry lists only a minor at <https://coursedog-static-public.s3.us-east-2.amazonaws.com/luther/Course_Catalog_2021_22.pdf#page=166> as does <https://catalog.luther.edu/programs/BA.PHIL> whose URL contains BA.PHIL.
 
 ### Mount Mercy University
 
@@ -192,7 +206,7 @@ UNITID 154095 · First major · Direct evidence
 
 ## Kansas
 
-8 direct · 1 indexed only · 0 unresolved
+9 direct · 0 indexed only · 0 unresolved
 
 ### Baker University
 
@@ -274,13 +288,14 @@ UNITID 155900 · First major · Direct evidence
 
 ### University of Kansas
 
-UNITID 155317 · First major · **Indexed excerpt only**
+UNITID 155317 · First major · Direct evidence
 
-**Philosophy BA/BGS** · Undated
+**Philosophy BA or BGS** · 2026–27
 
-[Program requirements, note, p. 1](<https://catalog.ku.edu/liberal-arts-sciences/philosophy/ba-bgs/ba-bgs.pdf#page=1>)
+[Degree Requirements, Major Requirements through Major Hours and Major GPA](<https://catalog.ku.edu/liberal-arts-sciences/philosophy/ba-bgs/>) · [Earlier reference](<https://catalog.ku.edu/liberal-arts-sciences/philosophy/ba-bgs/ba-bgs.pdf#page=1>)
 
-- **Prescribed** · PHIL 384. Indexed source only. The catalog explicitly identifies PHIL 384 as required.
+- **Requirements** · PHIL 384 and 386, logic via 310 or 610, a course each in value theory, theoretical philosophy and philosophical traditions, plus 12 elective hours and a research capstone via 499 or 699. At least 15 resident major hours and 12 at 300 or above.
+- **Limits** · At most three of the 12 elective hours may be below 300, at least three must reach 500. The undated PDF’s honors paragraph refers to 27 ordinary hours. This total does not follow from adding the displayed blocks. The recommendation to use 384 for the university core leaves the major requirement in force.
 
 ### Washburn University
 
@@ -310,7 +325,7 @@ UNITID 156125 · First major · Direct evidence
 
 ## Minnesota
 
-19 direct · 0 indexed only · 3 unresolved
+22 direct · 0 indexed only · 0 unresolved
 
 ### Augsburg University
 
@@ -387,7 +402,14 @@ UNITID 173647 · First major · Direct evidence
 
 ### Hamline University
 
-UNITID 173665 · First major · **Rule still missing**
+UNITID 173665 · First major · Direct evidence
+
+**Philosophy BA** · 2026–27
+
+[Undergraduate Bulletin, Philosophy Major (BA), Major Requirements](<https://bulletin.hamline.edu/preview_program.php?catoid=42&poid=5346&returnto=2470>)
+
+- **Requirements** · At least ten courses. PHIL 1130, 1140, 1650, 1660, 3500 and 5750 plus one each in theory of knowledge (1710 or 1720) and metaphysics (1810, 1830 or 1880), one religion course and one PHIL elective above 1200.
+- **Limits** · Chair-approved independent study is an alternative in each of the two choice groups. REL 1100 is an example.
 
 ### Macalester College
 
@@ -461,11 +483,25 @@ UNITID 174792 · First major · Direct evidence
 
 ### Saint Mary's University of Minnesota
 
-UNITID 174817 · First major · **Rule still missing**
+UNITID 174817 · First major · Direct evidence
+
+**Philosophy BA, Winona** · 2026–27
+
+[Winona Undergraduate Catalog, Philosophy Major, A and B](<https://catalog.smumn.edu/preview_program.php?catoid=46&poid=6552&returnto=2220>)
+
+- **Requirements** · 37 credits. PH102 logic, PH253, 354, 355 and 358 in history, PH300 moral theory, PH345 philosophy of the person, PH360 epistemology, PH400 metaphysics, PH402 senior thesis and two further philosophy courses.
+- **Limits** · Winona undergraduate curriculum. No inference about graduate or professional programs.
 
 ### Southwest Minnesota State University
 
-UNITID 175078 · First major · **Rule still missing**
+UNITID 175078 · First major · Direct evidence
+
+**Philosophy BA** · 2026–27
+
+[Academic Catalog, Philosophy BA, Course List and note 1](<https://catalog.smsu.edu/academic-programs-degrees/philosophy/philosophy-ba/>)
+
+- **Requirements** · 31 credits. PHIL 103, 330, 331 and 340 at three credits each and PHIL 432 at four. Six elective credits at 300 or above and nine further philosophy credits.
+- **Limits** · The substitution table lists HIST 301, HIST 351 or INDS 310 for upper-level work and HUMT 230 or LIT 250 for general electives under a choose-one instruction.
 
 ### St Catherine University
 
@@ -571,11 +607,18 @@ UNITID 174914 · First major · Direct evidence
 
 ## Missouri
 
-15 direct · 0 indexed only · 1 unresolved
+16 direct · 0 indexed only · 0 unresolved
 
 ### Columbia College
 
-UNITID 177065 · First major · **Rule still missing**
+UNITID 177065 · First major · Direct evidence
+
+**Philosophy BA, Columbia MO** · 2026–27
+
+[Undergraduate Catalog, Philosophy BA, Core Requirements and Electives](<https://catalog.ccis.edu/preview_program.php?catoid=42&poid=3874>)
+
+- **Requirements** · 12 core credits in PHIL 101, 210, 330 and 490, each C or higher, plus 24 credits from the listed electives. No pass/fail in the major. The BA separately lists PHIL 130 for ethics, six language credits and 120 credits overall.
+- **Limits** · The additional 34–37 elective hours are a separate degree block. The catalog allows overlap among blocks.
 
 ### Conception Seminary College
 
@@ -835,7 +878,7 @@ UNITID 200280 · First major · Direct evidence
 
 ## South Dakota
 
-1 direct · 0 indexed only · 1 unresolved
+2 direct · 0 indexed only · 0 unresolved
 
 ### Augustana University
 
@@ -851,4 +894,11 @@ UNITID 219000 · First major · Direct evidence
 
 ### University of South Dakota
 
-UNITID 219471 · First major · **Rule still missing**
+UNITID 219471 · First major · Direct evidence
+
+**Philosophy BA/BS** · 2026–27
+
+[Undergraduate Catalog, Philosophy (B.A., B.S.), Departmental Requirements and Note](<https://catalog.usd.edu/preview_program.php?catoid=42&poid=9800>)
+
+- **Requirements** · 30 major hours within 120. Take PHIL 411, 414 and 440, plus 200 or 201. Complete either 18 elective hours or six elective hours plus 12 from the Ethics, Law, and Society specialization list. Internship credit may count among electives.
+- **Limits** · College requirements also apply. The four-year guides are examples.

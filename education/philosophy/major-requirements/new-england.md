@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## Connecticut
 
-12 direct · 1 indexed only · 1 unresolved
+14 direct · 0 indexed only · 0 unresolved
 
 ### Albertus Magnus College
 
@@ -137,19 +137,25 @@ UNITID 130590 · First major · Direct evidence
 
 ### University of Connecticut
 
-UNITID 129020 · First major · **Indexed excerpt only**
+UNITID 129020 · First major · Direct evidence
 
-**Philosophy BA, Storrs** · Undated
+**Philosophy BA, Storrs** · 2026–27
 
-[Requirements, History of Philosophy](<https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/philosophy-ba/>)
+[Requirements, History of Philosophy, Logic and notes 1–2](<https://catalog.uconn.edu/undergraduate/liberal-arts-sciences/philosophy-ba/#requirementstextcontainer>)
 
-- **Distribution** · PHIL 2221, PHIL 2222, PHIL 3224, PHIL 3263, PHIL 3264. Indexed source only. Choose at least two. The program specifies 24 philosophy credits at level 2000 or above and twelve related credits.
+- **Requirements** · At least 24 PHIL credits at 2000 or above plus 12 related credits. Choose two of 2221, 2222, 3224, 3263 and 3264, including 2221 or 2222. Take logic, metaphysics or epistemology, and moral, social or political philosophy. A PHIL W course at 2000 or above satisfies writing.
+- **Limits** · PHIL 1102 satisfies logic but does not count toward the 24 credits. The October 2022 worksheet lists 3261 where this catalogue has 3224. <https://philosophy.uconn.edu/wp-content/uploads/sites/365/2022/10/PHIL-major-POS-2020-21.pdf#page=1>
 
 ### University of Hartford
 
-UNITID 129525 · First major · **Rule still missing**
+UNITID 129525 · First major · Direct evidence
 
-[Admissions](<https://www.hartford.edu/academics/schools-colleges/arts-sciences/academics/departments-and-centers/history-philosopy/>) · The university has stopped accepting applications for the BA. It directs enrolled students to a catalog. *Notice about the BA in Philosophy*
+**BA, admissions closed** · 2023–24
+
+[Undergraduate Catalog, Philosophy, B.A., Major GPA and Grade Requirements through Social Justice Concentration](<https://catalog.hartford.edu/preview_program.php?catoid=31&poid=7339&returnto=3179>)
+
+- **Requirements** · 36 credits. One 100-level philosophy course, PHI 215, 230W and 400W, one course each in history, applied philosophy and social and political thought, plus 15 more philosophy credits. Major courses require letter grades and a 2.0 average.
+- **Limits** · The social justice option directs the 15 additional credits. The department says BA applications have stopped and directs enrolled students to this catalog at <https://www.hartford.edu/academics/schools-colleges/arts-sciences/academics/departments-and-centers/history-philosopy/>
 
 ### Wesleyan University
 
@@ -250,7 +256,7 @@ UNITID 161554 · First major · Direct evidence
 
 ## Massachusetts
 
-27 direct · 1 indexed only · 3 unresolved
+30 direct · 0 indexed only · 1 unresolved
 
 ### Amherst College
 
@@ -317,9 +323,16 @@ UNITID 165015 · First major · Direct evidence
 
 ### Bridgewater State University
 
-UNITID 165024 · First major · **Rule still missing**
+UNITID 165024 · First major · Direct evidence
 
-[Honors entry](<https://www.bridgew.edu/department/philosophy/academic-programs>) · Departmental honors calls for a 3.3 GPA both overall and in philosophy, three completed philosophy courses and at least 60 credits. This is an admission threshold for an extra program. *Honors Program*
+**Philosophy BA, general route** · 2026–27
+
+[Grade requirement, Course Requirements and Total minimum credits](<https://catalog.bridgew.edu/preview_program.php?catoid=22&poid=8719>)
+
+- **Requirements** · 31 credits minimum. PHIL 300 (one credit), 310, 301 and 303, two of 402–406, at least 12 additional PHIL credits and PHIL 450 senior seminar. Each philosophy course used for the major requires C or better.
+- **Limits** · PHIL 298 or 299 can count toward electives. The 3.3 honors entry threshold is separate. Other named concentrations have their own tables.
+
+[Honors entry](<https://www.bridgew.edu/department/philosophy/academic-programs>) · [Earlier notes](context.tsv)
 
 ### Clark University
 
@@ -370,19 +383,34 @@ UNITID 165936 · First major · Direct evidence
 
 UNITID 166018 · First major · **Rule still missing**
 
-[Closure plan](<https://www.hampshire.edu/offices/office-president/closure-information/general-questions>) · The college announced a plan to let students finish in summer and fall 2026 and to close at the end of December. The announcement does not confirm the final closure date. *General Questions, planned timeline*
+**Individual concentration and closure plan** · 2016–17 handbook
 
-[Field of study](<https://www.hampshire.edu/academics/areas-of-study/philosophy>) · The college describes philosophy as an area of study. No common set of required philosophy courses was recovered. *Philosophy*
+[Student Handbook, Academic Program and Division II](<https://handbook.hampshire.edu/sites/default/files/handbookimages/1617-Student-Handbook.pdf#page=7>)
+
+- **What the source establishes** · Students designed their Division II concentration with a committee. Division III required an independent project and two advanced educational activities. These rules applied college-wide.
+- **Limits** · Hampshire describes a curriculum without conventional majors at <https://www.hampshire.edu/hampshire-experience/why-hampshire.> No common philosophy checklist established. The announced December 2026 closure plan alone does not prove a closing date.
+
+[Closure plan](<https://www.hampshire.edu/offices/office-president/closure-information/general-questions>) · [Field of study](<https://www.hampshire.edu/academics/areas-of-study/philosophy>) · [Earlier notes](context.tsv)
+
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#hampshire)
 
 ### Harvard University
 
-UNITID 166027 · First major · **Indexed excerpt only**
+UNITID 166027 · First major · Direct evidence
 
-**Philosophy concentration, basic** · Undated
+**Philosophy, basic concentration** · 2026–27 handbook and undated department page
 
-[Philosophy Basic Requirements, items 1 and 2](<https://philosophy.fas.harvard.edu/concentration>)
+[Philosophy Basic Requirements, items 1–5](<https://philosophy.fas.harvard.edu/concentration>)
 
-- **Prescribed** · PHIL 97, PHIL 98. Indexed source only. Both tutorials are required in the eleven-course concentration.
+- **Requirements** · 11 courses (44 credits). Four areas with C− or better by the end of the first senior term, PHIL 97 and 98, and five more philosophy courses. At most four courses numbered below 91. No thesis or general examination on this route.
+- **Limits** · The director can exceptionally approve a 100-level replacement for PHIL 98. The stated years for tutorials describe usual timing. Honors has separate requirements. The college handbook confirms both tutorials. <https://handbook.college.harvard.edu/sites/g/files/omnuum5551/files/2026-03/Fields%20of%20Concentration.pdf#page=210>
+
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/harvard.md)
+
+- [PHIL 159 · Epistemology · Fall 2025](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil159-2025-syllabus-revised_3.pdf>) · Selim Berker · [Distribution · 2021–22](<https://philosophy.fas.harvard.edu/sites/g/files/omnuum4436/files/phildept/files/list_of_past_philosophy_courses.pdf#page=3>) · [44 entries and 6 tasks](../2027-01-01/harvard.md#harvard-159-f25)
+- [PHIL 164 · Metaphysics · Fall 2023](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil164-2023-syllabus-revised5.pdf>) · Selim Berker · [Elective · undated](<https://philosophy.fas.harvard.edu/concentration>) · [28 entries and 6 tasks](../2027-01-01/harvard.md#harvard-164-f23)
+- [PHIL 169 · Nozick’s Philosophical Explanations · Spring 2024](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf>) · Selim Berker · [Distribution · Spring 2024](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil169-2024-syllabus.pdf>) · [12 entries and 3 tasks](../2027-01-01/harvard.md#harvard-169-s24)
+- [PHIL 173 · Metaethics · Fall 2022](<https://sberker.scholars.harvard.edu/sites/g/files/omnuum4776/files/2025-12/phil173-2022-syllabus.pdf>) · Selim Berker · [Distribution · 2022–23](<https://philosophy.fas.harvard.edu/sites/g/files/omnuum4436/files/phildept/files/list_of_past_philosophy_courses.pdf#page=1>) · [41 entries and 6 tasks](../2027-01-01/harvard.md#harvard-173-f22)
 
 ### Massachusetts College of Liberal Arts
 
@@ -621,9 +649,16 @@ UNITID 168254 · First major · Direct evidence
 
 ### Wheaton College (Massachusetts)
 
-UNITID 168281 · First major · **Rule still missing**
+UNITID 168281 · First major · Direct evidence
 
-[Campus identity](<https://wheatoncollege.edu/academics/programs/philosophy/>) · The Massachusetts college lists a major and a minor. The degree map from Wheaton in Illinois cannot fill this gap. *Major and Minor*
+**Historical standalone major** · 2016–17
+
+[Course Catalog, pp. 107–108, Philosophy, Major requirements](<https://wheatonma.s3.us-west-2.amazonaws.com/assets/catalogs/2017_Course_Catalog.pdf#page=107>)
+
+- **Requirements** · Ten semester courses including PHIL 125, 203, 207 and the senior-year seminar PHIL 401. Take at least one from each of value theory and metaphysics/epistemology. Two courses at 300 or higher in addition to 401. At most two 100-level courses besides logic.
+- **Limits** · Separate guidelines govern combinations with religion, political science or history. These rules concern the Massachusetts campus.
+
+[Campus identity](<https://wheatoncollege.edu/academics/programs/philosophy/>) · [Earlier notes](context.tsv)
 
 ### Williams College
 
@@ -784,9 +819,14 @@ UNITID 217484 · First major · Direct evidence
 
 UNITID 230816 · First major · **Rule still missing**
 
-[College requirements](<https://www.bennington.edu/academics/advising/requirements-graduation>) · The BA requires approved Plan documents and one Field Work Term each year. These are college-wide conditions. *Minimum Graduation Requirements for Bachelor of Arts Degree*
+**Individual plan** · 2026 change
 
-[Individual plan](<https://www.bennington.edu/academics/plan>) · Bennington students build a plan with faculty around a question. An area of study does not imply a fixed department checklist. *How are Areas of Study different from traditional majors or minors?*
+[FAQ on traditional majors, recording Areas of Study and removing primary and supporting designations](<https://www.bennington.edu/academics/plan>)
+
+- **What the source establishes** · Areas of Study appear on transcripts and are reported under federal CIP codes. Bennington removed primary and supporting designations in 2026. Each BA student develops a Plan with faculty.
+- **Limits** · The BA requires an approved Plan and annual field work (<https://www.bennington.edu/academics/advising/requirements-graduation>). Some disciplines previously prescribed courses. A 2024–25 philosophy-specific rule remains unverified.
+
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#bennington)
 
 ### Middlebury College
 

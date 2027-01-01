@@ -26,13 +26,20 @@ UNITID 130943 · First major · Direct evidence
 
 ## District of Columbia
 
-5 direct · 0 indexed only · 1 unresolved
+6 direct · 0 indexed only · 0 unresolved
 
 ### American University
 
-UNITID 131159 · First major · **Rule still missing**
+UNITID 131159 · First major · Direct evidence
 
-[Course description](<https://www.american.edu/provost/registrar/pdf/upload/2011-2012-university-catalog-courses.pdf>) · The 2011–12 course index limits PHIL-480 to senior philosophy majors. They develop a research project. The course entry alone cannot show that every major had to take it. *PHIL-480 Senior Seminar*
+**Philosophy BA** · 2026–27
+
+[Major Requirements and Course Requirements, Foundation through Electives](<https://catalog.american.edu/preview_program.php?catoid=23&poid=11237&returnto=4164>)
+
+- **Requirements** · 39 credits at C or better. Nine foundation credits, PHIL-200 and PHIL-235 (six credits), a 12-credit thematic concentration, PHIL-491 internship (three) and nine elective credits. At least 18 credits at 300 or above. At most six RELG credits. The degree requires 120 credits and a 2.00 cumulative GPA.
+- **Limits** · The 2024–25 BA also required 39 credits but allowed PHIL-480, PHIL-491 or an approved alternative for the capstone, with 15 concentration and 12 elective credits. The 3.00 admission rule concerns the combined BA/MA. <https://catalog.american.edu/preview_program.php?catoid=22&poid=10630&returnto=4004>
+
+[Course description](<https://www.american.edu/provost/registrar/pdf/upload/2011-2012-university-catalog-courses.pdf>) · [Earlier notes](context.tsv)
 
 ### Gallaudet University
 
@@ -102,7 +109,7 @@ UNITID 131283 · First major · Direct evidence
 
 ## Florida
 
-19 direct · 2 indexed only · 1 unresolved
+22 direct · 0 indexed only · 0 unresolved
 
 ### Ave Maria University
 
@@ -145,23 +152,25 @@ UNITID 133492 · First major · Direct evidence
 
 ### Florida Atlantic University
 
-UNITID 133669 · First major · **Indexed excerpt only**
+UNITID 133669 · First major · Direct evidence
 
 **Philosophy BA** · 2024–25
 
-[Required Core Courses, PDF p. 617](<https://www.fau.edu/vets/documents/2024-2025-fau-catalog-da-2.pdf#page=617>)
+[Arts and Letters, Philosophy BA, pp. 617 ff., Required Core Courses and Electives](<https://www.fau.edu/vets/documents/2024-2025-fau-catalog-da-2.pdf#page=617>)
 
-- **Prescribed** · PHH 3100, PHH 3420. Indexed source only. Ancient and early modern philosophy form part of a 21-credit core.
+- **Requirements** · The 21-credit core includes PHH 3100 and 3420, PHI 2102, 4380, 4661 and 4938, and PHM 3200. The elective table specifies 12 more credits. A grade below C does not count.
+- **Limits** · The catalogue states 32 philosophy credits. Its two headings add to 33. The 120-credit degree minimum does not resolve that discrepancy.
 
 ### Florida Gulf Coast University
 
-UNITID 433660 · First major · **Indexed excerpt only**
+UNITID 433660 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA, no concentration** · 2025–26
 
-[Restricted Electives in the Major, p. 1](<https://catalog.fgcu.edu/programs/philosophy-ba/philosophy-ba.pdf#page=1>)
+[p. 1, Required Courses and Restricted Electives in the Major](<https://catalog.fgcu.edu/programs/philosophy-ba/philosophy-ba.pdf#page=1>)
 
-- **Elective** · PHH 3500, PHH 3801, PHH 3930. Indexed source only. Examples from a 12-credit selection within 24 restricted elective credits. Courses cannot be reused across groups.
+- **Requirements** · PHH 3050 and 4051, PHI 3130 and PHI 4938 capstone (12 credits). Add 24 restricted credits, 12 from the first list and 12 more including at least three from the narrower list. Each course needs C or better. No reuse across groups.
+- **Limits** · PHH 3500, 3801 and 3930 are examples. The Law, Ethics, and Society concentration has a different second group. Degree total 120.
 
 **Dated course documents**
 
@@ -253,7 +262,14 @@ UNITID 136215 · First major · Direct evidence
 
 ### Palm Beach Atlantic University
 
-UNITID 136330 · First major · **Rule still missing**
+UNITID 136330 · First major · Direct evidence
+
+**BA, West Palm Beach day campus** · 2026–27
+
+[Undergraduate Catalog, Philosophy, B.A., Graduation Requirements through Additional Required Credit Hours](<https://catalog.pba.edu/preview_program.php?catoid=55&poid=10420>)
+
+- **Requirements** · 30 major credits. Ethics or biomedical ethics, three of four core courses, three of four historical periods and three listed electives. At least 21 major credits must be upper level. The 120-credit BA also requires five additional science hours, 3–6 in modern language and a minor or additional major.
+- **Limits** · The 35-hour program heading includes science. PHL 1053 and 1103 are recommendations for general education. A separate sample plan sets no term requirement.
 
 ### Rollins College
 
@@ -342,6 +358,17 @@ UNITID 134130 · First major · Direct evidence
 
 - **Prescribed** · PHH 3100, PHH 3400, PHI 3130, PHI 3650. Ancient, modern, symbolic logic and moral philosophy. One further core course is either PHI 3300 or PHI 3500.
 
+**Dated course documents** · [Compare readings and assignments](../2027-01-01/uf.md)
+
+- [PHH 3100 · Ancient Greek Philosophy · Fall 2024](<https://phil.ufl.edu/wp-content/uploads/sites/145/2024/08/PHH-3100-Ancient-Philosophy.pdf>) · Jan Maximilian Robitzsch · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [27 entries and 3 tasks](../2027-01-01/uf.md#uf-3100-f24)
+- [PHI 3130 · Symbolic Logic · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHI3130-BORGES.pdf>) · Rodrigo Borges · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [22 entries and 3 tasks](../2027-01-01/uf.md#uf-3130-s26)
+- [PHI 3300 · Theory of Knowledge · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3300-SIMPSON.pdf>) · James Simpson · [Choice · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [47 entries and 4 tasks](../2027-01-01/uf.md#uf-3300-f25)
+- [PHH 3400 · Modern Philosophy · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHH3400-GOLDHABER.pdf>) · Chuck Goldhaber · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [42 entries and 3 tasks](../2027-01-01/uf.md#uf-3400-s26g)
+- [PHH 3400 · Modern Philosophy · Spring 2026](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20261-PHH3400-RICK.pdf>) · Jon Rick · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [28 entries and 3 tasks](../2027-01-01/uf.md#uf-3400-s26r)
+- [PHI 3500 · Metaphysics · Fall 2023](<https://phil.ufl.edu/wp-content/uploads/sites/145/2023/08/PHI3500F23.pdf>) · J. Biro · [Choice · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [18 entries and 3 tasks](../2027-01-01/uf.md#uf-3500-f23)
+- [PHI 3650 · Moral Philosophy · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3650-AHLBERG.pdf>) · Jaime Ahlberg · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [14 entries and 3 tasks](../2027-01-01/uf.md#uf-3650-f25a)
+- [PHI 3650 · Moral Philosophy · Fall 2025](<https://phil.ufl.edu/wp-content/uploads/sites/317/2026/05/20258-PHI3650-GARDNER.pdf-.pdf>) · Molly Gardner · [Prescribed · 2025–26](<https://catalog.ufl.edu/pdf/2025-2026%20UF%20UGRD%20Catalog.pdf#page=1581>) · [24 entries and 3 tasks](../2027-01-01/uf.md#uf-3650-f25g)
+
 ### University of Miami
 
 UNITID 135726 · First major · Direct evidence
@@ -386,7 +413,7 @@ UNITID 138354 · First major · Direct evidence
 
 ## Georgia
 
-13 direct · 1 indexed only · 0 unresolved
+14 direct · 0 indexed only · 0 unresolved
 
 ### Agnes Scott College
 
@@ -478,13 +505,14 @@ UNITID 139940 · First major · Direct evidence
 
 ### Kennesaw State University
 
-UNITID 486840 · First major · **Indexed excerpt only**
+UNITID 486840 · First major · Direct evidence
 
-**Philosophy major** · Undated
+**Philosophy BA** · August 2024 revision
 
-[Major Requirements, Upper Level, p. 2](<https://campus.kennesaw.edu/colleges-departments/radow/academics/history-philosophy/resources/docs/philosophy-major-checklist.pdf#page=2>)
+[Program Advisement Checklist, p. 2, Core Field of Study through Philosophy Electives](<https://campus.kennesaw.edu/colleges-departments/radow/academics/history-philosophy/resources/docs/philosophy-major-checklist.pdf#page=2>)
 
-- **Choose one** · PHIL 4450, PHIL 4460. Indexed source only. Choose one upper-level course from this pair. The checklist also lists PHIL 4499 as the seminar. The listed URL returned HTTP 404.
+- **Requirements** · An 18-credit field core includes PHIL 2500 and 2700. The 15 major credits include one course each in non-Western, Western and sociopolitical philosophy, PHIL 4450 or 4460, and 4499. Choose four listed philosophy electives for 12 more credits.
+- **Limits** · The 12 university upper-division elective credits are a separate group. The 2024–25 catalogue also gives the 15-credit major block and 12 major elective credits. <https://campus.kennesaw.edu/faculty-staff/academic-affairs/curriculum-instruction-assessment/academic-program-planning-development/docs/2024-2025-undergrad-catalog.pdf>
 
 ### Mercer University
 
@@ -564,7 +592,7 @@ UNITID 141334 · First major · Direct evidence
 
 ## Maryland
 
-12 direct · 0 indexed only · 1 unresolved
+13 direct · 0 indexed only · 0 unresolved
 
 ### Frostburg State University
 
@@ -646,9 +674,16 @@ UNITID 163453 · First major · Direct evidence
 
 ### Mount St. Mary's University
 
-UNITID 163462 · First major · **Rule still missing**
+UNITID 163462 · First major · Direct evidence
 
-[Sample sequence](<https://msmary.edu/academics/majors-minors/assets/2627-philosophy-ba.pdf>) · 2026–27 sample sequence. The sample includes PHIL 103, 203, 201, 300, 321 and 318. Two 300-level electives and two 400-level PHIL or PHGE slots. The first fall’s 100-level elective depends on availability. The plan places PHIL 498 Senior Seminar in the fall of senior year. The sheet illustrates a sequence. It does not isolate a major minimum or establish which courses may be replaced. *Sample Four-Year Sequence, years 1–4*
+**Philosophy BA, Emmitsburg** · 2026–27
+
+[Undergraduate Catalog, Philosophy BA, Major Requirements and Note](<https://catalog.msmary.edu/preview_program.php?catoid=22&poid=2029&returnto=976>)
+
+- **Requirements** · 36 credits. PHIL 103, 201, 203, 300 and 498 plus 21 credits including 321 or 322, 318 or 338, six credits of 400-level electives and three advised electives, at most one below 300. Major and cumulative GPAs of 2.0, 120 credits overall.
+- **Limits** · Theology double majors may substitute THEOL 300. The sample sequence uses PHIL 321 and 318, both choices among alternatives.
+
+[Sample sequence](<https://msmary.edu/academics/majors-minors/assets/2627-philosophy-ba.pdf>) · [Earlier notes](context.tsv)
 
 ### Salisbury University
 
@@ -736,7 +771,7 @@ UNITID 164216 · First major · Direct evidence
 
 ## North Carolina
 
-14 direct · 0 indexed only · 1 unresolved
+15 direct · 0 indexed only · 0 unresolved
 
 ### Appalachian State University
 
@@ -767,7 +802,14 @@ UNITID 197984 · First major · Direct evidence
 
 ### Davidson College
 
-UNITID 198385 · First major · **Rule still missing**
+UNITID 198385 · First major · Direct evidence
+
+**Philosophy AB** · 2026–27
+
+[Philosophy, Major Requirements (A.B. Degree), Honors and Rationale for Course Numbering](<https://catalog.davidson.edu/preview_program.php?catoid=28&poid=1820&returnto=1340>)
+
+- **Requirements** · Ten philosophy courses. Two of PHI 105, 106, 107 and 108, either 102 or 200 in reasoning, 215 in ethics, one seminar from 350–353, the senior colloquium 451 and four additional courses.
+- **Limits** · PHI 451 is the capstone. PHI 495 is thesis work and appears in the honors rules. PHI 150 is one way to meet cultural diversity. Philosophy, Politics, and Economics has a separate entry.
 
 ### Duke University
 
@@ -924,7 +966,7 @@ UNITID 200004 · First major · Direct evidence
 
 ## South Carolina
 
-6 direct · 1 indexed only · 1 unresolved
+8 direct · 0 indexed only · 0 unresolved
 
 ### Charleston Southern University
 
@@ -968,13 +1010,14 @@ UNITID 218724 · First major · Direct evidence
 
 ### College of Charleston
 
-UNITID 217819 · First major · **Indexed excerpt only**
+UNITID 217819 · First major · Direct evidence
 
-**Philosophy BA** · 2011–12
+**Historical philosophy BA** · 2011–12
 
-[Philosophy Major, p. 68](<https://charleston.edu/registrar/catalog-archive/undergraduate_catalog_2011-2012.pdf#page=68>)
+[Undergraduate Catalog, PDF p. 68, Philosophy Major](<https://charleston.edu/registrar/catalog-archive/undergraduate_catalog_2011-2012.pdf#page=68>)
 
-- **Prescribed** · PHIL 120, PHIL 201, PHIL 202, PHIL 450. Indexed source only. Historical 33-hour plan including symbolic logic, both history surveys and a seminar.
+- **Requirements** · 33 hours. PHIL 120, 201, 202 and 450, then 21 elective hours. At least 12 elective hours must be at 200 or higher, including at least nine at 300 or higher.
+- **Limits** · Only six hours of PHIL 398, 399 or 499 may apply to the nine advanced elective hours. The neighboring history capstone options belong to a separate program.
 
 **Dated course documents**
 
@@ -997,7 +1040,14 @@ UNITID 217961 · First major · Direct evidence
 
 ### Furman University
 
-UNITID 218070 · First major · **Rule still missing**
+UNITID 218070 · First major · Direct evidence
+
+**Philosophy BA** · 2026–27
+
+[Undergraduate Academic Catalog, Philosophy, B.A., major and Honors Track](<https://catalog.furman.edu/preview_program.php?catoid=32&poid=3774&returnto=1789>)
+
+- **Requirements** · Nine courses with three numbered 300 or higher and a 2.00 philosophy GPA. PHL-101 and PHL-499, plus at least one course each in history, non-Western philosophy, value theory and the logic/metaphysics/epistemology group.
+- **Limits** · PHL-499 is compulsory but cannot count toward the three advanced courses. The public thesis defense is an honors requirement.
 
 ### University of South Carolina-Columbia
 
@@ -1027,7 +1077,7 @@ UNITID 218973 · First major · Direct evidence
 
 ## Virginia
 
-15 direct · 2 indexed only · 2 unresolved
+19 direct · 0 indexed only · 0 unresolved
 
 ### Christopher Newport University
 
@@ -1079,17 +1129,14 @@ UNITID 232256 · First major · Direct evidence
 
 ### Hollins University
 
-UNITID 232308 · First major · **Indexed excerpt only**
+UNITID 232308 · First major · Direct evidence
 
-**Philosophy major** · 2025-2026 · 36 credits (9 courses)
+**Philosophy major** · 2025–26
 
-[p. 193, Requirements for a Major in Philosophy](<https://registrar.press.hollins.edu/wp-content/uploads/sites/47/2026/02/Undergraduate-Catalog-2025_2026.pdf#page=193>)
+[Undergraduate Catalog, p. 193, Requirements for a Major in Philosophy](<https://registrar.press.hollins.edu/wp-content/uploads/sites/47/2026/02/Undergraduate-Catalog-2025_2026.pdf#page=193>)
 
-- **Required work** · PHIL 201 Ancient Philosophy, 202 Early Modern Philosophy, 211 Symbolic Logic.
-- **Choices** · Five additional philosophy courses. Count at most one from each pair 110/120, 181/182 and 303/307.
-- **Level** · Two 300-level courses. Only one independent study may substitute.
-- **Finish** · PHIL 470 Senior Seminar for 4 credits.
-- **Notes** · Catalog revised January 2026.
+- **Requirements** · Nine courses (36 credits). PHIL 201, 202 and 211, a four-credit PHIL 470 senior seminar and five more PHIL courses including two at 300 level.
+- **Limits** · Count only one from each of 110/120, 181/182 and 303/307. Only one independent study may substitute for a 300-level course. The college revised the catalog in January 2026.
 
 ### Marymount University
 
@@ -1151,22 +1198,27 @@ UNITID 233426 · First major · Direct evidence
 
 ### Southern Virginia University
 
-UNITID 233611 · First major · **Indexed excerpt only**
+UNITID 233611 · First major · Direct evidence
 
-**Philosophy BA** · Undated · 21 credits in distributions and electives plus core
+**Philosophy BA** · 2024–25
 
-[Philosophy Major, Major Core through Major Electives](<https://catalog.svu.edu/programs/3rtytS2F08xQ2y2j4bmS/requisites-ojrrt>)
+[University Catalog, pp. 87–88, Philosophy Major, Major Core through Major Electives](<https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/svu_jenzabar-catalog-1746558589522.pdf#page=87>) · [Earlier reference](<https://catalog.svu.edu/programs/3rtytS2F08xQ2y2j4bmS/requisites-ojrrt>)
 
-- **Required work** · LIB 110 Reason and the Self, PHI 223 Introduction to Logic.
-- **Choices** · 3 credits each in ancient philosophy, modern philosophy, metaphysics or epistemology and ethics. 9 elective credits.
-- **Finish** · PHI 498 Philosophy Senior Paper.
-- **Notes** · Catalog displays 21 credits, which the distributions and electives alone sum to. Core names from indexed rendering.
+- **Requirements** · LIB 110, PHI 223 and PHI 498 senior paper. At least three credits each in ancient (PHI 210, 257 or 355R), modern (215 or 365R), metaphysics or epistemology (325R, 326, 333 or 335R) and ethics (340, 345R or 350). At least nine elective credits. POL 210 and 215 count only as electives. Using PHI 210 and 215 for civilization requires an additional 210 or 215 in ART, HIS or POL.
+- **Limits** · The cached catalog and the old department site identify core courses that did not display at the earlier link. The checklist labeled 2019–20 in its filename gives 29–30 credits and restricts history to 355R and 365R. Its suggested timing for 498 does not establish a deadline. <https://catalogold.svu.edu/majors-minors/philosophy/> and <https://svu.edu/wp-content/uploads/2025/07/2019-20-PHI-Major-Checklist.pdf#page=2>
 
 ### Sweet Briar College
 
-UNITID 233718 · First major · **Rule still missing**
+UNITID 233718 · First major · Direct evidence
 
-[Program listing](<https://www.sbc.edu/academics/majors-minors/>) · The college lists both a philosophy BA and a minor. The listing supplies no credit or course rules. *Undergraduate Majors and/or Minors*
+**Philosophy BA** · 2026–27
+
+[Undergraduate Catalog, Philosophy, B.A., Required through Senior Exercise](<https://catalog.sbc.edu/preview_program.php?catoid=26&poid=2104&returnto=1013>)
+
+- **Requirements** · 33 hours. Take PHIL 119, 129 and 371, four more three-credit PHIL courses including one at the 300 level, three courses from the ARAS/HIST/PSYC list, and PHIL 452.
+- **Limits** · PHIL 452 is required. Final-semester timing is customary. PHIL 238, 303 and 327 are recommended for graduate preparation.
+
+[Program listing](<https://www.sbc.edu/academics/majors-minors/>) · [Earlier notes](context.tsv)
 
 ### University of Lynchburg
 
@@ -1233,9 +1285,16 @@ UNITID 233921 · First major · Direct evidence
 
 ### Virginia Wesleyan University
 
-UNITID 234173 · First major · **Rule still missing**
+UNITID 234173 · First major · Direct evidence
 
-[Transfer advice](<https://www.vwu.edu/enrollment-aid/transfers/pdfs/tncc/TNCC-PHILOSOPHY-BA.pdf>) · The Thomas Nelson sheet pairs PHI 111 with VWU PHIL 209. It distinguishes recommended preparation from encouraged courses and warns of sequencing delays. It gives no complete BA checklist. *Philosophy BA, Recommended Courses for Majors Planning to Transfer*
+**Philosophy major** · 2024–25
+
+[Virginia Wesleyan University Undergraduate Academic Catalog, printed p. 213, Major Requirements, Philosophy](<https://www.batten.edu/academics/pdfs/VWU-2024-2025.pdf#page=214>)
+
+- **Requirements** · 32 hours. PHIL 209, 332, 336 and 480, one course from the designated eight options, and three further philosophy courses including at least two at the 300/400 level.
+- **Limits** · The archive is hosted by Batten University. The 20-hour minor and transfer suggestions are separate.
+
+[Transfer advice](<https://www.vwu.edu/enrollment-aid/transfers/pdfs/tncc/TNCC-PHILOSOPHY-BA.pdf>) · [Earlier notes](context.tsv)
 
 ### Washington and Lee University
 

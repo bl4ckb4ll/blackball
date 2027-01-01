@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## New Jersey
 
-11 direct · 3 indexed only · 0 unresolved
+14 direct · 0 indexed only · 0 unresolved
 
 ### Drew University
 
@@ -51,13 +51,14 @@ UNITID 185129 · First major · Direct evidence
 
 ### Princeton University
 
-UNITID 186131 · First major · **Indexed excerpt only**
+UNITID 186131 · First major · Direct evidence
 
-**Philosophy major** · Undated
+**Philosophy major** · 2026–27
 
-[Major Requirements](<https://philosophy.princeton.edu/undergraduate/major-requirements>)
+[Undergraduate Announcement, Major Requirements, Departmental Tracks, Independent Work and Departmental Examination](<https://ua.princeton.edu/fields-study/departmental-majors-degree-bachelor-arts/philosophy>) · [Earlier reference](<https://philosophy.princeton.edu/undergraduate/major-requirements>)
 
-- **Distribution** Indexed source only. Eight departmental courses, normally two in each of three areas, with an alternate route for certain interdisciplinary theses. The 500-level document hints are insufficient to count a major course.
+- **Requirements** · At least eight courses, normally two each in three of four areas. In addition, PHI 398 includes a paper of at least 5,000 words, PHI 399 a junior paper, and PHI 498–499 a senior thesis normally 10,000–15,000 words. A 90-minute oral examination covers the thesis area.
+- **Limits** · Political philosophy and philosophy of science options allow other distributions. The department ordinarily permits at most three courses at 200 or below and up to two approved cognates.
 
 **Dated course documents**
 
@@ -157,15 +158,14 @@ UNITID 186432 · First major · Direct evidence
 
 ### Seton Hall University
 
-UNITID 186584 · First major · **Indexed excerpt only**
+UNITID 186584 · First major · Direct evidence
 
-**Philosophy BA** · Undated · 30 credits
+**Philosophy BA** · 2026–27
 
-[p. 1, Philosophy Major Requirements](<https://catalogue.shu.edu/undergraduate/college-arts-sciences/department-philosophy/philosophy-major-ba/philosophy-major-ba.pdf#page=1>)
+[Philosophy Major Requirements and notes](<https://catalogue.shu.edu/undergraduate/college-arts-sciences/department-philosophy/philosophy-major-ba/>) · [Earlier reference](<https://catalogue.shu.edu/undergraduate/college-arts-sciences/department-philosophy/philosophy-major-ba/philosophy-major-ba.pdf#page=1>)
 
-- **Choices** · Two of PHIL 1101 Introduction to Philosophy, 1104 Logic and 1105 Ethics.
-- **Level** · Five 2000-level PHIL courses and three 3000-level courses. Complete 6 credits at 2000 before 3000.
-- **Notes** · Chair may approve a related outside course in place of one 2000-level course. Graduate and pre-law recommendations excluded.
+- **Requirements** · 30 credits and at least a 2.5 GPA. Take two of PHIL 1101, 1104 and 1105, five courses at 2000 level and three at 3000. Complete six PHIL credits at 2000 before starting 3000-level work.
+- **Limits** · The chair can approve a related three-credit substitution for one 2000-level course. The pre-law suggestions and graduate preparation list are separate from the general major.
 
 ### The College of New Jersey
 
@@ -182,17 +182,18 @@ UNITID 187134 · First major · Direct evidence
 
 ### William Paterson University of New Jersey
 
-UNITID 187444 · First major · **Indexed excerpt only**
+UNITID 187444 · First major · Direct evidence
 
-**Philosophy major, historical** · 1994–96
+**Historical philosophy major, William Paterson College** · 1994–96
 
-[Curriculum, Major Requirements, p. 119](<https://repository.wpunj.edu/bitstream/20.500.12164/1530/1/WPC_UG_Catalog_1994-1996_small.pdf#page=119>)
+[Undergraduate Catalog, p. 119, Philosophy, Curriculum](<https://repository.wpunj.edu/bitstream/20.500.12164/1530/1/WPC_UG_Catalog_1994-1996_small.pdf#page=119>)
 
-- **Prescribed** · PHIL 200, PHIL 210. Indexed source only. History only. Ethics and logic formed a six-credit core. This historical rule cannot establish current requirements.
+- **Requirements** · 30 credits. PHIL 200 and 210 (ethics and logic), two of 215–218, two of 220, 222, 223, 312 and 317, one of 326, 327 and 404, then nine elective credits.
+- **Limits** · PHIL 110 was general education and earned no major credit. This confirms the historical excerpt only.
 
 ## New York
 
-59 direct · 1 indexed only · 3 unresolved
+63 direct · 0 indexed only · 0 unresolved
 
 ### Adelphi University
 
@@ -343,13 +344,14 @@ UNITID 190567 · First major · Direct evidence
 
 ### CUNY Hunter College
 
-UNITID 190594 · First major · **Indexed excerpt only**
+UNITID 190594 · First major · Direct evidence
 
-**Philosophy BA, philosophy concentration** · Undated
+**Philosophy BA, standard concentration** · 2026–27
 
-[CUNY program explorer, Hunter, credits](<https://explorer.cuny.edu/program-requirements/htr/philos-ba/philosophy>)
+[PHILOS-BA, Major Requirements, Overall and Standard Concentration](<https://hunter-undergraduate.catalog.cuny.edu/programs/PHILOS-BA/requirements-GLSsG>) · [Earlier reference](<https://explorer.cuny.edu/program-requirements/htr/philos-ba/philosophy>)
 
-- **Distribution** Indexed source only. 33 credits with at least 17 completed at Hunter.
+- **Requirements** · 33 credits. Choose one of PHILO 10100, 10400 or 10600 and one of 17000 and 27500. Take 21200, 21500 and 31800. Add a value course, a theoretical course, three credits under PHILO 38000 and nine advised credits including three at the 300 level.
+- **Limits** · Hunter requires at least half the major in residence. For 33 credits that means at least 17 in whole credits. The program’s honors paragraph refers to 30 credits. The transfer entry itself was not recovered. <https://hunter-undergraduate.catalog.cuny.edu/academics/academic-requirements/general-requirements/requirements-for-graduation-hunter-core-and-major-field-of-study> and <https://hunter-undergraduate.catalog.cuny.edu/programs/PHILOS-BA>
 
 ### CUNY John Jay College of Criminal Justice
 
@@ -470,7 +472,14 @@ UNITID 191649 · First major · Direct evidence
 
 ### Iona University
 
-UNITID 191931 · First major · **Rule still missing**
+UNITID 191931 · First major · Direct evidence
+
+**Philosophy BA (1509)** · 2026–27
+
+[Undergraduate Catalog, Philosophy BA (1509), Major Requirements](<https://catalog.iona.edu/preview_program.php?catoid=36&poid=6966>)
+
+- **Requirements** · 27 major credits by addition. PHL 332 logic, 307 ancient or 309 modern, six additional courses from the approved list and PHL 420 capstone seminar.
+- **Limits** · The separate university core takes one of PHL 210, 215, 216, 218, 219 or 221.
 
 ### Ithaca College
 
@@ -551,7 +560,14 @@ UNITID 193292 · Second major only · Direct evidence
 
 ### Nazareth University
 
-UNITID 193584 · First major · **Rule still missing**
+UNITID 193584 · First major · Direct evidence
+
+**Philosophy major** · 2026–27
+
+[Undergraduate Catalog, Philosophy Core, Philosophy Electives and Philosophy Senior Experience](<https://catalog.naz.edu/preview_program.php?catoid=110&poid=14475>)
+
+- **Requirements** · PHL.Q 101, PHL 210, one ancient–medieval course, one modern–contemporary course, one in applied ethics, 15 elective credits distinct from other major work and one seminar (PHL 401–404). Pass PHL 499, a zero-credit comprehensive examination requiring a 3,500-word essay and public defense in the final semester.
+- **Limits** · The sample program displays 18 elective credits across three years. The explicit rule specifies 15. Extra seminars may count toward electives.
 
 ### New York University
 
@@ -736,7 +752,14 @@ UNITID 196194 · First major · Direct evidence
 
 ### State University of New York at Plattsburgh
 
-UNITID 196246 · Second major only · **Rule still missing**
+UNITID 196246 · Second major only · Direct evidence
+
+**Historical philosophy BA, curriculum 0701** · 2022–23
+
+[Undergraduate/Graduate Catalog, Curriculum 0701, Major Departmental Requirements](<https://catalog.plattsburgh.edu/preview_program.php?catoid=13&poid=3421&returnto=1665>)
+
+- **Requirements** · 38 major credits. PHI 213, 211, 220 and 312, either PHI 102 or 104, four ethics choices including at least two PHI courses, two listed electives, PHI 405 (one credit) and PHI 490 (four).
+- **Limits** · The 2020–21 BA had 37 credits including PHI 210 and 21 elective credits. The 2023–24 directory shows a Philosophy and Political Thought minor. The rule governing the 2024 second major is unknown. <https://catalog.plattsburgh.edu/preview_program.php?catoid=11&poid=2404&returnto=665> and <https://catalog.plattsburgh.edu/content.php?catoid=14&navoid=2249>
 
 ### Stony Brook University
 
@@ -978,13 +1001,20 @@ UNITID 197708 · First major · Direct evidence
 
 ## Pennsylvania
 
-48 direct · 3 indexed only · 6 unresolved
+56 direct · 0 indexed only · 1 unresolved
 
 ### Albright College
 
-UNITID 210571 · First major · **Rule still missing**
+UNITID 210571 · First major · Direct evidence
 
-[Teach-out](<https://resources.finalsite.net/images/v1792426147/albrightedu/qbron1jrohlvtfsizax2/AlbrightCollegeCatalog2026-27Volume1.pdf>) · The 2026–27 catalog lists philosophy among programs no longer taking new students after 2024–25. A phase-out notice leaves the earlier rules unresolved. *Vol. 1, p. 157, Programs Phasing Out*
+**Historical philosophy major and combined major, teach-out** · Undated
+
+[Legacy Philosophy page, Requirements, full major options 1 and 2 and combined major](<https://www.albright.edu/academic/undergraduate-programs/philosophy/>)
+
+- **Requirements** · Full major, 12 courses. Take PHI 150 and one of 391, 481 or 491. Add either ten PHI courses with two in each of four areas, or seven with two in each of three areas plus three related courses outside philosophy. The areas cover reality and knowledge, value theory, difference and diversity, and history. The combined major requires the same first pair and five more PHI courses, at least one per area, for seven total.
+- **Limits** · The complete department page was readable in a cached copy but unavailable on recheck. The 2025–26 catalog, printed p. 140, ends new admissions after 2024–25. Whether these requirements governed the 2024–25 cohort is unverified. <https://resources.finalsite.net/images/v1770218484/albrightedu/lrtajnpzobjeo43mfh0v/AlbrightCollegeCatalogueVolume1UndergraduateDayPrograms2025-26.pdf#page=152>
+
+[Teach-out](<https://resources.finalsite.net/images/v1792426147/albrightedu/qbron1jrohlvtfsizax2/AlbrightCollegeCatalog2026-27Volume1.pdf>) · [Earlier notes](context.tsv)
 
 ### Allegheny College
 
@@ -1069,11 +1099,25 @@ UNITID 211440 · First major · Direct evidence
 
 ### Commonwealth University of Pennsylvania
 
-UNITID 498562 · First major · **Rule still missing**
+UNITID 498562 · First major · Direct evidence
+
+**Philosophy BA, legacy Bloomsburg only** · Spring 2022, effective fall 2008
+
+[Bloomsburg University, Philosophy BA, Requirements in the spring 2022 catalog](<https://catalog.bloomu.edu/s2022/cola/phi_ba.php>)
+
+- **Requirements** · 30 semester hours. PHIL 270 logic, 321 Plato and Aristotle, 324 Descartes to Kant and either 328 existentialism or 329 twentieth-century philosophy, plus six listed courses including two at 300 or above. 120 hours overall.
+- **Limits** · Commonwealth lists this archive at <https://www.commonwealthu.edu/academic-catalog> and the system protected completion of existing programs at <https://www.passhe.edu/system-redesign/integrations-faqs.html.> The curriculum for other campuses and its connection to any particular completion remain unknown.
 
 ### DeSales University
 
-UNITID 210739 · First major · **Rule still missing**
+UNITID 210739 · First major · Direct evidence
+
+**Philosophy BA** · 2026–27
+
+[Undergraduate Catalog, Philosophy (BA), Required Courses through Controlled Electives](<https://catalog.desales.edu/preview_program.php?catoid=22&poid=4952&returnto=563>)
+
+- **Requirements** · PL 109, PL 225 and TH 109 form the foundation. Choose three PL courses from the list, take TH 451 (Integrating Seminar in Theology), and complete three faculty-approved electives in philosophy or related fields, including Catholicism in Dialogue.
+- **Limits** · The catalogue lists TH 451 under Advanced Study in Philosophy. The sample plan is separate.
 
 ### Dickinson College
 
@@ -1417,13 +1461,14 @@ UNITID 214069 · First major · Direct evidence
 
 ### Moravian University
 
-UNITID 214157 · First major · **Indexed excerpt only**
+UNITID 214157 · First major · Direct evidence
 
-**Philosophy, interdepartmental major** · Undated
+**Philosophy major and interdepartmental route** · 2022–23
 
-[The Interdepartmental Major](<https://www.moravian.edu/catalog/courses/philosophy>)
+[Moravian Catalog, The Major in Philosophy and The Interdepartmental Major](<https://www.moravian.edu/sites/default/files/pdf/2022_23_catalog.pdf#page=198>) · [Earlier reference](<https://www.moravian.edu/catalog/courses/philosophy>)
 
-- **Distribution** Indexed source only. Six courses including at least one 300-level course, with at most one at the 100 level. This rule concerns the interdepartmental path.
+- **Requirements** · Standalone major of ten units. PHIL 110, 120, 220 and 222, two of 241, 243, 245 and 247, one of 351 or 353 and three electives. Interdepartmental Set I requires 120, 210, 222, one of those four history courses and two more. Set II adds six courses.
+- **Limits** · The two Set I choices and Set II need adviser approval. The undated excerpt’s limits on 100- and 300-level courses remain unconfirmed for this edition. The two routes list different course numbers.
 
 **Dated course documents**
 
@@ -1461,9 +1506,25 @@ UNITID 214777 · First major · Direct evidence
 
 UNITID 479956 · First major · **Rule still missing**
 
+**Campus mismatch** · Undated
+
+[Philosophy BA, p. 1, Begin Campus and End Campus](<https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/philosophy-ba/philosophy-ba_programrequirementstext.pdf#page=1>)
+
+- **What the source establishes** · The BA bulletin permits a start at any Penn State campus but identifies University Park as the finishing campus.
+- **Limits** · The BS also ends at University Park (<https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/philosophy-bs/philosophy-bs_contacttext.pdf#page=1>). Neither bulletin identifies a World Campus completion route.
+
+[Classroom evidence and its limits](../2027-01-01/open-cases.md#world-campus)
+
 ### Pennsylvania Western University
 
-UNITID 498571 · First major · **Rule still missing**
+UNITID 498571 · First major · Direct evidence
+
+**Historical Clarion BA, moratorium** · 2021–22, moratorium fall 2022
+
+[Clarion University Undergraduate Catalog, rehosted PDF, printed p. 81 and PHIL descriptions pp. 161–162](<https://www.collegetransfer.net/client/Download/File?File=ugrad-2021%5B1%5D24146e.pdf&Source=TransferProfile#page=88>)
+
+- **Requirements** · The 30-credit BA lists PHIL 111 or 311, 212 or 301 or 308, 100 or 115 or 211, and 300 or 306 or 360. Add 15 philosophy elective credits at 300 or above and demonstrate foreign language competence. Four three-credit choices plus 15 give 27. The remaining three are unexplained.
+- **Limits** · PennWest placed this BA on moratorium in fall 2022 (<https://files.pennwest.edu/academics/undergrad-catalog.pdf#page=32>). Clarion’s 2014–15 rule required both 300 and 306 (<https://jetty.klnpa.org/_flysystem/fedora/2026-02/islandora_2298.pdf#page=86>). The older rule cannot settle the discrepancy. The campus awarding the 2025 degree remains unknown.
 
 ### Saint Charles Borromeo Seminary-Overbrook
 
@@ -1480,15 +1541,14 @@ UNITID 216047 · First major · Direct evidence
 
 ### Saint Joseph's University - Philadelphia
 
-UNITID 215770 · First major · **Indexed excerpt only**
+UNITID 215770 · First major · Direct evidence
 
-**Philosophy major** · Undated · 8 courses
+**Philosophy major** · 2020–21
 
-[p. 2, Major Requirements](<https://academiccatalog.sju.edu/arts-sciences/philosophy/philosophy-major/philosophy-major.pdf#page=2>)
+[Academic Catalog, pp. 147–148, Philosophy Major, eight courses](<https://academiccatalog.sju.edu/pdf/2020-2021.pdf#page=148>) · [Earlier reference](<https://academiccatalog.sju.edu/arts-sciences/philosophy/philosophy-major/philosophy-major.pdf#page=2>)
 
-- **Choices** · Logic or symbolic logic, one ancient/pre-modern history course, one modern/contemporary history course and four electives.
-- **Finish** · PHL 495 junior or senior seminar.
-- **Notes** · Optional tracks are listed separately.
+- **Requirements** · Eight courses. Logic or symbolic logic, ancient or pre-modern history, modern or contemporary history, two PHL electives, one non-GEP PHL elective, PHL 495 senior or 395 junior seminar and either Faith and Reason in philosophy or a PHL elective.
+- **Limits** · The undated departmental PDF prints “PHL 495 Senior Seminar or Junior Seminar” and lists a fourth elective. Keep that version distinct from the 2020–21 table.
 
 ### Saint Vincent College
 
@@ -1570,15 +1630,14 @@ UNITID 216357 · Second major only · Direct evidence
 
 ### University of Pennsylvania
 
-UNITID 215062 · First major · **Indexed excerpt only**
+UNITID 215062 · First major · Direct evidence
 
-**Philosophy BA, General Philosophy concentration** · Fall 2026 · 12 course units
+**Philosophy BA, general concentration** · 2026–27, entrants from fall 2026
 
-[Major Requirements, Core and Concentration Requirements](<https://catalog.upenn.edu/undergraduate/programs/philosophy-general-philosophy-ba/>)
+[Major Requirements, Core, Concentration and Level Requirements, notes 2–4](<https://catalog.upenn.edu/undergraduate/programs/philosophy-general-philosophy-ba/>)
 
-- **Choices** · Two history courses with APLH attribute. PHIL 1710 or advanced introductory logic. One of PHIL 1800, 2620, 2640, 2680 or 4800 in theoretical philosophy. Ethics via 1330, 1433, 1450, 4330 or 4331. Seven philosophy electives.
-- **Level** · At least three at 2000+, one of those at 3000 or 5000 level.
-- **Notes** · At least half the units must be completed at Penn.
+- **Requirements** · 12 major course units within at least 32 for the degree. Two APLH history courses, PHIL 1710 or an advanced introduction to logic, one theoretical course (1800, 2620, 2640, 2680 or 4800) and one ethics course (1330, 1433, 1450, 4330 or 4331), seven philosophy electives. Three at 2000 or above, one of them at 3000 or 5000. At least half the major at Penn.
+- **Limits** · Courses may satisfy level rules alongside core or concentration rules. A course cannot count as both core and concentration. Honors adds separate work.
 
 ### University of Pittsburgh-Pittsburgh Campus
 
@@ -1635,7 +1694,14 @@ UNITID 216597 · First major · Direct evidence
 
 ### Washington & Jefferson College
 
-UNITID 216667 · First major · **Rule still missing**
+UNITID 216667 · First major · Direct evidence
+
+**Philosophy major** · 2026–27
+
+[College Catalog, p. 150, Philosophy, Major Requirements](<https://www.washjeff.edu/files/college-catalog/#page=150>)
+
+- **Requirements** · Eight courses. Take PHL 112 or 123, at least one of PHL 201, 204 or 205, at least one 300-level course and the PHL 450 capstone. At most four 100-level courses count.
+- **Limits** · The Philosophy & Physics emphasis belongs to Physics (pp. 26 and 159). The catalogue URL may roll forward.
 
 ### West Chester University of Pennsylvania
 

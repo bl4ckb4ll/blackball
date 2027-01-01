@@ -8,7 +8,7 @@ First and second refer to reported completions in 2024 or 2025. A historical rul
 
 ## Arkansas
 
-7 direct · 0 indexed only · 1 unresolved
+8 direct · 0 indexed only · 0 unresolved
 
 ### Arkansas State University
 
@@ -39,7 +39,14 @@ UNITID 107080 · First major · Direct evidence
 
 ### John Brown University
 
-UNITID 107141 · First major · **Rule still missing**
+UNITID 107141 · First major · Direct evidence
+
+**Historical philosophy BA, discontinuation unconfirmed** · 2024–25
+
+[Archived Undergraduate Catalog, Required Major Core Courses and Electives in Philosophy/Religious Studies](<https://catalog.jbu.edu/preview_program.php?catoid=30&poid=3400&returnto=3997>)
+
+- **Requirements** · 18 core hours in PHL 2323, 2423, 3343, 3353 and 4433 plus either 2483 or 4483. Add 21 listed philosophy or religious studies elective hours including nine upper division. Minimum 120 for the degree.
+- **Limits** · PHL 2483 cannot also be an elective when used in the core. PHL 4483 may repeat with a new topic. An indexed university notice reports discontinuation. Its page now returns 404. No final enrollment date confirmed. <https://www.jbu.edu/majors/philosophy/>
 
 ### Ouachita Baptist University
 
@@ -247,7 +254,7 @@ UNITID 207500 · First major · Direct evidence
 
 ## Texas
 
-29 direct · 1 indexed only · 1 unresolved
+31 direct · 0 indexed only · 0 unresolved
 
 ### Angelo State University
 
@@ -548,14 +555,14 @@ UNITID 228787 · First major · Direct evidence
 
 ### The University of Texas at El Paso
 
-UNITID 228796 · First major · **Indexed excerpt only**
+UNITID 228796 · First major · Direct evidence
 
-**Philosophy BA** · Undated
+**Philosophy BA** · 2026–27
 
-[Degree Plan, Philosophy Major, p. 1 · Major Electives, pp. 1–2](<https://catalog.utep.edu/undergrad/college-of-liberal-arts/philosophy/philosophy-ba/philosophy-ba.pdf#page=1>)
+[Degree Plan, Philosophy Major, Required Courses and Major Electives](<https://catalog.utep.edu/undergrad/college-of-liberal-arts/philosophy/philosophy-ba/>) · [Earlier reference](<https://catalog.utep.edu/undergrad/college-of-liberal-arts/philosophy/philosophy-ba/philosophy-ba.pdf#page=1>)
 
-- **Prescribed** · PHIL 1304, PHIL 2306, PHIL 3314, PHIL 3317, PHIL 3335, PHIL 4351, PHIL 4352. Indexed source only. Seven prescribed courses include Ethics and Ancient Philosophy.
-- **Elective** · PHIL 1301, PHIL 3305, PHIL 3322. Indexed source only. Examples from the nine-hour elective list. At least six hours must be upper division.
+- **Requirements** · PHIL 1304, 2306, 3314, 3317, 3335, 4351 and 4352 total 21 hours. Add nine listed elective hours including at least six upper division. The BA requires a minor and 120 hours overall.
+- **Limits** · PHIL 1301, 3305 and 3322 are options. A student can finish the major without taking all three.
 
 **Dated course documents**
 
@@ -639,9 +646,16 @@ UNITID 225511 · First major · Direct evidence
 
 ### University of Houston-Downtown
 
-UNITID 225432 · First major · **Rule still missing**
+UNITID 225432 · First major · Direct evidence
 
-[Sample sequence](<https://www.uhd.edu/documents/academics/course-sequencing-maps/course-sequence-map-ba-philosophy.pdf#page=1>) · 2026–27 sample sequence, partial. PHIL 2301 and 2302 in the second year. The adjacent 2316 and 2317 are transfer numbering. Logic options are 2384 and 3384. Moral philosophy choices are 3301, 3310, 3313, 3320, 3330 or 3361. Five other PHIL slots involve consultation with an adviser. The writing capstone offers PHIL 4301, 4312, 4390 or 4399. The senior PHIL labels say 3000–4000 while the accompanying advice says any level. The example does not resolve the discrepancy or establish compulsory timing. *Recommended sequence, years 2–4, UHD and TCCNS columns and Capstone Writing Course*
+**Philosophy BA** · 2025–26
+
+[Archived Undergraduate Catalog, Philosophy, BA, Degree Requirements and Major Requirements](<https://catalog.uhd.edu/preview_program.php?catoid=37&poid=7143&returnto=2407>)
+
+- **Requirements** · PHIL 2301 and 2302, either PHIL 2384 or 3384, three hours from the moral philosophy list, six PHIL hours at any level and nine at 3000/4000. The writing capstone lists PHIL 4301, 4312, 4390 and 4399.
+- **Limits** · The 120-hour degree also requires CHSS and core work. The separate 6–8 hours in one foreign language cannot come from the core. Placement bypasses require elective replacement. No term order inferred.
+
+[Sample sequence](<https://www.uhd.edu/documents/academics/course-sequencing-maps/course-sequence-map-ba-philosophy.pdf#page=1>) · [Earlier notes](context.tsv)
 
 ### University of North Texas
 
