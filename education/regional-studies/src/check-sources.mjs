@@ -8,13 +8,20 @@ import assert from 'node:assert/strict';
 const [mode,cache]=process.argv.slice(2);
 assert(cache&&['fetch','offline'].includes(mode));
 const urls=[...new Set([...table('sources/documents'),...table('sources/reviews')].map(r=>r.url.split('#')[0]))].sort();
+// External teaching accounts and Minnesota’s hosted catalog. Restrict to reviewed URLs.
+const reviewedURLs=new Set([
+  'https://umtc.catalog.prod.coursedog.com/courses/0086391',
+  'https://umtc.catalog.prod.coursedog.com/programs/2116MIN17/requirements-5zPfg',
+  'https://www.alieward.com/s/Ologies-Vampirology-Part-1.pdf',
+  'https://iatc-org.com/wp-content/uploads/2026/02/CZLN_63_web.pdf'
+]);
 const audit=[];
 const todo=urls.slice();
 fs.mkdirSync(cache,{recursive:true});
 async function worker(){
   while(todo.length){
     const url=todo.shift(), target=new URL(url);
-    assert(target.protocol==='https:' && /\.(edu|cleancatalog\.net|smartcatalogiq\.com|uw\.edu\.pl|ualberta\.ca|thebirchjournal\.com)$/.test(target.hostname)&&!target.username&&!target.password);
+    assert(target.protocol==='https:' && (reviewedURLs.has(url)||/\.(edu|cleancatalog\.net|smartcatalogiq\.com|uw\.edu\.pl|ualberta\.ca|thebirchjournal\.com)$/.test(target.hostname))&&!target.username&&!target.password,url);
     const file=join(cache,digest(url)),txt=file+'.txt';
     try{
       if(!fs.existsSync(file)&&mode==='fetch'){

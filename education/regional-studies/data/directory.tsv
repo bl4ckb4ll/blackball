@@ -13,7 +13,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 110617	California State University-Sacramento	CA	csus.edu	16	1	3	3
 110635	University of California-Berkeley	CA	berkeley.edu	9	5	4	5
 110644	University of California-Davis	CA	ucdavis.edu	5	0	0	0
-110653	University of California-Irvine	CA	uci.edu	17	1	0	0
+110653	University of California-Irvine	CA	uci.edu	17	1	1	5
 110662	University of California-Los Angeles	CA	ucla.edu	25	3	3	4
 110671	University of California-Riverside	CA	ucr.edu	6	0	0	0
 110680	University of California-San Diego	CA	ucsd.edu	13	1	1	0
@@ -42,7 +42,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 129020	University of Connecticut	CT	uconn.edu	0	0	0	0
 130590	Trinity College	CT	trincoll.edu	1	0	0	0
 130697	Wesleyan University	CT	wesleyan.edu	50	1	2	1
-130794	Yale University	CT	yale.edu	11	5	4	3
+130794	Yale University	CT	yale.edu	11	5	5	4
 130943	University of Delaware	DE	udel.edu	5	0	0	0
 131159	American University	DC	american.edu	4	0	0	0
 131283	The Catholic University of America	DC	catholic.edu	0	0	0	0
@@ -53,7 +53,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 132903	University of Central Florida	FL	ucf.edu	3	0	0	0
 133492	Eckerd College	FL	eckerd.edu	0	0	0	0
 133951	Florida International University	FL	fiu.edu	24	1	1	1
-134097	Florida State University	FL	fsu.edu	5	2	3	0
+134097	Florida State University	FL	fsu.edu	5	2	4	1
 134130	University of Florida	FL	ufl.edu	0	5	14	5
 135726	University of Miami	FL	miami.edu	0	0	0	0
 136172	University of North Florida	FL	unf.edu	3	0	0	0
@@ -70,7 +70,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 143358	Bradley University	IL	bradley.edu	1	0	0	0
 144050	University of Chicago	IL	uchicago.edu	8	0	0	0
 144740	DePaul University	IL	depaul.edu	6	0	0	0
-145600	University of Illinois Chicago	IL	uic.edu	3	4	3	1
+145600	University of Illinois Chicago	IL	uic.edu	3	4	3	4
 145637	University of Illinois Urbana-Champaign	IL	illinois.edu	6	3	2	2
 145813	Illinois State University	IL	illinoisstate.edu	0	0	0	0
 146427	Knox College	IL	knox.edu	3	0	0	0
@@ -83,16 +83,16 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 149781	Wheaton College	IL	wheaton.edu	1	0	0	0
 150400	DePauw University	IN	depauw.edu	2	0	0	0
 150455	Earlham College	IN	earlham.edu	4	0	0	0
-151351	Indiana University-Bloomington	IN	bloomington.iu.edu	7	7	5	5
+151351	Indiana University-Bloomington	IN	bloomington.iu.edu	7	7	8	13
 152080	University of Notre Dame	IN	nd.edu	0	0	0	0
 152600	Valparaiso University	IN	valpo.edu		0	0	0
 152673	Wabash College	IN	wabash.edu	1	0	0	0
 153144	Coe College	IA	coe.edu	0	0	0	0
 153162	Cornell College	IA	cornellcollege.edu	0	0	0	0
 153603	Iowa State University	IA	iastate.edu		0	0	0
-153658	University of Iowa	IA	uiowa.edu	11	2	1	1
+153658	University of Iowa	IA	uiowa.edu	11	2	1	2
 154235	Saint Ambrose University	IA	sau.edu	0	0	0	0
-155317	University of Kansas	KS	ku.edu	3	3	1	1
+155317	University of Kansas	KS	ku.edu	3	3	1	3
 156295	Berea College	KY	berea.edu	6	0	0	0
 156745	Georgetown College	KY	georgetowncollege.edu	0	0	0	0
 157289	University of Louisville	KY	louisville.edu	3	0	0	0
@@ -104,11 +104,11 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 162654	Goucher College	MD	goucher.edu	0	0	0	0
 162760	Hood College	MD	hood.edu	0	0	0	0
 162928	Johns Hopkins University	MD	jhu.edu	2	2	1	0
-163204	University of Maryland Global Campus	MD	umgc.edu	52	1	0	0
+163204	University of Maryland Global Campus	MD	umgc.edu	52	1	0	1
 163268	University of Maryland-Baltimore County	MD	umbc.edu	3	0	0	0
-163286	University of Maryland-College Park	MD	umd.edu	0	1	0	0
+163286	University of Maryland-College Park	MD	umd.edu	0	1	0	4
 163912	St. Mary's College of Maryland	MD	smcm.edu	1	0	0	0
-164155	United States Naval Academy	MD	usna.edu	30	2	0	0
+164155	United States Naval Academy	MD	usna.edu	30	2	8	8
 164270	McDaniel College	MD	mcdaniel.edu	0	0	0	0
 164465	Amherst College	MA	amherst.edu	13	0	0	0
 164562	Assumption University	MA	assumption.edu	0	0	0	0
@@ -119,7 +119,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 166018	Hampshire College	MA	hampshire.edu	3	0	0	0
 166027	Harvard University	MA	harvard.edu	13	1	1	0
 166124	College of the Holy Cross	MA	holycross.edu	1	0	0	0
-166629	University of Massachusetts-Amherst	MA	umass.edu	1	1	0	0
+166629	University of Massachusetts-Amherst	MA	umass.edu	1	1	0	1
 166638	University of Massachusetts-Boston	MA	umb.edu	5	0	0	0
 166939	Mount Holyoke College	MA	mtholyoke.edu	9	0	0	0
 167358	Northeastern University	MA	northeastern.edu	0	0	0	0
@@ -156,7 +156,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 179867	Washington University in St Louis	MO	washu.edu	4	0	0	0
 180489	The University of Montana	MT	umt.edu	2	0	0	0
 181394	University of Nebraska at Omaha	NE	unomaha.edu	3	0	0	0
-181464	University of Nebraska-Lincoln	NE	unl.edu		1	0	0
+181464	University of Nebraska-Lincoln	NE	unl.edu		1	0	3
 182281	University of Nevada-Las Vegas	NV	unlv.edu	1	0	0	0
 182670	Dartmouth College	NH	dartmouth.edu	38	4	5	2
 183239	Saint Anselm College	NH	anselm.edu	0	0	0	0
@@ -188,7 +188,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 193584	Nazareth University	NY	www2.naz.edu	0	0	0	0
 193900	New York University	NY	nyu.edu	12	3	1	1
 194310	Pace University	NY	pace.edu	1	0	0	0
-195030	University of Rochester	NY	rochester.edu	4	1	0	0
+195030	University of Rochester	NY	rochester.edu	4	1	1	2
 195216	St Lawrence University	NY	stlawu.edu	0	0	0	0
 195526	Skidmore College	NY	skidmore.edu	1	0	0	0
 195809	St. John's University-New York	NY	stjohns.edu	0	0	0	0
@@ -216,7 +216,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 202523	Denison University	OH	denison.edu	1	0	0	0
 203368	John Carroll University	OH	jcu.edu	0	0	0	0
 203845	Marietta College	OH	marietta.edu		0	0	0
-204024	Miami University-Oxford	OH	miamioh.edu	17	2	5	1
+204024	Miami University-Oxford	OH	miamioh.edu	17	2	6	2
 204501	Oberlin College	OH	oberlin.edu	15	4	4	4
 204796	Ohio State University-Main Campus	OH	osu.edu	2	3	2	1
 204802	Ohio University-Eastern Campus	OH	ohio.edu	0	0	0	0
@@ -239,7 +239,7 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 211273	Bryn Mawr College	PA	brynmawr.edu	3	0	0	0
 211291	Bucknell University	PA	bucknell.edu	5	0	0	0
 211440	Carnegie Mellon University	PA	cmu.edu	0	0	0	0
-212009	Dickinson College	PA	dickinson.edu	30	8	2	2
+212009	Dickinson College	PA	dickinson.edu	30	8	3	5
 212106	Duquesne University	PA	duq.edu	0	0	0	0
 212197	Elizabethtown College	PA	etown.edu	0	0	0	0
 212577	Franklin and Marshall College	PA	fandm.edu	2	0	0	0
@@ -272,19 +272,19 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 219709	Belmont University	TN	belmont.edu	2	0	0	0
 221351	Rhodes College	TN	rhodes.edu	4	0	0	0
 221519	The University of the South	TN	sewanee.edu	2	0	0	0
-221999	Vanderbilt University	TN	vanderbilt.edu	14	9	2	1
+221999	Vanderbilt University	TN	vanderbilt.edu	14	9	2	7
 222983	Austin College	TX	austincollege.edu	2	0	0	0
 223232	Baylor University	TX	baylor.edu	3	0	0	0
 225511	University of Houston	TX	uh.edu	5	0	0	0
 227216	University of North Texas	TX	unt.edu	1	0	0	0
-227757	Rice University	TX	rice.edu	13	1	0	0
+227757	Rice University	TX	rice.edu	13	1	1	6
 228246	Southern Methodist University	TX	smu.edu	2	0	0	0
 228343	Southwestern University	TX	southwestern.edu	0	0	0	0
 228778	The University of Texas at Austin	TX	utexas.edu	35	10	32	4
 228787	The University of Texas at Dallas	TX	utdallas.edu	2	0	0	0
 228875	Texas Christian University	TX	tcu.edu	0	0	0	0
 229267	Trinity University	TX	new.trinity.edu	2	0	0	0
-230038	Brigham Young University	UT	byu.edu	20	8	3	6
+230038	Brigham Young University	UT	byu.edu	20	8	3	7
 230047	Brigham Young University-Hawaii	HI	byuh.edu	8	0	0	0
 230728	Utah State University	UT	usu.edu	5	0	0	0
 230764	University of Utah	UT	utah.edu	12	2	2	0
@@ -322,5 +322,5 @@ unitid	school	state	domain	first_2025	programs	courses_with_titles	courses_with_
 243744	Stanford University	CA	stanford.edu	1	0	0	0
 243780	Purdue University-Main Campus	IN	purdue.edu	13	0	0	0
 377564	University of Washington-Tacoma Campus	WA	tacoma.uw.edu	0	0	0	0
-482680	University of North Georgia	GA	ung.edu	11	1	0	0
-486840	Kennesaw State University	GA	kennesaw.edu	19	14	4	2
+482680	University of North Georgia	GA	ung.edu	11	1	0	2
+486840	Kennesaw State University	GA	kennesaw.edu	19	14	11	25
