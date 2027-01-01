@@ -1,0 +1,757 @@
+unitid	school	state	prior_rule	related_route	prior_path	prior_sections	prior_readings	prior_assigned
+162007	Bowie State University	MD	missing	joint	bowiestate-history-samples	1	2	1
+139755	Georgia Institute of Technology-Main Campus	GA	missing	interdisciplinary	gatech-history-samples	1	1	1
+141486	Chaminade University of Honolulu	HI	missing	joint	chaminade-history-samples	1	1	1
+100724	Alabama State University	AL	missing			0	0	0
+100812	Athens State University	AL	missing			0	0	0
+100830	Auburn University at Montgomery	AL	missing			0	0	0
+101189	Faulkner University	AL	missing			0	0	0
+101435	Huntingdon College	AL	missing			0	0	0
+101587	University of West Alabama	AL	missing			0	0	0
+101675	Miles College	AL	missing			0	0	0
+101693	University of Mobile	AL	missing			0	0	0
+101709	University of Montevallo	AL	missing			0	0	0
+101912	Oakwood University	AL	missing			0	0	0
+102049	Samford University	AL	missing			0	0	0
+102094	University of South Alabama	AL	missing			0	0	0
+102234	Spring Hill College	AL	missing			0	0	0
+102270	Stillman College	AL	missing			0	0	0
+102368	Troy University	AL	missing			0	0	0
+102377	Tuskegee University	AL	missing			0	0	0
+104717	Grand Canyon University	AZ	missing			0	0	0
+106245	University of Arkansas at Little Rock	AR	missing			0	0	0
+106342	Lyon College	AR	missing			0	0	0
+106397	University of Arkansas	AR	missing			0	0	0
+106458	Arkansas State University	AR	missing			0	0	0
+107044	Harding University	AR	missing			0	0	0
+107071	Henderson State University	AR	missing			0	0	0
+107080	Hendrix College	AR	missing			0	0	0
+107141	John Brown University	AR	missing			0	0	0
+107512	Ouachita Baptist University	AR	missing			0	0	0
+107558	University of the Ozarks	AR	missing			0	0	0
+107877	Williams Baptist University	AR	missing			0	0	0
+107983	Southern Arkansas University Main Campus	AR	missing			0	0	0
+109785	Azusa Pacific University	CA	missing			0	0	0
+110361	California Baptist University	CA	missing			0	0	0
+110486	California State University-Bakersfield	CA	missing			0	0	0
+110495	California State University-Stanislaus	CA	missing			0	0	0
+110529	California State Polytechnic University-Pomona	CA	missing			0	0	0
+110538	California State University-Chico	CA	missing			0	0	0
+110547	California State University-Dominguez Hills	CA	missing			0	0	0
+110556	California State University-Fresno	CA	missing			0	0	0
+110583	California State University-Long Beach	CA	missing			0	0	0
+112075	Concordia University-Irvine	CA	missing			0	0	0
+112260	Claremont McKenna College	CA	missing			0	0	0
+113698	Dominican University of California	CA	missing			0	0	0
+114813	Fresno Pacific University	CA	missing			0	0	0
+115409	Harvey Mudd College	CA	missing			0	0	0
+115755	California State Polytechnic University-Humboldt	CA	missing			0	0	0
+117627	La Sierra University	CA	missing			0	0	0
+117751	The Master's University and Seminary	CA	missing			0	0	0
+118888	Northeastern University Oakland	CA	missing			0	0	0
+119605	National University	CA	missing			0	0	0
+120883	University of the Pacific	CA	missing			0	0	0
+122612	University of San Francisco	CA	missing			0	0	0
+122728	William Jessup University	CA	missing			0	0	0
+123165	Scripps College	CA	missing			0	0	0
+123457	Simpson University	CA	missing			0	0	0
+123572	Sonoma State University	CA	missing			0	0	0
+123651	Vanguard University of Southern California	CA	missing			0	0	0
+126580	University of Colorado Colorado Springs	CO	missing			0	0	0
+126669	Colorado Christian University	CO	missing			0	0	0
+126678	Colorado College	CO	missing			0	0	0
+127185	Fort Lewis College	CO	missing			0	0	0
+127565	Metropolitan State University of Denver	CO	missing			0	0	0
+127918	Regis University	CO	missing			0	0	0
+128328	United States Air Force Academy	CO	missing			0	0	0
+128391	Western Colorado University	CO	missing			0	0	0
+128771	Central Connecticut State University	CT	missing			0	0	0
+129215	Eastern Connecticut State University	CT	missing			0	0	0
+129525	University of Hartford	CT	missing			0	0	0
+130253	Sacred Heart University	CT	missing			0	0	0
+130314	University of Saint Joseph	CT	missing			0	0	0
+130493	Southern Connecticut State University	CT	missing			0	0	0
+130776	Western Connecticut State University	CT	missing			0	0	0
+131450	Gallaudet University	DC	missing			0	0	0
+132408	Baptist University of Florida	FL	missing			0	0	0
+132602	Bethune-Cookman University	FL	missing			0	0	0
+133492	Eckerd College	FL	missing			0	0	0
+133711	Flagler College	FL	missing			0	0	0
+133809	Florida College	FL	missing			0	0	0
+134079	Florida Southern College	FL	missing			0	0	0
+134945	Jacksonville University	FL	missing			0	0	0
+136215	Nova Southeastern University	FL	missing			0	0	0
+136330	Palm Beach Atlantic University	FL	missing			0	0	0
+136455	PENSACOLA CHRISTIAN COLLEGE	FL	missing			0	0	0
+137032	Saint Leo University	FL	missing			0	0	0
+137546	Stetson University	FL	missing			0	0	0
+137847	The University of Tampa	FL	missing			0	0	0
+138275	Warner University	FL	missing			0	0	0
+138600	Agnes Scott College	GA	missing			0	0	0
+138716	Albany State University	GA	missing			0	0	0
+138947	Clark Atlanta University	GA	missing			0	0	0
+139199	Brenau University	GA	missing			0	0	0
+139205	Brewton-Parker Christian University	GA	missing			0	0	0
+139393	Covenant College	GA	missing			0	0	0
+139463	Dalton State College	GA	missing			0	0	0
+139630	Emmanuel University	GA	missing			0	0	0
+139719	Fort Valley State University	GA	missing			0	0	0
+139764	Georgia Southwestern State University	GA	missing			0	0	0
+139861	Georgia College & State University	GA	missing			0	0	0
+139931	Georgia Southern University	GA	missing			0	0	0
+139959	University of Georgia	GA	missing			0	0	0
+139968	Gordon State College	GA	plan			0	0	0
+140234	LaGrange College	GA	missing			0	0	0
+140553	Morehouse College	GA	missing			0	0	0
+140696	Oglethorpe University	GA	missing			0	0	0
+140720	Paine College	GA	missing			0	0	0
+140818	Piedmont University	GA	missing			0	0	0
+140872	Reinhardt University	GA	missing			0	0	0
+140960	Savannah State University	GA	missing			0	0	0
+140988	Shorter University	GA	missing			0	0	0
+141060	Spelman College	GA	missing			0	0	0
+141185	Toccoa Falls College	GA	missing			0	0	0
+141237	Truett McConnell University	GA	missing			0	0	0
+141264	Valdosta State University	GA	plan			0	0	0
+141334	University of West Georgia	GA	plan			0	0	0
+141361	Young Harris College	GA	missing			0	0	0
+141574	University of Hawaii at Manoa	HI	missing			0	0	0
+141644	Hawaii Pacific University	HI	missing			0	0	0
+142294	The College of Idaho	ID	missing			0	0	0
+142461	Northwest Nazarene University	ID	missing			0	0	0
+143118	Aurora University	IL	missing			0	0	0
+143288	Blackburn College	IL	missing			0	0	0
+143358	Bradley University	IL	missing			0	0	0
+144005	Chicago State University	IL	missing			0	0	0
+144962	Elmhurst University	IL	missing			0	0	0
+145372	Greenville University	IL	missing			0	0	0
+145646	Illinois Wesleyan University	IL	missing			0	0	0
+145691	Illinois College	IL	missing			0	0	0
+145813	Illinois State University	IL	missing			0	0	0
+146481	Lake Forest College	IL	missing			0	0	0
+146612	Lewis University	IL	missing			0	0	0
+147013	McKendree University	IL	missing			0	0	0
+147244	Millikin University	IL	missing			0	0	0
+147341	Monmouth College	IL	missing			0	0	0
+147660	North Central College	IL	missing			0	0	0
+147703	Northern Illinois University	IL	missing			0	0	0
+147828	Olivet Nazarene University	IL	missing			0	0	0
+148016	Principia College	IL	missing			0	0	0
+148131	Quincy University	IL	missing			0	0	0
+148405	Rockford University	IL	missing			0	0	0
+148487	Roosevelt University	IL	missing			0	0	0
+148496	Dominican University	IL	missing			0	0	0
+148584	University of St Francis	IL	missing			0	0	0
+148627	Saint Xavier University	IL	missing			0	0	0
+149505	Trinity Christian College	IL	missing			0	0	0
+149514	Trinity International University-Illinois	IL	missing			0	0	0
+149772	Western Illinois University	IL	missing			0	0	0
+150066	Anderson University	IN	missing			0	0	0
+150145	Bethel University	IN	missing			0	0	0
+150455	Earlham College	IN	missing			0	0	0
+150534	University of Evansville	IN	missing			0	0	0
+150604	Franklin College	IN	missing			0	0	0
+150668	Goshen College	IN	missing			0	0	0
+150677	Grace College and Theological Seminary	IN	missing			0	0	0
+150774	Holy Cross College	IN	missing			0	0	0
+150941	Huntington University	IN	missing			0	0	0
+151102	Purdue University Fort Wayne	IN	missing			0	0	0
+151263	University of Indianapolis	IN	missing			0	0	0
+151306	University of Southern Indiana	IN	missing			0	0	0
+151333	Indiana University-Kokomo	IN	missing			0	0	0
+151360	Indiana University-Northwest	IN	missing			0	0	0
+151379	Indiana University-Southeast	IN	missing			0	0	0
+151388	Indiana University-East	IN	missing			0	0	0
+151777	Manchester University	IN	missing			0	0	0
+151786	Marian University	IN	missing			0	0	0
+151801	Indiana Wesleyan University-Marion	IN	missing			0	0	0
+152099	Oakland City University	IN	missing			0	0	0
+152530	Taylor University	IN	missing			0	0	0
+152600	Valparaiso University	IN	missing			0	0	0
+152992	Briar Cliff University	IA	missing			0	0	0
+153001	Buena Vista University	IA	missing			0	0	0
+153126	Clarke University	IA	missing			0	0	0
+153144	Coe College	IA	missing			0	0	0
+153162	Cornell College	IA	missing			0	0	0
+153250	Dordt University	IA	missing			0	0	0
+153269	Drake University	IA	missing			0	0	0
+153366	Graceland University-Lamoni	IA	missing			0	0	0
+153375	Grand View University	IA	missing			0	0	0
+153825	Loras College	IA	missing			0	0	0
+153834	Luther College	IA	missing			0	0	0
+154004	Morningside University	IA	missing			0	0	0
+154013	Mount Mercy University	IA	missing			0	0	0
+154022	The University of Arizona Global Campus	AZ	missing			0	0	0
+154101	Northwestern College	IA	missing			0	0	0
+154235	Saint Ambrose University	IA	missing			0	0	0
+154350	Simpson College	IA	missing			0	0	0
+154527	Wartburg College	IA	missing			0	0	0
+154590	William Penn University	IA	missing			0	0	0
+154688	Baker University	KS	missing			0	0	0
+154721	Bethany College	KS	missing			0	0	0
+154749	Bethel College-North Newton	KS	missing			0	0	0
+155025	Emporia State University	KS	missing			0	0	0
+155061	Fort Hays State University	KS	missing			0	0	0
+155335	Newman University	KS	missing			0	0	0
+155399	Kansas State University	KS	missing			0	0	0
+155414	Kansas Wesleyan University	KS	missing			0	0	0
+155511	McPherson College	KS	missing			0	0	0
+155520	MidAmerica Nazarene University	KS	missing			0	0	0
+155627	Ottawa University-Ottawa	KS	missing			0	0	0
+155812	University of Saint Mary	KS	missing			0	0	0
+155900	Southwestern College	KS	missing			0	0	0
+155937	Sterling College	KS	missing			0	0	0
+155973	Tabor College	KS	missing			0	0	0
+156189	Alice Lloyd College	KY	missing			0	0	0
+156213	Asbury University	KY	missing			0	0	0
+156286	Bellarmine University	KY	missing			0	0	0
+156356	Brescia University	KY	missing			0	0	0
+156365	Campbellsville University	KY	missing			0	0	0
+156541	University of the Cumberlands	KY	missing			0	0	0
+156745	Georgetown College	KY	missing			0	0	0
+157076	Kentucky Wesleyan College	KY	missing			0	0	0
+157100	Kentucky Christian University	KY	missing			0	0	0
+157386	Morehead State University	KY	missing			0	0	0
+157401	Murray State University	KY	missing			0	0	0
+157447	Northern Kentucky University	KY	missing			0	0	0
+157535	University of Pikeville	KY	missing			0	0	0
+157809	Thomas More University	KY	missing			0	0	0
+157818	Transylvania University	KY	missing			0	0	0
+157863	Union Commonwealth University	KY	missing			0	0	0
+158477	Centenary College of Louisiana	LA	missing			0	0	0
+159009	Grambling State University	LA	missing			0	0	0
+159382	Louisiana State University at Alexandria	LA	missing			0	0	0
+159416	Louisiana State University-Shreveport	LA	missing			0	0	0
+159568	Louisiana Christian University	LA	missing			0	0	0
+159647	Louisiana Tech University	LA	missing			0	0	0
+159717	McNeese State University	LA	missing			0	0	0
+159939	University of New Orleans	LA	missing			0	0	0
+159966	Nicholls State University	LA	missing			0	0	0
+159993	University of Louisiana at Monroe	LA	missing			0	0	0
+160065	University of Holy Cross	LA	missing			0	0	0
+160612	Southeastern Louisiana University	LA	missing			0	0	0
+160621	Southern University and A & M College	LA	missing			0	0	0
+160658	University of Louisiana at Lafayette	LA	missing			0	0	0
+160904	Xavier University of Louisiana	LA	missing			0	0	0
+160977	Bates College	ME	missing			0	0	0
+161226	University of Maine at Farmington	ME	missing			0	0	0
+161253	University of Maine	ME	missing			0	0	0
+161457	University of New England	ME	missing			0	0	0
+161518	Saint Joseph's College of Maine	ME	missing			0	0	0
+161554	University of Southern Maine	ME	missing			0	0	0
+161873	University of Baltimore	MD	missing			0	0	0
+162283	Coppin State University	MD	missing			0	0	0
+162584	Frostburg State University	MD	missing			0	0	0
+162654	Goucher College	MD	missing			0	0	0
+162760	Hood College	MD	missing			0	0	0
+163204	University of Maryland Global Campus	MD	missing			0	0	0
+163453	Morgan State University	MD	missing			0	0	0
+163462	Mount St. Mary's University	MD	missing			0	0	0
+163912	St. Mary's College of Maryland	MD	missing			0	0	0
+164155	United States Naval Academy	MD	missing			0	0	0
+164173	Stevenson University	MD	missing			0	0	0
+164216	Washington College	MD	missing			0	0	0
+164270	McDaniel College	MD	missing			0	0	0
+164562	Assumption University	MA	missing			0	0	0
+164739	Bentley University	MA	missing			0	0	0
+165024	Bridgewater State University	MA	missing			0	0	0
+165574	Dean College	MA	missing			0	0	0
+165644	Eastern Nazarene College	MA	missing			0	0	0
+165671	Emmanuel College	MA	missing			0	0	0
+165699	Endicott College	MA	missing			0	0	0
+165820	Fitchburg State University	MA	plan			0	0	0
+165866	Framingham State University	MA	missing			0	0	0
+165936	Gordon College	MA	missing			0	0	0
+166018	Hampshire College	MA	missing			0	0	0
+166391	Lasell University	MA	missing			0	0	0
+166452	Lesley University	MA	missing			0	0	0
+166850	Merrimack College	MA	missing			0	0	0
+167394	College of Our Lady of the Elms	MA	missing			0	0	0
+167598	Regis College	MA	missing			0	0	0
+167729	Salem State University	MA	missing			0	0	0
+167783	Simmons University	MA	missing			0	0	0
+167792	Simon's Rock at Bard College	NY	missing			0	0	0
+167899	Springfield College	MA	missing			0	0	0
+167987	University of Massachusetts-Dartmouth	MA	missing			0	0	0
+167996	Stonehill College	MA	missing			0	0	0
+168254	Western New England University	MA	missing			0	0	0
+168281	Wheaton College (Massachusetts)	MA	missing			0	0	0
+168430	Worcester State University	MA	missing			0	0	0
+168528	Adrian College	MI	missing			0	0	0
+168546	Albion College	MI	missing			0	0	0
+168591	Alma College	MI	missing			0	0	0
+168786	Aquinas College	MI	missing			0	0	0
+169080	Calvin University	MI	missing			0	0	0
+169363	Concordia University Ann Arbor	MI	missing			0	0	0
+169910	Ferris State University	MI	missing			0	0	0
+170037	Cornerstone University	MI	missing			0	0	0
+170806	Madonna University	MI	missing			0	0	0
+171128	Michigan Technological University	MI	missing			0	0	0
+171571	Oakland University	MI	missing			0	0	0
+171599	The University of Olivet	MI	missing			0	0	0
+172051	Saginaw Valley State University	MI	missing			0	0	0
+172264	Siena Heights University	MI	missing			0	0	0
+172334	Spring Arbor University	MI	missing			0	0	0
+173045	Augsburg University	MN	missing			0	0	0
+173160	Bethel University	MN	missing			0	0	0
+173328	Concordia University-Saint Paul	MN	missing			0	0	0
+173647	Gustavus Adolphus College	MN	missing			0	0	0
+173665	Hamline University	MN	missing			0	0	0
+174066	University of Minnesota-Twin Cities	MN	missing			0	0	0
+174251	University of Minnesota-Morris	MN	missing			0	0	0
+174491	University of Northwestern-St Paul	MN	missing			0	0	0
+174747	College of Saint Benedict	MN	missing			0	0	0
+174783	Saint Cloud State University	MN	missing			0	0	0
+174792	Saint Johns University	MN	missing			0	0	0
+174817	Saint Mary's University of Minnesota	MN	missing			0	0	0
+174862	Crown College	MN	missing			0	0	0
+174899	The College of Saint Scholastica	MN	missing			0	0	0
+175005	St Catherine University	MN	missing			0	0	0
+175078	Southwest Minnesota State University	MN	missing			0	0	0
+175272	Winona State University	MN	missing			0	0	0
+175342	Alcorn State University	MS	missing			0	0	0
+175421	Belhaven University	MS	missing			0	0	0
+175430	Blue Mountain Christian University	MS	missing			0	0	0
+175616	Delta State University	MS	missing			0	0	0
+175980	Millsaps College	MS	missing			0	0	0
+176035	Mississippi University for Women	MS	missing			0	0	0
+176053	Mississippi Christian University	MS	missing			0	0	0
+176372	University of Southern Mississippi	MS	missing			0	0	0
+176406	Tougaloo College	MS	missing			0	0	0
+176479	William Carey University	MS	missing			0	0	0
+176628	Avila University	MO	missing			0	0	0
+176965	University of Central Missouri	MO	missing			0	0	0
+177117	Cottey College	MO	missing			0	0	0
+177144	Culver-Stockton College	MO	missing			0	0	0
+177339	Evangel University	MO	missing			0	0	0
+177418	Fontbonne University	MO	missing			0	0	0
+177542	Hannibal-LaGrange University	MO	missing			0	0	0
+177551	Harris-Stowe State University	MO	missing			0	0	0
+177940	Lincoln University	MO	missing			0	0	0
+177968	Lindenwood University	MO	missing			0	0	0
+178059	Maryville University of Saint Louis	MO	missing			0	0	0
+178208	Midwestern Baptist Theological Seminary	MO	missing			0	0	0
+178244	Missouri Baptist University	MO	missing			0	0	0
+178341	Missouri Southern State University	MO	missing			0	0	0
+178369	Missouri Valley College	MO	missing			0	0	0
+178402	University of Missouri-Kansas City	MO	missing			0	0	0
+178420	University of Missouri-St Louis	MO	missing			0	0	0
+178624	Northwest Missouri State University	MO	missing			0	0	0
+178697	College of the Ozarks	MO	missing			0	0	0
+178721	Park University	MO	missing			0	0	0
+179043	Rockhurst University	MO	missing			0	0	0
+179326	Southwest Baptist University	MO	missing			0	0	0
+179557	Southeast Missouri State University	MO	missing			0	0	0
+179894	Webster University	MO	missing			0	0	0
+179946	Westminster College	MO	missing			0	0	0
+179955	William Jewell College	MO	missing			0	0	0
+179964	William Woods University	MO	missing			0	0	0
+180106	Carroll College	MT	missing			0	0	0
+180179	Montana State University Billings	MT	missing			0	0	0
+180595	Rocky Mountain College	MT	missing			0	0	0
+180692	The University of Montana-Western	MT	missing			0	0	0
+180814	Bellevue University	NE	missing			0	0	0
+180948	Chadron State College	NE	missing			0	0	0
+180984	Concordia University-Nebraska	NE	missing			0	0	0
+181002	Creighton University	NE	missing			0	0	0
+181020	Doane University	NE	missing			0	0	0
+181127	Hastings College	NE	missing			0	0	0
+181330	Midland University	NE	missing			0	0	0
+181446	Nebraska Wesleyan University	NE	missing			0	0	0
+181534	Peru State College	NE	missing			0	0	0
+181738	Union Adventist University	NE	missing			0	0	0
+181783	Wayne State College	NE	missing			0	0	0
+182290	University of Nevada-Reno	NV	missing			0	0	0
+182634	Colby-Sawyer College	NH	missing			0	0	0
+182795	Franklin Pierce University	NH	missing			0	0	0
+182980	New England College	NH	missing			0	0	0
+183026	Southern New Hampshire University	NH	missing			0	0	0
+183080	Plymouth State University	NH	missing			0	0	0
+183211	Rivier University	NH	missing			0	0	0
+183239	Saint Anselm College	NH	missing			0	0	0
+183257	University of New Hampshire College of Professional Studies Online	NH	missing			0	0	0
+183822	Bloomfield College of Montclair State University	NJ	missing			0	0	0
+183910	Caldwell University	NJ	missing			0	0	0
+183974	Centenary University	NJ	missing			0	0	0
+184348	Drew University	NJ	missing			0	0	0
+184603	Fairleigh Dickinson University-Metropolitan Campus	NJ	missing			0	0	0
+184612	Felician University	NJ	missing			0	0	0
+184694	Fairleigh Dickinson University-Florham Campus	NJ	missing			0	0	0
+184773	Georgian Court University	NJ	missing			0	0	0
+184782	Rowan University	NJ	missing			0	0	0
+185129	New Jersey City University	NJ	missing			0	0	0
+185262	Kean University	NJ	missing			0	0	0
+186618	Saint Elizabeth University	NJ	missing			0	0	0
+187134	The College of New Jersey	NJ	missing			0	0	0
+187648	Eastern New Mexico University-Main Campus	NM	missing			0	0	0
+187897	New Mexico Highlands University	NM	missing			0	0	0
+188030	New Mexico State University-Main Campus	NM	missing			0	0	0
+188304	Western New Mexico University	NM	missing			0	0	0
+188429	Adelphi University	NY	missing			0	0	0
+190044	Clarkson University	NY	missing			0	0	0
+190099	Colgate University	NY	missing			0	0	0
+190558	College of Staten Island CUNY	NY	missing			0	0	0
+190567	CUNY City College	NY	missing			0	0	0
+190600	CUNY John Jay College of Criminal Justice	NY	missing			0	0	0
+190637	CUNY Lehman College	NY	missing			0	0	0
+190664	CUNY Queens College	NY	missing			0	0	0
+190725	Daemen University	NY	missing			0	0	0
+190761	Dominican University New York	NY	missing			0	0	0
+190983	Elmira College	NY	missing			0	0	0
+191533	Hartwick College	NY	missing			0	0	0
+191630	Hobart William Smith Colleges	NY	missing			0	0	0
+191649	Hofstra University	NY	missing			0	0	0
+191676	Houghton University	NY	missing			0	0	0
+191931	Iona University	NY	missing			0	0	0
+192323	Le Moyne College	NY	missing			0	0	0
+192749	Manhattanville University	NY	missing			0	0	0
+192864	Marymount Manhattan College	NY	missing			0	0	0
+193016	Mercy University	NY	missing			0	0	0
+193292	Molloy University	NY	missing			0	0	0
+193353	Mount Saint Mary College	NY	missing			0	0	0
+193399	University of Mount Saint Vincent	NY	missing			0	0	0
+193584	Nazareth University	NY	missing			0	0	0
+193654	The New School	NY	missing			0	0	0
+193973	Niagara University	NY	missing			0	0	0
+194310	Pace University	NY	missing			0	0	0
+194958	Roberts Wesleyan University	NY	missing			0	0	0
+195128	Russell Sage College	NY	missing			0	0	0
+195173	St. Francis College	NY	missing			0	0	0
+195216	St Lawrence University	NY	missing			0	0	0
+195243	St. Thomas Aquinas College	NY	missing			0	0	0
+195474	Siena University	NY	missing			0	0	0
+195544	St. Joseph's University-New York	NY	missing			0	0	0
+195720	St. John Fisher University	NY	missing			0	0	0
+196060	University at Albany	NY	missing			0	0	0
+196079	Binghamton University	NY	missing			0	0	0
+196121	SUNY Brockport	NY	missing			0	0	0
+196158	SUNY at Fredonia	NY	missing			0	0	0
+196167	SUNY College at Geneseo	NY	missing			0	0	0
+196176	State University of New York at New Paltz	NY	missing			0	0	0
+196185	SUNY Oneonta	NY	missing			0	0	0
+196194	State University of New York at Oswego	NY	missing			0	0	0
+196200	SUNY College at Potsdam	NY	missing			0	0	0
+196219	SUNY at Purchase College	NY	missing			0	0	0
+196237	SUNY Old Westbury	NY	missing			0	0	0
+196246	State University of New York at Plattsburgh	NY	missing			0	0	0
+196264	Empire State University	NY	missing			0	0	0
+196413	Syracuse University	NY	missing			0	0	0
+196592	Touro University	NY	missing			0	0	0
+196866	Union College	NY	missing			0	0	0
+197036	United States Military Academy	NY	missing			0	0	0
+197045	Utica University	NY	missing			0	0	0
+197197	Wagner College	NY	missing			0	0	0
+197911	Barton College	NC	missing			0	0	0
+197984	Belmont Abbey College	NC	missing			0	0	0
+198066	Brevard College	NC	missing			0	0	0
+198136	Campbell University	NC	missing			0	0	0
+198215	Catawba College	NC	missing			0	0	0
+198303	Chowan University	NC	missing			0	0	0
+198385	Davidson College	NC	missing			0	0	0
+198464	East Carolina University	NC	missing			0	0	0
+198507	Elizabeth City State University	NC	missing			0	0	0
+198516	Elon University	NC	missing			0	0	0
+198561	Gardner-Webb University	NC	missing			0	0	0
+198598	Greensboro College	NC	missing			0	0	0
+198613	Guilford College	NC	missing			0	0	0
+198695	High Point University	NC	missing			0	0	0
+198756	Johnson C Smith University	NC	missing			0	0	0
+198808	Lees-McRae College	NC	missing			0	0	0
+198835	Lenoir-Rhyne University	NC	missing			0	0	0
+198862	Livingstone College	NC	missing			0	0	0
+198899	Mars Hill University	NC	missing			0	0	0
+198950	Meredith College	NC	missing			0	0	0
+198969	Methodist University	NC	missing			0	0	0
+199032	Montreat College	NC	missing			0	0	0
+199069	University of Mount Olive	NC	missing			0	0	0
+199102	North Carolina A & T State University	NC	missing			0	0	0
+199111	University of North Carolina Asheville	NC	missing			0	0	0
+199157	North Carolina Central University	NC	missing			0	0	0
+199193	North Carolina State University at Raleigh	NC	missing			0	0	0
+199209	North Carolina Wesleyan University	NC	missing			0	0	0
+199218	University of North Carolina Wilmington	NC	missing			0	0	0
+199281	University of North Carolina at Pembroke	NC	missing			0	0	0
+199306	Pfeiffer University	NC	missing			0	0	0
+199412	Queens University of Charlotte	NC	missing			0	0	0
+199607	Salem College	NC	missing			0	0	0
+199698	St. Andrews University	NC	missing			0	0	0
+199759	Southeastern Baptist Theological Seminary	NC	missing			0	0	0
+199847	Wake Forest University	NC	missing			0	0	0
+199865	Warren Wilson College	NC	missing			0	0	0
+199962	Wingate University	NC	missing			0	0	0
+199999	Winston-Salem State University	NC	missing			0	0	0
+200059	Dickinson State University	ND	missing			0	0	0
+200156	University of Jamestown	ND	missing			0	0	0
+200217	University of Mary	ND	missing			0	0	0
+200572	Valley City State University	ND	missing			0	0	0
+201104	Ashland University	OH	missing			0	0	0
+201195	Baldwin Wallace University	OH	missing			0	0	0
+201371	Bluffton University	OH	missing			0	0	0
+201441	Bowling Green State University-Main Campus	OH	missing			0	0	0
+201548	Capital University	OH	missing			0	0	0
+201654	Cedarville University	OH	missing			0	0	0
+201690	Central State University	OH	missing			0	0	0
+201885	University of Cincinnati-Main Campus	OH	missing			0	0	0
+201964	Ohio Christian University	OH	missing			0	0	0
+202134	Cleveland State University	OH	missing			0	0	0
+202480	University of Dayton	OH	missing			0	0	0
+202514	Defiance College	OH	missing			0	0	0
+202763	The University of Findlay	OH	missing			0	0	0
+203085	Heidelberg University	OH	missing			0	0	0
+203128	Hiram College	OH	missing			0	0	0
+203368	John Carroll University	OH	missing			0	0	0
+203580	Lake Erie College	OH	missing			0	0	0
+203757	Lourdes University	OH	missing			0	0	0
+203775	Malone University	OH	missing			0	0	0
+203845	Marietta College	OH	missing			0	0	0
+204185	University of Mount Union	OH	missing			0	0	0
+204194	Mount Vernon Nazarene University	OH	missing			0	0	0
+204264	Muskingum University	OH	missing			0	0	0
+204617	Ohio Dominican University	OH	missing			0	0	0
+204635	Ohio Northern University	OH	missing			0	0	0
+204909	Ohio Wesleyan University	OH	missing			0	0	0
+204936	Otterbein University	OH	missing			0	0	0
+205203	University of Rio Grande	OH	missing			0	0	0
+205443	Shawnee State University	OH	missing			0	0	0
+205957	Franciscan University of Steubenville	OH	missing			0	0	0
+206349	Ursuline College	OH	missing			0	0	0
+206862	Southern Nazarene University	OK	missing			0	0	0
+206914	Cameron University	OK	missing			0	0	0
+206941	University of Central Oklahoma	OK	missing			0	0	0
+207041	East Central University	OK	missing			0	0	0
+207263	Northeastern State University	OK	missing			0	0	0
+207306	Northwestern Oklahoma State University	OK	missing			0	0	0
+207324	Oklahoma Christian University	OK	missing			0	0	0
+207351	Oklahoma Panhandle State University	OK	missing			0	0	0
+207403	Oklahoma Baptist University	OK	missing			0	0	0
+207582	Oral Roberts University	OK	missing			0	0	0
+207661	Rogers State University	OK	missing			0	0	0
+207722	University of Science and Arts of Oklahoma	OK	missing			0	0	0
+207847	Southeastern Oklahoma State University	OK	missing			0	0	0
+207865	Southwestern Oklahoma State University	OK	missing			0	0	0
+207971	University of Tulsa	OK	missing			0	0	0
+208822	George Fox University	OR	missing			0	0	0
+209409	Bushnell University	OR	missing			0	0	0
+209612	Pacific University	OR	missing			0	0	0
+210146	Southern Oregon University	OR	missing			0	0	0
+210331	Corban University	OR	missing			0	0	0
+210429	Western Oregon University	OR	missing			0	0	0
+210571	Albright College	PA	missing			0	0	0
+210669	Allegheny College	PA	missing			0	0	0
+210739	DeSales University	PA	missing			0	0	0
+210775	Alvernia University	PA	missing			0	0	0
+211088	Arcadia University	PA	missing			0	0	0
+211273	Bryn Mawr College	PA	missing			0	0	0
+211440	Carnegie Mellon University	PA	missing			0	0	0
+211468	Cedar Crest College	PA	missing			0	0	0
+211556	Chatham University	PA	missing			0	0	0
+211583	Chestnut Hill College	PA	missing			0	0	0
+212115	East Stroudsburg University of Pennsylvania	PA	missing			0	0	0
+212133	Eastern University	PA	missing			0	0	0
+212197	Elizabethtown College	PA	missing			0	0	0
+212577	Franklin and Marshall College	PA	missing			0	0	0
+212601	Gannon University	PA	missing			0	0	0
+212656	Geneva College	PA	missing			0	0	0
+212674	Gettysburg College	PA	missing			0	0	0
+212805	Grove City College	PA	missing			0	0	0
+212832	Gwynedd Mercy University	PA	missing			0	0	0
+212984	Holy Family University	PA	missing			0	0	0
+213011	Immaculata University	PA	missing			0	0	0
+213251	Juniata College	PA	missing			0	0	0
+213349	Kutztown University of Pennsylvania	PA	missing			0	0	0
+213358	La Roche University	PA	missing			0	0	0
+213507	Lebanon Valley College	PA	missing			0	0	0
+213598	Lincoln University	PA	missing			0	0	0
+213826	Marywood University	PA	missing			0	0	0
+213987	Mercyhurst University	PA	missing			0	0	0
+214041	Millersville University of Pennsylvania	PA	missing			0	0	0
+214069	Misericordia University	PA	missing			0	0	0
+214175	Muhlenberg College	PA	missing			0	0	0
+214591	Pennsylvania State University-Penn State Erie-Behrend College	PA	missing			0	0	0
+214689	Pennsylvania State University-Penn State Altoona	PA	missing			0	0	0
+215114	Cairn University-Langhorne	PA	missing			0	0	0
+215275	University of Pittsburgh-Greensburg	PA	missing			0	0	0
+215284	University of Pittsburgh-Johnstown	PA	missing			0	0	0
+215442	Point Park University	PA	missing			0	0	0
+215691	Rosemont College	PA	missing			0	0	0
+215743	Saint Francis University	PA	missing			0	0	0
+215770	Saint Joseph's University - Philadelphia	PA	missing			0	0	0
+215929	University of Scranton	PA	missing			0	0	0
+215947	Seton Hill University	PA	missing			0	0	0
+216010	Shippensburg University of Pennsylvania	PA	missing			0	0	0
+216038	Slippery Rock University of Pennsylvania	PA	missing			0	0	0
+216278	Susquehanna University	PA	missing			0	0	0
+216357	Thiel College	PA	missing			0	0	0
+216524	Ursinus College	PA	missing			0	0	0
+216667	Washington & Jefferson College	PA	missing			0	0	0
+216694	Waynesburg University	PA	missing			0	0	0
+216852	Widener University	PA	missing			0	0	0
+216931	Wilkes University	PA	missing			0	0	0
+217013	Wilson College	PA	missing			0	0	0
+217059	York College of Pennsylvania	PA	missing			0	0	0
+217165	Bryant University	RI	missing			0	0	0
+217402	Providence College	RI	missing			0	0	0
+217518	Roger Williams University	RI	missing			0	0	0
+217536	Salve Regina University	RI	missing			0	0	0
+217633	Anderson University	SC	missing			0	0	0
+217688	Charleston Southern University	SC	missing			0	0	0
+217749	Bob Jones University	SC	missing			0	0	0
+217776	Southern Wesleyan University	SC	missing			0	0	0
+217864	Citadel Military College of South Carolina	SC	missing			0	0	0
+217873	Claflin University	SC	missing			0	0	0
+217961	Converse University	SC	missing			0	0	0
+217998	Erskine College	SC	missing			0	0	0
+218061	Francis Marion University	SC	missing			0	0	0
+218070	Furman University	SC	missing			0	0	0
+218229	Lander University	SC	missing			0	0	0
+218238	Limestone University	SC	missing			0	0	0
+218414	Newberry College	SC	missing			0	0	0
+218441	North Greenville University	SC	missing			0	0	0
+218539	Presbyterian College	SC	missing			0	0	0
+218645	University of South Carolina Aiken	SC	missing			0	0	0
+218654	University of South Carolina Beaufort	SC	missing			0	0	0
+218724	Coastal Carolina University	SC	plan			0	0	0
+218733	South Carolina State University	SC	missing			0	0	0
+218742	University of South Carolina-Upstate	SC	missing			0	0	0
+219046	Black Hills State University	SD	missing			0	0	0
+219091	Dakota Wesleyan University	SD	missing			0	0	0
+219198	Mount Marty University	SD	missing			0	0	0
+219356	South Dakota State University	SD	missing			0	0	0
+219383	University of Sioux Falls	SD	missing			0	0	0
+219602	Austin Peay State University	TN	missing			0	0	0
+219709	Belmont University	TN	missing			0	0	0
+219718	Bethel University	TN	missing			0	0	0
+219790	Bryan College-Dayton	TN	missing			0	0	0
+219806	Carson-Newman University	TN	missing			0	0	0
+219833	Christian Brothers University	TN	missing			0	0	0
+219949	Cumberland University	TN	missing			0	0	0
+219976	Lipscomb University	TN	missing			0	0	0
+220181	Fisk University	TN	missing			0	0	0
+220206	Welch College	TN	missing			0	0	0
+220215	Freed-Hardeman University	TN	missing			0	0	0
+220473	Johnson University	TN	missing			0	0	0
+220516	King University	TN	missing			0	0	0
+220598	Lane College	TN	missing			0	0	0
+220613	Lee University	TN	missing			0	0	0
+220631	Lincoln Memorial University	TN	missing			0	0	0
+220701	The University of Tennessee Southern	TN	missing			0	0	0
+221661	Southern Adventist University	TN	missing			0	0	0
+221731	Tennessee Wesleyan University	TN	missing			0	0	0
+221759	The University of Tennessee-Knoxville	TN	missing			0	0	0
+221768	The University of Tennessee-Martin	TN	missing			0	0	0
+221847	Tennessee Technological University	TN	missing			0	0	0
+221892	Trevecca Nazarene University	TN	missing			0	0	0
+221953	Tusculum University	TN	missing			0	0	0
+221971	Union University	TN	missing			0	0	0
+221999	Vanderbilt University	TN	missing			0	0	0
+222983	Austin College	TX	missing			0	0	0
+223232	Baylor University	TX	missing			0	0	0
+224004	Concordia University Texas	TX	missing			0	0	0
+224226	Dallas Baptist University	TX	missing			0	0	0
+224323	University of Dallas	TX	missing			0	0	0
+224527	East Texas Baptist University	TX	missing			0	0	0
+224545	Texas A&M University-Texarkana	TX	missing			0	0	0
+224554	East Texas A&M University	TX	missing			0	0	0
+225247	Hardin-Simmons University	TX	missing			0	0	0
+225399	Houston Christian University	TX	missing			0	0	0
+225502	Texas A&M University-Victoria	TX	missing			0	0	0
+225548	Howard Payne University	TX	missing			0	0	0
+225627	University of the Incarnate Word	TX	missing			0	0	0
+225885	Jarvis Christian University	TX	missing			0	0	0
+226091	Lamar University	TX	missing			0	0	0
+226231	LeTourneau University	TX	missing			0	0	0
+226383	Lubbock Christian University	TX	missing			0	0	0
+226471	University of Mary Hardin-Baylor	TX	missing			0	0	0
+226587	McMurry University	TX	missing			0	0	0
+227331	Our Lady of the Lake University	TX	missing			0	0	0
+227368	The University of Texas Rio Grande Valley	TX	missing			0	0	0
+228042	Schreiner University	TX	missing			0	0	0
+228325	Nelson University	TX	missing			0	0	0
+228343	Southwestern University	TX	missing			0	0	0
+228468	Southwestern Adventist University	TX	missing			0	0	0
+228705	Texas A&M University-Kingsville	TX	missing			0	0	0
+228875	Texas Christian University	TX	missing			0	0	0
+229018	The University of Texas Permian Basin	TX	missing			0	0	0
+229160	Texas Wesleyan University	TX	missing			0	0	0
+229267	Trinity University	TX	missing			0	0	0
+230047	Brigham Young University-Hawaii	HI	missing			0	0	0
+230171	Utah Tech University	UT	missing			0	0	0
+230816	Bennington College	VT	missing			0	0	0
+230995	Norwich University	VT	missing			0	0	0
+231059	Saint Michael's College	VT	missing			0	0	0
+231165	Vermont State University	VT	missing			0	0	0
+231420	Averett University	VA	missing			0	0	0
+231554	Bluefield University	VA	missing			0	0	0
+231581	Bridgewater College	VA	missing			0	0	0
+231624	William & Mary	VA	missing			0	0	0
+231651	Regent University	VA	missing			0	0	0
+231712	Christopher Newport University	VA	missing			0	0	0
+232025	Emory & Henry University	VA	missing			0	0	0
+232043	Eastern Mennonite University	VA	missing			0	0	0
+232089	Ferrum College	VA	missing			0	0	0
+232265	Hampton University	VA	missing			0	0	0
+232308	Hollins University	VA	missing			0	0	0
+232423	James Madison University	VA	missing			0	0	0
+232609	University of Lynchburg	VA	missing			0	0	0
+232681	University of Mary Washington	VA	missing			0	0	0
+232706	Marymount University	VA	missing			0	0	0
+233295	Randolph-Macon College	VA	missing			0	0	0
+233301	Randolph College	VA	missing			0	0	0
+233426	Roanoke College	VA	missing			0	0	0
+233541	Shenandoah University	VA	missing			0	0	0
+233611	Southern Virginia University	VA	missing			0	0	0
+233718	Sweet Briar College	VA	missing			0	0	0
+233897	University of Virginia's College at Wise	VA	missing			0	0	0
+233921	Virginia Polytechnic Institute and State University	VA	missing			0	0	0
+234085	Virginia Military Institute	VA	missing			0	0	0
+234155	Virginia State University	VA	missing			0	0	0
+234164	Virginia Union University	VA	missing			0	0	0
+234173	Virginia Wesleyan University	VA	missing			0	0	0
+234827	Central Washington University	WA	missing			0	0	0
+235422	Heritage University	WA	missing			0	0	0
+236230	Pacific Lutheran University	WA	missing			0	0	0
+236452	Saint Martin's University	WA	missing			0	0	0
+236577	Seattle Pacific University	WA	missing			0	0	0
+236595	Seattle University	WA	missing			0	0	0
+236896	Walla Walla University	WA	missing			0	0	0
+236939	Washington State University	WA	missing			0	0	0
+237057	Whitman College	WA	missing			0	0	0
+237066	Whitworth University	WA	missing			0	0	0
+237181	Bethany College	WV	missing			0	0	0
+237330	Concord University	WV	missing			0	0	0
+237358	Davis & Elkins College	WV	missing			0	0	0
+237792	Shepherd University	WV	missing			0	0	0
+237932	West Liberty University	WV	missing			0	0	0
+237969	West Virginia Wesleyan College	WV	missing			0	0	0
+238193	Alverno College	WI	missing			0	0	0
+238333	Beloit College	WI	missing			0	0	0
+238458	Carroll University	WI	missing			0	0	0
+238476	Carthage College	WI	missing			0	0	0
+238661	Edgewood University	WI	missing			0	0	0
+238980	Lakeland University	WI	missing			0	0	0
+239017	Lawrence University	WI	missing			0	0	0
+239080	Marian University	WI	missing			0	0	0
+239628	Ripon College	WI	missing			0	0	0
+239716	Saint Norbert College	WI	missing			0	0	0
+240189	University of Wisconsin-Whitewater	WI	missing			0	0	0
+240338	Wisconsin Lutheran College	WI	missing			0	0	0
+240365	University of Wisconsin-Oshkosh	WI	missing			0	0	0
+240374	University of Wisconsin-Parkside	WI	missing			0	0	0
+240471	University of Wisconsin-River Falls	WI	missing			0	0	0
+262129	New College of Florida	FL	missing			0	0	0
+366711	California State University-San Marcos	CA	missing			0	0	0
+441900	Nevada State University	NV	missing			0	0	0
+445188	University of California-Merced	CA	missing			0	0	0
+446048	Ave Maria University	FL	missing			0	0	0
+451927	Patrick Henry College	VA	missing			0	0	0
+454582	Ottawa University-Online	KS	missing			0	0	0
+479956	Pennsylvania State University-World Campus	PA	missing			0	0	0
+482149	Augusta University	GA	missing			0	0	0
+482158	Middle Georgia State University	GA	missing			0	0	0
+483036	Texas A&M University-Central Texas	TX	missing			0	0	0
+486901	Milligan University	TN	missing			0	0	0
+490805	Purdue University Northwest	IN	missing			0	0	0
+492801	Drury University-College of Continuing Professional Studies	MO	missing			0	0	0
+494542	Sattler College	MA	missing			0	0	0
+498562	Commonwealth University of Pennsylvania	PA	missing			0	0	0
+498571	Pennsylvania Western University	PA	missing			0	0	0
