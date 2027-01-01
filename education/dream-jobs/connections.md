@@ -1,6 +1,6 @@
 # Where else did they work?
 
-[Dream jobs](README.md) · [Cedar Point](#who-poured-the-concrete) · [Fire departments](#who-got-the-two-full-time-jobs) · [WWOOF and lettuce](#who-drives-the-crew) · [CalArts](#who-told-her-about-the-internship) · [Names, sources and open questions](connections.tsv)
+[Dream jobs](README.md) · [Cedar Point](#who-poured-the-concrete) · [Travelling carnival](#who-takes-the-ride-down) · [Fire departments](#who-got-the-two-full-time-jobs) · [WWOOF and lettuce](#who-drives-the-crew) · [CalArts](#who-told-her-about-the-internship) · [Names, sources and open questions](connections.tsv)
 
 ## Who poured the concrete?
 
@@ -10,7 +10,9 @@ Ryan The Ride Mechanic wondered [how long Top Thrill 2 would be down](https://ww
 
 In November 2024 the company started [another coaster at the same park](https://www.greatlakesway.com/cedar-point-sirens-curse/). Its account of *Siren’s Curse* lists 904 piles. Ryan’s catalogue has [a 22-second entry](https://www.youtube.com/watch?v=qrrjO5hf8F0) on the track tipping back into position.
 
-Follow the company out of the park. All three of these jobs are in Ohio.
+For the same ride, [Cedar Point names Vekoma as the manufacturer](https://www.sixflags.com/cedarpoint/attractions/sirens-curse) and [Maclan identifies the job its shop got](https://maclan.com/news/). It supplied the train wheels. Follow the work into [the machine shop in Lakeland, Florida](ryan-the-ride-mechanic/parks.md#maclan-and-vekoma).
+
+Follow the construction company out of the park. All three of these jobs are in Ohio.
 
 | Site | Work Great Lakes lists |
 | --- | --- |
@@ -23,6 +25,12 @@ Follow the company out of the park. All three of these jobs are in Ohio.
 At a different nuclear plant on Lake Erie there is a record of people moving between jobs. [A photograph at Fermi 2 identifies the two plants that lent workers to replace a drain valve](nuclear-plant-work.md). [A union call at Cook gives the estimated dates for three millwrights](nuclear-plant-work.md#three-millwrights-for-about-three-weeks).
 
 [Find both rides in Ryan’s catalogue](ryan-the-ride-mechanic/README.md) · [What the mechanics did after closing](youtube.md#opening-and-closing)
+
+## Who takes the ride down?
+
+[Ryan names the show at the Nebraska State Fair](https://www.youtube.com/watch?v=HC2midQ8Stw&t=786s). [The fair names Wade Shows](https://www.statefair.org/carnival/). A search for the company in the US Department of Labor’s seasonal job orders leads to Pinckney, Michigan.
+
+The [2026 order](https://seasonaljobs.dol.gov/jobs/H-400-25305-354077) and the [2027 order](https://seasonaljobs.dol.gov/jobs/H-400-26290-307239) both ask for people to put the rides up, run them and take them down. One filing classifies the workers as fast food and counter workers. [Compare the two orders](ryan-the-ride-mechanic/parks.md#from-the-nebraska-midway-to-pinckney-michigan) and the jobs on a farm that opens its attractions for just part of the year.
 
 ## Who got the two full-time jobs?
 
