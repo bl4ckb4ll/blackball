@@ -31,12 +31,14 @@ export function verify(d){
   // document reviews have their own locators and provenance.
   const reviewed=new Set(docs.keys()),schools=index(d.institutions,'school');
   for(const r of d.reviews){
-    assert(r.key&&r.locator&&['course','program','earlier rule','support'].includes(r.type));
+    assert(['2026-12-31','2027-01-01'].includes(r.edition),r.key);
+    assert(r.key&&r.locator&&['course','program','earlier rule','support','assignment'].includes(r.type));
     assert(['review','syllabus','area-20261219'].includes(r.origin));
     if(r.origin==='syllabus')assert.match(r.sha256,/^[a-f0-9]{64}$/);
     else assert.equal(r.sha256,'');
     if(r.type==='course')assert.equal(courses.get(r.key)?.source,r.url,r.key);
     if(r.type==='support')assert(courses.has(r.key),r.key);
+    if(r.type==='assignment')assert(d.tasks.some(t=>t.course===r.key&&t.source===r.url),r.key);
     if(r.type==='program')assert(d.paths.some(p=>p.url===r.url&&[p.school,p.program,p.level].join(' · ')===r.key),r.key);
     url(r.url);reviewed.add(r.url.split('#')[0]);
   }
@@ -49,7 +51,9 @@ export function verify(d){
   for(const b of books.values())assert.equal(status.has(b.id),latest.has(b.course),b.id);
   for(const t of d.tasks){
     assert(t.label&&t.work&&t.locator);
-    assert.equal(url(t.source).href.split('#')[0],url(courses.get(t.course).source).href.split('#')[0],t.course);
+    const source=url(t.source).href.split('#')[0];
+    const main=url(courses.get(t.course).source).href.split('#')[0];
+    assert(source===main||d.reviews.some(r=>r.type==='assignment'&&r.key===t.course&&r.url===t.source),t.course);
   }
   for(const s of schools.values()){
     assert(d.paths.some(p=>p.school===s.school));
@@ -78,10 +82,10 @@ export function verify(d){
   for(const c of courses.values())assert.equal(attached.has(c.id),!!c.program_url,c.id);
   assert.deepEqual([...courses.values()].filter(c=>!c.program_url).map(c=>c.id),['iu-inner-asia']);
   const named=new Set(d.readings.map(b=>b.course));
-  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),['iu-ukr223-s24','uiuc-ukr113-f22']);
-  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,83);
-  assert.equal(new Set(d.tasks.map(t=>t.course)).size,50);
-  assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,50);
+  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),['dickinson-easn480','dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22']);
+  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,96);
+  assert.equal(new Set(d.tasks.map(t=>t.course)).size,53);
+  assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,53);
   const previous=new Set();
   assert.equal(d.followUp.length,33);
   for(const f of d.followUp){
@@ -94,8 +98,8 @@ export function verify(d){
   const {gaps,directory}=coverage(d);
   assert.deepEqual(gaps,table('data/gaps'));
   assert.deepEqual(directory,table('data/directory'));
-  assert.equal(gaps.length,53);
-  assert.equal(directory.filter(i=>i.programs==='0').length,275);
+  assert.equal(gaps.length,60);
+  assert.equal(directory.filter(i=>i.programs==='0').length,272);
   for(const r of d.context){
     assert(docs.has(url(r.url).href.split('#')[0]));
     assert(d.courses.some(c=>c.code.startsWith(r.prefix)));
@@ -181,10 +185,11 @@ export function verify(d){
     assert(host===r.domain||host.endsWith('.'+r.domain));
   }
   for(const row of d.ipeds)url(row.url);
-  for(const [name,n] of Object.entries({courses:179,readings:2285,phone:2,read:193,comparisons:31,history:43,overlaps:37,archive:250,paths:136,tasks:153,selections:1203,institutions:58}))assert.equal(d[name].length,n,name);
+  for(const [name,n] of Object.entries({courses:189,readings:2322,phone:2,read:193,comparisons:33,history:43,overlaps:37,archive:250,paths:156,tasks:159,selections:1240,institutions:61}))assert.equal(d[name].length,n,name);
   assert.equal(programs.size,325);
-  assert.equal(latest.size,86);
-  assert.equal(d.paths.filter(p=>p.courses).length,85);
+  assert.equal(latest.size,96);
+  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,10);
+  assert.equal(d.paths.filter(p=>p.courses).length,99);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Sample list').length,15);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Mixed reading list').length,8);
 }

@@ -17,7 +17,7 @@ test('One Kansas course serves two credentials and leaves Brazilian Studies open
 test('Project reports do not fill reading gaps',()=>{
   const {gaps}=coverage(load());
   assert.deepEqual(gaps.filter(g=>g.evidence==='project only').map(g=>g.courses).sort(),
-    ['iu-ukr223-s24','uiuc-ukr113-f22']);
+    ['dickinson-easn480|dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22']);
 });
 
 test('The December 19 comparison separates work, titles and rules alone',()=>{
@@ -50,4 +50,22 @@ test('Unlabelled additions and stale campus totals fail the build',()=>{
   const row=data.programs.find(p=>p.id==='155317'&&p.year==='2025'&&p.first);
   row.first='999';
   assert.throws(()=>verify(data),{code:'ERR_ASSERTION'});
+});
+
+test('The Japanese capstone receives no Chinese seminar examples',()=>{
+  const data=load();
+  const japanese=data.paths.find(p=>p.school==='Dickinson College'&&p.program==='Japanese'&&p.level==='Major');
+  const ids=japanese.courses.split('|');
+  assert.deepEqual(ids,['dickinson-easn480','dickinson-easn490']);
+  assert.equal(data.readings.filter(b=>ids.includes(b.course)).length,0);
+  assert.equal(data.tasks.filter(t=>ids.includes(t.course)).length,2);
+});
+
+test('Only a course’s own assignment receipt can stand in for its syllabus',()=>{
+  const data=load();
+  const revised=data.reviews.find(r=>r.type==='assignment'&&r.key==='brown-arch0150-f09');
+  assert(revised.url.endsWith('/9628.html'));
+  verify(data);
+  revised.type='support';
+  assert.throws(()=>verify(data),/brown-arch0150-f09/);
 });
