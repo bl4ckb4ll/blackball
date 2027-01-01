@@ -12,6 +12,8 @@ The bracketed title describes an untitled schedule from the Graduate School of B
 
 ## Student work
 
+<a name="chicago-laws-1970-a01"></a>
+
 **March 31 and April 2** · [Female Studies I, PDF p. 46, Reading Assignments, week I](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=46>)
 
 Read all of Caroline Bird’s Born Female for the meetings on how girls learn social roles.
@@ -19,6 +21,8 @@ Read all of Caroline Bird’s Born Female for the meetings on how girls learn so
 Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week I. — [Born Female](#chicago-laws-1970-r001)
+
+<a name="chicago-laws-1970-a02"></a>
 
 **April 7 and 9** · [Female Studies I, PDF p. 46, Reading Assignments, week II](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=46>)
 
@@ -28,6 +32,8 @@ Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week II. — [Careers as Concerns of Blue-Collar Girls](#chicago-laws-1970-r002), [The Motive to Avoid Success in Women](#chicago-laws-1970-r003)
 
+<a name="chicago-laws-1970-a03"></a>
+
 **April 14 and 16** · [Female Studies I, PDF p. 47, Reading Assignments, week III](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 
 Read the week’s selections for the meetings on discrimination in hiring and employment.
@@ -35,6 +41,8 @@ Read the week’s selections for the meetings on discrimination in hiring and em
 Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week III. — [Of Marriage, Nepotism and the Pursuit of an Academic Career](#chicago-laws-1970-r004), [A Myth Is Better Than a Miss: Men Get the Edge on Academic Employment](#chicago-laws-1970-r005)
+
+<a name="chicago-laws-1970-a04"></a>
 
 **April 21 and 23** · [Female Studies I, PDF p. 47, Reading Assignments, week IV](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 
@@ -44,6 +52,8 @@ Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week IV. — [Relations Among Maternal Employment Indices and Developmental Characteristics of Children](#chicago-laws-1970-r006), [Division of Labor in American Families](#chicago-laws-1970-r007), [Effects of Employment of Mothers on Parental Power Relations and the Division of Household Tasks](#chicago-laws-1970-r008), [The Employed Mother in the USSR](#chicago-laws-1970-r009)
 
+<a name="chicago-laws-1970-a05"></a>
+
 **April 28 and 30** · [Female Studies I, PDF p. 47, Reading Assignments, week V](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 
 Read the week’s selections for the meetings on sex differences.
@@ -51,6 +61,8 @@ Read the week’s selections for the meetings on sex differences.
 Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week V. — [The Development of Sex Differences](#chicago-laws-1970-r010)
+
+<a name="chicago-laws-1970-a06"></a>
 
 **May 5 and 7** · [Female Studies I, PDF p. 47, Reading Assignments, week VI](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 
@@ -60,6 +72,8 @@ Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week VI. — [Human Sexual Response](#chicago-laws-1970-r011), [Psychosexual Development](#chicago-laws-1970-r012), [Title unspecified](#chicago-laws-1970-r013)
 
+<a name="chicago-laws-1970-a07"></a>
+
 **May 12 and 14** · [Female Studies I, PDF p. 47, Reading Assignments, week VII](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 
 Read the week’s selections for the meetings on theories of feminine character.
@@ -67,6 +81,8 @@ Read the week’s selections for the meetings on theories of feminine character.
 Laws groups the readings by week. The schedule on PDF p. 46 supplies the dates.
 
 - Named in the task · Listed under week VII. — [The Psychology of Women](#chicago-laws-1970-r014), [The Second Sex](#chicago-laws-1970-r015), [The Flight from Womanhood](#chicago-laws-1970-r016), [The Distrust Between the Sexes](#chicago-laws-1970-r017), [The Dread of Woman](#chicago-laws-1970-r018)
+
+<a name="chicago-laws-1970-a08"></a>
 
 **May 19 and 21** · [Female Studies I, PDF p. 47, Reading Assignments, week VIII](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=47>)
 

@@ -12,13 +12,19 @@ Selected entries from the book list or schedule.
 
 ## Student work
 
+<a name="montana-phl351-2012-a01"></a>
+
 **2012-10-18** · [PDF pp. 1–3, Midterm Exam and Oct 18](<https://www.montana.edu/history/documents/syllabi/PHL%20351%20-%20Stephenson.pdf#page=1>)
 
 Prepare from 8–10 questions and sit a midterm with matching or multiple choice, short answers and brief essays (40%).
 
+<a name="montana-phl351-2012-a02"></a>
+
 **Week 16** · [PDF pp. 1–3, Final Paper or Final Exam and p. 4, week 16](<https://www.montana.edu/history/documents/syllabi/PHL%20351%20-%20Stephenson.pdf#page=1>)
 
 Choose an exam on the second half of the course or a 7–10 page analytical paper on an agreed topic (40%). The paper option allows a draft in week 13 and revision after feedback.
+
+<a name="montana-phl351-2012-a03"></a>
 
 **2012-12-06** · [PDF pp. 2 and 4, Analytic Paper Option and week 15](<https://www.montana.edu/history/documents/syllabi/PHL%20351%20-%20Stephenson.pdf#page=2>)
 

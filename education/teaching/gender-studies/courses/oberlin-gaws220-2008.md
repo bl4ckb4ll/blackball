@@ -12,11 +12,15 @@ The reading calendar runs from February 6 through May 7. April 28, April 30 and 
 
 ## Student work
 
+<a name="oberlin-gaws220-2008-a01"></a>
+
 **Throughout term** · [Preparation p. 2 and quizzes p. 3](<https://www2.oberlin.edu/gaws/syllabi/spring08/220sundar_s08.pdf#page=2>)
 
 Bring printed copies of the readings and come ready to discuss them. Preparation, discussion, pop quizzes and short exercises together carry 20%.
 
 Quizzes check progress through the reading list. No individual questions are given.
+
+<a name="oberlin-gaws220-2008-a02"></a>
 
 **Two dates by signup** · [Individual presentations, p. 3](<https://www2.oberlin.edu/gaws/syllabi/spring08/220sundar_s08.pdf#page=3>)
 
@@ -47,17 +51,23 @@ The texts depend on the selected days. The calendar supplies the possible pairin
 - On the schedule · April 23 · Signup dependent — [Probing ‘Morality’ and State Violence: Feminist Violence and Communicative Interaction in Prison Testimonios in India and Argentina](#oberlin-gaws220-2008-r037), [Playing Global Cop: U.S. Militarism and the Prison-Industrial Complex](#oberlin-gaws220-2008-r038)
 - On the schedule · May 7 · Signup dependent — [La conciencia de la mestiza / Towards a New Consciousness](#oberlin-gaws220-2008-r039), [(Love is) The Ability of Not Knowing: Feminist Experience of the Impossible in Ethical Singularity](#oberlin-gaws220-2008-r040)
 
+<a name="oberlin-gaws220-2008-a03"></a>
+
 **2008-03-19 · Start of class** · [Midterm p. 3 and calendar p. 7](<https://www2.oberlin.edu/gaws/syllabi/spring08/220sundar_s08.pdf#page=7>)
 
 Submit a take-home midterm synthesizing the first half of the course (20%).
 
 No individual titles specified. The readings for March 19 do not establish exam content.
 
+<a name="oberlin-gaws220-2008-a04"></a>
+
 **April 28, April 30 or May 5** · [Group project, pp. 3–4](<https://www2.oberlin.edu/gaws/syllabi/spring08/220sundar_s08.pdf#page=4>)
 
 In groups, analyze one issue, its causes and proposed solutions. Profile an activist organization and explain how the issue crosses borders. Allow 20 minutes plus discussion (15%). Deliver a one or two page handout and an annotated bibliography at least two days in advance.
 
 The group chooses the issue with the instructor and recommends readings to classmates.
+
+<a name="oberlin-gaws220-2008-a05"></a>
 
 **2008-05-17 · 2–4 pm** · [Final essay p. 3 and schedule p. 9](<https://www2.oberlin.edu/gaws/syllabi/spring08/220sundar_s08.pdf#page=9>)
 

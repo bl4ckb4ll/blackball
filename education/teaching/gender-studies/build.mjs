@@ -36,6 +36,8 @@ const readings = index('readings', 'reading', ['course', 'status', 'title', 'sou
 const assignments = index('assignments', 'assignment', ['course', 'instructions', 'source']);
 const links = rows('assignment-readings');
 const pairs = new Set();
+for (const id of assignments.keys()) assert(!readings.has(id), 'Ambiguous page anchor ' + id);
+const assignmentLabel = a => a.deadline_or_meeting || a.locator || 'Course work';
 for (const row of [...readings.values(), ...assignments.values()]) {
   assert(courses.has(row.course), 'Unknown course ' + row.course);
 }
@@ -71,7 +73,8 @@ function page(c) {
     c.notes, '', '## Student work', ''
   ];
   for (const a of work) {
-    const heading = a.deadline_or_meeting || a.locator || 'Course work';
+    const heading = assignmentLabel(a);
+    lines.push('<a name="' + a.assignment + '"></a>', '');
     lines.push('**' + heading + '** · ' + source(a.locator && a.locator !== heading ? a.locator : 'Source', a.source), '',
       a.instructions, '');
     if (a.reading_evidence) lines.push(a.reading_evidence, '');
@@ -135,6 +138,15 @@ const ranges = ['a-d', 'e-k', 'l-r', 's-z'];
 const navigation = ranges.map(range => '[' + range.toUpperCase().replace('-', '–') +
   '](' + range + '.md)').join(' · ');
 const indexFiles = new Map();
+// Two portions assigned on one day need distinct labels in the index.
+const appearanceKey = r => JSON.stringify([r.course, r.meeting, r.title]);
+const seen = new Set();
+const repeats = new Set();
+for (const r of readings.values()) {
+  const key = appearanceKey(r);
+  if (seen.has(key)) repeats.add(key);
+  seen.add(key);
+}
 const intro = [
   '# Index of readings and media', '', '[All courses](../README.md) · [Compare reading lists](../compare.md)', '',
   'Find a title and follow the course link to its place in the reading list. ' +
@@ -160,7 +172,8 @@ for (const range of ranges) {
     group.sort((a, b) => a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
     for (const { r } of group) {
       const c = courses.get(r.course);
-      const title = join([indexCell(r.title), indexCell(r.author_or_editor)]);
+      const detail = repeats.has(appearanceKey(r)) ? r.portion || r.edition : '';
+      const title = join([indexCell(r.title), indexCell(r.author_or_editor), indexCell(detail)]);
       const course = indexCell(join([c.college, c.code || c.title, r.meeting]));
       lines.push('| ' + title + ' | [' + course + '](../courses/' + c.page + '#' + r.reading +
         ') | ' + indexCell(r.status) + ' |');
@@ -181,25 +194,61 @@ for (const [file, contents] of indexFiles) {
 }
 assert.deepEqual(readdirSync(path('titles/')).sort(), [...indexFiles.keys()].sort(), 'Unexpected title index files');
 
-const institutions = new Set([...courses.values()].map(c => c.college));
+
+// Keep each task's source and reading evidence on its course page.
+const schools = new Map();
+for (const c of courses.values()) {
+  if (!schools.has(c.college)) schools.set(c.college, []);
+  schools.get(c.college).push(c);
+}
+const schoolNames = [...schools.keys()].sort();
+const schoolAnchor = name => 'school-' + schools.get(name)[0].course;
+const taskIndex = [
+  '# What students were asked to do', '',
+  '[Course guide](README.md) · [Reading titles](titles/README.md) · [Assignment data](assignments.tsv)', '',
+  'Select a school, or search this page for a topic. Follow a date or task label to the source, ' +
+  'reading choices and evidence for that assignment. Instructions are paraphrased. ' +
+  'A draft describes planned work and a recurring task may have a single entry.', '',
+  schoolNames.map(name => '[' + name + '](#' + schoolAnchor(name) + ')').join(' · '), ''
+];
+let taskCount = 0;
+for (const name of schoolNames) {
+  taskIndex.push('<a name="' + schoolAnchor(name) + '"></a>', '', '## ' + name, '');
+  for (const c of schools.get(name)) {
+    const metadata = join([c.code, c.term, c.kind === 'offering' ? '' : c.kind, c.instructor_or_team]);
+    taskIndex.push('### [' + indexCell(c.title) + '](courses/' + c.page + ')', '', metadata, '');
+    for (const a of assignments.values()) {
+      if (a.course !== c.course) continue;
+      taskIndex.push('- [' + indexCell(assignmentLabel(a)) + '](courses/' + c.page + '#' +
+        a.assignment + ') · ' + a.instructions);
+      taskCount++;
+    }
+    taskIndex.push('');
+  }
+  taskIndex.push('[All schools](#what-students-were-asked-to-do)', '');
+}
+assert.equal(taskCount, assignments.size);
+if (write) writeFileSync(path('assignments.md'), taskIndex.join('\n'));
+else assert(read('assignments.md') === taskIndex.join('\n'), 'Stale assignment index');
+
 if (!write) {
   const guide = read('README.md');
   for (const file of pages.keys()) assert(guide.includes('](courses/' + file + ')'), 'Unlisted course ' + file);
   for (const count of [
-    courses.size + ' course documents at ' + institutions.size + ' institutions',
+    courses.size + ' course documents at ' + schools.size + ' institutions',
     readings.size.toLocaleString('en-US') + ' reading and media entries',
     assignments.size + ' assignment records',
     links.length + ' links'
   ]) assert(guide.includes('**' + count + '**'), 'Update README.md to show ' + count);
-  for (const file of ['README.md', 'compare.md', 'sources.md']) {
+  for (const file of ['README.md', 'compare.md', 'sources.md', 'assignments.md']) {
     for (const [, course, anchor] of read(file).matchAll(/\]\(courses\/([\w-]+\.md)(?:#([\w-]+))?\)/g)) {
       const page = pages.get(course);
       assert(page, file + ' links to missing course ' + course);
       if (anchor && !['student-work', 'reading-list'].includes(anchor)) {
-        assert(page.includes('<a name="' + anchor + '"></a>'), file + ' has stale reading link ' + anchor);
+        assert(page.includes('<a name="' + anchor + '"></a>'), file + ' has stale course link ' + anchor);
       }
     }
   }
 }
-console.log(courses.size, 'courses,', institutions.size, 'institutions,', readings.size, 'reading and media entries,',
+console.log(courses.size, 'courses,', schools.size, 'institutions,', readings.size, 'reading and media entries,',
   assignments.size, 'assignment records,', links.length, 'links');

@@ -12,11 +12,15 @@ Both lecture outlines and the linked assignments. Individual sections could add 
 
 ## Student work
 
+<a name="michigan-ws240-2000-a01"></a>
+
 **2000-02-02** · [Reading Gender Exercise](<https://websites.umich.edu/~womenstd/courses/240/genderex.htm>)
 
 Explain how the ad uses gender to sell its product. Use both visual and verbal evidence in at most two pages.
 
 WeddingChannel.com ad in Elle.
+
+<a name="michigan-ws240-2000-a02"></a>
 
 **2000-02-16** · [Midterm, parts I–III](<https://websites.umich.edu/~womenstd/courses/240/midterm.htm>)
 
@@ -27,17 +31,23 @@ Part II offers Bordo pp. 204–205, Susan p. 113, Flexnor p. 13, Snitow p. 90, C
 - Choice · Part I, identify three of four terms — [Declaration of Sentiments](#michigan-ws240-2000-r005)
 - On the schedule · Part II, possible source based on surname or collective. Four of six passages. — [Is Equality Indigenous?](#michigan-ws240-2000-r002), [The Emergence of a Suffrage Movement](#michigan-ws240-2000-r003), [Who Opposed Woman Suffrage?](#michigan-ws240-2000-r004), [title unspecified](#michigan-ws240-2000-r010), [Gender Diary](#michigan-ws240-2000-r013), [About My Consciousness Raising](#michigan-ws240-2000-r016), [Hunger as Ideology](#michigan-ws240-2000-r022)
 
+<a name="michigan-ws240-2000-a03"></a>
+
 **2000-03-20** · [Reading Gender Essay](<https://websites.umich.edu/~womenstd/courses/240/genderess.htm>)
 
 Argue how one scene illuminates the film’s treatment of gender in four to five pages (20%).
 
 Choose one of Tarzan (1999, animated), True Lies (1994), The Preacher’s Wife (1996) or The King and I (1956).
 
+<a name="michigan-ws240-2000-a04"></a>
+
 **Week of 2000-03-27** · [Activism Group Project](<https://websites.umich.edu/~womenstd/courses/240/activism.htm>)
 
 Investigate a local scenario individually, then combine findings in a five-page editorial for the Michigan Daily and present as a group for 15 minutes (20%). The lecture outline marks March 29.
 
 Three annotated references chosen by the group.
+
+<a name="michigan-ws240-2000-a05"></a>
 
 **2000-04-18** · [Final Exam, questions 1–4](<https://websites.umich.edu/~womenstd/courses/240/finalexam.htm>)
 

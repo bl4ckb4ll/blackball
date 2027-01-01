@@ -12,19 +12,27 @@ The PDF title disagrees with the first page. The weekdays on the calendar confli
 
 ## Student work
 
+<a name="texas-phl342r-a01"></a>
+
 **Weekly** · [PDF p. 1, Course requirements](<https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/12075168/>)
 
 Complete questions in discussion sections (10%).
 
+<a name="texas-phl342r-a02"></a>
+
 **During term** · [PDF p. 1, Course requirements](<https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/12075168/>)
 
 Take three quizzes outside class (30% together).
+
+<a name="texas-phl342r-a03"></a>
 
 **Weeks 9 and 15** · [PDF pp. 1, 5 and 7, grading and schedule](<https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/12075168/>)
 
 Write two in-class essays on Wednesdays, each worth 25%. Monday is for review both weeks.
 
 The schedule does not specify the questions.
+
+<a name="texas-phl342r-a04"></a>
 
 **Week 16** · [PDF pp. 1 and 7, grading and week 16](<https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/12075168/>)
 

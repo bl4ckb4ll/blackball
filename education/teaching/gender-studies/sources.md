@@ -2,13 +2,15 @@
 
 [Browse the classes](README.md) · [Compare readings](compare.md)
 
-The two repositories carry the same course pages, bibliographies, paraphrased assignments and source links. The original syllabi stay with the institutions, instructors or archives. The pages cover selected material where a complete calendar or handout was unavailable. Editorially shortened titles, use of surnames and missing page spans reflect the detail available in the schedules. Fifteen title entries mask a sensitive term as `r***` or `R***`. Two entries in the Princeton bibliography mask a racial slur. Source links preserve the original citations.
+The two repositories carry the same course pages, bibliographies, paraphrased assignments and source links. The original syllabi stay with the institutions, instructors or archives. The pages cover selected material where a complete calendar or handout was unavailable. Editorially shortened titles, use of surnames and missing page spans reflect the detail available in the schedules. Fifteen title entries mask a sensitive term as `r***` or `R***`. Two Princeton entries and one Northeastern entry mask a racial slur. Source links preserve the original citations.
 
 ## Following a record
 
 To follow a title across classes, start with the [alphabetical index](titles/README.md). The course link goes straight to the reading entry. Sorting ignores initial English articles, punctuation and accents in the Latin alphabet. The displayed title retains the spelling in the record. Different translations, excerpts, reading dates and anthologies keep their own rows. Names in square brackets can be descriptions of otherwise unidentified materials. An appearance may be a recommendation, a film option or a reference.
 
 Start with the `course` field in [courses.tsv](courses.tsv). It joins [reading entries](readings.tsv) and [student work](assignments.tsv). Use the individual source and locator when the schedule, a packet or a handout gives more detail than the syllabus. A page number in a PDF link counts from the start of the file. A page range in the portion column refers to the reading itself.
+
+The [assignment index](assignments.md) links to individual tasks by school. Each task has a stable anchor matching its identifier in `assignments.tsv`.
 
 [Assignment links](assignment-readings.tsv) join a particular `assignment` to a particular `reading`. Keep the `basis` and `scope` when using these links. For instance, a question on one book out of 19 creates 19 choice links. The reading obligation is one book. For the `reading set` links at [Wellesley](courses/wellesley-econ343-2015.md#student-work), one response option requires the whole week’s assigned list. The alternative essay lets students pick three or more items. The plus signs apply to students who took Economics 243. Six excerpts share one sign. A presentation label in Houston’s 2012 philosophy class marks a text for graduate discussion leaders. It does not specify what every student had to present.
 
@@ -21,7 +23,7 @@ The twelve reused course IDs identify the same documents as their original table
 | liberal-arts | 5 | [Bates, Bryn Mawr, Mount Holyoke and two Oberlin classes](https://github.com/bl4ckb4ll/blackball/tree/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/teaching/liberal-arts) |
 | philosophy | 5 | [Loyola, Montana State, Texas, Houston and William Paterson](https://github.com/bl4ckb4ll/blackball/tree/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/philosophy/readings). The collection here adds student work from the syllabi and Houston’s first two units. |
 | supplement | 2 | [Edwardsville and Connecticut](https://github.com/bl4ckb4ll/blackball/tree/dc5eb74ee39028f418386759ec3c323bb7262309/education/philosophy/2026-12-27), the separate revision used by [Blackball’s instructor index](https://github.com/bl4ckb4ll/blackball/blob/66ad4e8bf25fc1597945f5530b9b4ac8d72a6ad1/education/teaching/professors/catalog.mjs) |
-| primary | 43 | The other documents were indexed from the sources on their course pages. |
+| primary | 63 | The other documents were indexed from the sources on their course pages. |
 
 ### How much of the reading list is visible?
 
@@ -33,6 +35,9 @@ The twelve reused course IDs identify the same documents as their original table
 - [Keio](courses/keio-16573-2024.md) publishes nine reference books. Its weekly commentary is about readings supplied on Canvas. The syllabus does not identify those readings by title.
 - [Rollins](courses/rollins-swag350-2015.md) describes a pilot study and an individual proposal separately. Its November and December dates for the final proposal disagree. [Lakehead](courses/lakehead-ws4010-fa.md) gives 2016 in the heading but 2015 in the assessment dates.
 - In the [San Diego proposal](courses/sandiego-pols307-2019.md) the packet proposes spring 2019 while the calendar fits 2018. The joint oral history assignments document a plan. The packet alone cannot establish which students carried it out.
+- [Toronto CSC300](courses/toronto-csc300-2023.md), [Stanford CS347](courses/stanford-cs347-2026.md) and [Edinburgh HCI](courses/edinburgh-hci-2026.md) cover a single meeting or week and related work in each course. [Umeå](courses/umea-2in951-2025.md) names one mandatory book and leaves the other materials unspecified.
+- [Harvard](courses/harvard-fictions.md) and [Northeastern](courses/northeastern-2455.md) give no term. Northeastern labels its syllabus a sample. The [Utah philosophy syllabus](courses/utah-phil3380-2026.md) has F2026 in its filename. The heading and calendar place it in spring.
+- [Charles University](courses/charles-ymg171.md) marks the course as inactive for 2026/27. The indexed catalogue text includes an older February–May schedule and a 2018 revision date. The meeting year is unknown. Direct access was limited and a separate file of recommended readings was unavailable.
 
 ### Cases where the source matters
 
@@ -45,4 +50,4 @@ The twelve reused course IDs identify the same documents as their original table
 
 The shared directory is `education/teaching/gender-studies` in [Blackball](https://github.com/bl4ckb4ll/blackball) and `gender-studies` in [feminist](https://github.com/isomorphisms/feminist). The mirror is a snapshot. Changes do not propagate automatically.
 
-Edit the four TSVs, preserving stable keys. Run [build.mjs](build.mjs) with Node and `--write` to refresh the individual course pages and the title index. Running it without arguments checks the references and compares both sets of pages with the tables. The check also confirms the guide’s counts, course listings and reading links in the guide, comparisons and source notes. Review the wording and source attributions separately. Copy the whole directory to its counterpart. Comparing the two Git directory tree IDs checks every filename and file byte together.
+Edit the four TSVs, preserving stable keys. Run [build.mjs](build.mjs) with Node and `--write` to refresh the individual course pages, title index and assignment index. Running it without arguments checks the references and compares the generated pages with the tables. The check also confirms the guide’s counts, course listings and reading links in the guide, comparisons and source notes. Review the wording and source attributions separately. Copy the whole directory to its counterpart. Comparing the two Git directory tree IDs checks every filename and file byte together.

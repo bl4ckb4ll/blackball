@@ -12,9 +12,13 @@ Selected entries from the book list or schedule. Outline also says 3240. 2007 re
 
 ## Student work
 
+<a name="william-paterson-324-a01"></a>
+
 **Weekly** · [PDF p. 4, Course Requirements and Final Grade](<https://www.wpunj.edu/dotAsset/39f4eeb5-5456-45ce-9d06-ea7ecb23ca18.pdf#page=4>)
 
 Submit one page on the reading each week (25% in total). Bring the text to class and be ready to reconstruct the argument.
+
+<a name="william-paterson-324-a02"></a>
 
 **Feb 16, Apr 4 and May 11 (10:30 am for last essay)** · [PDF pp. 4–6, grading and tentative schedule](<https://www.wpunj.edu/dotAsset/39f4eeb5-5456-45ce-9d06-ea7ecb23ca18.pdf#page=4>)
 

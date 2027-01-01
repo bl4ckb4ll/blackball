@@ -12,11 +12,15 @@ All ten weeks. Page 1 cites the 2020 edition and links to a draft. The chapter n
 
 ## Student work
 
+<a name="ucdavis-frs004-2020-a01"></a>
+
 **Weekly** · [p. 2, Weekly Journal Entries](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf#page=2>)
 
 Write 100–200 words connecting one insight from the week to something you observe. Journals count for 20%.
 
 Entries can draw on any part of the week.
+
+<a name="ucdavis-frs004-2020-a02"></a>
 
 **April 15, 2020** · [p. 3, week 3](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf#page=3>)
 
@@ -26,6 +30,8 @@ Chapter 2 is on the same date. The schedule gives no separate proposal criteria.
 
 - On the schedule · Shared date only. No citation of this reading is specified. — [Data Feminism](#ucdavis-frs004-2020-r003)
 
+<a name="ucdavis-frs004-2020-a03"></a>
+
 **May 13, 2020** · [p. 2, Dataset and Documentation, and p. 3, week 7](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf#page=2>)
 
 Collect data from campus or everyday life. Submit a CSV, full documentation and a reflection on the process (30%).
@@ -34,6 +40,8 @@ The deadline falls in the week on invisible labor. The prompt specifies no chapt
 
 - On the schedule · Shared date only. No citation of this reading is specified. — [Data Feminism](#ucdavis-frs004-2020-r007)
 
+<a name="ucdavis-frs004-2020-a04"></a>
+
 **June 3, 2020** · [p. 2, Data Visceralization, and p. 3, week 10](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf#page=2>)
 
 Create a representation of the dataset that gives viewers a sense of what the numbers mean. Data Visceralization counts for 30%.
@@ -41,6 +49,8 @@ Create a representation of the dataset that gives viewers a sense of what the nu
 The project uses the student’s dataset. The conclusion is scheduled that day.
 
 - On the schedule · Shared date only. No citation of this reading is specified. — [Data Feminism](#ucdavis-frs004-2020-r010)
+
+<a name="ucdavis-frs004-2020-a05"></a>
 
 **Weekly** · [p. 2, Participation, and p. 3, weekly schedule](<https://lindsaypoirier.faculty.ucdavis.edu/wp-content/uploads/sites/624/2020/06/FRS-004.pdf#page=2>)
 

@@ -12,11 +12,15 @@ The six main texts appear separately from the readings for all eleven units. An 
 
 ## Student work
 
+<a name="goettingen-gender-development-2014-a01"></a>
+
 **4 July 2014** · [PDF p. 2, requirements](<https://www.uni-goettingen.de/de/document/download/e3551cc5418a4bb0f1ffd3610f779a49.pdf/Gender%20and%20Development%20Syllabus%20SS14.pdf#page=2>)
 
 Submit an 8–10 page term paper worth half the grade.
 
 The requirements name no particular reading or topic.
+
+<a name="goettingen-gender-development-2014-a02"></a>
 
 **End of term** · [PDF p. 2, requirements](<https://www.uni-goettingen.de/de/document/download/e3551cc5418a4bb0f1ffd3610f779a49.pdf/Gender%20and%20Development%20Syllabus%20SS14.pdf#page=2>)
 

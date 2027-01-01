@@ -12,11 +12,15 @@ See pp. 1–2 of the module guide. All 16 teaching dates on the tentative schedu
 
 ## Student work
 
+<a name="htw-gender-2024-a01"></a>
+
 **Weekly** · [Course overview, grading and preparation](<https://people.f4.htw-berlin.de/~weberwu/gender/>)
 
 Read or watch the assigned material before the meeting and discuss it in class. Participation contributes to the grade.
 
 Weekly schedule. The 13 May list separates English and German texts without specifying a choice.
+
+<a name="htw-gender-2024-a02"></a>
 
 **Topic approval before 2024-05-13, paper by 2024-07-29** · [Course overview, grading and tentative schedule, 29.07.24](<https://people.f4.htw-berlin.de/~weberwu/gender/>)
 

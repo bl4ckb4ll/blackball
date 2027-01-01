@@ -12,15 +12,21 @@ Selected schedule entries and writing tasks. The first handout offers three week
 
 ## Student work
 
+<a name="oberlin-power-2002-first"></a>
+
 **Oct 11** · [First writing assignment, choice of week and evaluation](<https://www2.oberlin.edu/faculty/classer/History322/FirstWritingAssignment.htm>)
 
 First paper · 4–6 double-spaced pages · Choose the readings from Sep 23, Sep 30 or Oct 7. Use Chicago notes. How well does one week’s reading explain women’s power in the late nineteenth century? State a judgment, establish what the work covers and locate its argument among the histories you have read.
 
 - Choice of week — [Florence Kelley and the Nation’s Work](#oberlin-power-2002-sklar), [Domination and Resistance: The Politics of Wage Household Labor in New South Atlanta](#oberlin-power-2002-hunter), [Black Market Birth Control: Contraceptive Entrepreneurship and Criminality in the Gilded Age](#oberlin-power-2002-tone)
 
+<a name="oberlin-power-2002-monograph"></a>
+
 **Oct 28 book choice, Nov 18 analysis** · [Monograph Analysis](<https://www2.oberlin.edu/faculty/classer/History322/default.html>)
 
 Monograph analysis · 1,000–1,500 words plus a 10-minute presentation · Select a book from a separate list. What does this historian claim, using what evidence? Compare the book with the course histories. Assess its contribution, prose and value to a reader.
+
+<a name="oberlin-power-2002-final"></a>
 
 **Nov 11 proposal, Dec 17 submission** · [Final Project Assignment, formats 1 and 2](<https://www2.oberlin.edu/faculty/classer/History322/default.html>)
 

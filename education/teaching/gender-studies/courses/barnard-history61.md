@@ -12,6 +12,8 @@ Female Studies I, printed pp. 34–36 (PDF pp. 40–42). Baxter is named on p. 3
 
 ## Student work
 
+<a name="barnard-history61-a01"></a>
+
 **By end of term** · [PDF p. 42, Independent Reading](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=42>)
 
 Choose one biography and prepare to answer a question on it in the final exam.

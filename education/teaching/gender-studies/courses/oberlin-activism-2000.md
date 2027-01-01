@@ -12,17 +12,25 @@ Selected schedule entries and writing tasks. All written work was necessary to p
 
 ## Student work
 
+<a name="oberlin-activism-2000-first"></a>
+
 **Sep 20 opening and outline, Sep 27 paper** · [Assignments and Grading, 1 and Weighting of Assignments](<https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html>)
 
 First paper · 3–5 pages · Required, with feedback and no grade. How would you define women’s activism in the historical circumstances in which it took place? Cite the evidence you use.
+
+<a name="oberlin-activism-2000-second"></a>
 
 **Oct 9 or Oct 13, conflicting dates** · [Assignments and Grading, 2 and calendar for Oct 4–13](<https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html>)
 
 Antislavery biographies project · 4–6 pages and a 10-minute presentation · About 15% of the grade. Only the syllabus summary is used here. Prepare a biography for the class project on antislavery activists and present the subject to the class.
 
+<a name="oberlin-activism-2000-third"></a>
+
 **Nov 13** · [Assignments and Grading, 3 and Nov 13](<https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html>)
 
 Third paper · 3–5 pages · About 25% of the grade. The questions suggest possible approaches to one subject. Examine lynching as a problem for women activists. How did Black and white women approach it? Consider whether they could work together and what gender changed.
+
+<a name="oberlin-activism-2000-fourth"></a>
 
 **Nov 20 subject, Dec 17 paper** · [Assignments and Grading, 4](<https://www2.oberlin.edu/faculty/classer/History147/Revised%20syllabus.html>)
 

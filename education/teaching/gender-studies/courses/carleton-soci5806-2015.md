@@ -12,11 +12,15 @@ All named weekly readings and book options. The 4 March schedule lists five choi
 
 ## Student work
 
+<a name="carleton-soci5806-2015-a01"></a>
+
 **2015-01-14** · [pp. 2–3, 14 Jan](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=2>)
 
 Find a text in the library and explain to classmates how its author uses the term feminist political economy.
 
 Student chooses one text.
+
+<a name="carleton-soci5806-2015-a02"></a>
 
 **Four class meetings** · [p. 6, assignment 1](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=6>)
 
@@ -24,11 +28,15 @@ Write four critical reviews, each due on the date of the readings. Compare argum
 
 All assigned readings for each of four weeks. No four dates specified.
 
+<a name="carleton-soci5806-2015-a03"></a>
+
 **2015-02-25** · [pp. 5 and 7, assignment 4(i)](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=5>)
 
 Submit the research question, method and an annotated bibliography of at least five sources. Worth 10%.
 
 Bibliography must draw from outside the required list.
+
+<a name="carleton-soci5806-2015-a04"></a>
 
 **2015-03-04** · [pp. 3 and 5, 21 Jan and 4 Mar, pp. 6–7, assignment 2](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=3>)
 
@@ -39,13 +47,19 @@ Porter, Bezanson, Federici or Freeman. The schedule also names Luxton and Corman
 - Choice · One of four books in both lists — [Gendered States: Women, Unemployment Insurance and the Political Economy of the Welfare State in Canada, 1945–1997](#carleton-soci5806-2015-r024), [Gender, the State, and Social Reproduction: Household Insecurity in Neo-Liberal Times](#carleton-soci5806-2015-r025), [Caliban and the Witch: Women, the Body and Primitive Accumulation](#carleton-soci5806-2015-r026), [High Tech and High Heels in the Global Economy](#carleton-soci5806-2015-r027)
 - Uncertain · Listed for March 4 only — [Getting By in Hard Times: Gendered Labour at Home and on the Job](#carleton-soci5806-2015-r023)
 
+<a name="carleton-soci5806-2015-a05"></a>
+
 **2015-03-25 or 2015-04-01** · [pp. 6–7, assignment 4(ii)](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=6>)
 
 Present research in progress at the mock congress (10%). The number of students determines whether it spans one or two meetings.
 
+<a name="carleton-soci5806-2015-a06"></a>
+
 **2015-04-08** · [p. 7, assignment 4(iii)](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=7>)
 
 Write a journal-length paper on a question in the political economy of class developed with the instructor (30%).
+
+<a name="carleton-soci5806-2015-a07"></a>
 
 **Weekly** · [p. 7, participation](<https://carleton.ca/politicaleconomy/wp-content/uploads/SOCI-5806W151.pdf#page=7>)
 

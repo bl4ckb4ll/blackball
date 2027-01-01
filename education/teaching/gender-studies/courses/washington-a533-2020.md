@@ -12,6 +12,8 @@ The December 2019 draft says A533 and Winter 2020. The filename says A553 and 20
 
 ## Student work
 
+<a name="washington-a533-2020-a01"></a>
+
 **2020-02-17 · Midnight** · [Deadlines p. 4, guidelines p. 2](<https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=#page=4>)
 
 Choose an existing case from any court. Rewrite the majority opinion or write a concurrence or dissent. Explain the reasoning behind your chosen feminist approach. Submit a full first draft within 8,000 words (20%). Meet with the instructor individually to discuss revisions.
@@ -19,6 +21,8 @@ Choose an existing case from any court. Rewrite the majority opinion or write a 
 Follow the book’s writing guidelines and restrictions on sources.
 
 - Named in the task · Writing guidelines, pp. 9–12 — [Feminist Judgments: Rewritten Opinions of the United States Supreme Court](#washington-a533-2020-r001)
+
+<a name="washington-a533-2020-a02"></a>
 
 **2020-03-04 · Midnight** · [Deadlines p. 4, guidelines p. 2](<https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=#page=4>)
 
@@ -28,6 +32,8 @@ Follow the book’s writing guidelines and restrictions on sources.
 
 - Named in the task · Writing guidelines, pp. 9–12 — [Feminist Judgments: Rewritten Opinions of the United States Supreme Court](#washington-a533-2020-r001)
 
+<a name="washington-a533-2020-a03"></a>
+
 **2020-03-22 · Midnight** · [Deadlines p. 4, guidelines p. 2](<https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=#page=4>)
 
 Revise both pieces after feedback. The final opinion and final commentary each count for another 20%.
@@ -35,6 +41,8 @@ Revise both pieces after feedback. The final opinion and final commentary each c
 Follow the book’s writing guidelines and restrictions on sources.
 
 - Named in the task · Writing guidelines, pp. 9–12 — [Feminist Judgments: Rewritten Opinions of the United States Supreme Court](#washington-a533-2020-r001)
+
+<a name="washington-a533-2020-a04"></a>
 
 **Throughout term** · [Grading p. 2, schedule p. 4](<https://www.law.washington.edu/coursecatalog/syllabi/2021-winter_raigrodskida_a553_feminist_jurisprudence_seminar.pdf?2xly6p1=#page=2>)
 

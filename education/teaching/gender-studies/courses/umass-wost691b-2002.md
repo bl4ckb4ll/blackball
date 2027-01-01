@@ -12,6 +12,8 @@ The syllabus distinguishes books to obtain from portions to read. An optional bo
 
 ## Student work
 
+<a name="umass-wost691b-2002-a01"></a>
+
 **Sign up by Feb 6 · Two class reports** · [Requirements 1 and seminar calendar](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
 Summarize a reading in ten minutes or less, then raise questions for discussion. Give two reports during the term.
@@ -30,11 +32,15 @@ The schedule marks possible reports with CR. Some slots pair two texts.
 - Choice · Apr 24 · Class report — [What We Can Do for You! What Can We Do for "You"? Struggling over Empowerment in Critical and Feminist Pedagogy](#umass-wost691b-2002-r084), [Talking about Race, Learning about Racism](#umass-wost691b-2002-r086)
 - Choice · May 1 · Class report — [Integrative Feminisms](#umass-wost691b-2002-r095)
 
+<a name="umass-wost691b-2002-a02"></a>
+
 **Mar 27** · [Requirement 2 and seminar VIII](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
 Choose a problem of research ethics or procedure from a visiting lecture. Defend your position against competing views in a short paper and circulate copies.
 
 The student chooses a lecture.
+
+<a name="umass-wost691b-2002-a03"></a>
 
 **Apr 3** · [Seminar IX](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
@@ -42,19 +48,27 @@ Read the other students’ papers, annotate them or type comments and discuss yo
 
 The papers circulate in the seminar.
 
+<a name="umass-wost691b-2002-a04"></a>
+
 **May 3** · [Requirement 3 and seminar XII](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
 Circulate a three to five page abstract and outline of the research or proposal. Sign up for a presentation by the third seminar.
 
+<a name="umass-wost691b-2002-a05"></a>
+
 **May 8 and 15** · [Requirement 3 and seminars XIII–XIV](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
 Present research in your own discipline or propose a project. Explain how to handle a problem in feminist research raised during the term.
+
+<a name="umass-wost691b-2002-a06"></a>
 
 **May 15** · [Seminar XIV](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 
 Give every presenter suggestions for revising their paper.
 
 Student presentations.
+
+<a name="umass-wost691b-2002-a07"></a>
 
 **End of semester** · [Requirement 3](<https://www.umass.edu/wost/syllabi/spring02/spring02wost691b.htm>)
 

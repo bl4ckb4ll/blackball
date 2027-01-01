@@ -12,6 +12,8 @@ Classes 1–20 include readings, films and websites. Continued discussions share
 
 ## Student work
 
+<a name="wellesley-econ343-2015-a01"></a>
+
 **1 Sept 2015 · midnight** · [PDF pp. 10–11, data exercise](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=10>)
 
 Post a chart, statistic or regression comparing the economic position of women and men. Cite and link the source, then interpret the result for discussion on 3 September.
@@ -19,6 +21,8 @@ Post a chart, statistic or regression comparing the economic position of women a
 The instructor offers possible data sources. The choice is open.
 
 - Suggested example · Possible source for the comparison — [Women’s Bureau](#wellesley-econ343-2015-r004), [Women in the Labor Force: A Data Book](#wellesley-econ343-2015-r005), [The World’s Women 2010](#wellesley-econ343-2015-r006), [World Development Indicators](#wellesley-econ343-2015-r007), [Gender Equality and Development Report](#wellesley-econ343-2015-r008)
+
+<a name="wellesley-econ343-2015-a02"></a>
 
 **Thursdays before class · option 1** · [PDF pp. 8–9, response exercises and pp. 14–25, course outline](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=8>)
 
@@ -40,11 +44,15 @@ Weekly alternatives are the sheet or the essay. Class 8 also requires a choice b
 - Assigned as a group · Class 18 · Transnational organising — [Globalizing Women: Transnational Feminist Networks](#wellesley-econ343-2015-r154), [Introduction: Transforming Economic Power to Advance Women’s Rights and Justice](#wellesley-econ343-2015-r155), [Surviving the Fierce New World](#wellesley-econ343-2015-r156), [Diverse Development Models and Strategies Revisited](#wellesley-econ343-2015-r157), [Women’s Movements and Economic Power: Connecting the local and the global](#wellesley-econ343-2015-r158), [What is neoliberalism?](#wellesley-econ343-2015-r159), [Statement in Support of the Convention on the Elimination of All Forms of Discrimination against Women](#wellesley-econ343-2015-r160), [Convention on the Elimination of All Forms of Discrimination against Women](#wellesley-econ343-2015-r161), [UN Women website](#wellesley-econ343-2015-r162), [World Social Forum](#wellesley-econ343-2015-r163), [Charter of Principles](#wellesley-econ343-2015-r164)
 - Assigned as a group · Classes 19–20 · Solidarity economy — [Beyond Hegemonic Economic Man: Economic Crisis, Feminist Economics, and the Solidarity Economy](#wellesley-econ343-2015-r168), [Solidarity Economy Forms and Sectoral Examples](#wellesley-econ343-2015-r169), [Architect of Social Responsibility: The Story of Alice Tepper Marlin and the founding of Social Accountability International](#wellesley-econ343-2015-r170), [The Corporation](#wellesley-econ343-2015-r171), [Alternatives under Construction in Latin America](#wellesley-econ343-2015-r172), [Seoul: The Next Great Sharing City?](#wellesley-econ343-2015-r173), [Short video on the Self-Employed Women’s Association (SEWA)](#wellesley-econ343-2015-r174), [Chinese Communes as a Path to Development](#wellesley-econ343-2015-r175), [About Us](#wellesley-econ343-2015-r176), [RIPESS Charter](#wellesley-econ343-2015-r177)
 
+<a name="wellesley-econ343-2015-a03"></a>
+
 **Thursdays before class · option 2** · [PDF pp. 8–9, response papers](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=8>)
 
 Write a coherent essay of at least 750 words responding to three or more readings. Upload it and bring a printout.
 
 The essay replaces the response sheet. The student decides which readings to address.
+
+<a name="wellesley-econ343-2015-a04"></a>
 
 **Before each class · students who took Economics 243** · [PDF p. 6, shared readings and pp. 14–25, plus signs in course outline](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=6>)
 
@@ -60,11 +68,15 @@ A plus sign marks items that trigger this requirement.
 - Assigned as a group · Classes 14–15 · Overlap with Economics 243 — [Downshifting](#wellesley-econ343-2015-r121), [Buddhist Economics](#wellesley-econ343-2015-r123), [The Story of Stuff](#wellesley-econ343-2015-r127)
 - Assigned as a group · Classes 19–20 · Overlap with Economics 243 — [Architect of Social Responsibility: The Story of Alice Tepper Marlin and the founding of Social Accountability International](#wellesley-econ343-2015-r170), [The Corporation](#wellesley-econ343-2015-r171)
 
+<a name="wellesley-econ343-2015-a05"></a>
+
 **Sign up early in term** · [PDF pp. 9–10, student presentations](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=9>)
 
 Give a five-minute presentation on a current event, present an objection or respond to a classmate’s objection. Students presenting objections may keep their own positions private.
 
 A critique can address the day’s readings or draw on a different source.
+
+<a name="wellesley-econ343-2015-a12"></a>
 
 **10 Sept 2015 · Class 3** · [PDF p. 15, class 3](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=15>)
 
@@ -74,11 +86,15 @@ The Project Implicit entry names the Gender-Career and Gender-Science tests.
 
 - Named in the task · Two tests specified and a third chosen by the student — [Implicit Association Tests](#wellesley-econ343-2015-r069)
 
+<a name="wellesley-econ343-2015-a06"></a>
+
 **8–12 Oct 2015** · [PDF pp. 11 and 20, test](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=11>)
 
 Complete the closed-book test on classes 1–9 within a two-hour window for 25% of the grade. A pair may work together in person after notifying the instructor.
 
 Class 10 falls on the opening day of the test and lies outside its coverage.
+
+<a name="wellesley-econ343-2015-a13"></a>
 
 **15 and 22 Oct 2015** · [PDF pp. 12, 20–21, project calendar](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=12>)
 
@@ -86,11 +102,15 @@ Post ideas before the 15 October meeting, revise the topics and confirm group me
 
 No reading attached to the proposal.
 
+<a name="wellesley-econ343-2015-a07"></a>
+
 **19 Oct 2015 · midnight** · [PDF pp. 9 and 21, Portfolio I](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=9>)
 
 Select two unedited responses from classes 2–11. Add a 250–500 word assessment of your learning for Portfolio I, worth 15%.
 
 Students choose their own previous responses.
+
+<a name="wellesley-econ343-2015-a08"></a>
 
 **27 Oct–5 Nov 2015** · [PDF p. 12, proposal and review](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=12>)
 
@@ -98,11 +118,15 @@ Share a two-page project proposal by 27 October, review another group’s propos
 
 The review addresses a peer proposal.
 
+<a name="wellesley-econ343-2015-a14"></a>
+
 **30 Nov, 3 and 7 Dec 2015 · Classes 21–23** · [PDF pp. 12 and 25, project presentations](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=25>)
 
 Present work in progress as a group. A draft can also go to the instructor for feedback by 8 December.
 
 Presenters can circulate material in advance. The published calendar names no texts for these meetings.
+
+<a name="wellesley-econ343-2015-a09"></a>
 
 **8 Dec 2015 · midnight** · [PDF p. 9, portfolios, and closing entry for 8 December](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=9>)
 
@@ -110,11 +134,15 @@ Pair two more unedited responses with a 500–750 word self-assessment for Portf
 
 The portfolio section specifies classes 12–19. The closing calendar says classes 7–13.
 
+<a name="wellesley-econ343-2015-a10"></a>
+
 **8 Dec in grading table, 18 Dec in narrative** · [PDF pp. 7–9 and 13, participation and grading table](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=8>)
 
 Propose a grade for participation and justify it in 250–500 words. The instructor assigns 15% of the course grade for participation.
 
 No particular reading specified. The two dates conflict.
+
+<a name="wellesley-econ343-2015-a11"></a>
 
 **18 Dec 2015 · midnight in final calendar** · [PDF pp. 11–12 and closing entry for 18 December](<https://www1.wellesley.edu/sites/default/files/assets/departments/economics/files/syllabus_-_feminist_economics_-_matthaei_-_fall_2015_.pdf#page=11>)
 

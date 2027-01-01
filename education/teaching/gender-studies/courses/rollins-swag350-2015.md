@@ -12,6 +12,8 @@ The syllabus credits the primer to Hesse-Biber and Leavy and abbreviates it FRP.
 
 ## Student work
 
+<a name="rollins-swag350-2015-a01"></a>
+
 **Sept 2 and 9** · [Calendar, pp. 6–7](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=6>)
 
 Work through the questions on chapter 2. Test your understanding with the handout. Bring an empirical or standpoint study from a peer-reviewed journal on September 2 for approval.
@@ -19,11 +21,15 @@ Work through the questions on chapter 2. Test your understanding with the handou
 - Named in the task · Chapter 2 — [Feminist Research Practice: A Primer](#rollins-swag350-2015-r004)
 - Named in the task — [Handout on feminist standpoint epistemology](#rollins-swag350-2015-r005)
 
+<a name="rollins-swag350-2015-a02"></a>
+
 **Sept 23** · [Calendar, p. 7](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=7>)
 
 Prepare answers to chapter 4 questions. Watch Kitchen Stories at home and fill out its handout. The lecture takes up the film’s treatment of objectivity.
 
 - Named in the task — [Feminist Research Practice: A Primer](#rollins-swag350-2015-r007), [Kitchen Stories](#rollins-swag350-2015-r008)
+
+<a name="rollins-swag350-2015-a03"></a>
 
 **Sept 30** · [Calendar, pp. 7–8](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=7>)
 
@@ -31,11 +37,15 @@ Revise answers to chapter 3 questions, prepare the Egypt handout for discussion 
 
 - Named in the task — [Feminist Research Practice: A Primer](#rollins-swag350-2015-r010), [Negotiating Leadership Roles: Young Women’s Experience in Rural Egypt](#rollins-swag350-2015-r011), [Miss America Pageant](#rollins-swag350-2015-r012)
 
+<a name="rollins-swag350-2015-a04"></a>
+
 **Sept 16, Oct 7, Oct 14, Oct 28 and Nov 11** · [Evaluation, p. 2 and calendar, pp. 7–10](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=2>)
 
 Critique five peer-reviewed studies using the report form. Explain each design and method. One review can be revised for a higher grade. The five reports and website reviews together earn 30 points.
 
 Students select empirical studies. The schedule specifies methods for each deadline.
+
+<a name="rollins-swag350-2015-a05"></a>
 
 **By Nov 11** · [Evaluation p. 2, calendar p. 8](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=8>)
 
@@ -43,11 +53,15 @@ Review three web resources drawn from at least three different chapters.
 
 - Named in the task · End-of-chapter resources — [Feminist Research Practice: A Primer](#rollins-swag350-2015-r001)
 
+<a name="rollins-swag350-2015-a06"></a>
+
 **One class meeting** · [Discussion leader, pp. 2–3](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=3>)
 
 Lead a 20–30 minute discussion alone or with a partner. Select three to five questions from the end of one chapter (5 points).
 
 - Named in the task — [Feminist Research Practice: A Primer](#rollins-swag350-2015-r001)
+
+<a name="rollins-swag350-2015-a07"></a>
 
 **Date unspecified** · [Quantitative data project, p. 3](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=3>)
 
@@ -55,9 +69,13 @@ Working in a team, locate quantitative data in the library and give a 10–15 mi
 
 The team selects the data.
 
+<a name="rollins-swag350-2015-a08"></a>
+
 **Nov 11 draft · Conflicting final dates** · [pp. 3, 8 and 9](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=8>)
 
 Design an individual research proposal (15 points). Revise it with the instructor. The description gives November 21 for the final copy, while the schedule gives December 2.
+
+<a name="rollins-swag350-2015-a09"></a>
 
 **Final exam** · [Pilot study, pp. 2–3](<https://rpublic.rollins.edu/sites/Syllabi/CourseSyllabi/SWAG350H1X-201509.pdf#page=3>)
 

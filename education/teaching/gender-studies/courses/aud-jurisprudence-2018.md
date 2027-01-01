@@ -12,11 +12,15 @@ Four credits in the third semester of the MA in Law, Politics and Society. The c
 
 ## Student work
 
+<a name="aud-jurisprudence-2018-a01"></a>
+
 **Date unspecified** · [Assessment Methodology, item 1](<https://aud.delhi.gov.in/feminist-jurisprudence-and-gender-justice>)
 
 Write a response essay that critically examines a judgment or statute. The provisional allocation is 30 marks.
 
 The syllabus offers two indicative reference lists. The essay instructions do not specify a selection from either one.
+
+<a name="aud-jurisprudence-2018-a02"></a>
 
 **Date unspecified** · [Assessment Methodology, item 2 and fieldwork note](<https://aud.delhi.gov.in/feminist-jurisprudence-and-gender-justice>)
 
@@ -24,11 +28,15 @@ Present fieldwork in writing and orally for approximately 30 marks. Examine how 
 
 The note describes the intended focus of the fieldwork and leaves the readings open.
 
+<a name="aud-jurisprudence-2018-a03"></a>
+
 **Date unspecified** · [Assessment Methodology, item 3 and debate note](<https://aud.delhi.gov.in/feminist-jurisprudence-and-gender-justice>)
 
 Research a contested issue, argue a position orally and submit a written argument for approximately 30 marks. Possible topics include a uniform civil code, penalties for violence, women’s agency and parliamentary representation.
 
 The debate note suggests topics and leaves the choice of sources open.
+
+<a name="aud-jurisprudence-2018-a04"></a>
 
 **Throughout the course** · [Assessment Methodology, item 4](<https://aud.delhi.gov.in/feminist-jurisprudence-and-gender-justice>)
 

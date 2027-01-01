@@ -12,6 +12,8 @@ The calendar assigns readings in classes 1–10 and reserves 11–14 for student
 
 ## Student work
 
+<a name="colorado-ramsey-2004-a01"></a>
+
 **Start of each class** · [Weekly response papers](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 
 Respond to the assigned reading in one or two pages and pose at least three questions for discussion. Attendance is necessary for credit. Two omissions carry no penalty. Together the responses count for 10%.
@@ -29,25 +31,35 @@ The calendar identifies the material for each meeting. No individual citation is
 - On the schedule · Class 9 — [Gender and Law: Theory, Doctrine, Commentary](#colorado-ramsey-2004-r020), [Commercial Sex: Beyond Decriminalization](#colorado-ramsey-2004-r021)
 - On the schedule · Class 10 — [Gender and Law: Theory, Doctrine, Commentary](#colorado-ramsey-2004-r022)
 
+<a name="colorado-ramsey-2004-a02"></a>
+
 **Week of 2004-10-04** · [Research paper, stage 1](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 
 Bring a paragraph proposing an original legal research project and a preliminary bibliography to a required meeting. Choose a topic within the seminar.
 
 Student-selected sources.
 
+<a name="colorado-ramsey-2004-a03"></a>
+
 **2004-11-10 · Start of class** · [Research paper, stage 2](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 
 Submit a substantial draft. The instructor declines to read late drafts. Class 11 presenters already need a copy for classmates by November 5.
 
+<a name="colorado-ramsey-2004-a04"></a>
+
 **Classes 11–14** · [Research paper workshops](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 
 Circulate the draft the Friday before presenting. Spend about ten minutes on the argument, sources and questions still open. The presentation and feedback on peers together count for 10%.
+
+<a name="colorado-ramsey-2004-a05"></a>
 
 **Classes 11–14 · Peer review** · [Research paper workshops](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 
 Read each classmate’s draft and respond both orally and in a short written critique of one or two pages. The instructor marks critiques plus, check or minus.
 
 Student drafts circulate within the class.
+
+<a name="colorado-ramsey-2004-a06"></a>
 
 **2004-12-06 · 5 pm** · [Research paper, stage 4](<https://lawweb.colorado.edu/profiles/syllabi/ramsey/genderlawsemsyll20047.pdf>)
 

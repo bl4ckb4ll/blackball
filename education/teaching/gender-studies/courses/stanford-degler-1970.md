@@ -12,6 +12,8 @@ Female Studies I, pp. 63–66. The March 31 meeting organized the course. The op
 
 ## Student work
 
+<a name="stanford-degler-1970-a01"></a>
+
 **April 7** · [Female Studies I, PDF p. 71, April 7](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=71>)
 
 Prepare the encyclopedia entries, the abridged Allport selections and the essays by Erikson and Gergen for a discussion of prejudice.
@@ -20,6 +22,8 @@ The opening note on PDF p. 71 sets each date as the discussion deadline. The dat
 
 - Named in the task · Required for the April 7 discussion. — [Prejudice](#stanford-degler-1970-r001), [Individual Differences](#stanford-degler-1970-r002), [The Nature of Prejudice](#stanford-degler-1970-r003), [Inner and Outer Space: Reflections on Womanhood](#stanford-degler-1970-r004), [The Significance of Skin Color in Human Relations](#stanford-degler-1970-r005)
 
+<a name="stanford-degler-1970-a02"></a>
+
 **April 14** · [Female Studies I, PDF p. 72, April 14](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=72>)
 
 Read four chapters of Jordan alongside the first two of Gossett for discussion of the origins of racial prejudice.
@@ -27,6 +31,8 @@ Read four chapters of Jordan alongside the first two of Gossett for discussion o
 The opening note on PDF p. 71 sets each date as the discussion deadline. The dated list identifies the required texts.
 
 - Named in the task · Required for the April 14 discussion. — [White Over Black](#stanford-degler-1970-r011), [Race: The History of an Idea in America](#stanford-degler-1970-r012)
+
+<a name="stanford-degler-1970-a03"></a>
 
 **April 21** · [Female Studies I, PDF p. 72, April 21](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=72>)
 
@@ -37,6 +43,8 @@ The opening note on PDF p. 71 sets each date as the discussion deadline. The dat
 - Named in the task · Required for the April 21 discussion. — [Democracy in America](#stanford-degler-1970-r015)
 - Choice · Choose one or more titles to reach roughly 100 pages in total. — [Domestic Manners of the Americans](#stanford-degler-1970-r016), [Society in America](#stanford-degler-1970-r017), [American Notes](#stanford-degler-1970-r018), [Homes of the New World](#stanford-degler-1970-r019), [Society, Manners, and Politics in the United States](#stanford-degler-1970-r020), [The Western World](#stanford-degler-1970-r021), [America Through Women’s Eyes](#stanford-degler-1970-r022), [White and Black](#stanford-degler-1970-r023), [Travels in North America in the Years 1827 and 1828](#stanford-degler-1970-r024), [Black and White](#stanford-degler-1970-r025), [Ten Years in the United States](#stanford-degler-1970-r026), [Cotton Kingdom](#stanford-degler-1970-r027)
 
+<a name="stanford-degler-1970-a04"></a>
+
 **April 28** · [Female Studies I, PDF p. 73, April 28](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=73>)
 
 Read all of Drew for the discussion of slavery’s impact on Black Americans.
@@ -44,6 +52,8 @@ Read all of Drew for the discussion of slavery’s impact on Black Americans.
 The opening note on PDF p. 71 sets each date as the discussion deadline. The dated list identifies the required texts.
 
 - Named in the task · Required for the April 28 discussion. — [Refugee: The Northside View of Slavery](#stanford-degler-1970-r032)
+
+<a name="stanford-degler-1970-a05"></a>
 
 **May 5** · [Female Studies I, PDF p. 73, May 5](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=73>)
 
@@ -53,6 +63,8 @@ The opening note on PDF p. 71 sets each date as the discussion deadline. The dat
 
 - Named in the task · Required for the May 5 discussion. — [Everyone Was Brave](#stanford-degler-1970-r038)
 
+<a name="stanford-degler-1970-a06"></a>
+
 **May 12** · [Female Studies I, PDF p. 73, May 12](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=73>)
 
 Read both Stannard and Chopin in full before the first of two discussions on women writing about women.
@@ -60,6 +72,8 @@ Read both Stannard and Chopin in full before the first of two discussions on wom
 The opening note on PDF p. 71 sets each date as the discussion deadline. The dated list identifies the required texts.
 
 - Named in the task · Required for the May 12 discussion. — [The New Pamela](#stanford-degler-1970-r044), [The Awakening](#stanford-degler-1970-r045)
+
+<a name="stanford-degler-1970-a07"></a>
 
 **May 19** · [Female Studies I, PDF p. 73, May 19](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=73>)
 
@@ -69,6 +83,8 @@ The opening note on PDF p. 71 sets each date as the discussion deadline. The dat
 
 - Named in the task · Required for the May 19 discussion. — [Silent Voices](#stanford-degler-1970-r049), [Black Rage](#stanford-degler-1970-r050)
 
+<a name="stanford-degler-1970-a08"></a>
+
 **May 26** · [Female Studies I, PDF p. 74, May 26](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=74>)
 
 Read all of Born Female before discussing the analogy between racial and gender discrimination.
@@ -76,6 +92,8 @@ Read all of Born Female before discussing the analogy between racial and gender 
 The opening note on PDF p. 71 sets each date as the discussion deadline. The dated list identifies the required texts.
 
 - Named in the task · Required for the May 26 discussion. — [Born Female](#stanford-degler-1970-r051)
+
+<a name="stanford-degler-1970-a09"></a>
 
 **June 2** · [Female Studies I, PDF p. 74, June 2](<https://files.eric.ed.gov/fulltext/ED065074.pdf#page=74>)
 
