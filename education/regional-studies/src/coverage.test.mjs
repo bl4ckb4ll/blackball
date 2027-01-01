@@ -17,16 +17,16 @@ test('One Kansas course serves two credentials and leaves Brazilian Studies open
 test('Project reports do not fill reading gaps',()=>{
   const {gaps}=coverage(load());
   const taskGaps=gaps.filter(g=>g.evidence==='work only').map(g=>g.courses);
-  for(const ids of ['dickinson-easn480|dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22','yale-afst4491','yale-rsee-essay']){
+  for(const ids of ['dickinson-easn480|dickinson-easn490','iu-ukr223-s24|iu-ukr223-s23','uiuc-ukr113-f22','berkeley-ukraini100|berkeley-ukraini160','yale-rsee-essay']){
     assert(taskGaps.includes(ids),ids);
   }
 });
 
 test('The December 19 comparison separates work, titles and rules alone',()=>{
   const {followUp}=load();
-  assert.equal(followUp.filter(f=>f.evidence==='named materials').length,11);
-  assert.equal(followUp.filter(f=>f.evidence==='project only').length,2);
-  assert.equal(followUp.filter(f=>f.evidence==='program only').length,20);
+  assert.equal(followUp.filter(f=>f.evidence==='named materials').length,14);
+  assert.equal(followUp.filter(f=>f.evidence==='work only').length,6);
+  assert.equal(followUp.filter(f=>f.evidence==='program only').length,13);
 });
 
 test('A duplicate course within a program or a link across campuses fails the build',()=>{
@@ -99,4 +99,45 @@ test('One Genji example is a student citation and the other a class activity',()
   assert(works.some(r=>r.portion.includes('Chapter 8')));
   assert(data.tasks.some(t=>t.course==='iowa-jpns4201'&&t.work.includes('incense')));
   assert(data.courses.find(c=>c.id==='vanderbilt-hart1210w').rule.includes('single student'));
+});
+
+test('A possible reader of Fanon is distinct from a class with a named book',()=>{
+  const data=load();
+  const row=data.thinkers.find(t=>t.code==='CSCL 3412W');
+  const {gaps}=coverage(data);
+  assert(gaps.some(g=>g.school===row.school&&g.program===row.program));
+  const book=data.readings.find(b=>b.id==='r-2cb67a627fa3');
+  assert.equal(data.courses.find(c=>c.id===book.course).school,'University of Florida');
+  row.links='Fanon:r-14babd997cb6';
+  assert.throws(()=>verify(data),/Fanon:r-14babd997cb6/);
+});
+
+test('The earlier 71 cannot silently trade one program for another',()=>{
+  const data=load();
+  assert.equal(data.recovery.length,71);
+  assert.equal(data.recovery.filter(r=>r.before==='program only'&&r.now==='work only').length,4);
+  assert.equal(data.recovery.filter(r=>r.before==='work only'&&r.now==='named materials').length,8);
+  const [a,b]=data.recovery.filter(r=>r.before==='program only');
+  Object.assign(a,b);
+  assert.throws(()=>verify(data),/Changed historical evidence/);
+});
+
+test('The Kennesaw minor retains the older text list with a separate later description',()=>{
+  const data=load(),id='ksu-phil4200-22';
+  const course=data.courses.find(c=>c.id===id);
+  assert.match(course.source,/2022-2023/);
+  assert(data.reviews.some(r=>r.key===id&&r.type==='support'&&r.url.includes('2024-2025')));
+  assert.deepEqual(data.readings.filter(b=>b.course===id).map(b=>b.title),
+    ['Vedas','Upanishads','Bhagavad Gita','Yoga Sutras']);
+  const minor=data.paths.find(p=>p.url===course.program_url&&p.level==='Minor');
+  assert(minor.courses.split('|').includes(id));
+  assert(!minor.courses.includes('ksu-phil3200'));
+});
+
+test('The ambiguous film proposal and the honors thesis stay out of the Brandeis LACLS minor',()=>{
+  const data=load();
+  const paths=data.paths.filter(p=>p.school==='Brandeis University'&&p.program.startsWith('Latin American'));
+  assert(paths.every(p=>!p.courses.includes('hisp160a')));
+  assert(paths.find(p=>p.level==='Major').courses.includes('lacls99d'));
+  assert(coverage(data).gaps.some(g=>g.program===paths[0].program&&g.school===paths[0].school&&g.level==='Minor'));
 });

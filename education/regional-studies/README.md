@@ -2,13 +2,27 @@
 
 January 1, 2027
 
-**Why blend incense while reading *The Tale of Genji*?** The [University of Iowa’s lab](https://catalog.registrar.uiowa.edu/courses/jpns/) asks students to try practices described in the novel, from making paper to matching textiles. At Vanderbilt [one student used chapter eight](https://exhibitions.library.vanderbilt.edu/hart1210w-art-ritual-asia/kutani-genji-mon-incense-bowl/) to identify the emblem inside a Kutani incense bowl. The reader opens with the two accounts. Only Iowa describes an activity for the class as a whole.
+**Where can you study Frantz Fanon?** His name turns up in a [psychoanalysis elective](https://catalogs.umn.edu/sites/catalogs.umn.edu/files/2022-12/Twin%20Cities%20Undergraduate%20Courses%2022-24.pdf#page=140) for Minnesota’s Austrian and Central European Studies minor and in [Latin American and Caribbean Philosophy](https://campus.kennesaw.edu/faculty-staff/academic-affairs/curriculum-instruction-assessment/academic-program-planning-development/docs/2024-2025-undergrad-catalog.pdf#page=1415) at Kennesaw State. Both descriptions give examples of thinkers. Neither identifies a Fanon text. [Florida’s African history course](https://history.ufl.edu/wp-content/uploads/sites/314/2025/08/AFH-3200-Africa-since-1800-P.-Janzen.pdf#page=3) specifies pages 181–233 of *The Wretched of the Earth*.
+
+Choose **Programs → Evidence → People named without titles** and search for **Fanon**. The links under each description open relevant works taught elsewhere, with the school and course attached. The [eight descriptions](data/thinkers.tsv) include African literature at Indiana and Yale, Polish film at Yale, and a BYU elective on Marx, Nietzsche and Freud. Search **Programs** for a title or author to see which credentials have course evidence. A link to a different school cannot supply a missing title.
+
+## January 1 reading search
+
+Of the [71 paths missing titles after the previous pass](https://github.com/bl4ckb4ll/blackball/blob/460aee1c04bb58a18b2e780aaad232864f42d13a/education/regional-studies/data/gaps.tsv), **19 now have named materials**. Eight of these already had student work. Four more programs gained student work alone. [Follow those 71 paths](data/recovery.tsv) or select **Titles found among the 71** in Programs. We added 37 course records, 117 reading and film entries and 41 assignments and activities.
+
+- The reader opens with the Vedas and Upanishads in two courses. [Kennesaw State’s 2022–23 catalog](https://campus.kennesaw.edu/faculty-staff/academic-affairs/curriculum-instruction-assessment/academic-program-planning-development/docs/2022-2023-undergrad-catalog.pdf#page=1005) names four works in PHIL 4200. Its [2024–25 entry](https://campus.kennesaw.edu/faculty-staff/academic-affairs/curriculum-instruction-assessment/academic-program-planning-development/docs/2024-2025-undergrad-catalog.pdf#page=1416) retains the elective but leaves the texts open. [Bowdoin’s ASNS 2552](https://www.bowdoin.edu/registrar/pdf/auditor-schedules/auditor-schedule-f25.pdf) asks how students encounter epics in translation and other media.
+- [Michigan’s Ukrainian minor](https://lsa.umich.edu/lsa/academics/majors-minors/ukrainian-language-literature-and-culture-minor.html) permits SLAVIC 313. Its [fall 2017 booklet](https://lsa.umich.edu/content/dam/slavic-assets/slavic-documents/Fall%202017%20Fulfill%20Requirements.pdf#page=7) names four films from Ukrainian studios. The Čapek minicourse in the same booklet fits a broader elective category in the [Bosnian, Croatian and Serbian minor](https://lsa.umich.edu/slavic/undergraduate-students/majors---minors/bosnian-croatian-serbian.html). That tells us little about the literature used in its language sequence.
+- [Florida International’s Buddhism syllabus](https://religion.fiu.edu/academics/courses/fall-2021/rel-3340-survey-of-buddhism-weston.pdf#page=17) asks students to compare Theravada and Mahayana with a Venn diagram or infographic. At [Smith](https://catalog.smith.edu/course-descriptions/ara/ara.pdf), two advanced Arabic classes share unit 5 of *Al-Kitaab*, Book 3. The second calls for weekly essays.
+- At Brandeis, the [film plan](https://www.brandeis.edu/summer/courses/syllabi/2023/hisp157b.pdf) has conflicting numbers in the heading and filename. We kept it as a proposal in Hispanic Studies, where both numbers fall in the elective range. A [2026 honors thesis](https://scholarworks.brandeis.edu/esploro/outputs/undergraduate/Intergenerational-Identity-Theory-Through-the-lens/9924615828301921) supplies separate evidence for the Latin American, Caribbean, and Latinx Studies major. Its minor remains open.
+- Florida State’s [2024–25 bulletin](https://registrar.fsu.edu/sites/g/files/upcbnu3886/files/documents/archive-bulletin-undergraduate/2024_gen_bulletin.pdf#page=450) adds one program to the index, the Middle Eastern Studies minor. Its course list supports three religion electives. The BA uses track-specific approval and remains in the gaps.
 
 ## January 1 follow-up
 
-We found named works for **15 of the 60 programs** that lacked them in the [first January 1 edition](https://github.com/bl4ckb4ll/blackball/tree/f59c9ef01fe1544bfc560d6ca028f74276979b10/education/regional-studies). Two more now have essay requirements at Yale, in African Studies and East European Studies. Choose **Programs → Evidence → Previous 60 gaps** or **Newly found titles** to see the results. The [comparison table](data/revisited.tsv) keeps the evidence before and after the follow-up and links each program to its courses. Of the 45 paths still missing titles, five have evidence of student work.
+**Why blend incense while reading *The Tale of Genji*?** The [University of Iowa’s lab](https://catalog.registrar.uiowa.edu/courses/jpns/) asks students to try practices described in the novel, from making paper to matching textiles. At Vanderbilt [one student used chapter eight](https://exhibitions.library.vanderbilt.edu/hart1210w-art-ritual-asia/kutani-genji-mon-incense-bowl/) to identify the emblem inside a Kutani incense bowl. Only Iowa describes an activity for the class as a whole.
 
-The same pass added **51 paths**, 44 course and independent study records, 78 reading and film entries and 31 examples of student work. We added programs at Brigham Young, Kennesaw State, Brandeis, Oberlin and Vanderbilt and expanded the entries for Smith, Yale and NYU. Of the new paths, 25 have a named work, 11 have student work alone and 15 have program rules alone.
+We found named works for **15 of the 60 programs** that lacked them in the [first January 1 edition](https://github.com/bl4ckb4ll/blackball/tree/f59c9ef01fe1544bfc560d6ca028f74276979b10/education/regional-studies). We also found two essay requirements at Yale, in African Studies and East European Studies. The [comparison table](data/revisited.tsv) tracks the original 60 through later changes. Choose **Titles found among the 60** to see all 26 that now have a named work.
+
+The same pass added **51 paths**, 44 course and independent study records, 78 reading and film entries and 31 examples of student work. We added programs at Brigham Young, Kennesaw State, Brandeis, Oberlin and Vanderbilt and expanded the entries for Smith, Yale and NYU. At that point, 25 new paths had a named work, 11 had student work alone and 15 had program rules alone.
 
 - **Philosophy in German Studies.** At [Brandeis](https://www.brandeis.edu/registrar/bulletin/2026-2027/courses/subjects/2500.html), both the major and minor list four philosophy electives. Search for Hegel’s *Phenomenology of Spirit* to see where it fits. Students can complete either credential without taking that course.
 - **One course, two credentials.** [Johns Hopkins](https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/near-eastern-studies/near-eastern-studies-minor/) lets minors choose five AS.130 courses in consultation with the director. The planned spring 2027 Ancient Mythology class is a possible elective. The catalog lists two introductory courses, while the [department](https://neareast.jhu.edu/undergraduate/) names five. We retain both descriptions.
@@ -41,22 +55,22 @@ What did an intermediate Polish class do every other Friday? At Kansas, students
 
 The [December 19 collection](https://github.com/bl4ckb4ll/blackball/tree/1ba2d324ca02f2c97995c629014461a2391b7ec2/education/regional-studies) had 74 programs, including 33 with only catalog evidence. [Follow those same 33](data/follow-up.tsv) or choose **Programs → Evidence → December 19 gaps** in the reader.
 
-- **11 now have named materials.** These range from submitted UCLA syllabi to a proposed Armenian lesson at Berkeley. One Illinois essay shows what one student read. The Berkeley Tibetan minor has a Japanese elective with a syllabus. Its three Tibetan core courses still lack lists.
-- **Two have project evidence alone.** Illinois describes a creative final project. Indiana reports a project with students in Kyiv. Both remain in the reading gaps.
-- **20 still have only program rules.** These include the historical Lithuanian minor at Illinois Chicago and the Ukrainian programs at Berkeley and Michigan.
+- **14 now have named materials.** These range from submitted UCLA syllabi to a proposed Armenian lesson at Berkeley. One Illinois essay shows what one student read. The Berkeley Tibetan minor has a Japanese elective with a syllabus. Its three Tibetan core courses still lack lists.
+- **Six have student work alone.** Examples include a joint project with students in Kyiv, a written exam at Berkeley and dialogue practice at Illinois Chicago.
+- **13 have neither titles nor student work.** They include the historical Lithuanian minor at Illinois Chicago and the Persian Studies major at Maryland.
 
-The 62 programs added on December 31 included 30 more without titles, bringing the count to 53. Seven of the first 20 additions on January 1 lacked titles. The follow-up found works for 15 of those 60 paths and added another 26 paths without titles. The [current gaps](data/gaps.tsv) therefore contain **71 entries**, including 16 paths with student work alone. A named work can be one example, an elective or a prerequisite. It takes only one such link to leave that table. The course notes explain what each link proves.
+The 62 programs added on December 31 included 30 more without titles, bringing the count to 53. Seven of the first 20 additions on January 1 lacked titles. The follow-up found works for 15 of those 60 paths and added another 26 paths without titles. The latest search reduced the [current gaps](data/gaps.tsv) from 71 to **52 entries**. Twelve have student work alone. The other 40 have no named work or assignment. The table uses “program only” for these 40, including cases with separate author leads. A named work can be one example, an elective or a prerequisite. It takes only one such link to leave that table. The course notes explain what each link proves.
 
-| Evidence | December 19 | December 31 | January 1 first edition | January 1 follow-up |
-| --- | ---: | ---: | ---: | ---: |
-| Institutions with program rules | 35 | 58 | 61 | 66 |
-| Programs, tracks, minors and other options | 74 | 136 | 156 | 207 |
-| Programs with at least one named work | 41 | 83 | 96 | 136 |
-| Courses with named works | 93 | 177 | 185 | 215 |
-| Reading and film entries | 1,082 | 2,285 | 2,322 | 2,400 |
-| Comparisons | 28 | 31 | 33 | 37 |
+| Evidence | December 19 | December 31 | January 1 first edition | Follow-up | Reading search |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Institutions with program rules | 35 | 58 | 61 | 66 | 66 |
+| Programs, tracks, minors and other options | 74 | 136 | 156 | 207 | 208 |
+| Programs with at least one named work | 41 | 83 | 96 | 136 | 156 |
+| Courses with named works | 93 | 177 | 185 | 215 | 242 |
+| Reading and film entries | 1,082 | 2,285 | 2,322 | 2,400 | 2,517 |
+| Comparisons | 28 | 31 | 33 | 37 | 41 |
 
-The course index has **233 records**, including 18 with tasks alone. Fifty-seven courses serve more than one program and each course appears once in the totals. The 1997 Indiana course on Chinese Inner Asia has no confirmed degree link. We recorded **190 assignments, activities and assessments across 74 courses**. A task and a reading on the same date need additional evidence to establish that the task uses the reading.
+The course index has **270 records**, including 28 with tasks alone. Sixty-two courses serve more than one program and each course appears once in the totals. The 1997 Indiana course on Chinese Inner Asia has no confirmed degree link. We recorded **231 assignments, activities and assessments across 97 courses**. A task and a reading on the same date need additional evidence to establish that the task uses the reading.
 
 ## Compare the coursework
 
@@ -68,35 +82,35 @@ The place under **Programs** follows the credential. Under **Courses** it follow
 
 | Course subject | Courses | Readings and films | Tasks |
 | --- | ---: | ---: | ---: |
-| Near East | 27 | 365 | 14 |
-| Poland | 18 | 295 | 8 |
+| Near East | 32 | 372 | 17 |
+| Poland | 21 | 296 | 10 |
 | East Asia | 25 | 281 | 25 |
 | Lithuania | 16 | 228 | 0 |
-| Ukraine | 19 | 189 | 11 |
-| Central Europe | 4 | 144 | 15 |
-| Africa | 13 | 130 | 35 |
+| Ukraine | 23 | 193 | 14 |
+| Central Europe | 5 | 144 | 16 |
+| Africa | 14 | 131 | 35 |
 | Mongolia | 13 | 106 | 39 |
 | Central and Eastern Europe | 1 | 26 | 4 |
-| Czechia | 2 | 4 | 6 |
-| Russia | 8 | 28 | 2 |
-| Japan | 6 | 15 | 6 |
+| Czechia | 3 | 7 | 7 |
+| Russia | 10 | 41 | 4 |
+| Japan | 13 | 32 | 12 |
 | Germany | 5 | 6 | 1 |
-| All other subjects | 76 | 583 | 24 |
-| **Total** | **233** | **2,400** | **190** |
+| All other subjects | 89 | 654 | 47 |
+| **Total** | **270** | **2,517** | **231** |
 
 ## Where to look next
 
-[Campus coverage](data/directory.tsv) joins 58 of 325 US reporting institutions to at least one program, including 42 with named course materials. The other 267 have no indexed rules here. Among them, Amherst, Middlebury and Purdue’s main campus tie for the highest 2025 first-major count with 13 each across the selected fields. These are school-level leads. A single minor can put a campus on the map without explaining any particular federal completion category.
+[Campus coverage](data/directory.tsv) joins 58 of 325 US reporting institutions to at least one program, including 47 with named course materials. The other 267 have no indexed rules here. Among them, Amherst, Middlebury and Purdue’s main campus tie for the highest 2025 first-major count with 13 each across the selected fields. These are school-level leads. A single minor can put a campus on the map without explaining any particular federal completion category.
 
 [Institution matches](data/institutions.tsv) use the campus UNITID. Eight institutions, including Warsaw and Alberta, have no match in this selected US directory. The registry includes degrees, minors, certificates, historical rules and study abroad. It omits US American Studies, Jewish Studies and Whiteness Studies. Native American, First Nations and Hawaiian Studies remain outside this edition. Latin America, the Caribbean, Canada and Mexico remain in scope. These choices apply to programs. Authors and titles within a course stay eligible.
 
 ## Check the evidence
 
 - [Programs](data/paths.tsv) link to [course documents](data/courses.tsv) by course ID. Check the term, document type and eligibility note. A course number can match across decades. A submitted syllabus can document a plan without establishing what a later class read. The [supporting sources](data/context.tsv) and [review log](sources/reviews.tsv) include additional rules, earlier versions and page or section references.
-- Of the 140 course records added since December 19, 99 come from direct review and 41 adapt [Syllabus’s regional collection](https://github.com/bl4ckb4ll/syllabus/tree/f9e71225530fe46fe125520ed0c9384fb112df6a/reading-room/source/regional). These contribute 422 and 896 [reading entries](data/readings.tsv) respectively. The review log retains the Syllabus document hashes. Direct reviews give locators and may use indexed copies. They carry no new file digest.
-- [Selection status](data/selection-status.tsv) covers all 1,318 additions since December 19. The documents identify 224 required, 674 scheduled, 56 optional and 364 listed selections. Scheduled items appear in a teaching sequence. A listed item may be an example. These labels describe the document, including proposals. Earlier entries keep the qualifications in their portion and course notes.
-- [Student work](data/tasks.tsv) records expectations, grading and deadlines where available. Some rows group multiple quizzes or presentations. The 190 rows include two tasks added to a previously indexed class. [Comparisons](data/comparisons.tsv) select examples. [History overlaps](data/overlaps.tsv) preserve 37 earlier matches to 43 history entries.
-- [December 19 receipts](sources/documents.tsv) preserve checks of 186 URLs. In that pass, 65 yielded PDFs and 88 yielded HTML. The other 33 returned errors, redirects or interim responses, including 404s for two Pittsburgh Polish syllabi. Those receipts do not cover all 405 URLs in the combined register. Run `node src/check-sources.mjs fetch /absolute/cache` to write a separate recheck.tsv in an external cache. The script needs Poppler for PDFs. Use `offline` with a populated cache to check existing copies.
+- Of the 177 course records added since December 19, 136 come from direct review and 41 adapt [Syllabus’s regional collection](https://github.com/bl4ckb4ll/syllabus/tree/f9e71225530fe46fe125520ed0c9384fb112df6a/reading-room/source/regional). These contribute 539 and 896 [reading entries](data/readings.tsv) respectively. The review log retains the Syllabus document hashes. Direct reviews give locators and may use indexed copies. They carry no new file digest.
+- [Selection status](data/selection-status.tsv) covers all 1,435 additions since December 19. The documents identify 241 required, 721 scheduled, 58 optional and 415 listed selections. Scheduled items appear in a teaching sequence. A listed item may be an example. These labels describe the document, including proposals. Earlier entries keep the qualifications in their portion and course notes.
+- [Student work](data/tasks.tsv) records expectations, grading and deadlines where available. Some rows group multiple quizzes or presentations. The 231 rows include two tasks added to a previously indexed class. [Comparisons](data/comparisons.tsv) select examples. [History overlaps](data/overlaps.tsv) preserve 37 earlier matches to 43 history entries.
+- [December 19 receipts](sources/documents.tsv) preserve checks of 186 URLs. In that pass, 65 yielded PDFs and 88 yielded HTML. The other 33 returned errors, redirects or interim responses, including 404s for two Pittsburgh Polish syllabi. Those receipts do not cover all 441 URLs in the combined register. Run `node src/check-sources.mjs fetch /absolute/cache` to write a separate recheck.tsv in an external cache. The script needs Poppler for PDFs. Use `offline` with a populated cache to check existing copies.
 - The [December 19 additions](data/additions.tsv) identify 461 entries across 36 course documents. The reader keeps their filter separate from **December 31 additions** and **January 1 additions**. The edition column in the review log dates entry into the collection. To reproduce the earlier history links, pass the [pinned history data](https://github.com/bl4ckb4ll/syllabus/tree/19b1045c8e0aa8df5f1428590a86d317c10a16c0/reading-room/web/data) directory to `src/history.mjs`. A second argument of `candidates` shows possible matches.
 
 ## Rebuild the reader
@@ -109,7 +123,7 @@ node build.mjs Blackball-regional-studies.html
 node src/ui.test.cjs Blackball-regional-studies.html
 ```
 
-The UI test needs Playwright. Set CHROMIUM to the Chromium executable if it differs from /usr/bin/chromium. An optional second argument gives a screenshot directory. The offline tests cover 320, 360 and 1280 CSS pixels, dark mode, regional filters, task searches, shared courses, the previous gaps, comparisons, accent-insensitive and Cyrillic searches, and campus navigation. The expected HTML SHA-256 is `23bf513b83e737a32720c1e1ee77cbcba686eb59e8276883c7a7a6f2d3a262d0`.
+The UI test needs Playwright. Set CHROMIUM to the Chromium executable if it differs from /usr/bin/chromium. An optional second argument gives a screenshot directory. The offline tests cover 320, 360 and 1280 CSS pixels, dark mode, regional filters, task searches, shared courses, the previous gaps, comparisons, accent-insensitive and Cyrillic searches, and campus navigation. The expected HTML SHA-256 is `685a49184712c5e6dd70a2dfccd7d4611f92fd4ba11c3218cc06455cf740cead`.
 
 ## December 19 discovery and Common Crawl
 

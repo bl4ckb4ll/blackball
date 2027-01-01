@@ -1,4 +1,4 @@
-import {table,index,read,pathTo} from './src/io.mjs';
+import {table,index,read,pathTo,digest} from './src/io.mjs';
 import {coverage} from './src/coverage.mjs';
 import {plan} from './src/discovery.mjs';
 import assert from 'node:assert/strict';
@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions','revisited'];
+const files=['readings','courses','comparisons','overlaps','read','archive','phone','abe','history','programs','paths','context','additions','tasks','institutions','revisited','recovery','thinkers'];
 export function load(){
   return {...Object.fromEntries(files.map(k=>[k,table('data/'+k)])),
     followUp:table('data/follow-up'),reviews:table('sources/reviews'),selections:table('data/selection-status'),
@@ -32,7 +32,7 @@ export function verify(d){
   const reviewed=new Set(docs.keys()),schools=index(d.institutions,'school');
   for(const r of d.reviews){
     assert(['2026-12-31','2027-01-01'].includes(r.edition),r.key);
-    assert(r.key&&r.locator&&['course','program','earlier rule','support','assignment'].includes(r.type));
+    assert(r.key&&r.locator&&['course','program','earlier rule','support','assignment','people'].includes(r.type));
     assert(['review','syllabus','area-20261219'].includes(r.origin));
     if(r.origin==='syllabus')assert.match(r.sha256,/^[a-f0-9]{64}$/);
     else assert.equal(r.sha256,'');
@@ -82,9 +82,9 @@ export function verify(d){
   for(const c of courses.values())assert.equal(attached.has(c.id),!!c.program_url,c.id);
   assert.deepEqual([...courses.values()].filter(c=>!c.program_url).map(c=>c.id),['iu-inner-asia']);
   const named=new Set(d.readings.map(b=>b.course));
-  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),["az-eas499","brandeis-hisp165b","byu-chin342","byu-germ400r","byu-las495","byu-port351","columbia-eaas3901","dart-ascl8007","dickinson-easn480","dickinson-easn490","iu-ukr223-s24","ksu-asia3306","ksu-blck4499","nyu-east-honors","oberlin-lats400","uiuc-ukr113-f22","yale-afst4491","yale-rsee-essay"]);
-  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,136);
-  assert.equal(new Set(d.tasks.map(t=>t.course)).size,74);
+  assert.deepEqual([...courses.keys()].filter(id=>!named.has(id)).sort(),["az-eas499","berkeley-ukraini100","berkeley-ukraini160","brandeis-hisp165b","byu-chin342","byu-germ400r","byu-las495","byu-port351","columbia-eaas3901","dart-ascl8007","dickinson-easn480","dickinson-easn490","iu-ukr223-s23","iu-ukr223-s24","ksu-asia3306","ksu-blck4499","luc-litr200-s19","nyu-east-honors","oberlin-lats400","pitt-hun0104","pitt-hun1615","ucla-span150-w27","uic-pol201-s26","uiuc-ukr113-f22","umich-slavic312-f17","yale-afst4491","yale-rsee-essay","yale-russ1500"]);
+  assert.equal(d.paths.filter(p=>p.courses.split('|').some(id=>named.has(id))).length,156);
+  assert.equal(new Set(d.tasks.map(t=>t.course)).size,97);
   assert.equal(new Set(d.institutions.map(s=>s.unitid).filter(Boolean)).size,58);
   const previous=new Set();
   assert.equal(d.followUp.length,33);
@@ -93,26 +93,49 @@ export function verify(d){
     assert(p&&!previous.has(p)&&f.finding,f.program);
     previous.add(p);
     assert.deepEqual([f.region,f.courses,f.url],[p.region,p.courses,p.url]);
-    assert.equal(f.evidence,p.courses.split('|').some(id=>named.has(id))?'named materials':p.courses?'project only':'program only');
+    assert.equal(f.evidence,p.courses.split('|').some(id=>named.has(id))?'named materials':p.courses?'work only':'program only');
   }
   const {gaps,directory}=coverage(d);
-  const cohort=new Set();
-  for(const f of d.revisited){
-    const p=d.paths.find(p=>p.school===f.school&&p.level===f.level&&p.program===f.program);
-    assert(p&&!cohort.has(p),f.program);
-    cohort.add(p);
-    assert.deepEqual([f.region,f.courses,f.url],[p.region,p.courses,p.url]);
-    assert(['project only','program only'].includes(f.before));
-    const gap=gaps.find(g=>g.school===p.school&&g.program===p.program&&g.level===p.level);
-    assert.equal(f.now,gap?.evidence??'named materials',f.program);
+  // Pin the earlier membership and evidence independently of the current course links.
+  // Keys are school, credential, level and evidence in the source edition.
+  const pathKey=p=>[p.school,p.program,p.level].join(' · ');
+  const pathsByKey=new Map(d.paths.map(p=>[pathKey(p),p]));
+  const gapsByKey=new Map(gaps.map(p=>[pathKey(p),p]));
+  function checkEarlier(rows,baseline,withTitles,withWorkOnly){
+    const earlier=rows.map(r=>[r.school,r.program,r.level,r.before]).sort();
+    assert.equal(digest(JSON.stringify(earlier)),baseline,'Changed historical evidence');
+    for(const f of rows){
+      const p=pathsByKey.get(pathKey(f));
+      assert.deepEqual([f.region,f.courses,f.url],[p.region,p.courses,p.url]);
+      assert.equal(f.now,gapsByKey.get(pathKey(f))?.evidence??'named materials',f.program);
+    }
+    assert.equal(rows.filter(f=>f.now==='named materials').length,withTitles);
+    assert.equal(rows.filter(f=>f.now==='work only').length,withWorkOnly);
   }
-  assert.equal(cohort.size,60);
-  assert.equal(d.revisited.filter(f=>f.before==='project only').length,3);
-  assert.equal(d.revisited.filter(f=>f.now==='named materials').length,15);
-  assert.equal(d.revisited.filter(f=>f.now==='work only').length,5);
+  // First January 1 edition (f59c9ef) and follow-up (460aee1).
+  checkEarlier(d.revisited,'391b4af8b108e556d4615eca388efa0ebe0d4f1b773fcddf1dd457b8d5b606d1',26,8);
+  checkEarlier(d.recovery,'3cc59f6f8c588164d40b1d00fb36fe830008ad2c47fa8e2ec14f91af14f6812c',19,12);
+  const leads=new Set();
+  for(const lead of d.thinkers){
+    const key=pathKey(lead)+' · '+lead.code;
+    assert(pathsByKey.has(pathKey(lead))&&!leads.has(key),key);
+    leads.add(key);
+    assert(lead.names&&lead.note&&lead.term&&lead.course&&lead.locator&&lead.source,key);
+    for(const u of [lead.source,lead.second].filter(Boolean)){
+      assert(d.reviews.some(r=>r.type==='people'&&r.key===key&&r.url===u),u);
+    }
+    for(const pair of lead.links.split('|')){
+      const [name,id]=pair.split(':');
+      const book=books.get(id);
+      assert(name&&book&&lead.names.includes(name)&&book.author.includes(name),pair);
+      assert.notEqual(courses.get(book.course).school,lead.school,'Expected a separate institution');
+    }
+  }
+  assert.equal(leads.size,8);
+  for(const r of d.reviews.filter(r=>r.type==='people'))assert(leads.has(r.key),r.key);
   assert.deepEqual(gaps,table('data/gaps'));
   assert.deepEqual(directory,table('data/directory'));
-  assert.equal(gaps.length,71);
+  assert.equal(gaps.length,52);
   assert.equal(directory.filter(i=>i.programs==='0').length,267);
   for(const r of d.context){
     assert(docs.has(url(r.url).href.split('#')[0]));
@@ -199,11 +222,11 @@ export function verify(d){
     assert(host===r.domain||host.endsWith('.'+r.domain));
   }
   for(const row of d.ipeds)url(row.url);
-  for(const [name,n] of Object.entries({courses:233,readings:2400,phone:2,read:193,comparisons:37,history:43,overlaps:37,archive:250,paths:207,tasks:190,selections:1318,institutions:66}))assert.equal(d[name].length,n,name);
+  for(const [name,n] of Object.entries({courses:270,readings:2517,phone:2,read:193,comparisons:41,history:43,overlaps:37,archive:250,paths:208,tasks:231,selections:1435,institutions:66}))assert.equal(d[name].length,n,name);
   assert.equal(programs.size,325);
-  assert.equal(latest.size,140);
-  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,54);
-  assert.equal(d.paths.filter(p=>p.courses).length,152);
+  assert.equal(latest.size,177);
+  assert.equal([...latest.values()].filter(r=>r.edition==='2027-01-01').length,91);
+  assert.equal(d.paths.filter(p=>p.courses).length,168);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Sample list').length,15);
   assert.equal(d.readings.filter(r=>courses.get(r.course).kind==='Mixed reading list').length,8);
 }
