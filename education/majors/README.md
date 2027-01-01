@@ -4,6 +4,8 @@
 
 [Molly wanted to take English at Oberlin](https://www.oberlin.edu/blogs/first-semester-courses). A seat opened on the last day of add/drop. By then she had decided to stay in Intro to Philosophy. She remembers reading about once a week, writing two papers and discussing Kant and Sartre. The class gave her the prerequisite for another philosophy course. At the time she was considering a psychology major.
 
+[Compare the three fields at 25 liberal arts colleges](liberal-arts.md) or [check a syllabus against the degree rules](sections.tsv). Oberlin and Swarthmore appear in both groups. The counts below still describe the original twelve.
+
 ## What the same requirement can mean
 
 At Eastern Michigan the Western philosophy history requirement includes PHIL 330W. Both instructors below advertised a writing-intensive course. The department descriptions say which books they intended to use. They give no page assignments.

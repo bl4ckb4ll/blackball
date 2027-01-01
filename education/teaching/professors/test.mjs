@@ -30,19 +30,19 @@ test('every instructor on the liberal arts page is linked, including both artist
   const prompts = read('../liberal-arts/prompts.md');
   assert.equal(link_prompts(prompts), prompts);
   const links = [...prompts.matchAll(/\]\(\.\.\/professors\/by-name\/([^()]+\.md)\)/g)];
-  assert.equal(links.length, 70);
+  assert.equal(links.length, 72);
   for (const [, path] of links) assert(existsSync(file('by-name/' + path)));
   assert.match(prompts, /rick-lowe\.md\) \(visiting artist\)/);
   assert.match(prompts, /sonia-sabnis\.md\) \(chair\), multiple lecturers/);
 });
 
 test('course counts do not multiply joint credits, units, variants or paper choices', () => {
-  assert.equal(attributed.length, 489);
+  assert.equal(attributed.length, 491);
   assert.equal(unattributed.length, 43);
-  assert.equal(profiles.filter(p => p.entries.length).length, 343);
+  assert.equal(profiles.filter(p => p.entries.length).length, 344);
   assert.equal(new Set(profiles.flatMap(p => p.entries)).size, attributed.length);
-  assert.equal(reading_count(attributed), 8386);
-  assert.equal(task_count(attributed), 698);
+  assert.equal(reading_count(attributed), 8412);
+  assert.equal(task_count(attributed), 719);
   assert.equal(find('Stacie Cassarino').entries.length, 3);
   assert.equal(find('Nkechi Nnadi').entries[0].examples.length, 2);
   assert.equal(find('Michael Green').entries[1], find('Eleanor Brown').entries[0]);
@@ -54,6 +54,20 @@ test('course counts do not multiply joint credits, units, variants or paper choi
   assert.equal(find('Timothy J. Freeman').entries.length, 12);
   assert.notEqual(find('Feldman'), find('Fred Feldman'));
   assert.notEqual(find('Rin Ray'), find('Arunima Ray'));
+});
+
+test('Reed keeps group assignments distinct from Bryn Mawr’s contextual readings', () => {
+  const leibman = find('Laura Leibman');
+  assert.equal(leibman.display, 'Laura Arnold Leibman');
+  assert.deepEqual(leibman.entries.map(c => c.id), ['reed-gothic-2005', 'reed-junior-2008']);
+  const precis = leibman.entries[1].assignments.find(a => a.assignment === 'reed-junior-2008-precis');
+  assert.equal(precis.tasks.length, 5);
+  assert.deepEqual(precis.tasks[0].links.map(l => l.reading.author), ['Harold Bloom', 'William Spengemann']);
+  assert(precis.tasks.every(t => t.links.length && t.links.every(l => l.basis === 'group')));
+  const [history] = find('Monica L. Mercado').entries;
+  assert.equal(history.id, 'brynmawr-public-2016');
+  const survey = history.assignments.find(a => a.assignment === 'brynmawr-public-2016-survey');
+  assert.deepEqual(survey.tasks[0].links.map(l => l.basis), ['schedule', 'schedule', 'schedule']);
 });
 
 test('the Oberlin calendar augments the paper without converting context into citations', () => {
@@ -103,7 +117,7 @@ test('every teacher has a sourced introduction before the course material', () =
       assert(opening.includes('](<' + item.url + '>)'), p.id);
     }
   }
-  assert.equal(introductions.size, 380);
+  assert.equal(introductions.size, 381);
   assert.match(page(find('Luke Wolcott')), /Research statement.*CV/);
   assert.match(page(find('Stacie Cassarino')), /Goldfish Are Ordinary.*Blackball/);
 });

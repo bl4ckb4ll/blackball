@@ -12,7 +12,7 @@ The [introductions](introductions.tsv) use the existing profile identifiers. A s
 
 We checked names against the course, institution and source links. For example, the [Wesleyan credit](by-name/j-tucker.md) stays J. Tucker on the course even though the teaching materials identify Jennifer Tucker. [Susan Feldman](by-name/feldman.md) at Dickinson and [Fred Feldman](by-name/fred-feldman.md) at Massachusetts have separate pages. The Oklahoma record for [Jones](by-name/jones.md) gives no first name. [T. J. Berry](by-name/t-j-berry.md) keeps the initials from the sample syllabus. The entries for both describe the teaching material. A document’s host alone does not establish where a person taught.
 
-Reviewed December 27, 2026. These short notes cover the 380 names indexed here, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory is a selection of teaching evidence, not a roster of everyone employed by the colleges.
+The December 27, 2026 review covered 380 names. The December 31 addition of [Monica L. Mercado](by-name/monica-l-mercado.md) brings the total to 381, including 37 with a teaching statement and no course record. The links include older and indexed copies. Availability varies. The directory is a selection of teaching evidence, not a roster of everyone employed by the colleges.
 
 ## Where to check a course
 
