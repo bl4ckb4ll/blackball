@@ -41,6 +41,7 @@ It does not ask only whether education is culturally admirable or whether some g
 - [A theatre degree and a Detroit clothing shop](recruiting-claims/university-of-michigan/orleans-and-winder/README.md) What did the founder credit to her training, and what else did opening the shop take?
 - [College recruiting claims beside local job ads](recruiting-claims/README.md) — WCC welding and mechatronics, Macomb skilled trades, and the advertised wages and entry requirements behind each example.
 
+- [How much more will I earn if I learn to code?](if-not-college-then-what/learn-to-code.md) Paul Ford’s search for paid work, why people enrolled in bootcamps and what happened to applicants’ earnings.
 - [If not college, then what?](if-not-college-then-what/README.md) — source-by-source ledger of what employers, engineers, interview authors, quant practitioners, and AI/LLM practitioners tell people to learn and practice; records the advice independently of whether it produces employment.
 
 - [Truth before hope](truth-before-hope.md) — do not use optimism or exceptional success stories as substitutes for a feasible path; discouraging evidence does not require a reassuring correction.

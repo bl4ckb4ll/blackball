@@ -1,0 +1,9 @@
+evidence_id	table	contrast	observed_at	outcome	unit	observations	n_basis	control_mean	estimate	standard_error	approx_95_low	approx_95_high
+latam-test	5 col 2	offer vs control	May–June 2020	pass coding test	percentage points	700	table maximum	42.1	14.7	3.6	7.644	21.756
+latam-test	5 col 2	offer vs control	February 2020	coding in any job	percentage points	700	table maximum	24	6.7	3.1	0.624	12.776
+latam-pay	7 col 2	offer vs control	February 2020	any employment	percentage points	700	table maximum	82.1	-7.2	2.9	-12.884	-1.516
+latam-pay	7 col 2	offer vs control	February 2020	monthly labor earnings	USD per month	700	table maximum	579.724	-10.874	34.268	-78.039	56.291
+lc-admit	3B col 2	admission vs rejection, IV	month 6	annual gross income	USD per year	2141	model observations	NA	-4364.54	2230.238	-8735.806	6.726
+lc-admit	3B col 7	admission vs rejection, IV	month 48	annual gross income	USD per year	2141	model observations	NA	8831.315	5309.764	-1575.822	19238.452
+lc-alternative	App A panel B col 9	admission vs rejection, IV	month 6	annual gross income	USD per year	6104	horizon-specific sample	NA	-1900.345	877.16	-3619.579	-181.111
+lc-alternative	App A panel B col 14	admission vs rejection, IV	month 48	annual gross income	USD per year	2367	horizon-specific sample	NA	9858.218	4899.681	254.843	19461.593
