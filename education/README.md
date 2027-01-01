@@ -6,6 +6,7 @@ It does not ask only whether education is culturally admirable or whether some g
 
 ## Core notes
 
+- [Who told Biggie Smalls he would never amount to anything?](../sources/the-notorious-big/juicy/README.md) The spoken opening of “Juicy,” a story about a garbage collector’s pay and a dissertation dedication at UC Santa Barbara.
 - [Follow the same person over time](up-series/README.md). At 21 Bruce Balden is [proving a theorem at Oxford](up-series/bruce.md). At 28 he is asking a pupil to explain cab profits to a classmate. At 63 he tells us why becoming a headteacher had little appeal. [Fourteen lives from *Seven Up!* to *70 Up*](up-series/people.md).
 - **[Dream jobs](dream-jobs/README.md)** Find an occupation or [compare what two workers say about the same part of the job](dream-jobs/README.md#compare-two-jobs).
 - [How did you become a museum curator?](dream-jobs/museum-curators.md) Read nine accounts of pursuing museum work, including two people who took other jobs. [What did the program deliver?](dream-jobs/museum-work.md) compares vacancies, pay, tuition and graduate destinations.
