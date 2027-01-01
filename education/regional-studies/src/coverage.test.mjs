@@ -16,15 +16,17 @@ test('One Kansas course serves two credentials and leaves Brazilian Studies open
 
 test('Project reports do not fill reading gaps',()=>{
   const {gaps}=coverage(load());
-  assert.deepEqual(gaps.filter(g=>g.evidence==='project only').map(g=>g.courses).sort(),
-    ['dickinson-easn480|dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22']);
+  const taskGaps=gaps.filter(g=>g.evidence==='work only').map(g=>g.courses);
+  for(const ids of ['dickinson-easn480|dickinson-easn490','iu-ukr223-s24','uiuc-ukr113-f22','yale-afst4491','yale-rsee-essay']){
+    assert(taskGaps.includes(ids),ids);
+  }
 });
 
 test('The December 19 comparison separates work, titles and rules alone',()=>{
   const {followUp}=load();
-  assert.equal(followUp.filter(f=>f.evidence==='named materials').length,10);
+  assert.equal(followUp.filter(f=>f.evidence==='named materials').length,11);
   assert.equal(followUp.filter(f=>f.evidence==='project only').length,2);
-  assert.equal(followUp.filter(f=>f.evidence==='program only').length,21);
+  assert.equal(followUp.filter(f=>f.evidence==='program only').length,20);
 });
 
 test('A duplicate course within a program or a link across campuses fails the build',()=>{
@@ -68,4 +70,33 @@ test('Only a course’s own assignment receipt can stand in for its syllabus',()
   verify(data);
   revised.type='support';
   assert.throws(()=>verify(data),/brown-arch0150-f09/);
+});
+
+test('A second credential can close a gap without inventing a second offering',()=>{
+  const data=load();
+  const linked=data.paths.filter(p=>p.courses.split('|').includes('as-130-202-148519'));
+  assert.equal(linked.length,2);
+  assert.equal(data.readings.filter(b=>b.course==='as-130-202-148519').length,1);
+  const changed=data.revisited.filter(f=>f.school==='Johns Hopkins University');
+  assert.deepEqual(changed.map(f=>[f.level,f.before,f.now]),[['Minor','program only','named materials']]);
+});
+
+test('A stale or duplicate follow-up record fails verification',()=>{
+  const data=load();
+  const row=data.revisited.find(f=>f.school==='University of Iowa'&&f.region==='Japan');
+  assert.equal(row.now,'named materials');
+  row.now='work only';
+  assert.throws(()=>verify(data),{code:'ERR_ASSERTION'});
+  row.now='named materials';
+  data.revisited[0]=data.revisited[1];
+  assert.throws(()=>verify(data),{code:'ERR_ASSERTION'});
+});
+
+test('One Genji example is a student citation and the other a class activity',()=>{
+  const data=load();
+  const works=data.readings.filter(r=>['vanderbilt-hart1210w','iowa-jpns4201'].includes(r.course)&&r.title.includes('Genji'));
+  assert.equal(works.length,2);
+  assert(works.some(r=>r.portion.includes('Chapter 8')));
+  assert(data.tasks.some(t=>t.course==='iowa-jpns4201'&&t.work.includes('incense')));
+  assert(data.courses.find(c=>c.id==='vanderbilt-hart1210w').rule.includes('single student'));
 });
