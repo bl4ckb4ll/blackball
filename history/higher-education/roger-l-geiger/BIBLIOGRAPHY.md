@@ -1,5 +1,13 @@
 # Roger L. Geiger — bibliography and acquisition ledger
 
+## Current coverage
+
+Use the [book and source index](citation-graph/README.md) for current inspection status. The [catalog](citation-graph/works.tsv) carries forward the IDs in [works.yml](works.yml). It also separates the annuals, reports, book introductions, and earlier working papers. See the [CV index](citation-graph/cv-index.tsv) and [edition and contribution links](citation-graph/cv-links.tsv) for additional titles. The [career account](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf) and a historical CV transcription have been examined. The archival CV remains outstanding.
+
+## Earlier acquisition records
+
+The status lines below record the earlier pass. The national histories now have [chapter and note coverage](citation-graph/chapters.tsv). The [research-university previews](citation-graph/references/research.tsv) distinguish earlier material from the introductions added for reissue.
+
 Status vocabulary:
 
 - **metadata checked** — title and publication data checked against a publisher, journal, library catalog, or author page;
@@ -9,7 +17,7 @@ Status vocabulary:
 - **citation spider pending** — notes and bibliography have not yet been followed backward;
 - **date conflict** — editions or catalogs assign different publication years; preserve the difference.
 
-This is a seed ledger, not yet a claim of complete bibliography. Geiger's archived curriculum vitae and career outline must be inspected before “complete” is used.
+The earlier ledger is a starting list. Its coverage remains incomplete.
 
 ## Core monographs
 

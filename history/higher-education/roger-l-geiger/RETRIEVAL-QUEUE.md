@@ -1,5 +1,18 @@
 # Roger L. Geiger — retrieval and inspection queue
 
+## Pages to obtain next
+
+Use the [source tree](citation-graph/README.md) before starting another extraction. The two national histories already have a [numbered note index](citation-graph/notes.tsv). The six highest-priority missing page ranges are listed below. Check each range against the edition in [works.tsv](citation-graph/works.tsv).
+
+1. *Research and Relevant Knowledge*, pp. 339–404, and *To Advance Knowledge*, pp. 279–320. Keep the Transaction introductions separate.
+2. *Knowledge and Money*, pp. 275–316, and *Tapping the Riches of Science*, pp. 211–245. Compare the first book with the 2000 working paper only after recording the book’s own references.
+3. *Private Sectors in Higher Education*, pp. 283–288, plus any chapter notes. Keep the 1988 Wingspread report separate.
+4. *The American College in the Nineteenth Century*, pp. 277–358. Attribute the notes by contributor and check the three [earlier annual essays](citation-graph/reuse.tsv) against the volume.
+
+Other gaps include Geiger’s endnotes in the Sears introduction, the Whiston volume, *Future of the American Public Research University*, the 1989 NSF report and the dissertation. Review [edition discrepancies](citation-graph/variants.tsv), the 47 numbered notes without an item, and the conclusion of the first national history against page images. Compare the [older CV transcription](citation-graph/cv-index.tsv) with the Penn State archival CV.
+
+The broader research plan below predates this index. Historical interpretation remains a later task.
+
 ## Priority 0 — preserve evidentiary boundaries
 
 - Do not call the Johns Hopkins “students were an afterthought” formulation a Geiger quotation.

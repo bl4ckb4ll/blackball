@@ -1,5 +1,7 @@
 # Roger L. Geiger
 
+**[Trace the books to individual notes and sources](../../history/higher-education/roger-l-geiger/citation-graph/README.md)** · [Browse the bibliography](../../history/higher-education/roger-l-geiger/citation-graph/works.tsv) · [Find earlier editions and translations](../../history/higher-education/roger-l-geiger/citation-graph/cv-index.tsv)
+
 Blackball starts here.
 
 Roger L. Geiger has done something unusually valuable: he made the institutional history of American higher education legible without reducing it to a parade of presidents, slogans, or present-day policy categories. Across the research-university books and the two-volume history of American higher education, he keeps asking what colleges and universities were actually for at a given moment, who sustained them, what kinds of knowledge they rewarded, what careers they fed, and how money and institutions changed the answers.
