@@ -302,6 +302,37 @@ for (const row of table('teaching/professors/selections')) {
   get(names, row.profile).selections.push(row);
 }
 
+// A reference to a poem, book or teaching example does not create a course credit.
+// Resolve links within one profile, including its existing reading anchors.
+export function attach_evidence(persons, rows) {
+  for (const p of persons.values()) p.evidence = new Map();
+  for (const row of rows) {
+    const p = get(persons, row.profile);
+    assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.id) && !row.id.startsWith('read-'), row.id);
+    assert(!p.evidence.has(row.id), 'Duplicate evidence ' + row.id);
+    for (const key of ['section', 'title', 'subject', 'relation', 'object', 'kind', 'credit',
+      'locator', 'url', 'note', 'reviewed']) {
+      assert(row[key]?.trim(), 'Missing ' + key + ' for ' + row.id);
+    }
+    p.evidence.set(row.id, row);
+  }
+  for (const p of persons.values()) {
+    if (!p.evidence.size) continue;
+    const labels = new Map();
+    for (const c of p.entries) {
+      for (const r of c.readings) labels.set('read-' + r.id, c.school + ' · ' + r.title);
+    }
+    for (const row of p.evidence.values()) labels.set('work-' + row.id, row.title);
+    for (const row of p.evidence.values()) {
+      row.links = row.see_also.split(' ').filter(Boolean).map(id => {
+        const target = id.startsWith('read-') ? id : 'work-' + id;
+        return [get(labels, target), target];
+      });
+    }
+  }
+}
+attach_evidence(names, table('teaching/professors/work-evidence'));
+
 export const surname = name => name.match(/(?:Van Norden|de Bres|de Oliveira|De Loera|\S+)$/)[0];
 export const profiles = [...names.values()].sort((a, b) =>
   surname(a.name).localeCompare(surname(b.name), 'en') || a.name.localeCompare(b.name, 'en'));

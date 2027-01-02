@@ -106,9 +106,23 @@ function course(c, person, i) {
   return blocks.filter(Boolean).join('\n\n');
 }
 
+function evidence_item(row) {
+  const byline = [...new Set([row.credit, row.organization].filter(Boolean))].join(' · ');
+  const reference = source(join([byline, row.kind, row.locator]), row.url);
+  const related = row.links.map(([label, target]) => local(label, '#' + target));
+  return [anchor('work-' + row.id) + bold(row.title) + ' · ' + prose(row.note),
+    row.verbatim && '> ' + text(row.verbatim), reference,
+    related.length ? 'See also ' + related.join(' · ') : ''].filter(Boolean).join('\n\n');
+}
+
 export function page(p) {
-  const result = [anchor('profile'), '[All professors](../README.md) · [Sources and coverage](../sources.md)',
+  const sections = Map.groupBy(p.evidence.values(), row => row.section);
+  const nav = '[All professors](../README.md) · [Sources and coverage](../sources.md)';
+  const result = [anchor('profile'), nav + (sections.size ? ' · [Evidence table](../work-evidence.tsv)' : ''),
     '# ' + text(p.display), prose(p.introduction), profile_links(p)];
+  if (sections.size) {
+    result.push(join([...sections.keys()].map(name => local(name, '#works-' + slug(name)))));
+  }
   const credits = p.display === p.name ? p.aliases : [p.name, ...p.aliases];
   if (credits.length) result.push('Course credits include ' + text(credits.join(', ')) + '.');
   for (const s of p.selections) result.push(source(s.title, s.url) + ' · ' + prose(s.note));
@@ -121,6 +135,10 @@ export function page(p) {
     result.push(...p.entries.map((c, i) => course(c, p, i)));
   } else result.push('Blackball has a teaching statement here. A specific course has yet to be indexed.');
   if (p.extra.length) result.push('### Other teaching evidence', ...p.extra.map(example));
+  for (const [name, rows] of sections) {
+    result.push(anchor('works-' + slug(name)), '## ' + text(name), ...rows.map(evidence_item),
+      local('Back to ' + p.display, '#profile'));
+  }
   return result.join('\n\n') + '\n';
 }
 

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { attach_introductions, profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
+import { attach_evidence, attach_introductions, profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
 import { page, directory, link_prompts } from './pages.mjs';
 import './build.mjs';
 
@@ -106,6 +106,39 @@ test('every teacher has a sourced introduction before the course material', () =
   assert.equal(introductions.size, 380);
   assert.match(page(find('Luke Wolcott')), /Research statement.*CV/);
   assert.match(page(find('Stacie Cassarino')), /Goldfish Are Ordinary.*Blackball/);
+});
+
+test('work evidence keeps criticism, scheduled texts, exercises and reader responses distinct', () => {
+  const p = find('Stacie Cassarino');
+  const body = page(p);
+  const evidence = id => p.evidence.get(id);
+  assert.equal(evidence('pair').kind, 'dissertation');
+  assert.match(evidence('pair').url, /#page=82$/);
+  assert.match(evidence('pair').verbatim, /Stein borrowed from culinary culture, Child adopted literary methods/);
+  assert.equal(evidence('bookchapter').object, '10.2307/j.ctv1pdrrfb.7');
+  assert.equal(evidence('feasts-child').relation, 'schedules');
+  assert.equal(evidence('feasts-stein').relation, 'schedules');
+  assert.equal(evidence('snapshots').relation, 'models_on');
+  assert.match(evidence('snapshots').object, /Adisa.*Stein/);
+  assert.equal(evidence('response').kind, 'discussion');
+  assert.deepEqual(evidence('didion').links.map(([, id]) => id),
+    ['read-smith-writing-2023-didion', 'read-holyoke-writing-2024-didion']);
+  for (const row of p.evidence.values()) {
+    assert(body.includes('<a name="work-' + row.id + '">'));
+    assert(body.includes('](<' + row.url + '>)'));
+  }
+  assert(body.includes('> ' + evidence('pair').verbatim));
+  assert(!p.entries.some(c => c.readings.some(r => r.title.includes('Tender Buttons'))));
+});
+
+test('reject duplicate evidence, absent credit, dangling references and links to another person’s readings', () => {
+  const row = { ...find('Stacie Cassarino').evidence.get('pair'), see_also: '' };
+  const load = rows => attach_evidence(new Map([[row.profile, {entries: []}]]), rows);
+  assert.throws(() => load([row, row]), /Duplicate evidence/);
+  assert.throws(() => load([{...row, credit:' '}]), /Missing credit/);
+  assert.throws(() => load([{...row, see_also:'gone'}]), /Unresolved reference work-gone/);
+  assert.throws(() => load([{...row, see_also:'read-smith-writing-2023-didion'}]), /Unresolved reference read-/);
+  assert.throws(() => load([{...row, profile:'unknown'}]), /Unresolved reference unknown/);
 });
 
 test('verified public names retain addresses, original course credits and co-teachers', () => {
