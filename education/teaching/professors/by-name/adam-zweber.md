@@ -113,17 +113,17 @@ See also [Why ask for a conversation?](#work-dialogue) · [What did the instruct
 
 See also [Should Denise challenge her mother?](#work-case) · [Why ask for a conversation?](#work-dialogue)
 
-<a name="work-paper-one"></a>**Four classmates, four positions, one paper apiece** · Students record a 10–15 minute discussion, transcribe it, draw a handwritten argument map and write individual papers. They submit all four items, bringing the map to section in week 3. The paper is due at the end of week 4. The syllabus mentions AI for transcription. Classmates supply the opposing arguments. Descartes and Chalmers appear on the schedule for skepticism. Students may cite only their conversation, lectures and slides, and syllabus readings. Neither of these two texts is compulsory for the paper.
+<a name="work-paper-one"></a>**Four classmates, four positions, one paper apiece** · Students video-record a 10–15 minute discussion, transcribe it, draw a handwritten argument map and write individual papers. They submit all four items, bringing the map to section in week 3. The paper is due at the end of week 4. The syllabus mentions AI for transcription. Classmates supply the opposing arguments. Descartes and Chalmers appear on the schedule for skepticism. Students may cite only their conversation, lectures and slides, and syllabus readings. Both texts are required reading. The Paper 1 overview promises a separate template and names no text every writer must cite.
 
 > each member of the group must choose a different position
 
-[Adam Zweber · University of Pittsburgh · assignment brief · Assessments · Paper 1 (15%), steps and submission list, pp. 2–3](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
+[Adam Zweber · University of Pittsburgh · assignment brief · pp. 2–4, 6 and 9 · Paper 1 (15%), permitted sources, skepticism and schedule notes](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
 
 See also [University of Pittsburgh-Pittsburgh Campus · Meditation 1](#read-ph-75c6288a919bd4877587) · [University of Pittsburgh-Pittsburgh Campus · Reality+](#read-ph-c7b4ddb230e81fa8fd66) · [Should Denise challenge her mother?](#work-case) · [A second paper with less direction](#work-revision)
 
-<a name="work-revision"></a>**A second paper with less direction** · Lecture 9 requires the Sinnott-Armstrong and Craig debate on suffering and evil. Lecture 10 requires Donaldson on the will to believe. Students must pass the week 6 midterm (20%) to start subsequent assignments. A passing retake earns 60. For Paper 2 students have more choice of topic and format. They bring a draft to section in week 11, revise after feedback and submit by the end of week 12. The final includes questions on the paper. Permission to use software depends on each assignment. The department lists a matching section separately.
+<a name="work-revision"></a>**A second paper with less direction** · TopHat questions count for 5% and recitation attendance and participation for 10%. Missing more than four recitations risks failing the course. Lecture 9 requires the Sinnott-Armstrong and Craig debate on suffering and evil. Lecture 10 requires Donaldson on the will to believe. Students must pass the week 6 midterm (20%) to start subsequent assignments. A passing retake earns 60. For Paper 2 students have more choice of topic and format. They bring a draft to section in week 11, revise after feedback and submit by the end of week 12. The cumulative in-person final (25%) includes questions on Paper 2. Permission to use software depends on each assignment. The department lists a matching section separately.
 
-[Adam Zweber · University of Pittsburgh · assignment brief · pp. 3–4 and 7 · Midterm, Paper 2 (25%), Final Exam, AI Policy and lectures 9–10](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
+[Adam Zweber · University of Pittsburgh · assignment brief · pp. 2–4 and 7 · Midterm, Paper 2 (25%), Final Exam, AI Policy and lectures 9–10](<https://www.philosophy.pitt.edu/sites/default/files/phil_0080_zweber_2261.pdf#page=3>)
 
 See also [Four classmates, four positions, one paper apiece](#work-paper-one) · [What is disagreement good for?](#work-teaching)
 

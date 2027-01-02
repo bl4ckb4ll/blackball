@@ -16,11 +16,11 @@ Blackball has a teaching statement here. A specific course has yet to be indexed
 
 ## From a worked problem to a formula
 
-<a name="work-sequence"></a>**What gets graded on a first attempt?** · Writing as a mathematics doctoral candidate, Tepper reports teaching seven precalculus classes and four Calculus I classes since 2019. Students first watch lessons prepared by the course coordinators. On problems submitted before class, the clarity of an attempt counts even when the answer is wrong. Groups then work through problems. The class pieces together a formula and explains why it works.
+<a name="work-sequence"></a>**What gets graded on a first attempt?** · Tepper, then a mathematics doctoral candidate, reports seven precalculus and four Calculus I classes. His term list and the CV linked above show seven and five. Students watch the coordinators’ lessons before class. On the first attempt, Tepper grades willingness to try, participation, courage and clarity. He leaves correctness out of that grade. Groups then work through problems. The class pieces together a formula and explains why it works.
 
 > exposure followed by experience followed by abstraction
 
-[Alexander Tepper · University of Georgia · teaching portfolio · 2025 · pp. 5–6, Personal Statement and Teaching Philosophy](<https://alexander-tepper.com/wp-content/uploads/2026/01/2025-excellence-in-teaching-portfolio-alexander-tepper.pdf#page=6>)
+[Alexander Tepper · University of Georgia · teaching portfolio · 2025 · pp. 5–7, Personal Statement, Teaching Philosophy and Description of Courses Taught](<https://alexander-tepper.com/wp-content/uploads/2026/01/2025-excellence-in-teaching-portfolio-alexander-tepper.pdf#page=6>)
 
 See also [What can the reader check?](#work-argument) · [Try it in paper](#work-workshop)
 
@@ -38,9 +38,9 @@ See also [What gets graded on a first attempt?](#work-sequence) · [Who made Spa
 
 ## A knot at the edge of a surface
 
-<a name="work-exhibition"></a>**Who made Spacing Out?** · Mathematics doctoral students Tepper and Han Lou organized *Spacing Out* with David Gay. The school credits Tepper with the digital animations Gay explained at the opening. It credits Huey Lee and Ari Medina with the ceramic Seifert surfaces. Look for the knot at the top of one piece and at the intersection of two planes in the other.
+<a name="work-exhibition"></a>**Who made Spacing Out?** · Mathematics doctoral students Tepper and Han Lou organized *Spacing Out* with David Gay. Charlize Carlisle led the final exhibition design. The school credits Tepper with the digital animations Gay explained at the opening. It credits Huey Lee and Ari Medina with the ceramic Seifert surfaces. Look for the knot at the top of one piece and at the intersection of two planes in the other.
 
-[Lamar Dodd School of Art · University of Georgia · exhibition report · December 5, 2024 · ceramic captions, organizer credits and November 6 opening photograph](<https://www.art.uga.edu/2024/12/05/feeling-grovi-research-at-the-intersection-of-design-art-and-mathematics/>)
+[Francis Oliver · Lamar Dodd School of Art, University of Georgia · exhibition report · December 5, 2024 · ceramic captions, organizer credits and November 6 opening photograph](<https://www.art.uga.edu/2024/12/05/feeling-grovi-research-at-the-intersection-of-design-art-and-mathematics/>)
 
 See also [Try it in paper](#work-workshop) · [A sphere with an uneven surface](#work-graphics) · [What can the reader check?](#work-argument)
 
