@@ -9,9 +9,13 @@ const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '
 async function build(destination) {
   if (!destination || !isAbsolute(destination)) throw Error('Supply the absolute destination for the HTML file.');
   const { profiles, attributed, task_count, reading_count } = await import('./catalog.mjs');
-  const { page, schools } = await import('./pages.mjs');
+  const { page, schools, instructor_review } = await import('./pages.mjs');
   const shell = readFileSync(join(__dirname, 'reader.html.in'), 'utf8');
-  const list = [], pages = [];
+  const review = marked.parse(instructor_review())
+    .replace(/href="by-name\/([a-z0-9-]+)\.md#(course-\d+)"/g, 'href="#$1/$2"')
+    .replace(/<a href="https?:/g, match => '<a target="_blank" rel="noopener noreferrer" ' + match.slice(3));
+  if (/<\/script/i.test(review)) throw Error('Unexpected markup');
+  const list = [], pages = ['<script type="text/html" id="page-review">' + review + '</script>'];
   for (const p of profiles) {
     const tasks = task_count(p.entries);
     const readings = reading_count(p.entries);
@@ -37,7 +41,9 @@ async function build(destination) {
   const stats = [profiles.length + ' names', attributed.length + ' course records',
     reading_count(attributed).toLocaleString('en-US') + ' reading entries',
     task_count(attributed) + ' questions and tasks'].join(' · ');
-  const output = shell.replace('<!--STATS-->', stats).replace('<!--LIST-->', () => list.join('\n'))
+  const output = shell.replace('<!--STATS-->', stats)
+    .replace('<!--START-->', process.argv[3] === '--review' ? 'review' : 'stacie-cassarino')
+    .replace('<!--LIST-->', () => list.join('\n'))
     .replace('<!--PAGES-->', () => pages.join('\n'));
   writeFileSync(destination, output);
 }

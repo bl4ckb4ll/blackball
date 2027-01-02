@@ -48,6 +48,11 @@ h3{margin:24px 0 12px}
 p,.numbers,.toplist,footer{font-size:15px;line-height:1.55}
 p{margin:9px 0}
 .anchor{margin:0}
+.review p+p:has(> strong){padding-top:14px;border-top:1px solid var(--rule);margin-top:20px}
+.review h1+p{font:1.16em/1.4 Georgia,serif}
+.review p>a[href^="#"]{font-weight:bold}
+.review p:has(a[target]){font-size:14px}
+#review{font-size:14px;margin:0 0 12px}
 .numbers{color:var(--green);font-weight:600;margin-bottom:14px}
 .numbers+p{font:1.23em/1.46 Georgia,serif;max-width:62ch}
 .numbers+p+p{margin:12px 0 21px;font-size:14px}
@@ -86,6 +91,7 @@ footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:12px;font-si
 <label for="q">Find a professor</label>
 <input type="search" id="q" placeholder="Name, college, course or topic" autocomplete="off">
 <div class="tools"><label><input type="checkbox" id="tasks">With questions or tasks</label><button id="clear">Reset</button></div>
+<a id="review" href="#review">How we found missing instructors</a>
 <div class="choice"><span id="matches" role="status"></span><button id="toggle" aria-controls="results">Browse names</button></div>
 <nav id="results" aria-label="Professor results"><!--LIST--></nav>
 <div id="empty" hidden>No match. Try a surname or clear the filter.</div>
@@ -137,13 +143,14 @@ function expansion() {
 }
 function show() {
   let [id, dest] = location.hash.slice(1).split('/');
-  if (!byId('page-'+id)) id='stacie-cassarino';
+  if (!byId('page-'+id)) id='<!--START-->';
   if (current!==id) {
     current=id;
     selected?.removeAttribute('aria-current');
-    selected=items.find(item=>item.a.hash==='#'+id).a;
+    selected=id==='review' ? byId('review') : items.find(item=>item.a.hash==='#'+id).a;
     selected.setAttribute('aria-current','page');
-    if (!selected.hidden) results.scrollTop=selected.offsetTop-results.offsetTop-50;
+    if (id!=='review' && !selected.hidden) results.scrollTop=selected.offsetTop-results.offsetTop-50;
+    profile.classList.toggle('review',id==='review');
     profile.innerHTML=byId('page-'+id).textContent;
     document.title=profile.querySelector('h1').textContent+' · Blackball';
     profile.querySelector('a[href*="/course-"]')?.closest('ul')?.classList.add('toplist');

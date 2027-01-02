@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { attach_introductions, profiles, attributed, unattributed, task_count, reading_count } from './catalog.mjs';
-import { page, directory, link_prompts } from './pages.mjs';
+import { attach_introductions, profiles, attributed, unattributed, task_count, reading_count,
+  reviews, review_instructors } from './catalog.mjs';
+import { page, directory, link_prompts, instructor_review } from './pages.mjs';
 import './build.mjs';
 
 const find = name => profiles.find(p => p.name === name);
@@ -37,12 +38,12 @@ test('every instructor on the liberal arts page is linked, including both artist
 });
 
 test('course counts do not multiply joint credits, units, variants or paper choices', () => {
-  assert.equal(attributed.length, 489);
-  assert.equal(unattributed.length, 43);
-  assert.equal(profiles.filter(p => p.entries.length).length, 343);
+  assert.equal(attributed.length, 505);
+  assert.equal(unattributed.length, 27);
+  assert.equal(profiles.filter(p => p.entries.length).length, 355);
   assert.equal(new Set(profiles.flatMap(p => p.entries)).size, attributed.length);
-  assert.equal(reading_count(attributed), 8386);
-  assert.equal(task_count(attributed), 698);
+  assert.equal(reading_count(attributed), 8565);
+  assert.equal(task_count(attributed), 704);
   assert.equal(find('Stacie Cassarino').entries.length, 3);
   assert.equal(find('Nkechi Nnadi').entries[0].examples.length, 2);
   assert.equal(find('Michael Green').entries[1], find('Eleanor Brown').entries[0]);
@@ -103,9 +104,69 @@ test('every teacher has a sourced introduction before the course material', () =
       assert(opening.includes('](<' + item.url + '>)'), p.id);
     }
   }
-  assert.equal(introductions.size, 380);
+  assert.equal(introductions.size, 392);
   assert.match(page(find('Luke Wolcott')), /Research statement.*CV/);
   assert.match(page(find('Stacie Cassarino')), /Goldfish Are Ordinary.*Blackball/);
+});
+
+test('all 43 blank credits are accounted for and every match points to its own course', () => {
+  assert.equal(reviews.length, 43);
+  assert.equal(reviews.filter(r => r.status === 'university').length, 14);
+  assert.equal(reviews.filter(r => r.status === 'secondary').length, 2);
+  assert.equal(reviews.filter(r => r.status === 'general').length, 11);
+  assert.equal(reviews.filter(r => r.status === 'lead').length, 4);
+  const report = instructor_review();
+  const matches = reviews.filter(r => r.name);
+  assert.equal(new Set(matches.map(r => r.name)).size, 15);
+  assert.equal(reading_count(matches.map(r => r.course)), 179);
+  assert.equal(task_count(matches.map(r => r.course)), 6);
+  assert.deepEqual(new Set(reviews.filter(r => !r.name).map(r => r.course)), new Set(unattributed));
+  for (const r of reviews) {
+    const c = r.course;
+    assert(report.includes('](<' + r.document_url + '>)'));
+    if (!r.name) {
+      assert(!attributed.includes(c));
+      assert(!profiles.some(p => p.entries.includes(c)));
+      continue;
+    }
+    const p = find(r.name);
+    const i = p.entries.indexOf(c);
+    assert(i >= 0);
+    const fragment = 'course-' + (i + 1);
+    assert(report.includes('](by-name/' + p.id + '.md#' + fragment + ')'));
+    const body = page(p).split('<a name="' + fragment + '"></a>')[1].split('<a name="course-')[0];
+    assert(body.includes('](<' + r.evidence + '>)'));
+    assert.equal(body.includes('Match from an outside source'), r.status === 'secondary');
+  }
+});
+
+test('recovered records reuse people, preserve section boundaries and distinguish hosts', () => {
+  assert.deepEqual(find('Paul Saka').entries.map(c => c.code), ['Phil 3333', 'Phil 3332']);
+  assert.equal(find('Sean T. Murphy').entries[0].code, 'PHIL 1000-30I');
+  assert.equal(find('Sean T. Murphy').entries.length, 1);
+  assert.equal(find('David Forman').entries.length, 1);
+  assert.equal(find('K. Rogers').entries.length, 2);
+  assert.equal(find('Hettinger').entries.length, 3);
+  const wallace = find('Megan Wallace').entries[3];
+  assert.equal(wallace.term, 'Fall 2008');
+  assert.equal(wallace.school, 'UNC Chapel Hill (hosted by Oberlin College)');
+  assert.equal(find('Carl M. Johnson').entries[0].term, 'Summer Evening 2011');
+  assert.equal(find('Reza Lahroodi').entries.length, 1);
+  assert.equal(find('William Carlo Abad Sabillo').entries[0].id, 'uni1059');
+  assert.notEqual(find('Janine Jones'), find('Jones'));
+});
+
+test('reject names on leads, changed documents, existing credits and unsupported matches', () => {
+  const row = reviews.find(r => r.name);
+  const entry = { ...row.course, credit: '' };
+  const check = (change, c = entry) => review_instructors(new Map([[c.id, c]]), [{ ...row, ...change }]);
+  assert.throws(() => check({status:'lead'}), /Invalid instructor/);
+  assert.throws(() => check({name:''}), /Invalid instructor/);
+  assert.throws(() => check({evidence:''}), /Missing instructor evidence/);
+  assert.throws(() => check({document_url:'https:\/\/example.org/'}), /Changed source/);
+  assert.throws(() => check({source_term:'Spring 2099'}), /Changed term/);
+  assert.throws(() => check({}, row.course), /Already credited/);
+  assert.throws(() => check({}, {...entry, kind:'master'}), /Check document type/);
 });
 
 test('verified public names retain addresses, original course credits and co-teachers', () => {

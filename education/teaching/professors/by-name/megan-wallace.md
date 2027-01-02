@@ -15,6 +15,7 @@ Questions are paraphrased. Follow each assignment link for the original directio
 - [Metaphysics: Persons and Properties](#course-1) · Fall 2009 · Philosophy 208 · Oberlin College
 - [Knowledge and Reality](#course-2) · Spring 2010 · Philosophy 120, sections 01 and 02 · Oberlin College
 - [Making Sense of Ourselves](#course-3) · Philosophy 26 · Check source note · UNC (hosted by Oberlin College)
+- [Great Works: Puzzles of Knowledge and Time](#course-4) · Fall 2008 · Philosophy 110 · UNC Chapel Hill (hosted by Oberlin College)
 
 <a name="course-1"></a>
 
@@ -123,6 +124,28 @@ Meg Wallace
 [Course document](<https://www2.oberlin.edu/faculty/mwallace/Phil26S06Syllabus.html>)
 
 > UNC course page and instructor address. Oberlin is the host.
+
+_No writing prompt recorded here._
+
+_No reading list recorded here._
+
+[Back to Meg Wallace](#profile)
+
+<a name="course-4"></a>
+
+## Great Works: Puzzles of Knowledge and Time
+
+**UNC Chapel Hill (hosted by Oberlin College) · Fall 2008 · Philosophy 110**
+
+Meg Wallace
+
+[Course document](<https://www2.oberlin.edu/faculty/mwallace/Phil110F08Syllabus.html>) · [Evidence](<https://www2.oberlin.edu/faculty/mwallace/Phil110F08.html>) · [Cross-check](<https://www2.oberlin.edu/faculty/mwallace/Teaching.html>)
+
+> Original catalog note. UNC course page and honor code. Oberlin is the host.
+
+### How we identified the instructor
+
+The Fall 2008 course page names Meg Wallace and links to this syllabus. Her teaching archive lists PHIL 110 under the University of North Carolina at Chapel Hill.
 
 _No writing prompt recorded here._
 
