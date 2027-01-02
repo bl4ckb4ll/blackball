@@ -8,6 +8,10 @@ Who actually ran the Soviet economy? In *The Politics of Economic Stagnation in 
 
 [cambridge.org](<https://www.cambridge.org/core/books/the-politics-of-economic-stagnation-in-the-soviet-union/85C3328AD3DDFB0514872CE1B3DF6026>) · [wesleyan.edu](<https://www.wesleyan.edu/about/directory/profile.html?id=prutland>)
 
+**On the reading list** · State and Society in the Modern Age · Fall 2017 · CSS 230 · Peter Rutland · [The Myth of the Plan. Lessons of Soviet Planning](#read-wesleyan-state-2017-rutland)
+
+**A question from Blackball** · Imagine a factory that meets its quota while stores run out of the product. Which records would tell you where the plan failed?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

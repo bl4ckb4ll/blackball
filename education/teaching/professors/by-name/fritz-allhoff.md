@@ -8,6 +8,10 @@ Allhoff trained in philosophy and law. His work includes applied ethics and the 
 
 [wmich.edu](<https://wmich.edu/philosophy/directory/allhoff>)
 
+**On the reading list** · Biomedical Ethics · Spring 2006 · PHIL 3340 · Fritz Allhoff · [Telomeres and the Ethics of Human Cloning](#read-r-58f3affb7b06d8c8531a) · scheduled
+
+**A question from Blackball** · Suppose a technical improvement removed one risk of cloning. Which ethical objections would survive it?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Biomedical Ethics](#course-1) · Spring 2006 · PHIL 3340 · Western Michigan University

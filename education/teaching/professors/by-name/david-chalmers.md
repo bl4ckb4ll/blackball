@@ -8,6 +8,10 @@ Chalmers studied mathematics before turning to philosophy and cognitive science.
 
 [consc.net](<https://consc.net/bio/>)
 
+**On the reading list** · Philosophical Perspectives on the Individual · Spring 2003 · INDV 101 · David Chalmers · [The Matrix as metaphysics](#read-r-0216bb0895bb9a79568a) · scheduled
+
+**A question from Blackball** · If you learned tomorrow that your street was simulated, which of yesterday’s directions to your house would you retract?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

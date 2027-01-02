@@ -8,6 +8,10 @@ Kaplan edited *The Philosophy of Food*, whose contributors ask how we know food 
 
 [ucpress.edu](<https://www.ucpress.edu/books/the-philosophy-of-food/hardcover>)
 
+**On the reading list** · Philosophy of Food · PHIL 3900 · Undated or conflicting term · David M. Kaplan · [Food Philosophy](#read-ph-702e13816a4a5c3c5191) · scheduled
+
+**A question from Blackball** · A tomato stays on the vine, goes to market, then lands in the compost. At what point does it become food? When does it stop?
+
 <a name="course-1"></a>
 
 ## Philosophy of Food

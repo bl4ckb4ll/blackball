@@ -8,6 +8,10 @@ Eames drew on Nigerian fieldwork for *The Politics of Wealth in Southwestern Nig
 
 [bates.edu](<https://www.bates.edu/anthropology/files/2019/06/Eames-cv-June-2019-pdf-version.pdf#page=6>)
 
+**On the reading list** · Person and Community in Contemporary Africa · Winter 2009 · Anthropology 228 · Elizabeth A. Eames · [Navigating Nigerian Bureaucracies](#read-bates-africa-2009-eames)
+
+**A question from Blackball** · Describe the same encounter at a government office twice, once from each side of the counter. Who can afford to wait?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 <a name="course-1"></a>

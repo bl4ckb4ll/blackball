@@ -8,6 +8,10 @@ In *Class and Labor in Iran*, Behdad and Farhad Nomani compare the country’s w
 
 [press.syr.edu](<https://press.syr.edu/supressbooks/1019/class-and-labor-in-iran/>) · [personal.denison.edu](<https://personal.denison.edu/~behdad/publications/>)
 
+**On the reading list** · Political Economy of Iran · Fall 2007 · Farhad Nomani and Sohrab Behdad · [Class and Labor in Iran: Did the Revolution Matter?, chs. 1, 3–4 and 5–6](#read-denison-iran-2007-labor)
+
+**A question from Blackball** · In his earlier Middle East course you could invent a future for a neighborhood in Mahfouz’s *Midaq Alley*. Try that move with an imaginary Iranian shopkeeper who starts hiring workers. Where would the change show up in Nomani and Behdad’s account of class? What would disappear from view?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Political Economy of the Middle East](#course-1) · Spring 2002 · 441 · Denison University

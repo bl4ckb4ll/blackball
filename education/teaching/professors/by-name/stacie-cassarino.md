@@ -10,7 +10,7 @@ Cassarino wrote the poetry collections *Zero at the Bone* and *Each Luminous Thi
 
 [Eating Our Words, week 2](<https://foodandwriting.wordpress.com/writing-exercises/>) · Describe the kitchen while you cook for someone. Half the class has good news to deliver to that person. The other half has bad news. Use sensory details alone, without pronouns.
 
-[Goldfish Are Ordinary](<https://poets.org/poem/goldfish-are-ordinary>) · A question from Blackball about Cassarino’s poem. Whose opinion did you take the title to be? How many lines go by before you know who said it?
+[Goldfish Are Ordinary](<https://poets.org/poem/goldfish-are-ordinary>) · At Smith, Cassarino asks you to show what a reader might have missed in a few lines of a poem. Try it on her own poem here. Blackball’s question is whose opinion you took the title to be. How many lines go by before you know who said it? Read the opening again with that voice in mind.
 
 [Zev York on a comment that stayed with them](<https://keepcassarino.wordpress.com/2022/04/29/testimonials/#:~:text=Zev%20York>) · York wrote about the two neighbors in Robert Frost’s *Mending Wall* in 2019. Cassarino asked whether the poem was also about the work of making a poem. York returned to that question in a 2022 letter supporting a longer contract for Cassarino at Middlebury.
 

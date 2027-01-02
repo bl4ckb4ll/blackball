@@ -8,6 +8,10 @@ In *Changes of Mind*, the logician Neil Tennant examines how to revise a set of 
 
 [philosophy.osu.edu](<https://philosophy.osu.edu/people/tennant.9>)
 
+**On the reading list** · Honors Introduction to Philosophy · Spring 2019 · PHILOS 1100H · Neil Tennant · [Introducing Philosophy: God, Mind, World and Logic](#read-ph-889b00e8c741972d923a) · scheduled
+
+**A question from Blackball** · Find a philosophical claim in the book that you doubt. Can you grant the logic of the argument and still reject its conclusion?
+
 <a name="course-1"></a>
 
 ## Honors Introduction to Philosophy

@@ -8,6 +8,10 @@ Van Norden translated the *Mengzi*. In his essay on Mencius, he asks what our al
 
 [plato.stanford.edu](<https://plato.stanford.edu/entries/mencius/>) · [vassar.edu](<https://www.vassar.edu/faculty/brvannorden>)
 
+**On the reading list** · Neo-Confucianism and Chinese Buddhism · Spring 1998 · PHIL 210-01 · Bryan W. Van Norden · [A Supplement to Strunk and White’s The Elements of Style, rules 23–31](#read-vassar-neo-confucianism-1998-supplement)
+
+**A question from Blackball** · Apply one of rules 23–31 to a paragraph explaining a Chinese philosophical term. Did the change make the idea more precise or just the sentence shorter?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Medieval Philosophy](#course-1) · Fall 2002 · PHIL 283 · Vassar College

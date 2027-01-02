@@ -8,6 +8,10 @@ Dalke taught a course on silence as a political act. She and fellow teacher Jody
 
 [brynmawr.edu](<https://www.brynmawr.edu/stories/360deg-women-walled-communities>) · [punctumbooks.com](<https://punctumbooks.com/catalog/10.21983/P3.0261.1.00>)
 
+**On the reading list** · Changing Our Story: Shifting Identities, Altering Environments · Fall 2016 · Emily Balch Seminars §§19–20 · Jody Cohen and Anne Dalke · [Steal This Classroom, ch. 8, Slipping (draft)](#read-brynmawr-story-2016-slipping)
+
+**A question from Blackball** · The two teachers share a byline on this draft. Where would it matter to know who saw an event firsthand?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Changing Our Story: Shifting Identities, Altering Environments](#course-1) · Fall 2016 · Emily Balch Seminars §§19–20 · Bryn Mawr College

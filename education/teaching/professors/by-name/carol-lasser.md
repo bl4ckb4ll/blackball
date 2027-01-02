@@ -8,6 +8,8 @@ In *Elusive Utopia*, Lasser and Gary Kornblith investigate their own college tow
 
 [oberlin.edu](<https://www.oberlin.edu/news/elusive-equality-conversation-carol-lasser-and-gary-kornblith>) · [oberlin.edu (2)](<https://www.oberlin.edu/carol-lasser>)
 
+[Who remembers the vote?](<https://www.oberlin.edu/news/elusive-equality-conversation-carol-lasser-and-gary-kornblith>) · In this interview Gary Kornblith describes a narrow trustees’ vote in February 1835 on admitting Black students and a surge of antislavery activity that summer. Lasser’s students wrote biographies of antislavery activists. Blackball’s question for a biographer is what you could learn about one resident’s convictions from the town’s reputation. What would you want to find in a letter dated before the vote?
+
 Questions are paraphrased. Follow each assignment link for the original directions and choices.
 
 - [Women’s Lives, Women’s Activism in American History](#course-1) · Fall 2000 · History 147 · Oberlin College
