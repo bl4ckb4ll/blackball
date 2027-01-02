@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Aja Watkins
 
 Watkins studies how scientists use measurements and models to learn about things they can’t observe directly, from past life on Earth to changes in climate.
 
 [philosophy.wisc.edu](<https://philosophy.wisc.edu/staff/watkins-aja/>)
+
+[When does agreement count as evidence?](#works-when-does-agreement-count-as-evidence)
 
 <a name="course-1"></a>
 
@@ -18,7 +20,11 @@ Aja Watkins
 
 [Course document](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf>)
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[What could students put on the agenda?](#work-reflection) · [Who did which part of the work?](#work-units)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 44
 
@@ -66,5 +72,45 @@ _No writing prompt recorded here._
 - <a name="read-ph-28c0891349b65afd405c"></a>Dec 6 · scheduled · Rieppel, **How American tycoons created the dinosaur**, 2019 · [PDF p. 9, layout line 14–15](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf>)
 - <a name="read-ph-a3eed64265b670452008"></a>Dec 8 · scheduled · Wylie, **Overcoming he underdetermination of specimens**, 2019 · [PDF p. 9, layout line 16–17](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf>)
 - <a name="read-ph-ee0e4cb83176f370a2d3"></a>Dec 11 · scheduled · Bokulich, **Using models to correct data: paleodiversity and the fossil record**, 2018 · [PDF p. 9, layout line 18–19](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf>)
+
+[Back to Aja Watkins](#profile)
+
+<a name="works-when-does-agreement-count-as-evidence"></a>
+
+## When does agreement count as evidence?
+
+<a name="work-proxy"></a>**How can a shell record temperature?** · Watkins starts with the chemistry of shells made by marine microorganisms. Temperature affects the proportions of elements in the shell. Scientists can compare traces with thermometer readings where the records overlap. To extend a measurement into the distant past they also need to model how other processes could have changed the trace.
+
+[Aja Watkins · Philosophy of Science · Cambridge University Press · journal article · 91(4), 793–810 · online April 1, 2024 · introduction and §2, proxy calibration](<https://www.cambridge.org/core/journals/philosophy-of-science/article/paleoclimate-proxies-and-the-benefits-of-disunity/E8444E45B7D218006C4CAD4938D8A5DA>)
+
+See also [Two records agree. Did one help set the other?](#work-independence) · [From climate models to measurement](#work-schedule)
+
+<a name="work-independence"></a>**Two records agree. Did one help set the other?** · If a scientist calibrates one record against another, agreement becomes less surprising. Watkins argues that calibrating proxies separately preserves independent checks and prevents errors in one reconstruction from compounding those in another. She leaves open whether these gains outweigh the costs of working with incompatible records.
+
+> a change to one measurement process would result in a corresponding change to the other measurement process
+
+[Aja Watkins · Philosophy of Science · Cambridge University Press · journal article · §2 · paragraphs beginning “First, intercalibrating” and “A second benefit” · §4 opening and introduction](<https://www.cambridge.org/core/journals/philosophy-of-science/article/paleoclimate-proxies-and-the-benefits-of-disunity/E8444E45B7D218006C4CAD4938D8A5DA>)
+
+See also [How can a shell record temperature?](#work-proxy) · [From climate models to measurement](#work-schedule) · [What could students put on the agenda?](#work-reflection)
+
+<a name="work-schedule"></a>**From climate models to measurement** · Watkins scheduled Frigg, Thompson and Werndl on climate modeling for October 23 and Tal on measurement for November 8. Her proxy article appeared online the following spring. Blackball suggests a question connecting the readings. If two reconstructions agree, which assumptions went into both?
+
+[Aja Watkins · University of Wisconsin–Madison · syllabus · p. 8 · October 23 to November 8](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf#page=8>)
+
+See also [University of Wisconsin-Madison · Philosophy of Climate Science Part II: Modelling Climate Change](#read-ph-c7cb7c6bb42762a3eac1) · [University of Wisconsin-Madison · Old and new problems in philosophy of measurement](#read-ph-1b5e1719c0563b13791b) · [How can a shell record temperature?](#work-proxy) · [Two records agree. Did one help set the other?](#work-independence) · [Who did which part of the work?](#work-units)
+
+<a name="work-reflection"></a>**What could students put on the agenda?** · Before each meeting students were to submit thoughts on the new reading and reflections on the previous class. Watkins specified completion credit and said she would use the responses in deciding what to discuss. The syllabus does not record which questions students raised. Online work and speaking in class shared 10% of the grade. Daily quizzes counted for another 10%, with roughly one multiple-choice question per reading before class. There was no final exam.
+
+> guide the class discussion
+
+[Aja Watkins · University of Wisconsin–Madison · assignment brief · pp. 2–4 · grading and Description of Assignments, excerpt p. 3](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf#page=3>)
+
+See also [Who did which part of the work?](#work-units) · [From climate models to measurement](#work-schedule) · [Two records agree. Did one help set the other?](#work-independence)
+
+<a name="work-units"></a>**Who did which part of the work?** · Each unit assignment counted for 20%. Students could work alone or in pairs. Partners had to describe each person’s contribution. The calendar set aside November 3 to work on the second assignment, due November 6. Watkins reserved the actual instructions for Canvas, so the calendar alone cannot tell us what students had to do with the climate readings.
+
+[Aja Watkins · University of Wisconsin–Madison · assignment brief · pp. 2–4 and 8 · Assignments 1–4 and November 3–6](<https://law.wisc.edu/gls/wilcc/syllabi/watkins_philos_220_philosophy_and_the_sciences_climate_unit_.pdf#page=3>)
+
+See also [What could students put on the agenda?](#work-reflection) · [From climate models to measurement](#work-schedule)
 
 [Back to Aja Watkins](#profile)

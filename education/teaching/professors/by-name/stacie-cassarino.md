@@ -16,7 +16,7 @@ In *Zero at the Bone* (2009), a shopper wants a fish to cheer someone up. The bo
 
 [Zev York on a comment that stayed with them](<https://keepcassarino.wordpress.com/2022/04/29/testimonials/#:~:text=Zev%20York>) · York wrote about the two neighbors in Robert Frost’s *Mending Wall* in 2019. Cassarino asked whether the poem was also about the work of making a poem. York returned to that question in a 2022 letter supporting a longer contract for Cassarino at Middlebury.
 
-[A workshop at UCLA](<https://dailybruin.com/2024/05/23/poetry-workshop-on-why-i-write-brings-poets-together-to-create-and-critique>) · In 2024 a reporter watched each writer read a poem aloud and then listen as someone else read it to the room a second time.
+[A workshop at UCLA](<https://dailybruin.com/2024/05/23/poetry-workshop-on-why-i-write-brings-poets-together-to-create-and-critique>) · At UCLA in May 2024, each poet was asked to read a poem aloud. The workshop invited a second person to read it again before the group gave feedback. The poet was to listen during the critique.
 
 [More syllabi](<https://sites.middlebury.edu/borders2022/syllabus/>) · In the 2022 version of *Literary Borders* at Middlebury, the class opens with Frost and Anzaldúa. Compare the first week at Smith below.
 
@@ -131,7 +131,7 @@ Use your own story from the fiction unit.
 
 [Final self-reflection](<https://sites.smith.edu/eng125-03-f23/?page_id=461>) · Final project, no date on the sheet · No length given
 
-Return to the opening letter and your earlier goals.
+Return to the opening letter and your earlier goals. Post selected reflections on the class website. In a separate grade proposal, explain what course grade you deserve and why.
 
 - Which writers or exercises changed how you compose and revise? Test that account against what you wrote about yourself at the start. What crossed over between genres? _In the prompt_ — [Joan Didion · Why I Write · Sep 12](#read-smith-writing-2023-didion)
 
@@ -186,7 +186,7 @@ Read the essay twice, mark the draft and send the writer a letter with a copy to
 
 [Nonfiction portfolio](<https://commons.mtholyoke.edu/creativewriting2024/writing/nonfiction-portfolio/>) · Mar 1 at noon · 1–2 pages for the memo
 
-Include the revision, marked draft and three peer responses that helped most. Close the memo by proposing a grade and accounting for the revisions.
+Submit the revised essay, the draft with Cassarino’s comments, three helpful peer responses and a memo ending with a grade proposal. Up to three other pieces are optional. Submit in class on paper or by email and post the revision on the class blog.
 
 - Has your sense of what makes an essay good changed? Which writer most affected your work? Describe what you tried after hearing from your readers and what you still want to solve. _On the schedule · citation left open_ — [Joan Didion · Why I Write · Week 1](#read-holyoke-writing-2024-didion) / [Jo Ann Beard · The Fourth State of Matter · Week 3](#read-holyoke-writing-2024-matter) / [Anne Carson · Short Talks · Week 4](#read-holyoke-writing-2024-carson)
 
@@ -205,7 +205,7 @@ Return to Machado’s story. You may rework an earlier exercise. The syllabus is
 
 [Fiction portfolio](<https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/>) · Apr 4 at 8 pm · 1–2 pages for the memo
 
-Include a revised story. In your memo, explain changes you made in response to criticism and propose a grade.
+Submit a revised story and a memo explaining your changes and proposing a grade. Up to three other pieces are optional. Submit in class on paper or by email and post the revised story on the class blog.
 
 - What surprised you about your preferences as a reader of fiction? How did that discovery affect the story you wrote and the way you revised it? _On the schedule · citation left open_ — [Toni Morrison · Recitatif · Week 7](#read-holyoke-writing-2024-morrison) / [Flannery O’Connor · Good Country People · Week 7](#read-holyoke-writing-2024-oconnor) / [Margaret Atwood · Happy Endings · Week 8](#read-holyoke-writing-2024-atwood)
 
@@ -260,11 +260,11 @@ Present and post the creative work. Return to the opening letter and notebook go
 
 ## Julia Child and Gertrude Stein
 
-<a name="work-pair"></a>**A recipe asks something of its reader** · Cassarino reads Stein’s *Tender Buttons* as a recipe book and Julia Child’s *Mastering the Art of French Cooking* as literature. What does each expect of the reader? Both demand time and patience, even in a kitchen full of conveniences.
+<a name="work-pair"></a>**A recipe asks something of its reader** · Cassarino reads the poems in Stein’s *Tender Buttons* as recipes and Julia Child’s *Mastering the Art of French Cooking* as literature. What does each expect of the reader? Both demand time and patience, even in a kitchen full of conveniences.
 
 > just as Stein borrowed from culinary culture, Child adopted literary methods.
 
-[Stacie Cassarino · UCLA · dissertation · 2014, ch. 1, pp. 70–71, excerpt p. 70](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=82>)
+[Stacie Cassarino · UCLA · dissertation · 2014, pp. 29 and 70–71, excerpt p. 70](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=82>)
 
 See also [Orange In](#work-orange) · [Half a minute in the pan](#work-omelet) · [A sauce under another name](#work-variation) · [Avant-Garde Food and Art of the Ordinary](#work-bookchapter) · [Literary Feasts · September 10](#work-feasts-child)
 
@@ -288,9 +288,9 @@ See also [Orange In](#work-orange) · [A recipe asks something of its reader](#w
 
 [Stacie Cassarino · UCLA · dissertation · 2014, pp. 89–91, Eggs, excerpt p. 91](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=101>)
 
-See also [Watch Child move the pan](#work-screen) · [What a drawing can carry](#work-hands)
+See also [Two omelet methods on The French Chef](#work-screen) · [What a drawing can carry](#work-hands)
 
-<a name="work-screen"></a>**Watch Child move the pan** · PBS lists two methods and a tomato sauce. Blackball links this episode so you can compare watching a demonstration with reading instructions.
+<a name="work-screen"></a>**Two omelet methods on The French Chef** · PBS describes two ways to make an omelet and a tomato sauce. The page reported the video unavailable on January 1, 2027. Compare that brief description with the rehearsal Cassarino finds in Child’s written instructions.
 
 [The French Chef · PBS · video listing · The French Omlette (PBS spelling) · episode description](<https://www.pbs.org/video/the-french-omlette-llslnf/>)
 
@@ -310,9 +310,9 @@ See also [Half a minute in the pan](#work-omelet) · [Who wrote the cookbook?](#
 
 See also [A sauce under another name](#work-variation)
 
-<a name="work-variation"></a>**A sauce under another name** · A cook recognizes one sauce under several guises by turning back to the master recipe. Stein’s readers go back over words whose meanings have changed.
+<a name="work-variation"></a>**A sauce under another name** · Child groups sauces by technique. An egg yolk enriches béchamel. Cheese gives another variation. Cassarino compares recognizing related sauces under different names to moving back and forth through Stein’s words.
 
-[Stacie Cassarino · UCLA · dissertation · 2014, pp. 83–85 and 95](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=95>)
+[Stacie Cassarino · UCLA · dissertation · 2014, pp. 83–87 and 95](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=95>)
 
 See also [Mutton](#work-mutton) · [A recipe asks something of its reader](#work-pair)
 
@@ -360,9 +360,9 @@ See also [Where the title comes from](#work-title) · [Goldfish Are Ordinary](#w
 
 See also [A first book of poems, 2009](#work-zero)
 
-<a name="work-title"></a>**Where the title comes from** · Jason Tandon identifies Dickinson’s closing line and reads the poems’ changes in temperature alongside the experience of desire and loss.
+<a name="work-title"></a>**Where the title comes from** · Jason Tandon traces the title to Dickinson’s poem and contrasts the heat of passion with the cold of absence. Compare the final four words of Dickinson’s last line.
 
-[Jason Tandon · NewPages · review · 2009 review excerpt on Cassarino’s site](<https://www.staciecassarino.com/zero-at-the-bone>)
+[Jason Tandon · NewPages · review · 2009 · paragraph beginning “The title Zero at the Bone”](<https://www.newpages.com/blog/books/book-reviews/zeroat-the-bone/>)
 
 See also [A snake in the grass](#work-snake) · [Ruth Reichl’s Tender at the Bone](#work-reichl)
 
@@ -492,7 +492,7 @@ See also [A first book of poems, 2009](#work-zero) · [A second book of poems, 2
 
 ## Culinary Poetics and the UCLA dissertation
 
-<a name="work-book"></a>**Culinary Poetics and Edible Images in Twentieth-Century American Literature** · The Ohio State University Press published this work of literary criticism. Cassarino treats cookbooks as writing that can change how people eat and poems as things people consume. The press names three chef–poet pairings. Paperback ISBN 9780814254769. PDF ISBN 9780814276266.
+<a name="work-book"></a>**Culinary Poetics and Edible Images in Twentieth-Century American Literature** · The Ohio State University Press describes three pairings of chefs and poets. Cassarino argues that the way they turn eating into an aesthetic experience can change how people consume. Paperback ISBN 9780814254769. PDF ISBN 9780814276266.
 
 [The Ohio State University Press · publisher · May 2018 · description and contents](<https://ohiostatepress.org/books/titles/9780814213704.html>)
 
@@ -510,9 +510,9 @@ See also [What a reader of the 2018 book confirms](#work-review) · [American Fo
 
 See also [Half a minute in the pan](#work-omelet) · [A recipe asks something of its reader](#work-pair)
 
-<a name="work-phd"></a>**American Food Culture, the Language of Taste, and the Edible Image in Twentieth-Century Literature** · The dissertation record names Michael North as adviser. The first chapter bears a different title and covers different pages from the first chapter of the 2018 book. Use printed page numbers with the PDF links.
+<a name="work-phd"></a>**American Food Culture, the Language of Taste, and the Edible Image in Twentieth-Century Literature** · Cassarino thanks her adviser Michael North. The approval page names him as committee chair. Chapter one has a different title and pagination from the opening chapter of the 2018 book. The dissertation citations here use printed page numbers.
 
-[Stacie Cassarino · UCLA · eScholarship · catalog · 2014 · English PhD, University of California, Los Angeles, item 4bz2g4cw](<https://escholarship.org/uc/item/4bz2g4cw>)
+[Stacie Cassarino · UCLA · eScholarship · dissertation · 2014 · English PhD, UCLA · approval p. iii and Acknowledgements p. vi](<https://escholarship.org/content/qt4bz2g4cw/qt4bz2g4cw_noSplash_23e492fd94b1ebd3288a81ffed234fbd.pdf#page=8>)
 
 See also [Modernist Food and Art of the Ordinary](#work-contents) · [Babbo and Pratt Institute](#work-origins) · [Avant-Garde Food and Art of the Ordinary](#work-bookchapter)
 
@@ -546,7 +546,7 @@ See also [S\*PeRM\*\*K\*T and Tender Buttons](#work-mullen) · [Vibration Cookin
 
 [Harryette Mullen with Caroline Crumpacker · Academy of American Poets · interview · Licked All Over by the English Language · question about form and revision](<https://poets.org/text/licked-all-over-english-language-harryette-mullen-conversation>)
 
-See also [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor) · [Orange In](#work-orange)
+See also [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor) · [Orange In](#work-orange) · [Which Mullen poems appear in class?](#work-mullen-class)
 
 <a name="work-art"></a>**From cookbooks to art projects** · The fourth chapter, *The Work of Art in the Age of Artful Food*, asks whether artists and chefs can change how people consume food or manage its production. Brantley distinguishes visible changes in what restaurants serve from the harder question of what readers do after closing a book.
 
@@ -649,6 +649,34 @@ See also [Eating Our Words · January 17](#work-january) · [Which Middlebury te
 [Support for Professor Stacie Cassarino · advocacy · Courses · April 29, 2022, Middlebury list](<https://keepcassarino.wordpress.com/2022/04/29/courses/>)
 
 See also [Did hearing Stein help?](#work-response) · [The Walk of the Poem](#work-walk)
+
+<a name="work-border-story"></a>**Two pieces due on September 12** · The response on one line of Anzaldúa was only the first item due. The second asked writers to return to a story they had already shared, revise it and post it to the blog. The reading link identifies the other task that day.
+
+> Revise the border stories you drafted and shared during our 1st class session
+
+[Stacie Cassarino · Smith College · exercise · Fall 2023 · week 2, Tuesday 9/12, item 2](<https://sites.smith.edu/fys195-01-f23/?page_id=10>)
+
+See also [Smith College · Borderlands/La Frontera, chapters 1–7](#read-smith-borders-2023-anzaldua) · [Can a word’s history change a reading?](#work-word-history)
+
+<a name="work-word-history"></a>**Can a word’s history change a reading?** · Choose the word that matters most in one poem and defend the choice. Trace how its meaning changed over time. Reread the poem in light of that history. The response has to fit in one paragraph. Compare Cassarino’s own attention to a verb in Stein. The comparison is Blackball’s.
+
+[Stacie Cassarino · Smith College · exercise · Fall 2023 · week 3, Tuesday 9/19, Poetry, DUE](<https://sites.smith.edu/fys195-01-f23/?page_id=10>)
+
+See also [Two pieces due on September 12](#work-border-story) · [What does the hand do?](#work-whist)
+
+<a name="work-mullen-class"></a>**Which Mullen poems appear in class?** · Week 11 lists “Black Nikes” among prose poems. Week 13 lists “\[up from slobbery\]” and “\[it’s rank it cranks you up\]”. Read these beside Mullen’s account of how she responded to Stein. The schedule names individual poems. It does not ask the class to reproduce Cassarino’s comparison of Mullen with Smart-Grosvenor.
+
+[Stacie Cassarino · Mount Holyoke College · syllabus · Weeks 11 and 13 · Prose Poems and Experimental Lyrics &amp; Soundscapes](<https://commons.mtholyoke.edu/creativewriting2024/syllabus/>)
+
+See also [S\*PeRM\*\*K\*T and Tender Buttons](#work-mullen) · [Vertamae Smart-Grosvenor and Harryette Mullen](#work-grosvenor)
+
+<a name="work-smith-flash"></a>**Could the piece for revision be a page long?** · Cassarino asks for a flash essay on one encounter or subject, perhaps food, art or politics. The next instruction asks writers to choose a piece they care enough about to keep revising. A one-page flash essay qualifies. The schedule leaves open whether one piece could serve both purposes. Louie and Beard appear on that day’s reading list.
+
+> 1 topic/encounter of interest
+
+[Stacie Cassarino · Smith College · assignment brief · Fall 2023 · week 3, Thursday September 21, Writing Culture, Writing Due and Essay](<https://sites.smith.edu/eng125-03-f23/?page_id=16>)
+
+See also [Smith College · Eat, Memory](#read-smith-writing-2023-louie) · [Smith College · The Fourth State of Matter](#read-smith-writing-2023-beard)
 
 [Back to Stacie Cassarino](#profile)
 

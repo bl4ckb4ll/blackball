@@ -1,12 +1,14 @@
 <a name="profile"></a>
 
-[All professors](../README.md) · [Sources and coverage](../sources.md)
+[All professors](../README.md) · [Sources and coverage](../sources.md) · [Evidence table](../work-evidence.tsv)
 
 # Alex Byrne
 
 When you hallucinate, is there something you’re seeing? Byrne studies perception and consciousness and has written with David Hilbert about color.
 
 [philosophy.mit.edu](<https://philosophy.mit.edu/byrne/>)
+
+[What makes two surfaces the same color?](#works-what-makes-two-surfaces-the-same-color) · [What students were asked to write](#works-what-students-were-asked-to-write)
 
 <a name="course-1"></a>
 
@@ -20,7 +22,11 @@ Alex Byrne, Pawan Sinha · Also listed with [Pawan Sinha](pawan-sinha.md)
 
 > Separate OCW readings page.
 
-_No writing prompt recorded here._
+### Assignments described in the syllabus
+
+[A rewrite changes the grade](#work-writing)
+
+_These descriptions are outside the directory’s task count._
 
 ### Readings · 69
 
@@ -47,7 +53,7 @@ _No writing prompt recorded here._
 - <a name="read-ph-c2cf2ba688693f2c6a47"></a>Nativism · scheduled · Spelke, Elizabeth, **Initial Knowledge: Six Suggestions**, Cognition 50, no. 1–3 (1994): 431–45 · [HTML line 99](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-6e54981fe461b1d65d9d"></a>Nativism · scheduled · Pinker, Steven, **Fifty Thousand Innate Concepts (And Other Radical Theories of Language and Thought)**, In The Stuff of Thought: Language as a Window into Human Nature. Viking, 2008. ISBN: 9780143114246 · [HTML line 100](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-216cbad14bbc59d34130"></a>Nativism · scheduled · Papert, Seymour, **Papert on Piaget**, Time (March 29, 1999): 105 · [HTML line 101](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
-- <a name="read-ph-7a9556705de2898d9c02"></a>Nativism · scheduled · Botvinick, Matthew and Jonathan Cohen, **Rubber Hands “Feel**, Touch that Eyes See.” Nature 391, (1998): 756 · [HTML line 102](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
+- <a name="read-ph-7a9556705de2898d9c02"></a>Nativism · scheduled · Botvinick, Matthew and Jonathan Cohen, **Rubber Hands “Feel” Touch that Eyes See**, Nature 391, (1998): 756 · [HTML line 102](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-26cc1171799757f592f7"></a>Nativism · scheduled · Held, Richard, **Plasticity in Sensory-Motor Systems**, Scientific American 213, no. 5 (1965): 84–94 · [HTML line 103](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-8075cd628d6279466b9a"></a>Nativism · scheduled · Held, Richard, **Visual-Haptic Mapping and the Origin of Cross-Modal Identity**, Optometry and Vision Science 86, no. 6 (2009): 595–8 · [HTML line 104](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-574aca5bc451f42e63a4"></a>Nativism · scheduled · Pulum, Geoffrey K. and Barbara C. Scholz, **Empirical Assessment of Stimulus Poverty Arguments**, The Linguistic Review 18, no. 1–2 (2002): 9–50 · [HTML line 105](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
@@ -93,5 +99,85 @@ _No writing prompt recorded here._
 - <a name="read-ph-dcc2279398bd81f275c0"></a>Consciousness · scheduled · Jackson, Frank, **Epiphenomenal Qualia**, The Philosophical Quarterly 32, no. 127 (1982): 127–36 · [HTML line 153](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-1df2aabb3c11e8261d36"></a>Consciousness · scheduled · Lewis, David, **What Experience Teaches**, In Mind and Cognition: An Anthology. Edited by W. G. Lycan. Hoboken, Wiley-Blackwell, 1999. ISBN: 9780631205456 · [HTML line 154](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
 - <a name="read-ph-6ed001afd6cb814f01ab"></a>Consciousness · scheduled · Stoljar, Daniel, **Two Conceptions of the Physical**, Philosophy and Phenomenological Research LXII, no. 2 (2001): 253–81 · [HTML line 155](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
+
+[Back to Alex Byrne](#profile)
+
+<a name="works-what-makes-two-surfaces-the-same-color"></a>
+
+## What makes two surfaces the same color?
+
+<a name="work-metamers"></a>**Two purples under one light** · Two surfaces can reflect different proportions of light at different wavelengths yet look exactly alike under a particular lamp. The two surfaces are metamers under that light. Byrne and Hilbert argue that a color such as purple can belong to both objects because a range of different reflectances can count as purple. What the objects share is a type, even when their individual reflectances differ.
+
+> colors are physical properties, specifically, types of reflectance
+
+[Alex Byrne and David R. Hilbert · Behavioral and Brain Sciences · journal article · 26(1), 2003 · abstract p. 3 and §3.1.1, p. 10](<https://www.mit.edu/~abyrne/colorrealismandcolorscience.pdf#page=8>)
+
+See also [Editing a collection and making an argument](#work-collaboration) · [Where the instructors appear on the list](#work-reading) · [Massachusetts Institute of Technology · Color Realism and Color Science](#read-ph-d36e18e03a66f091b63d)
+
+<a name="work-collaboration"></a>**Editing a collection and making an argument** · MIT identifies Byrne as Laurance S. Rockefeller Professor. He and David Hilbert of the University of Illinois at Chicago edited the two volumes of *Readings on Color* for MIT Press. The two wrote the journal article listed in the brain science course. The collection and the article have different credits.
+
+[MIT Philosophy · Massachusetts Institute of Technology · faculty profile · Faculty · opening biography, interests and collaboration with Hilbert](<https://philosophy.mit.edu/byrne/>)
+
+See also [Two purples under one light](#work-metamers) · [Where the instructors appear on the list](#work-reading)
+
+<a name="work-reading"></a>**Where the instructors appear on the list** · The perception list includes Byrne’s encyclopedia entry on intentionality and his paper with Hilbert. The consciousness list includes his entry on behaviorism. The three paper handouts below ask about innate knowledge, mental imagery and consciousness. None directs the student to defend Byrne and Hilbert’s account of color.
+
+[Alex Byrne and Pawan Sinha · MIT OpenCourseWare · reading list · Spring 2009 · Perception and Consciousness, entries under Byrne](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/readings/>)
+
+See also [Massachusetts Institute of Technology · Intentionality](#read-ph-a460fd58f99781bb4230) · [Massachusetts Institute of Technology · Color Realism and Color Science](#read-ph-d36e18e03a66f091b63d) · [Massachusetts Institute of Technology · Behaviorism](#read-ph-0b0f8d9dc4cf931685ab) · [A rewrite changes the grade](#work-writing)
+
+[Back to Alex Byrne](#profile)
+
+<a name="works-what-students-were-asked-to-write"></a>
+
+## What students were asked to write
+
+<a name="work-writing"></a>**A rewrite changes the grade** · The two argument analyses must total at least five pages. The three papers must total at least fifteen. Students rewrite either the first or second paper. The two grades for that paper are averaged. Papers count for 60% of the course grade, recitations and the final exam for 20% each. The course credits both instructors. The handouts carry no individual bylines.
+
+> revised papers are held to a higher standard
+
+[Alex Byrne and Pawan Sinha · MIT OpenCourseWare · assignment brief · Spring 2009 · Course Specifics and Grading, Recitations and Papers](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/syllabus/>)
+
+See also [Which premise went unstated?](#work-pinker) · [Does an image in the head work like a picture?](#work-block) · [What evidence would change your verdict?](#work-innate) · [What does scanning a mental map show?](#work-imagery) · [Could a science of consciousness leave something unreduced?](#work-science) · [Where the instructors appear on the list](#work-reading)
+
+<a name="work-pinker"></a>**Which premise went unstated?** · Reconstruct Pinker’s reply to a defense of extreme nativism as compatible with evolution. Give each premise and the conclusion at most a sentence apiece. Mark assumptions and deductions. Test the argument for validity and explain what else it would need if the conclusion does not follow. Use your own words throughout.
+
+> You may need to supply premises that are not explicitly stated in the text.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · first page, Pinker pp. 95–97 and instructions](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn01.pdf>)
+
+See also [Massachusetts Institute of Technology · Fifty Thousand Innate Concepts (And Other Radical Theories of Language and Thought)](#read-ph-6e54981fe461b1d65d9d) · [What evidence would change your verdict?](#work-innate) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-block"></a>**Does an image in the head work like a picture?** · Explain why introspection might persuade someone that a mental image is a picture. Reconstruct Block’s objection as premises and conclusion. Decide whether he has established a fallacy. The second paper returns to this dispute with experimental evidence.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · first page, Block pp. 509–511](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn02.pdf>)
+
+See also [Massachusetts Institute of Technology · Mental Pictures and Cognitive Science](#read-ph-984b767cc73340b97931) · [What does scanning a mental map show?](#work-imagery) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-innate"></a>**What evidence would change your verdict?** · Give the general argument from poverty of the stimulus and show how particular examples fit it. Explain the empiricist’s responses. Then choose one case, such as the proposed innate mechanism for recognizing faces. Identify evidence that would weaken an argument you accept or strengthen one you reject. CONSPEC is one option.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, parts 1 and 2](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn03.pdf>)
+
+See also [Massachusetts Institute of Technology · CONSPEC and CONLERN: A Two-Process Theory of Infant Face Recognition](#read-ph-5cd94cf25f9c0f7236a7) · [Which premise went unstated?](#work-pinker) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-imagery"></a>**What does scanning a mental map show?** · Define Kosslyn’s depictive account precisely enough to distinguish it from a propositional account. Choose the two or three objections by Pylyshyn you consider most important and assess Kosslyn’s reply. Discuss the map experiment and the relevance of brain imaging. The handout refers to three assigned TCS pieces. Blackball can identify two articles from *Trends in Cognitive Sciences* under Perception. The 1978 map study appeared elsewhere.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, both paragraphs](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn04.pdf>)
+
+See also [Massachusetts Institute of Technology · Return of the Mental Image: Are There Really Pictures in the Brain?](#read-ph-8762faa67f0752818fc3) · [Massachusetts Institute of Technology · Mental Imagery: Against the Nihilistic Hypothesis](#read-ph-d98113b186e24ba5beb0) · [Massachusetts Institute of Technology · Visual Images Preserve Metric Spatial Information: Evidence from Studies of Image Scanning](#read-ph-7a1cba7e3ed7e85ebc18) · [Does an image in the head work like a picture?](#work-block) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-science"></a>**Could a science of consciousness leave something unreduced?** · Explain why Chalmers thinks consciousness can be studied scientifically and why he expects that science to be nonreductive. Assess his argument using experimental examples from class. The prompt mentions his guest lecture and paper. It asks about Nagel without specifying a passage.
+
+> Would Nagel agree with Chalmers?
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, Chalmers and Nagel](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn05.pdf>)
+
+See also [Massachusetts Institute of Technology · How can we Construct a Science of Consciousness?](#read-ph-cc0cddc3b1247f60f9c6) · [Massachusetts Institute of Technology · What is it Like to be a Bat?](#read-ph-b7399a5db39bfafc9e3b) · [A rewrite changes the grade](#work-writing)
+
+<a name="work-guidelines"></a>**How should a writer support an attribution?** · Argue for a thesis and check that the author actually holds the view you attribute to them. Cite a page for a controversial point or a section for HTML. List unassigned texts you relied on in a bibliography.
+
+[24.08J course staff · MIT OpenCourseWare · assignment handout · Spring 2009 · p. 1, points 3, 4 and 6](<https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/MIT24_08JS09_assn06.pdf>)
+
+See also [A rewrite changes the grade](#work-writing) · [What does scanning a mental map show?](#work-imagery)
 
 [Back to Alex Byrne](#profile)

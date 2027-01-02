@@ -150,7 +150,7 @@ Reduce the story to six words. What does its longer version accomplish that thos
 
 **[Final self-reflection](https://sites.smith.edu/eng125-03-f23/?page_id=461)** · Final project, no date on the sheet · No length given
 
-Return to the opening letter and your earlier goals.
+Return to the opening letter and your earlier goals. Post selected reflections on the class website. In a separate grade proposal, explain what course grade you deserve and why.
 
 Which writers or exercises changed how you compose and revise? Test that account against what you wrote about yourself at the start. What crossed over between genres?
 
@@ -1150,7 +1150,7 @@ In your own words, what is the essay doing? Where does it work? Identify at leas
 
 **[Nonfiction portfolio](https://commons.mtholyoke.edu/creativewriting2024/writing/nonfiction-portfolio/)** · Mar 1 at noon · 1–2 pages for the memo
 
-Include the revision, marked draft and three peer responses that helped most. Close the memo by proposing a grade and accounting for the revisions.
+Submit the revised essay, the draft with Cassarino’s comments, three helpful peer responses and a memo ending with a grade proposal. Up to three other pieces are optional. Submit in class on paper or by email and post the revision on the class blog.
 
 Has your sense of what makes an essay good changed? Which writer most affected your work? Describe what you tried after hearing from your readers and what you still want to solve.
 
@@ -1169,7 +1169,7 @@ Tell an entire story in a single sentence.
 
 **[Fiction portfolio](https://commons.mtholyoke.edu/creativewriting2024/writing/fiction-portfolio/)** · Apr 4 at 8 pm · 1–2 pages for the memo
 
-Include a revised story. In your memo, explain changes you made in response to criticism and propose a grade.
+Submit a revised story and a memo explaining your changes and proposing a grade. Up to three other pieces are optional. Submit in class on paper or by email and post the revised story on the class blog.
 
 What surprised you about your preferences as a reader of fiction? How did that discovery affect the story you wrote and the way you revised it?
 
@@ -1287,7 +1287,7 @@ Analyze the site you observed in an ethnographic paper. Include both the origina
 
 SOAN 151 · [Ahmed Ibrahim](../professors/by-name/ahmed-ibrahim.md) · [Syllabus](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf)
 
-The online course uses a common set of questions for written responses to readings and films. Its midterm and final topics were to be distributed separately.
+The online course used the same questions for reading and film responses. Ibrahim promised a midterm topic in week two and final paper directions in week six. Participation counted for 10%. Students had to email their work in Microsoft Word.
 
 **[Four reading responses](https://cdn.carleton.edu/uploads/sites/45/2020/12/SOAN-151-syllabus.pdf#page=3)** · Sign up for four meetings at the beginning of term · 1 page each, 1.5 spacing
 
@@ -1307,11 +1307,11 @@ Develop an argument about what a screening taught you. What in the film confirme
 
 HIST 379 · [ADR Cremer](../professors/by-name/adr-cremer.md) · [Syllabus](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)
 
-The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. Each set of lessons or formal paper counts for 20%. The instructor will comment on emailed drafts but requires paper copies of submissions.
+The packet includes separate handouts after the course policies and a calendar at the end. The overview calls for two pages per History Lesson. The handout allows one or two. The five lessons together count for 20%, each of three papers for 20% and attendance and participation for 20%. Cremer accepts one emailed draft per essay for comment, with no review within 24 hours of the deadline. Submit paper copies.
 
 **[Five history lessons](https://www.macalester.edu/history/wp-content/uploads/sites/563/2012/02/hist37901.pdf)** · Sep 14, Oct 12 and 26, Nov 16 and 30 · 1–2 double-spaced pages each
 
-Present one of the five examples in ten minutes or less. Quotations are optional. Cite any passages you use.
+Present one of the five examples in ten minutes or less. Quotations are optional. Cite paraphrases too. Film options include The Three Musketeers for lesson 3 (Oct 26) and Immortals for lesson 4 (Nov 16).
 
 Where in ordinary life have you seen someone making a claim about history? Interpret what you saw in light of the questions that arose in class over the past two weeks.
 
